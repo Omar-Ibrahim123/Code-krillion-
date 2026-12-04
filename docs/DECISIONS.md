@@ -21,3 +21,6 @@ One line per decision, newest last.
 - 2026-12-03 · Player cookie secret falls back to a hash of `DATABASE_URL` when `PLAYER_COOKIE_SECRET` is unset, so the game works before secrets are configured.
 - 2026-12-03 · Live depth is fixed at commit time (`depth_live_m`); results rows show each answer's current share; rollover recomputes everything as final.
 - 2026-12-03 · Validator uses Claude Haiku 5.5 with structured output and effort "low". Haiku 5.5 rejects non-default temperature, so no temperature is sent.
+- 2026-12-04 · Light curve: `--light = 0.04 + 0.96·(1 − d/10800)^2.2`; caustics gone below 2,000 m, rays below 6,500 m (cutoffs mirrored in `src/theme/ocean.css`).
+- 2026-12-04 · Tier icons reuse the zone creatures (common tabfish → unique null jelly), plus an oyster for pearls and bubbles for surfaced.
+- 2026-12-04 · Violet and coral fail 4.5:1 on the surface teal, so they're used for large text, icons or deep backgrounds only.

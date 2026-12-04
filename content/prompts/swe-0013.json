@@ -1,0 +1,654 @@
+{
+  "id": "swe-0013",
+  "text": "Name a Linux distribution",
+  "category": "systems",
+  "difficulty": "easy",
+  "answerKind": "linux-distro",
+  "validationRules": "A Linux distribution that has had a public release, current or discontinued, including derivatives and special-purpose distros. Other Unix-like systems (FreeBSD, macOS) and desktop environments do not count.",
+  "forbidden": [
+    "linux",
+    "distro",
+    "distribution",
+    "gnu/linux",
+    "linux distribution"
+  ],
+  "seedAnswers": [
+    {
+      "canonical": "Ubuntu",
+      "aliases": [],
+      "prior": 0.2481
+    },
+    {
+      "canonical": "Debian",
+      "aliases": [],
+      "prior": 0.0993
+    },
+    {
+      "canonical": "Arch Linux",
+      "aliases": [
+        "arch"
+      ],
+      "prior": 0.0794
+    },
+    {
+      "canonical": "Fedora",
+      "aliases": [],
+      "prior": 0.0596
+    },
+    {
+      "canonical": "CentOS",
+      "aliases": [
+        "centos stream"
+      ],
+      "prior": 0.0397
+    },
+    {
+      "canonical": "Linux Mint",
+      "aliases": [
+        "mint"
+      ],
+      "prior": 0.0397
+    },
+    {
+      "canonical": "Red Hat Enterprise Linux",
+      "aliases": [
+        "rhel",
+        "red hat enterprise"
+      ],
+      "prior": 0.0397
+    },
+    {
+      "canonical": "Red Hat Linux",
+      "aliases": [
+        "red hat"
+      ],
+      "prior": 0.0079
+    },
+    {
+      "canonical": "Kali Linux",
+      "aliases": [
+        "kali"
+      ],
+      "prior": 0.0298
+    },
+    {
+      "canonical": "openSUSE",
+      "aliases": [
+        "opensuse leap",
+        "opensuse tumbleweed"
+      ],
+      "prior": 0.0149
+    },
+    {
+      "canonical": "SUSE Linux Enterprise",
+      "aliases": [
+        "sles",
+        "suse",
+        "sled"
+      ],
+      "prior": 0.005
+    },
+    {
+      "canonical": "Gentoo",
+      "aliases": [],
+      "prior": 0.0199
+    },
+    {
+      "canonical": "Manjaro",
+      "aliases": [],
+      "prior": 0.0149
+    },
+    {
+      "canonical": "Alpine Linux",
+      "aliases": [
+        "alpine"
+      ],
+      "prior": 0.0149
+    },
+    {
+      "canonical": "Pop!_OS",
+      "aliases": [],
+      "prior": 0.0099
+    },
+    {
+      "canonical": "elementary OS",
+      "aliases": [
+        "elementary"
+      ],
+      "prior": 0.006
+    },
+    {
+      "canonical": "Zorin OS",
+      "aliases": [
+        "zorin"
+      ],
+      "prior": 0.004
+    },
+    {
+      "canonical": "Slackware",
+      "aliases": [],
+      "prior": 0.0079
+    },
+    {
+      "canonical": "Rocky Linux",
+      "aliases": [
+        "rocky"
+      ],
+      "prior": 0.006
+    },
+    {
+      "canonical": "AlmaLinux",
+      "aliases": [
+        "alma"
+      ],
+      "prior": 0.005
+    },
+    {
+      "canonical": "Amazon Linux",
+      "aliases": [
+        "amazon linux 2"
+      ],
+      "prior": 0.004
+    },
+    {
+      "canonical": "NixOS",
+      "aliases": [],
+      "prior": 0.0099
+    },
+    {
+      "canonical": "Void Linux",
+      "aliases": [
+        "void"
+      ],
+      "prior": 0.003
+    },
+    {
+      "canonical": "Kubuntu",
+      "aliases": [],
+      "prior": 0.003
+    },
+    {
+      "canonical": "Xubuntu",
+      "aliases": [],
+      "prior": 0.003
+    },
+    {
+      "canonical": "Lubuntu",
+      "aliases": [],
+      "prior": 0.003
+    },
+    {
+      "canonical": "Ubuntu MATE",
+      "aliases": [],
+      "prior": 0.001
+    },
+    {
+      "canonical": "Raspberry Pi OS",
+      "aliases": [
+        "raspbian"
+      ],
+      "prior": 0.005
+    },
+    {
+      "canonical": "Tails",
+      "aliases": [],
+      "prior": 0.002
+    },
+    {
+      "canonical": "Qubes OS",
+      "aliases": [
+        "qubes"
+      ],
+      "prior": 0.002
+    },
+    {
+      "canonical": "Puppy Linux",
+      "aliases": [
+        "puppy"
+      ],
+      "prior": 0.003
+    },
+    {
+      "canonical": "Damn Small Linux",
+      "aliases": [
+        "dsl"
+      ],
+      "prior": 0.001
+    },
+    {
+      "canonical": "Tiny Core Linux",
+      "aliases": [
+        "tiny core"
+      ],
+      "prior": 0.001
+    },
+    {
+      "canonical": "Knoppix",
+      "aliases": [],
+      "prior": 0.002
+    },
+    {
+      "canonical": "MX Linux",
+      "aliases": [],
+      "prior": 0.003
+    },
+    {
+      "canonical": "EndeavourOS",
+      "aliases": [],
+      "prior": 0.004
+    },
+    {
+      "canonical": "Garuda Linux",
+      "aliases": [
+        "garuda"
+      ],
+      "prior": 0.001
+    },
+    {
+      "canonical": "Artix Linux",
+      "aliases": [
+        "artix"
+      ],
+      "prior": 0.001
+    },
+    {
+      "canonical": "Parrot OS",
+      "aliases": [
+        "parrot security",
+        "parrot"
+      ],
+      "prior": 0.002
+    },
+    {
+      "canonical": "BlackArch",
+      "aliases": [],
+      "prior": 0.001
+    },
+    {
+      "canonical": "Solus",
+      "aliases": [],
+      "prior": 0.001
+    },
+    {
+      "canonical": "Deepin",
+      "aliases": [],
+      "prior": 0.001
+    },
+    {
+      "canonical": "KDE neon",
+      "aliases": [],
+      "prior": 0.001
+    },
+    {
+      "canonical": "Peppermint OS",
+      "aliases": [],
+      "prior": 0.001
+    },
+    {
+      "canonical": "Bodhi Linux",
+      "aliases": [],
+      "prior": 0.001
+    },
+    {
+      "canonical": "antiX",
+      "aliases": [],
+      "prior": 0.001
+    },
+    {
+      "canonical": "Mageia",
+      "aliases": [],
+      "prior": 0.001
+    },
+    {
+      "canonical": "Mandriva",
+      "aliases": [
+        "mandrake",
+        "mandrake linux"
+      ],
+      "prior": 0.001
+    },
+    {
+      "canonical": "PCLinuxOS",
+      "aliases": [],
+      "prior": 0.001
+    },
+    {
+      "canonical": "Clear Linux",
+      "aliases": [],
+      "prior": 0.001
+    },
+    {
+      "canonical": "Oracle Linux",
+      "aliases": [],
+      "prior": 0.001
+    },
+    {
+      "canonical": "Scientific Linux",
+      "aliases": [],
+      "prior": 0.001
+    },
+    {
+      "canonical": "Linux From Scratch",
+      "aliases": [
+        "lfs"
+      ],
+      "prior": 0.002
+    },
+    {
+      "canonical": "CachyOS",
+      "aliases": [],
+      "prior": 0.001
+    },
+    {
+      "canonical": "Nobara",
+      "aliases": [],
+      "prior": 0.001
+    },
+    {
+      "canonical": "Bazzite",
+      "aliases": [],
+      "prior": 0.001
+    },
+    {
+      "canonical": "Fedora Silverblue",
+      "aliases": [
+        "silverblue"
+      ],
+      "prior": 0.001
+    },
+    {
+      "canonical": "Guix System",
+      "aliases": [
+        "guix"
+      ],
+      "prior": 0.001
+    },
+    {
+      "canonical": "SteamOS",
+      "aliases": [],
+      "prior": 0.002
+    },
+    {
+      "canonical": "ChromeOS",
+      "aliases": [
+        "chromium os"
+      ],
+      "prior": 0.001
+    },
+    {
+      "canonical": "Yellow Dog Linux",
+      "aliases": [],
+      "prior": 0.001
+    },
+    {
+      "canonical": "Turbolinux",
+      "aliases": [],
+      "prior": 0.001
+    },
+    {
+      "canonical": "Caldera OpenLinux",
+      "aliases": [],
+      "prior": 0.001
+    },
+    {
+      "canonical": "Corel Linux",
+      "aliases": [],
+      "prior": 0.001
+    },
+    {
+      "canonical": "Linspire",
+      "aliases": [
+        "lindows"
+      ],
+      "prior": 0.001
+    },
+    {
+      "canonical": "Xandros",
+      "aliases": [],
+      "prior": 0.001
+    },
+    {
+      "canonical": "GoboLinux",
+      "aliases": [],
+      "prior": 0.001
+    },
+    {
+      "canonical": "Sabayon",
+      "aliases": [],
+      "prior": 0.001
+    },
+    {
+      "canonical": "Funtoo",
+      "aliases": [],
+      "prior": 0.001
+    },
+    {
+      "canonical": "Edubuntu",
+      "aliases": [],
+      "prior": 0.001
+    },
+    {
+      "canonical": "Ubuntu Studio",
+      "aliases": [],
+      "prior": 0.001
+    },
+    {
+      "canonical": "Trisquel",
+      "aliases": [],
+      "prior": 0.001
+    },
+    {
+      "canonical": "PureOS",
+      "aliases": [],
+      "prior": 0.001
+    },
+    {
+      "canonical": "Parabola",
+      "aliases": [],
+      "prior": 0.001
+    },
+    {
+      "canonical": "Devuan",
+      "aliases": [],
+      "prior": 0.001
+    },
+    {
+      "canonical": "Asahi Linux",
+      "aliases": [],
+      "prior": 0.001
+    },
+    {
+      "canonical": "postmarketOS",
+      "aliases": [],
+      "prior": 0.001
+    },
+    {
+      "canonical": "OpenWrt",
+      "aliases": [],
+      "prior": 0.001
+    },
+    {
+      "canonical": "Talos Linux",
+      "aliases": [],
+      "prior": 0.001
+    },
+    {
+      "canonical": "Flatcar Container Linux",
+      "aliases": [
+        "flatcar"
+      ],
+      "prior": 0.001
+    },
+    {
+      "canonical": "CoreOS",
+      "aliases": [
+        "container linux",
+        "fedora coreos"
+      ],
+      "prior": 0.001
+    },
+    {
+      "canonical": "RancherOS",
+      "aliases": [],
+      "prior": 0.001
+    },
+    {
+      "canonical": "Bottlerocket",
+      "aliases": [],
+      "prior": 0.001
+    },
+    {
+      "canonical": "Photon OS",
+      "aliases": [],
+      "prior": 0.001
+    },
+    {
+      "canonical": "Wolfi",
+      "aliases": [],
+      "prior": 0.001
+    },
+    {
+      "canonical": "Chimera Linux",
+      "aliases": [],
+      "prior": 0.001
+    },
+    {
+      "canonical": "KaOS",
+      "aliases": [],
+      "prior": 0.001
+    },
+    {
+      "canonical": "Red Star OS",
+      "aliases": [],
+      "prior": 0.001
+    },
+    {
+      "canonical": "Elive",
+      "aliases": [],
+      "prior": 0.001
+    },
+    {
+      "canonical": "Kodachi",
+      "aliases": [],
+      "prior": 0.001
+    },
+    {
+      "canonical": "Whonix",
+      "aliases": [],
+      "prior": 0.001
+    },
+    {
+      "canonical": "Hannah Montana Linux",
+      "aliases": [],
+      "prior": 0.001
+    },
+    {
+      "canonical": "Ubuntu Kylin",
+      "aliases": [],
+      "prior": 0.001
+    },
+    {
+      "canonical": "openKylin",
+      "aliases": [],
+      "prior": 0.001
+    },
+    {
+      "canonical": "Astra Linux",
+      "aliases": [],
+      "prior": 0.001
+    },
+    {
+      "canonical": "ALT Linux",
+      "aliases": [],
+      "prior": 0.001
+    },
+    {
+      "canonical": "Rosa Linux",
+      "aliases": [],
+      "prior": 0.001
+    },
+    {
+      "canonical": "Slax",
+      "aliases": [],
+      "prior": 0.001
+    },
+    {
+      "canonical": "SliTaz",
+      "aliases": [],
+      "prior": 0.001
+    },
+    {
+      "canonical": "Porteus",
+      "aliases": [],
+      "prior": 0.001
+    },
+    {
+      "canonical": "EuroLinux",
+      "aliases": [],
+      "prior": 0.001
+    },
+    {
+      "canonical": "openmamba",
+      "aliases": [],
+      "prior": 0.001
+    },
+    {
+      "canonical": "Vector Linux",
+      "aliases": [],
+      "prior": 0.001
+    },
+    {
+      "canonical": "Zenwalk",
+      "aliases": [],
+      "prior": 0.001
+    },
+    {
+      "canonical": "Salix",
+      "aliases": [],
+      "prior": 0.001
+    },
+    {
+      "canonical": "SystemRescue",
+      "aliases": [],
+      "prior": 0.001
+    },
+    {
+      "canonical": "Clonezilla Live",
+      "aliases": [],
+      "prior": 0.001
+    },
+    {
+      "canonical": "GParted Live",
+      "aliases": [],
+      "prior": 0.001
+    },
+    {
+      "canonical": "Proxmox VE",
+      "aliases": [
+        "proxmox"
+      ],
+      "prior": 0.001
+    },
+    {
+      "canonical": "TrueNAS SCALE",
+      "aliases": [],
+      "prior": 0.001
+    },
+    {
+      "canonical": "Ubuntu Touch",
+      "aliases": [],
+      "prior": 0.001
+    },
+    {
+      "canonical": "Mobian",
+      "aliases": [],
+      "prior": 0.001
+    }
+  ],
+  "pearl": "Slackware",
+  "sources": [
+    "DistroWatch",
+    "Wikipedia: List of Linux distributions"
+  ],
+  "funFact": "Slackware, first released in 1993, is the oldest Linux distribution still maintained."
+}

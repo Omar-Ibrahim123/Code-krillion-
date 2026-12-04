@@ -1,0 +1,407 @@
+{
+  "id": "swe-0161",
+  "text": "Name a cryptographic hash function",
+  "category": "security",
+  "difficulty": "hard",
+  "answerKind": "hash-function",
+  "validationRules": "A named cryptographic hash function, a SHA-3 competition entrant, an extendable-output function, or a well-known password hashing function (bcrypt, scrypt, Argon2, PBKDF2). Plain checksums and non-cryptographic hashes (CRC32, MurmurHash, xxHash, FNV) and constructions like HMAC do not count.",
+  "forbidden": [
+    "hash",
+    "hash function",
+    "checksum",
+    "crc",
+    "crc32",
+    "murmurhash",
+    "xxhash",
+    "fnv",
+    "hmac"
+  ],
+  "seedAnswers": [
+    {
+      "canonical": "MD5",
+      "aliases": [
+        "message digest 5"
+      ],
+      "prior": 0.22
+    },
+    {
+      "canonical": "SHA-1",
+      "aliases": [
+        "secure hash algorithm 1"
+      ],
+      "prior": 0.12
+    },
+    {
+      "canonical": "SHA-256",
+      "aliases": [
+        "sha2-256"
+      ],
+      "prior": 0.2
+    },
+    {
+      "canonical": "SHA-2",
+      "aliases": [
+        "secure hash algorithm 2"
+      ],
+      "prior": 0.04
+    },
+    {
+      "canonical": "SHA-512",
+      "aliases": [
+        "sha2-512"
+      ],
+      "prior": 0.03
+    },
+    {
+      "canonical": "SHA-384",
+      "aliases": [
+        "sha2-384"
+      ],
+      "prior": 0.004
+    },
+    {
+      "canonical": "SHA-224",
+      "aliases": [
+        "sha2-224"
+      ],
+      "prior": 0.003
+    },
+    {
+      "canonical": "SHA-512/256",
+      "aliases": [
+        "sha-512/224"
+      ],
+      "prior": 0.002
+    },
+    {
+      "canonical": "SHA-0",
+      "aliases": [],
+      "prior": 0.003
+    },
+    {
+      "canonical": "SHA-3",
+      "aliases": [
+        "sha3-256",
+        "sha3-512"
+      ],
+      "prior": 0.04
+    },
+    {
+      "canonical": "Keccak",
+      "aliases": [
+        "keccak-256"
+      ],
+      "prior": 0.01
+    },
+    {
+      "canonical": "SHAKE128",
+      "aliases": [
+        "shake"
+      ],
+      "prior": 0.002
+    },
+    {
+      "canonical": "SHAKE256",
+      "aliases": [],
+      "prior": 0.002
+    },
+    {
+      "canonical": "cSHAKE",
+      "aliases": [
+        "cshake128",
+        "cshake256"
+      ],
+      "prior": 0.001
+    },
+    {
+      "canonical": "KangarooTwelve",
+      "aliases": [
+        "k12"
+      ],
+      "prior": 0.001
+    },
+    {
+      "canonical": "MD4",
+      "aliases": [],
+      "prior": 0.008
+    },
+    {
+      "canonical": "MD2",
+      "aliases": [],
+      "prior": 0.004
+    },
+    {
+      "canonical": "MD6",
+      "aliases": [],
+      "prior": 0.003
+    },
+    {
+      "canonical": "BLAKE2",
+      "aliases": [
+        "blake2b",
+        "blake2s"
+      ],
+      "prior": 0.02
+    },
+    {
+      "canonical": "BLAKE3",
+      "aliases": [],
+      "prior": 0.015
+    },
+    {
+      "canonical": "BLAKE",
+      "aliases": [],
+      "prior": 0.004
+    },
+    {
+      "canonical": "RIPEMD-160",
+      "aliases": [
+        "ripemd",
+        "ripemd-128",
+        "ripemd-256"
+      ],
+      "prior": 0.006
+    },
+    {
+      "canonical": "Whirlpool",
+      "aliases": [],
+      "prior": 0.006
+    },
+    {
+      "canonical": "Tiger",
+      "aliases": [
+        "tiger hash",
+        "tiger2"
+      ],
+      "prior": 0.003
+    },
+    {
+      "canonical": "HAVAL",
+      "aliases": [],
+      "prior": 0.001
+    },
+    {
+      "canonical": "Snefru",
+      "aliases": [],
+      "prior": 0.001
+    },
+    {
+      "canonical": "Streebog",
+      "aliases": [
+        "gost r 34.11-2012"
+      ],
+      "prior": 0.002
+    },
+    {
+      "canonical": "GOST R 34.11-94",
+      "aliases": [
+        "gost hash",
+        "gost 34.11-94"
+      ],
+      "prior": 0.001
+    },
+    {
+      "canonical": "SM3",
+      "aliases": [],
+      "prior": 0.002
+    },
+    {
+      "canonical": "Skein",
+      "aliases": [],
+      "prior": 0.004
+    },
+    {
+      "canonical": "Grøstl",
+      "aliases": [
+        "groestl",
+        "grostl"
+      ],
+      "prior": 0.002
+    },
+    {
+      "canonical": "JH",
+      "aliases": [
+        "jh hash"
+      ],
+      "prior": 0.001
+    },
+    {
+      "canonical": "CubeHash",
+      "aliases": [],
+      "prior": 0.001
+    },
+    {
+      "canonical": "ECHO",
+      "aliases": [
+        "echo hash"
+      ],
+      "prior": 0.001
+    },
+    {
+      "canonical": "Fugue",
+      "aliases": [],
+      "prior": 0.001
+    },
+    {
+      "canonical": "Hamsi",
+      "aliases": [],
+      "prior": 0.001
+    },
+    {
+      "canonical": "Luffa",
+      "aliases": [],
+      "prior": 0.001
+    },
+    {
+      "canonical": "Shabal",
+      "aliases": [],
+      "prior": 0.001
+    },
+    {
+      "canonical": "SIMD",
+      "aliases": [
+        "simd hash"
+      ],
+      "prior": 0.001
+    },
+    {
+      "canonical": "Blue Midnight Wish",
+      "aliases": [
+        "bmw"
+      ],
+      "prior": 0.001
+    },
+    {
+      "canonical": "Kupyna",
+      "aliases": [],
+      "prior": 0.001
+    },
+    {
+      "canonical": "LSH",
+      "aliases": [
+        "lsh hash"
+      ],
+      "prior": 0.001
+    },
+    {
+      "canonical": "Ascon-Hash",
+      "aliases": [
+        "ascon",
+        "ascon-xof"
+      ],
+      "prior": 0.001
+    },
+    {
+      "canonical": "Haraka",
+      "aliases": [],
+      "prior": 0.001
+    },
+    {
+      "canonical": "FSB",
+      "aliases": [
+        "fast syndrome-based hash"
+      ],
+      "prior": 0.001
+    },
+    {
+      "canonical": "SWIFFT",
+      "aliases": [],
+      "prior": 0.001
+    },
+    {
+      "canonical": "Panama",
+      "aliases": [
+        "panama hash"
+      ],
+      "prior": 0.001
+    },
+    {
+      "canonical": "RadioGatún",
+      "aliases": [
+        "radiogatun"
+      ],
+      "prior": 0.001
+    },
+    {
+      "canonical": "Lesamnta",
+      "aliases": [],
+      "prior": 0.001
+    },
+    {
+      "canonical": "PHOTON",
+      "aliases": [
+        "photon hash"
+      ],
+      "prior": 0.001
+    },
+    {
+      "canonical": "Spongent",
+      "aliases": [],
+      "prior": 0.001
+    },
+    {
+      "canonical": "SipHash",
+      "aliases": [],
+      "prior": 0.004
+    },
+    {
+      "canonical": "Poseidon",
+      "aliases": [
+        "poseidon hash"
+      ],
+      "prior": 0.001
+    },
+    {
+      "canonical": "bcrypt",
+      "aliases": [],
+      "prior": 0.04
+    },
+    {
+      "canonical": "scrypt",
+      "aliases": [],
+      "prior": 0.015
+    },
+    {
+      "canonical": "Argon2",
+      "aliases": [
+        "argon2id",
+        "argon2i",
+        "argon2d"
+      ],
+      "prior": 0.02
+    },
+    {
+      "canonical": "PBKDF2",
+      "aliases": [],
+      "prior": 0.01
+    },
+    {
+      "canonical": "yescrypt",
+      "aliases": [],
+      "prior": 0.002
+    },
+    {
+      "canonical": "Balloon hashing",
+      "aliases": [
+        "balloon"
+      ],
+      "prior": 0.001
+    },
+    {
+      "canonical": "Lyra2",
+      "aliases": [],
+      "prior": 0.001
+    },
+    {
+      "canonical": "MD5-crypt",
+      "aliases": [],
+      "prior": 0.001
+    }
+  ],
+  "pearl": "RadioGatún",
+  "sources": [
+    "Wikipedia: List of hash functions",
+    "Wikipedia: NIST hash function competition"
+  ],
+  "funFact": "SHA-1 differs from the withdrawn SHA-0 by a single one-bit rotation in its message schedule."
+}

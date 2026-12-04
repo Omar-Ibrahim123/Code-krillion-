@@ -27,7 +27,7 @@
 /* Sunlit water, faded by --light. */
 .trench-ocean__sun {
   background:
-    radial-gradient(ellipse 80% 45% at 50% -5%, rgb(40 130 140 / 0.35), transparent 70%),
+    radial-gradient(ellipse 80% 45% at 50% -5%, rgb(40 130 140 / 0.06), transparent 70%),
     linear-gradient(180deg, var(--surface) 0%, var(--mid) 48%, var(--deep) 100%);
   opacity: var(--light);
 }
@@ -54,26 +54,26 @@
   height: 125%;
   background: linear-gradient(
     180deg,
-    rgb(170 240 245 / calc(0.17 * var(--ray-alpha, 1))) 0%,
-    rgb(150 225 235 / calc(0.07 * var(--ray-alpha, 1))) 50%,
+    rgb(170 240 245 / calc(0.13 * var(--ray-alpha, 1))) 0%,
+    rgb(150 225 235 / calc(0.1 * var(--ray-alpha, 1))) 50%,
     transparent 88%
   );
   filter: blur(10px);
   transform-origin: 50% 0%;
-  transform: skewX(18deg);
+  transform: skewX(-18deg);
   animation: trench-ray-sway var(--ray-dur, 14s) ease-in-out var(--ray-delay, 0s) infinite alternate;
 }
 
 @keyframes trench-ray-sway {
   0% {
-    transform: skewX(18deg) translateX(0);
+    transform: skewX(-18deg) translateX(0);
     opacity: 0.75;
   }
   50% {
     opacity: 1;
   }
   100% {
-    transform: skewX(14deg) translateX(2.5vw);
+    transform: skewX(-14deg) translateX(2.5vw);
     opacity: 0.6;
   }
 }
@@ -82,12 +82,12 @@
 .trench-caustics {
   bottom: auto !important;
   height: 60%;
-  opacity: calc(clamp(0, calc((var(--light) - 0.6518) / 0.3482), 1) * 0.45);
+  opacity: calc(clamp(0, calc((var(--light) - 0.6518) / 0.3482), 1) * 0.07);
   mix-blend-mode: screen;
-  mask-image: linear-gradient(180deg, #000 0%, rgb(0 0 0 / 0.5) 40%, transparent 100%);
-  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='480' height='480'%3E%3Cfilter id='c' x='0' y='0' width='100%25' height='100%25'%3E%3CfeTurbulence type='turbulence' baseFrequency='0.011' numOctaves='2' seed='11' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 0.7 0 0 0 0 0.98 0 0 0 0 1 -7 0 0 0 1.15'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23c)'/%3E%3C/svg%3E"),
-    url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='360' height='360'%3E%3Cfilter id='c' x='0' y='0' width='100%25' height='100%25'%3E%3CfeTurbulence type='turbulence' baseFrequency='0.016' numOctaves='2' seed='4' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 0.6 0 0 0 0 0.95 0 0 0 0 0.95 -8 0 0 0 1.1'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23c)'/%3E%3C/svg%3E");
-  background-size: 480px 480px, 360px 360px;
+  mask-image: linear-gradient(180deg, #000 0%, rgb(0 0 0 / 0.4) 35%, transparent 90%);
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='640' height='640'%3E%3Cfilter id='c' x='0' y='0' width='100%25' height='100%25'%3E%3CfeTurbulence type='turbulence' baseFrequency='0.0075' numOctaves='2' seed='11' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 0.7 0 0 0 0 0.98 0 0 0 0 1 -9 0 0 0 1.05'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23c)'/%3E%3C/svg%3E"),
+    url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='480' height='480'%3E%3Cfilter id='c' x='0' y='0' width='100%25' height='100%25'%3E%3CfeTurbulence type='turbulence' baseFrequency='0.01' numOctaves='2' seed='4' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 0.6 0 0 0 0 0.95 0 0 0 0 0.95 -10 0 0 0 1.05'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23c)'/%3E%3C/svg%3E");
+  background-size: 640px 640px, 480px 480px;
   animation: trench-caustics-drift 40s linear infinite;
 }
 
@@ -96,7 +96,7 @@
     background-position: 0 0, 0 0;
   }
   to {
-    background-position: 480px 240px, -360px 360px;
+    background-position: 640px 320px, -480px 480px;
   }
 }
 

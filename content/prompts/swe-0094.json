@@ -1,0 +1,1360 @@
+{
+  "id": "swe-0094",
+  "text": "Name a well-known TCP port (number or service)",
+  "category": "networking",
+  "difficulty": "medium",
+  "answerKind": "tcp-port",
+  "validationRules": "A TCP port number that is IANA-assigned or the long-standing default of a popular server (3000, 8080, 5432), given as the number, the service, or both. Ports used only over UDP (67 DHCP, 123 NTP, 161 SNMP) and numbers with no well-known service do not count.",
+  "forbidden": [
+    "port",
+    "tcp",
+    "udp",
+    "socket"
+  ],
+  "seedAnswers": [
+    {
+      "canonical": "20 (FTP data)",
+      "aliases": [
+        "20",
+        "port 20",
+        "tcp 20",
+        "20/tcp",
+        "FTP data",
+        "FTP data 20",
+        "FTP data port",
+        "port 20 FTP data"
+      ],
+      "prior": 0.0013
+    },
+    {
+      "canonical": "21 (FTP)",
+      "aliases": [
+        "21",
+        "port 21",
+        "tcp 21",
+        "21/tcp",
+        "FTP",
+        "FTP 21",
+        "FTP port",
+        "port 21 FTP",
+        "File Transfer Protocol"
+      ],
+      "prior": 0.04
+    },
+    {
+      "canonical": "22 (SSH)",
+      "aliases": [
+        "22",
+        "port 22",
+        "tcp 22",
+        "22/tcp",
+        "SSH",
+        "SSH 22",
+        "SSH port",
+        "port 22 SSH",
+        "Secure Shell",
+        "SFTP",
+        "SCP"
+      ],
+      "prior": 0.14
+    },
+    {
+      "canonical": "23 (Telnet)",
+      "aliases": [
+        "23",
+        "port 23",
+        "tcp 23",
+        "23/tcp",
+        "Telnet",
+        "Telnet 23",
+        "Telnet port",
+        "port 23 Telnet"
+      ],
+      "prior": 0.015
+    },
+    {
+      "canonical": "25 (SMTP)",
+      "aliases": [
+        "25",
+        "port 25",
+        "tcp 25",
+        "25/tcp",
+        "SMTP",
+        "SMTP 25",
+        "SMTP port",
+        "port 25 SMTP",
+        "Simple Mail Transfer Protocol"
+      ],
+      "prior": 0.03
+    },
+    {
+      "canonical": "43 (WHOIS)",
+      "aliases": [
+        "43",
+        "port 43",
+        "tcp 43",
+        "43/tcp",
+        "WHOIS",
+        "WHOIS 43",
+        "WHOIS port",
+        "port 43 WHOIS",
+        "nicname"
+      ],
+      "prior": 0.0013
+    },
+    {
+      "canonical": "53 (DNS)",
+      "aliases": [
+        "53",
+        "port 53",
+        "tcp 53",
+        "53/tcp",
+        "DNS",
+        "DNS 53",
+        "DNS port",
+        "port 53 DNS",
+        "Domain Name System",
+        "domain"
+      ],
+      "prior": 0.03
+    },
+    {
+      "canonical": "70 (Gopher)",
+      "aliases": [
+        "70",
+        "port 70",
+        "tcp 70",
+        "70/tcp",
+        "Gopher",
+        "Gopher 70",
+        "Gopher port",
+        "port 70 Gopher"
+      ],
+      "prior": 0.0013
+    },
+    {
+      "canonical": "79 (Finger)",
+      "aliases": [
+        "79",
+        "port 79",
+        "tcp 79",
+        "79/tcp",
+        "Finger",
+        "Finger 79",
+        "Finger port",
+        "port 79 Finger"
+      ],
+      "prior": 0.0013
+    },
+    {
+      "canonical": "80 (HTTP)",
+      "aliases": [
+        "80",
+        "port 80",
+        "tcp 80",
+        "80/tcp",
+        "HTTP",
+        "HTTP 80",
+        "HTTP port",
+        "port 80 HTTP",
+        "www",
+        "web"
+      ],
+      "prior": 0.18
+    },
+    {
+      "canonical": "88 (Kerberos)",
+      "aliases": [
+        "88",
+        "port 88",
+        "tcp 88",
+        "88/tcp",
+        "Kerberos",
+        "Kerberos 88",
+        "Kerberos port",
+        "port 88 Kerberos"
+      ],
+      "prior": 0.0013
+    },
+    {
+      "canonical": "110 (POP3)",
+      "aliases": [
+        "110",
+        "port 110",
+        "tcp 110",
+        "110/tcp",
+        "POP3",
+        "POP3 110",
+        "POP3 port",
+        "port 110 POP3",
+        "POP"
+      ],
+      "prior": 0.005
+    },
+    {
+      "canonical": "111 (rpcbind)",
+      "aliases": [
+        "111",
+        "port 111",
+        "tcp 111",
+        "111/tcp",
+        "rpcbind",
+        "rpcbind 111",
+        "rpcbind port",
+        "port 111 rpcbind",
+        "portmapper",
+        "sunrpc",
+        "portmap"
+      ],
+      "prior": 0.0013
+    },
+    {
+      "canonical": "113 (Ident)",
+      "aliases": [
+        "113",
+        "port 113",
+        "tcp 113",
+        "113/tcp",
+        "Ident",
+        "Ident 113",
+        "Ident port",
+        "port 113 Ident",
+        "auth",
+        "identd"
+      ],
+      "prior": 0.0013
+    },
+    {
+      "canonical": "119 (NNTP)",
+      "aliases": [
+        "119",
+        "port 119",
+        "tcp 119",
+        "119/tcp",
+        "NNTP",
+        "NNTP 119",
+        "NNTP port",
+        "port 119 NNTP",
+        "Usenet"
+      ],
+      "prior": 0.0013
+    },
+    {
+      "canonical": "135 (MS RPC)",
+      "aliases": [
+        "135",
+        "port 135",
+        "tcp 135",
+        "135/tcp",
+        "MS RPC",
+        "MS RPC 135",
+        "MS RPC port",
+        "port 135 MS RPC",
+        "EPMAP",
+        "Microsoft RPC",
+        "DCE endpoint resolution"
+      ],
+      "prior": 0.0013
+    },
+    {
+      "canonical": "139 (NetBIOS)",
+      "aliases": [
+        "139",
+        "port 139",
+        "tcp 139",
+        "139/tcp",
+        "NetBIOS",
+        "NetBIOS 139",
+        "NetBIOS port",
+        "port 139 NetBIOS",
+        "NetBIOS session service",
+        "netbios-ssn"
+      ],
+      "prior": 0.0013
+    },
+    {
+      "canonical": "143 (IMAP)",
+      "aliases": [
+        "143",
+        "port 143",
+        "tcp 143",
+        "143/tcp",
+        "IMAP",
+        "IMAP 143",
+        "IMAP port",
+        "port 143 IMAP"
+      ],
+      "prior": 0.005
+    },
+    {
+      "canonical": "179 (BGP)",
+      "aliases": [
+        "179",
+        "port 179",
+        "tcp 179",
+        "179/tcp",
+        "BGP",
+        "BGP 179",
+        "BGP port",
+        "port 179 BGP"
+      ],
+      "prior": 0.0013
+    },
+    {
+      "canonical": "389 (LDAP)",
+      "aliases": [
+        "389",
+        "port 389",
+        "tcp 389",
+        "389/tcp",
+        "LDAP",
+        "LDAP 389",
+        "LDAP port",
+        "port 389 LDAP"
+      ],
+      "prior": 0.0013
+    },
+    {
+      "canonical": "443 (HTTPS)",
+      "aliases": [
+        "443",
+        "port 443",
+        "tcp 443",
+        "443/tcp",
+        "HTTPS",
+        "HTTPS 443",
+        "HTTPS port",
+        "port 443 HTTPS",
+        "HTTP over TLS",
+        "SSL"
+      ],
+      "prior": 0.17
+    },
+    {
+      "canonical": "445 (SMB)",
+      "aliases": [
+        "445",
+        "port 445",
+        "tcp 445",
+        "445/tcp",
+        "SMB",
+        "SMB 445",
+        "SMB port",
+        "port 445 SMB",
+        "microsoft-ds",
+        "CIFS",
+        "Samba"
+      ],
+      "prior": 0.0013
+    },
+    {
+      "canonical": "465 (SMTPS)",
+      "aliases": [
+        "465",
+        "port 465",
+        "tcp 465",
+        "465/tcp",
+        "SMTPS",
+        "SMTPS 465",
+        "SMTPS port",
+        "port 465 SMTPS",
+        "submissions",
+        "SMTP over TLS"
+      ],
+      "prior": 0.0013
+    },
+    {
+      "canonical": "513 (rlogin)",
+      "aliases": [
+        "513",
+        "port 513",
+        "tcp 513",
+        "513/tcp",
+        "rlogin",
+        "rlogin 513",
+        "rlogin port",
+        "port 513 rlogin",
+        "login"
+      ],
+      "prior": 0.0013
+    },
+    {
+      "canonical": "514 (rsh)",
+      "aliases": [
+        "514",
+        "port 514",
+        "tcp 514",
+        "514/tcp",
+        "rsh",
+        "rsh 514",
+        "rsh port",
+        "port 514 rsh",
+        "shell",
+        "remote shell"
+      ],
+      "prior": 0.0013
+    },
+    {
+      "canonical": "515 (LPD)",
+      "aliases": [
+        "515",
+        "port 515",
+        "tcp 515",
+        "515/tcp",
+        "LPD",
+        "LPD 515",
+        "LPD port",
+        "port 515 LPD",
+        "printer",
+        "line printer daemon"
+      ],
+      "prior": 0.0013
+    },
+    {
+      "canonical": "548 (AFP)",
+      "aliases": [
+        "548",
+        "port 548",
+        "tcp 548",
+        "548/tcp",
+        "AFP",
+        "AFP 548",
+        "AFP port",
+        "port 548 AFP",
+        "Apple Filing Protocol"
+      ],
+      "prior": 0.0013
+    },
+    {
+      "canonical": "554 (RTSP)",
+      "aliases": [
+        "554",
+        "port 554",
+        "tcp 554",
+        "554/tcp",
+        "RTSP",
+        "RTSP 554",
+        "RTSP port",
+        "port 554 RTSP"
+      ],
+      "prior": 0.0013
+    },
+    {
+      "canonical": "587 (SMTP submission)",
+      "aliases": [
+        "587",
+        "port 587",
+        "tcp 587",
+        "587/tcp",
+        "SMTP submission",
+        "SMTP submission 587",
+        "SMTP submission port",
+        "port 587 SMTP submission",
+        "submission",
+        "mail submission"
+      ],
+      "prior": 0.0013
+    },
+    {
+      "canonical": "631 (IPP)",
+      "aliases": [
+        "631",
+        "port 631",
+        "tcp 631",
+        "631/tcp",
+        "IPP",
+        "IPP 631",
+        "IPP port",
+        "port 631 IPP",
+        "CUPS",
+        "Internet Printing Protocol"
+      ],
+      "prior": 0.0013
+    },
+    {
+      "canonical": "636 (LDAPS)",
+      "aliases": [
+        "636",
+        "port 636",
+        "tcp 636",
+        "636/tcp",
+        "LDAPS",
+        "LDAPS 636",
+        "LDAPS port",
+        "port 636 LDAPS",
+        "LDAP over TLS"
+      ],
+      "prior": 0.0013
+    },
+    {
+      "canonical": "873 (rsync)",
+      "aliases": [
+        "873",
+        "port 873",
+        "tcp 873",
+        "873/tcp",
+        "rsync",
+        "rsync 873",
+        "rsync port",
+        "port 873 rsync"
+      ],
+      "prior": 0.0013
+    },
+    {
+      "canonical": "990 (FTPS)",
+      "aliases": [
+        "990",
+        "port 990",
+        "tcp 990",
+        "990/tcp",
+        "FTPS",
+        "FTPS 990",
+        "FTPS port",
+        "port 990 FTPS",
+        "FTP over TLS"
+      ],
+      "prior": 0.0013
+    },
+    {
+      "canonical": "993 (IMAPS)",
+      "aliases": [
+        "993",
+        "port 993",
+        "tcp 993",
+        "993/tcp",
+        "IMAPS",
+        "IMAPS 993",
+        "IMAPS port",
+        "port 993 IMAPS",
+        "IMAP over TLS"
+      ],
+      "prior": 0.0013
+    },
+    {
+      "canonical": "995 (POP3S)",
+      "aliases": [
+        "995",
+        "port 995",
+        "tcp 995",
+        "995/tcp",
+        "POP3S",
+        "POP3S 995",
+        "POP3S port",
+        "port 995 POP3S",
+        "POP3 over TLS"
+      ],
+      "prior": 0.0013
+    },
+    {
+      "canonical": "1080 (SOCKS)",
+      "aliases": [
+        "1080",
+        "port 1080",
+        "tcp 1080",
+        "1080/tcp",
+        "SOCKS",
+        "SOCKS 1080",
+        "SOCKS port",
+        "port 1080 SOCKS",
+        "SOCKS proxy"
+      ],
+      "prior": 0.0013
+    },
+    {
+      "canonical": "1194 (OpenVPN)",
+      "aliases": [
+        "1194",
+        "port 1194",
+        "tcp 1194",
+        "1194/tcp",
+        "OpenVPN",
+        "OpenVPN 1194",
+        "OpenVPN port",
+        "port 1194 OpenVPN"
+      ],
+      "prior": 0.0013
+    },
+    {
+      "canonical": "1433 (SQL Server)",
+      "aliases": [
+        "1433",
+        "port 1433",
+        "tcp 1433",
+        "1433/tcp",
+        "SQL Server",
+        "SQL Server 1433",
+        "SQL Server port",
+        "port 1433 SQL Server",
+        "MSSQL",
+        "Microsoft SQL Server"
+      ],
+      "prior": 0.0013
+    },
+    {
+      "canonical": "1521 (Oracle)",
+      "aliases": [
+        "1521",
+        "port 1521",
+        "tcp 1521",
+        "1521/tcp",
+        "Oracle",
+        "Oracle 1521",
+        "Oracle port",
+        "port 1521 Oracle",
+        "Oracle Database",
+        "Oracle TNS listener"
+      ],
+      "prior": 0.0013
+    },
+    {
+      "canonical": "1723 (PPTP)",
+      "aliases": [
+        "1723",
+        "port 1723",
+        "tcp 1723",
+        "1723/tcp",
+        "PPTP",
+        "PPTP 1723",
+        "PPTP port",
+        "port 1723 PPTP"
+      ],
+      "prior": 0.0013
+    },
+    {
+      "canonical": "1883 (MQTT)",
+      "aliases": [
+        "1883",
+        "port 1883",
+        "tcp 1883",
+        "1883/tcp",
+        "MQTT",
+        "MQTT 1883",
+        "MQTT port",
+        "port 1883 MQTT"
+      ],
+      "prior": 0.0013
+    },
+    {
+      "canonical": "8883 (MQTT over TLS)",
+      "aliases": [
+        "8883",
+        "port 8883",
+        "tcp 8883",
+        "8883/tcp",
+        "MQTT over TLS",
+        "MQTT over TLS 8883",
+        "MQTT over TLS port",
+        "port 8883 MQTT over TLS",
+        "MQTTS",
+        "secure MQTT"
+      ],
+      "prior": 0.0013
+    },
+    {
+      "canonical": "2049 (NFS)",
+      "aliases": [
+        "2049",
+        "port 2049",
+        "tcp 2049",
+        "2049/tcp",
+        "NFS",
+        "NFS 2049",
+        "NFS port",
+        "port 2049 NFS",
+        "Network File System"
+      ],
+      "prior": 0.0013
+    },
+    {
+      "canonical": "2181 (ZooKeeper)",
+      "aliases": [
+        "2181",
+        "port 2181",
+        "tcp 2181",
+        "2181/tcp",
+        "ZooKeeper",
+        "ZooKeeper 2181",
+        "ZooKeeper port",
+        "port 2181 ZooKeeper",
+        "Apache ZooKeeper"
+      ],
+      "prior": 0.0013
+    },
+    {
+      "canonical": "2375 (Docker)",
+      "aliases": [
+        "2375",
+        "port 2375",
+        "tcp 2375",
+        "2375/tcp",
+        "Docker",
+        "Docker 2375",
+        "Docker port",
+        "port 2375 Docker",
+        "Docker daemon",
+        "Docker API"
+      ],
+      "prior": 0.0013
+    },
+    {
+      "canonical": "2376 (Docker TLS)",
+      "aliases": [
+        "2376",
+        "port 2376",
+        "tcp 2376",
+        "2376/tcp",
+        "Docker TLS",
+        "Docker TLS 2376",
+        "Docker TLS port",
+        "port 2376 Docker TLS",
+        "Docker daemon TLS"
+      ],
+      "prior": 0.0013
+    },
+    {
+      "canonical": "2379 (etcd)",
+      "aliases": [
+        "2379",
+        "port 2379",
+        "tcp 2379",
+        "2379/tcp",
+        "etcd",
+        "etcd 2379",
+        "etcd port",
+        "port 2379 etcd",
+        "etcd client"
+      ],
+      "prior": 0.0013
+    },
+    {
+      "canonical": "3000 (Node dev server)",
+      "aliases": [
+        "3000",
+        "port 3000",
+        "tcp 3000",
+        "3000/tcp",
+        "Node dev server",
+        "Node dev server 3000",
+        "Node dev server port",
+        "port 3000 Node dev server",
+        "Grafana",
+        "Rails",
+        "Express",
+        "React dev server"
+      ],
+      "prior": 0.03
+    },
+    {
+      "canonical": "3306 (MySQL)",
+      "aliases": [
+        "3306",
+        "port 3306",
+        "tcp 3306",
+        "3306/tcp",
+        "MySQL",
+        "MySQL 3306",
+        "MySQL port",
+        "port 3306 MySQL",
+        "MariaDB"
+      ],
+      "prior": 0.03
+    },
+    {
+      "canonical": "3389 (RDP)",
+      "aliases": [
+        "3389",
+        "port 3389",
+        "tcp 3389",
+        "3389/tcp",
+        "RDP",
+        "RDP 3389",
+        "RDP port",
+        "port 3389 RDP",
+        "Remote Desktop",
+        "Remote Desktop Protocol"
+      ],
+      "prior": 0.01
+    },
+    {
+      "canonical": "3690 (Subversion)",
+      "aliases": [
+        "3690",
+        "port 3690",
+        "tcp 3690",
+        "3690/tcp",
+        "Subversion",
+        "Subversion 3690",
+        "Subversion port",
+        "port 3690 Subversion",
+        "svn",
+        "svnserve"
+      ],
+      "prior": 0.0013
+    },
+    {
+      "canonical": "4200 (Angular dev server)",
+      "aliases": [
+        "4200",
+        "port 4200",
+        "tcp 4200",
+        "4200/tcp",
+        "Angular dev server",
+        "Angular dev server 4200",
+        "Angular dev server port",
+        "port 4200 Angular dev server",
+        "ng serve",
+        "Angular"
+      ],
+      "prior": 0.0013
+    },
+    {
+      "canonical": "4222 (NATS)",
+      "aliases": [
+        "4222",
+        "port 4222",
+        "tcp 4222",
+        "4222/tcp",
+        "NATS",
+        "NATS 4222",
+        "NATS port",
+        "port 4222 NATS"
+      ],
+      "prior": 0.0013
+    },
+    {
+      "canonical": "4369 (EPMD)",
+      "aliases": [
+        "4369",
+        "port 4369",
+        "tcp 4369",
+        "4369/tcp",
+        "EPMD",
+        "EPMD 4369",
+        "EPMD port",
+        "port 4369 EPMD",
+        "Erlang Port Mapper Daemon"
+      ],
+      "prior": 0.0013
+    },
+    {
+      "canonical": "5000 (Flask dev server)",
+      "aliases": [
+        "5000",
+        "port 5000",
+        "tcp 5000",
+        "5000/tcp",
+        "Flask dev server",
+        "Flask dev server 5000",
+        "Flask dev server port",
+        "port 5000 Flask dev server",
+        "Flask",
+        "Docker Registry"
+      ],
+      "prior": 0.005
+    },
+    {
+      "canonical": "5060 (SIP)",
+      "aliases": [
+        "5060",
+        "port 5060",
+        "tcp 5060",
+        "5060/tcp",
+        "SIP",
+        "SIP 5060",
+        "SIP port",
+        "port 5060 SIP"
+      ],
+      "prior": 0.0013
+    },
+    {
+      "canonical": "5173 (Vite dev server)",
+      "aliases": [
+        "5173",
+        "port 5173",
+        "tcp 5173",
+        "5173/tcp",
+        "Vite dev server",
+        "Vite dev server 5173",
+        "Vite dev server port",
+        "port 5173 Vite dev server",
+        "Vite"
+      ],
+      "prior": 0.0013
+    },
+    {
+      "canonical": "5222 (XMPP)",
+      "aliases": [
+        "5222",
+        "port 5222",
+        "tcp 5222",
+        "5222/tcp",
+        "XMPP",
+        "XMPP 5222",
+        "XMPP port",
+        "port 5222 XMPP",
+        "Jabber",
+        "XMPP client"
+      ],
+      "prior": 0.0013
+    },
+    {
+      "canonical": "5269 (XMPP server)",
+      "aliases": [
+        "5269",
+        "port 5269",
+        "tcp 5269",
+        "5269/tcp",
+        "XMPP server",
+        "XMPP server 5269",
+        "XMPP server port",
+        "port 5269 XMPP server",
+        "XMPP server-to-server"
+      ],
+      "prior": 0.0013
+    },
+    {
+      "canonical": "5432 (PostgreSQL)",
+      "aliases": [
+        "5432",
+        "port 5432",
+        "tcp 5432",
+        "5432/tcp",
+        "PostgreSQL",
+        "PostgreSQL 5432",
+        "PostgreSQL port",
+        "port 5432 PostgreSQL",
+        "Postgres"
+      ],
+      "prior": 0.03
+    },
+    {
+      "canonical": "5601 (Kibana)",
+      "aliases": [
+        "5601",
+        "port 5601",
+        "tcp 5601",
+        "5601/tcp",
+        "Kibana",
+        "Kibana 5601",
+        "Kibana port",
+        "port 5601 Kibana"
+      ],
+      "prior": 0.0013
+    },
+    {
+      "canonical": "5672 (AMQP)",
+      "aliases": [
+        "5672",
+        "port 5672",
+        "tcp 5672",
+        "5672/tcp",
+        "AMQP",
+        "AMQP 5672",
+        "AMQP port",
+        "port 5672 AMQP",
+        "RabbitMQ"
+      ],
+      "prior": 0.0013
+    },
+    {
+      "canonical": "15672 (RabbitMQ management)",
+      "aliases": [
+        "15672",
+        "port 15672",
+        "tcp 15672",
+        "15672/tcp",
+        "RabbitMQ management",
+        "RabbitMQ management 15672",
+        "RabbitMQ management port",
+        "port 15672 RabbitMQ management",
+        "RabbitMQ management UI"
+      ],
+      "prior": 0.0013
+    },
+    {
+      "canonical": "5900 (VNC)",
+      "aliases": [
+        "5900",
+        "port 5900",
+        "tcp 5900",
+        "5900/tcp",
+        "VNC",
+        "VNC 5900",
+        "VNC port",
+        "port 5900 VNC",
+        "RFB"
+      ],
+      "prior": 0.0013
+    },
+    {
+      "canonical": "5984 (CouchDB)",
+      "aliases": [
+        "5984",
+        "port 5984",
+        "tcp 5984",
+        "5984/tcp",
+        "CouchDB",
+        "CouchDB 5984",
+        "CouchDB port",
+        "port 5984 CouchDB"
+      ],
+      "prior": 0.0013
+    },
+    {
+      "canonical": "6379 (Redis)",
+      "aliases": [
+        "6379",
+        "port 6379",
+        "tcp 6379",
+        "6379/tcp",
+        "Redis",
+        "Redis 6379",
+        "Redis port",
+        "port 6379 Redis",
+        "Valkey"
+      ],
+      "prior": 0.015
+    },
+    {
+      "canonical": "6443 (Kubernetes API)",
+      "aliases": [
+        "6443",
+        "port 6443",
+        "tcp 6443",
+        "6443/tcp",
+        "Kubernetes API",
+        "Kubernetes API 6443",
+        "Kubernetes API port",
+        "port 6443 Kubernetes API",
+        "kube-apiserver",
+        "Kubernetes API server"
+      ],
+      "prior": 0.0013
+    },
+    {
+      "canonical": "6667 (IRC)",
+      "aliases": [
+        "6667",
+        "port 6667",
+        "tcp 6667",
+        "6667/tcp",
+        "IRC",
+        "IRC 6667",
+        "IRC port",
+        "port 6667 IRC",
+        "Internet Relay Chat"
+      ],
+      "prior": 0.0013
+    },
+    {
+      "canonical": "6697 (IRC over TLS)",
+      "aliases": [
+        "6697",
+        "port 6697",
+        "tcp 6697",
+        "6697/tcp",
+        "IRC over TLS",
+        "IRC over TLS 6697",
+        "IRC over TLS port",
+        "port 6697 IRC over TLS",
+        "IRCS"
+      ],
+      "prior": 0.0013
+    },
+    {
+      "canonical": "7687 (Neo4j Bolt)",
+      "aliases": [
+        "7687",
+        "port 7687",
+        "tcp 7687",
+        "7687/tcp",
+        "Neo4j Bolt",
+        "Neo4j Bolt 7687",
+        "Neo4j Bolt port",
+        "port 7687 Neo4j Bolt",
+        "Bolt",
+        "Neo4j"
+      ],
+      "prior": 0.0013
+    },
+    {
+      "canonical": "8000 (Django dev server)",
+      "aliases": [
+        "8000",
+        "port 8000",
+        "tcp 8000",
+        "8000/tcp",
+        "Django dev server",
+        "Django dev server 8000",
+        "Django dev server port",
+        "port 8000 Django dev server",
+        "Django",
+        "python http.server"
+      ],
+      "prior": 0.005
+    },
+    {
+      "canonical": "8080 (HTTP alternate)",
+      "aliases": [
+        "8080",
+        "port 8080",
+        "tcp 8080",
+        "8080/tcp",
+        "HTTP alternate",
+        "HTTP alternate 8080",
+        "HTTP alternate port",
+        "port 8080 HTTP alternate",
+        "http-alt",
+        "HTTP proxy",
+        "Tomcat"
+      ],
+      "prior": 0.04
+    },
+    {
+      "canonical": "8086 (InfluxDB)",
+      "aliases": [
+        "8086",
+        "port 8086",
+        "tcp 8086",
+        "8086/tcp",
+        "InfluxDB",
+        "InfluxDB 8086",
+        "InfluxDB port",
+        "port 8086 InfluxDB"
+      ],
+      "prior": 0.0013
+    },
+    {
+      "canonical": "8200 (Vault)",
+      "aliases": [
+        "8200",
+        "port 8200",
+        "tcp 8200",
+        "8200/tcp",
+        "Vault",
+        "Vault 8200",
+        "Vault port",
+        "port 8200 Vault",
+        "HashiCorp Vault"
+      ],
+      "prior": 0.0013
+    },
+    {
+      "canonical": "8443 (HTTPS alternate)",
+      "aliases": [
+        "8443",
+        "port 8443",
+        "tcp 8443",
+        "8443/tcp",
+        "HTTPS alternate",
+        "HTTPS alternate 8443",
+        "HTTPS alternate port",
+        "port 8443 HTTPS alternate",
+        "https-alt"
+      ],
+      "prior": 0.0013
+    },
+    {
+      "canonical": "8500 (Consul)",
+      "aliases": [
+        "8500",
+        "port 8500",
+        "tcp 8500",
+        "8500/tcp",
+        "Consul",
+        "Consul 8500",
+        "Consul port",
+        "port 8500 Consul",
+        "HashiCorp Consul"
+      ],
+      "prior": 0.0013
+    },
+    {
+      "canonical": "8888 (Jupyter)",
+      "aliases": [
+        "8888",
+        "port 8888",
+        "tcp 8888",
+        "8888/tcp",
+        "Jupyter",
+        "Jupyter 8888",
+        "Jupyter port",
+        "port 8888 Jupyter",
+        "Jupyter Notebook"
+      ],
+      "prior": 0.0013
+    },
+    {
+      "canonical": "9042 (Cassandra)",
+      "aliases": [
+        "9042",
+        "port 9042",
+        "tcp 9042",
+        "9042/tcp",
+        "Cassandra",
+        "Cassandra 9042",
+        "Cassandra port",
+        "port 9042 Cassandra",
+        "CQL",
+        "Cassandra CQL"
+      ],
+      "prior": 0.0013
+    },
+    {
+      "canonical": "9090 (Prometheus)",
+      "aliases": [
+        "9090",
+        "port 9090",
+        "tcp 9090",
+        "9090/tcp",
+        "Prometheus",
+        "Prometheus 9090",
+        "Prometheus port",
+        "port 9090 Prometheus"
+      ],
+      "prior": 0.0013
+    },
+    {
+      "canonical": "9092 (Kafka)",
+      "aliases": [
+        "9092",
+        "port 9092",
+        "tcp 9092",
+        "9092/tcp",
+        "Kafka",
+        "Kafka 9092",
+        "Kafka port",
+        "port 9092 Kafka",
+        "Apache Kafka"
+      ],
+      "prior": 0.0013
+    },
+    {
+      "canonical": "9100 (JetDirect)",
+      "aliases": [
+        "9100",
+        "port 9100",
+        "tcp 9100",
+        "9100/tcp",
+        "JetDirect",
+        "JetDirect 9100",
+        "JetDirect port",
+        "port 9100 JetDirect",
+        "raw printing",
+        "node exporter",
+        "Prometheus node exporter"
+      ],
+      "prior": 0.0013
+    },
+    {
+      "canonical": "9200 (Elasticsearch)",
+      "aliases": [
+        "9200",
+        "port 9200",
+        "tcp 9200",
+        "9200/tcp",
+        "Elasticsearch",
+        "Elasticsearch 9200",
+        "Elasticsearch port",
+        "port 9200 Elasticsearch",
+        "OpenSearch"
+      ],
+      "prior": 0.0013
+    },
+    {
+      "canonical": "9418 (Git protocol)",
+      "aliases": [
+        "9418",
+        "port 9418",
+        "tcp 9418",
+        "9418/tcp",
+        "Git protocol",
+        "Git protocol 9418",
+        "Git protocol port",
+        "port 9418 Git protocol",
+        "git://",
+        "git daemon"
+      ],
+      "prior": 0.0013
+    },
+    {
+      "canonical": "10250 (kubelet)",
+      "aliases": [
+        "10250",
+        "port 10250",
+        "tcp 10250",
+        "10250/tcp",
+        "kubelet",
+        "kubelet 10250",
+        "kubelet port",
+        "port 10250 kubelet",
+        "kubelet API"
+      ],
+      "prior": 0.0013
+    },
+    {
+      "canonical": "11211 (Memcached)",
+      "aliases": [
+        "11211",
+        "port 11211",
+        "tcp 11211",
+        "11211/tcp",
+        "Memcached",
+        "Memcached 11211",
+        "Memcached port",
+        "port 11211 Memcached"
+      ],
+      "prior": 0.0013
+    },
+    {
+      "canonical": "25565 (Minecraft)",
+      "aliases": [
+        "25565",
+        "port 25565",
+        "tcp 25565",
+        "25565/tcp",
+        "Minecraft",
+        "Minecraft 25565",
+        "Minecraft port",
+        "port 25565 Minecraft",
+        "Minecraft server"
+      ],
+      "prior": 0.0013
+    },
+    {
+      "canonical": "26257 (CockroachDB)",
+      "aliases": [
+        "26257",
+        "port 26257",
+        "tcp 26257",
+        "26257/tcp",
+        "CockroachDB",
+        "CockroachDB 26257",
+        "CockroachDB port",
+        "port 26257 CockroachDB"
+      ],
+      "prior": 0.0013
+    },
+    {
+      "canonical": "27017 (MongoDB)",
+      "aliases": [
+        "27017",
+        "port 27017",
+        "tcp 27017",
+        "27017/tcp",
+        "MongoDB",
+        "MongoDB 27017",
+        "MongoDB port",
+        "port 27017 MongoDB",
+        "Mongo"
+      ],
+      "prior": 0.01
+    }
+  ],
+  "pearl": "70 (Gopher)",
+  "sources": [
+    "IANA Service Name and Transport Protocol Port Number Registry",
+    "Wikipedia: List of TCP and UDP port numbers"
+  ],
+  "funFact": "Gopher, on port 70, briefly rivalled the web until the University of Minnesota floated licence fees for it in 1993."
+}

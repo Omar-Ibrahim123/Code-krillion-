@@ -1,0 +1,622 @@
+{
+  "id": "swe-0163",
+  "text": "Name a Turing Award winner",
+  "category": "history",
+  "difficulty": "hard",
+  "answerKind": "person",
+  "validationRules": "A recipient of the ACM A.M. Turing Award. Surnames are accepted when only one laureate has that surname. Nominees, Alan Turing himself and other prizes do not count.",
+  "forbidden": [
+    "turing",
+    "alan turing",
+    "acm"
+  ],
+  "seedAnswers": [
+    {
+      "canonical": "Alan Perlis",
+      "aliases": [
+        "perlis"
+      ],
+      "prior": 0.003
+    },
+    {
+      "canonical": "Maurice Wilkes",
+      "aliases": [
+        "wilkes"
+      ],
+      "prior": 0.004
+    },
+    {
+      "canonical": "Richard Hamming",
+      "aliases": [
+        "hamming"
+      ],
+      "prior": 0.006
+    },
+    {
+      "canonical": "Marvin Minsky",
+      "aliases": [
+        "minsky"
+      ],
+      "prior": 0.01
+    },
+    {
+      "canonical": "James H. Wilkinson",
+      "aliases": [
+        "wilkinson",
+        "james wilkinson"
+      ],
+      "prior": 0.001
+    },
+    {
+      "canonical": "John McCarthy",
+      "aliases": [
+        "mccarthy"
+      ],
+      "prior": 0.02
+    },
+    {
+      "canonical": "Edsger W. Dijkstra",
+      "aliases": [
+        "dijkstra",
+        "edsger dijkstra"
+      ],
+      "prior": 0.09
+    },
+    {
+      "canonical": "Charles Bachman",
+      "aliases": [
+        "bachman"
+      ],
+      "prior": 0.002
+    },
+    {
+      "canonical": "Donald Knuth",
+      "aliases": [
+        "knuth",
+        "don knuth"
+      ],
+      "prior": 0.08
+    },
+    {
+      "canonical": "Allen Newell",
+      "aliases": [
+        "newell"
+      ],
+      "prior": 0.002
+    },
+    {
+      "canonical": "Herbert A. Simon",
+      "aliases": [
+        "herbert simon",
+        "herb simon"
+      ],
+      "prior": 0.003
+    },
+    {
+      "canonical": "Michael O. Rabin",
+      "aliases": [
+        "rabin",
+        "michael rabin"
+      ],
+      "prior": 0.004
+    },
+    {
+      "canonical": "Dana Scott",
+      "aliases": [
+        "dana s. scott"
+      ],
+      "prior": 0.002
+    },
+    {
+      "canonical": "John Backus",
+      "aliases": [
+        "backus"
+      ],
+      "prior": 0.01
+    },
+    {
+      "canonical": "Robert W. Floyd",
+      "aliases": [
+        "robert floyd",
+        "floyd"
+      ],
+      "prior": 0.006
+    },
+    {
+      "canonical": "Kenneth E. Iverson",
+      "aliases": [
+        "iverson",
+        "ken iverson",
+        "kenneth iverson"
+      ],
+      "prior": 0.003
+    },
+    {
+      "canonical": "Tony Hoare",
+      "aliases": [
+        "c. a. r. hoare",
+        "hoare",
+        "charles antony richard hoare"
+      ],
+      "prior": 0.03
+    },
+    {
+      "canonical": "Edgar F. Codd",
+      "aliases": [
+        "codd",
+        "ted codd",
+        "edgar codd"
+      ],
+      "prior": 0.02
+    },
+    {
+      "canonical": "Stephen Cook",
+      "aliases": [
+        "stephen a. cook",
+        "steve cook"
+      ],
+      "prior": 0.005
+    },
+    {
+      "canonical": "Ken Thompson",
+      "aliases": [
+        "kenneth thompson",
+        "thompson"
+      ],
+      "prior": 0.04
+    },
+    {
+      "canonical": "Dennis Ritchie",
+      "aliases": [
+        "ritchie",
+        "dmr"
+      ],
+      "prior": 0.05
+    },
+    {
+      "canonical": "Niklaus Wirth",
+      "aliases": [
+        "wirth"
+      ],
+      "prior": 0.03
+    },
+    {
+      "canonical": "Richard Karp",
+      "aliases": [
+        "karp",
+        "richard m. karp"
+      ],
+      "prior": 0.005
+    },
+    {
+      "canonical": "John Hopcroft",
+      "aliases": [
+        "hopcroft"
+      ],
+      "prior": 0.003
+    },
+    {
+      "canonical": "Robert Tarjan",
+      "aliases": [
+        "tarjan",
+        "bob tarjan"
+      ],
+      "prior": 0.008
+    },
+    {
+      "canonical": "John Cocke",
+      "aliases": [
+        "cocke"
+      ],
+      "prior": 0.001
+    },
+    {
+      "canonical": "Ivan Sutherland",
+      "aliases": [
+        "sutherland"
+      ],
+      "prior": 0.008
+    },
+    {
+      "canonical": "William Kahan",
+      "aliases": [
+        "kahan",
+        "velvel kahan"
+      ],
+      "prior": 0.002
+    },
+    {
+      "canonical": "Fernando J. Corbató",
+      "aliases": [
+        "corbato",
+        "fernando corbato",
+        "corby"
+      ],
+      "prior": 0.002
+    },
+    {
+      "canonical": "Robin Milner",
+      "aliases": [
+        "milner"
+      ],
+      "prior": 0.003
+    },
+    {
+      "canonical": "Butler Lampson",
+      "aliases": [
+        "lampson"
+      ],
+      "prior": 0.003
+    },
+    {
+      "canonical": "Juris Hartmanis",
+      "aliases": [
+        "hartmanis"
+      ],
+      "prior": 0.001
+    },
+    {
+      "canonical": "Richard E. Stearns",
+      "aliases": [
+        "stearns",
+        "richard stearns"
+      ],
+      "prior": 0.001
+    },
+    {
+      "canonical": "Edward Feigenbaum",
+      "aliases": [
+        "feigenbaum",
+        "ed feigenbaum"
+      ],
+      "prior": 0.001
+    },
+    {
+      "canonical": "Raj Reddy",
+      "aliases": [
+        "reddy",
+        "dabbala rajagopal reddy"
+      ],
+      "prior": 0.001
+    },
+    {
+      "canonical": "Manuel Blum",
+      "aliases": [
+        "blum"
+      ],
+      "prior": 0.002
+    },
+    {
+      "canonical": "Amir Pnueli",
+      "aliases": [
+        "pnueli"
+      ],
+      "prior": 0.001
+    },
+    {
+      "canonical": "Douglas Engelbart",
+      "aliases": [
+        "engelbart",
+        "doug engelbart"
+      ],
+      "prior": 0.008
+    },
+    {
+      "canonical": "Jim Gray",
+      "aliases": [
+        "james gray",
+        "gray"
+      ],
+      "prior": 0.005
+    },
+    {
+      "canonical": "Fred Brooks",
+      "aliases": [
+        "frederick brooks",
+        "brooks"
+      ],
+      "prior": 0.015
+    },
+    {
+      "canonical": "Andrew Yao",
+      "aliases": [
+        "yao",
+        "andrew chi-chih yao"
+      ],
+      "prior": 0.002
+    },
+    {
+      "canonical": "Ole-Johan Dahl",
+      "aliases": [
+        "dahl"
+      ],
+      "prior": 0.002
+    },
+    {
+      "canonical": "Kristen Nygaard",
+      "aliases": [
+        "nygaard"
+      ],
+      "prior": 0.002
+    },
+    {
+      "canonical": "Ron Rivest",
+      "aliases": [
+        "rivest",
+        "ronald rivest"
+      ],
+      "prior": 0.01
+    },
+    {
+      "canonical": "Adi Shamir",
+      "aliases": [
+        "shamir"
+      ],
+      "prior": 0.01
+    },
+    {
+      "canonical": "Leonard Adleman",
+      "aliases": [
+        "adleman",
+        "len adleman"
+      ],
+      "prior": 0.006
+    },
+    {
+      "canonical": "Alan Kay",
+      "aliases": [
+        "kay"
+      ],
+      "prior": 0.02
+    },
+    {
+      "canonical": "Vint Cerf",
+      "aliases": [
+        "vinton cerf",
+        "cerf"
+      ],
+      "prior": 0.02
+    },
+    {
+      "canonical": "Bob Kahn",
+      "aliases": [
+        "robert kahn",
+        "kahn"
+      ],
+      "prior": 0.006
+    },
+    {
+      "canonical": "Peter Naur",
+      "aliases": [
+        "naur"
+      ],
+      "prior": 0.003
+    },
+    {
+      "canonical": "Frances E. Allen",
+      "aliases": [
+        "frances allen",
+        "fran allen",
+        "allen"
+      ],
+      "prior": 0.004
+    },
+    {
+      "canonical": "Edmund M. Clarke",
+      "aliases": [
+        "edmund clarke",
+        "clarke",
+        "ed clarke"
+      ],
+      "prior": 0.001
+    },
+    {
+      "canonical": "E. Allen Emerson",
+      "aliases": [
+        "emerson",
+        "allen emerson"
+      ],
+      "prior": 0.001
+    },
+    {
+      "canonical": "Joseph Sifakis",
+      "aliases": [
+        "sifakis"
+      ],
+      "prior": 0.001
+    },
+    {
+      "canonical": "Barbara Liskov",
+      "aliases": [
+        "liskov"
+      ],
+      "prior": 0.03
+    },
+    {
+      "canonical": "Charles P. Thacker",
+      "aliases": [
+        "chuck thacker",
+        "thacker",
+        "charles thacker"
+      ],
+      "prior": 0.002
+    },
+    {
+      "canonical": "Leslie Valiant",
+      "aliases": [
+        "valiant"
+      ],
+      "prior": 0.002
+    },
+    {
+      "canonical": "Judea Pearl",
+      "aliases": [],
+      "prior": 0.006
+    },
+    {
+      "canonical": "Shafi Goldwasser",
+      "aliases": [
+        "goldwasser"
+      ],
+      "prior": 0.003
+    },
+    {
+      "canonical": "Silvio Micali",
+      "aliases": [
+        "micali"
+      ],
+      "prior": 0.002
+    },
+    {
+      "canonical": "Leslie Lamport",
+      "aliases": [
+        "lamport"
+      ],
+      "prior": 0.03
+    },
+    {
+      "canonical": "Michael Stonebraker",
+      "aliases": [
+        "stonebraker",
+        "mike stonebraker"
+      ],
+      "prior": 0.006
+    },
+    {
+      "canonical": "Whitfield Diffie",
+      "aliases": [
+        "diffie"
+      ],
+      "prior": 0.008
+    },
+    {
+      "canonical": "Martin Hellman",
+      "aliases": [
+        "hellman"
+      ],
+      "prior": 0.006
+    },
+    {
+      "canonical": "Tim Berners-Lee",
+      "aliases": [
+        "berners-lee",
+        "timbl",
+        "sir tim berners-lee"
+      ],
+      "prior": 0.06
+    },
+    {
+      "canonical": "John L. Hennessy",
+      "aliases": [
+        "john hennessy",
+        "hennessy"
+      ],
+      "prior": 0.006
+    },
+    {
+      "canonical": "David A. Patterson",
+      "aliases": [
+        "david patterson",
+        "dave patterson",
+        "patterson"
+      ],
+      "prior": 0.006
+    },
+    {
+      "canonical": "Yoshua Bengio",
+      "aliases": [
+        "bengio"
+      ],
+      "prior": 0.01
+    },
+    {
+      "canonical": "Geoffrey Hinton",
+      "aliases": [
+        "hinton",
+        "geoff hinton"
+      ],
+      "prior": 0.04
+    },
+    {
+      "canonical": "Yann LeCun",
+      "aliases": [
+        "lecun"
+      ],
+      "prior": 0.02
+    },
+    {
+      "canonical": "Edwin Catmull",
+      "aliases": [
+        "ed catmull",
+        "catmull"
+      ],
+      "prior": 0.003
+    },
+    {
+      "canonical": "Pat Hanrahan",
+      "aliases": [
+        "hanrahan"
+      ],
+      "prior": 0.002
+    },
+    {
+      "canonical": "Alfred Aho",
+      "aliases": [
+        "al aho",
+        "aho"
+      ],
+      "prior": 0.005
+    },
+    {
+      "canonical": "Jeffrey Ullman",
+      "aliases": [
+        "jeff ullman",
+        "ullman"
+      ],
+      "prior": 0.005
+    },
+    {
+      "canonical": "Jack Dongarra",
+      "aliases": [
+        "dongarra"
+      ],
+      "prior": 0.002
+    },
+    {
+      "canonical": "Bob Metcalfe",
+      "aliases": [
+        "robert metcalfe",
+        "metcalfe"
+      ],
+      "prior": 0.005
+    },
+    {
+      "canonical": "Avi Wigderson",
+      "aliases": [
+        "wigderson"
+      ],
+      "prior": 0.002
+    },
+    {
+      "canonical": "Andrew Barto",
+      "aliases": [
+        "barto"
+      ],
+      "prior": 0.003
+    },
+    {
+      "canonical": "Richard Sutton",
+      "aliases": [
+        "rich sutton",
+        "sutton"
+      ],
+      "prior": 0.004
+    }
+  ],
+  "pearl": "Judea Pearl",
+  "sources": [
+    "ACM: A.M. Turing Award laureates",
+    "Wikipedia: Turing Award"
+  ],
+  "funFact": "The 2011 laureate Judea Pearl won for probabilistic and causal reasoning, not for anything shiny."
+}

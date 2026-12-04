@@ -1,0 +1,1121 @@
+{
+  "id": "swe-0017",
+  "text": "Name an HTML tag",
+  "category": "web",
+  "difficulty": "easy",
+  "answerKind": "html-element",
+  "validationRules": "An element name from the HTML Living Standard, or an obsolete or deprecated HTML element that browsers once supported (blink, marquee, center). SVG-internal elements and made-up custom elements do not count.",
+  "forbidden": [
+    "tag",
+    "element",
+    "html tag",
+    "html element"
+  ],
+  "seedAnswers": [
+    {
+      "canonical": "html",
+      "aliases": [
+        "html tag",
+        "html element"
+      ],
+      "prior": 0.0101
+    },
+    {
+      "canonical": "head",
+      "aliases": [
+        "head tag",
+        "head element"
+      ],
+      "prior": 0.0061
+    },
+    {
+      "canonical": "body",
+      "aliases": [
+        "body tag",
+        "body element"
+      ],
+      "prior": 0.0101
+    },
+    {
+      "canonical": "title",
+      "aliases": [
+        "title tag",
+        "title element"
+      ],
+      "prior": 0.0081
+    },
+    {
+      "canonical": "meta",
+      "aliases": [
+        "meta tag",
+        "meta element"
+      ],
+      "prior": 0.0061
+    },
+    {
+      "canonical": "link",
+      "aliases": [
+        "link tag",
+        "link element"
+      ],
+      "prior": 0.0051
+    },
+    {
+      "canonical": "script",
+      "aliases": [
+        "script tag",
+        "script element"
+      ],
+      "prior": 0.0122
+    },
+    {
+      "canonical": "style",
+      "aliases": [
+        "style tag",
+        "style element"
+      ],
+      "prior": 0.0061
+    },
+    {
+      "canonical": "base",
+      "aliases": [
+        "base tag",
+        "base element"
+      ],
+      "prior": 0.001
+    },
+    {
+      "canonical": "noscript",
+      "aliases": [
+        "noscript tag",
+        "noscript element"
+      ],
+      "prior": 0.001
+    },
+    {
+      "canonical": "div",
+      "aliases": [
+        "div tag",
+        "div element",
+        "division"
+      ],
+      "prior": 0.1522
+    },
+    {
+      "canonical": "span",
+      "aliases": [
+        "span tag",
+        "span element"
+      ],
+      "prior": 0.0507
+    },
+    {
+      "canonical": "p",
+      "aliases": [
+        "p tag",
+        "p element",
+        "paragraph"
+      ],
+      "prior": 0.0609
+    },
+    {
+      "canonical": "a",
+      "aliases": [
+        "anchor"
+      ],
+      "prior": 0.0812
+    },
+    {
+      "canonical": "img",
+      "aliases": [
+        "img tag",
+        "img element",
+        "image"
+      ],
+      "prior": 0.0609
+    },
+    {
+      "canonical": "h1",
+      "aliases": [
+        "h1 tag",
+        "h1 element",
+        "heading 1"
+      ],
+      "prior": 0.0406
+    },
+    {
+      "canonical": "h2",
+      "aliases": [
+        "h2 tag",
+        "h2 element",
+        "heading 2"
+      ],
+      "prior": 0.0061
+    },
+    {
+      "canonical": "h3",
+      "aliases": [
+        "h3 tag",
+        "h3 element",
+        "heading 3"
+      ],
+      "prior": 0.003
+    },
+    {
+      "canonical": "h4",
+      "aliases": [
+        "h4 tag",
+        "h4 element",
+        "heading 4"
+      ],
+      "prior": 0.001
+    },
+    {
+      "canonical": "h5",
+      "aliases": [
+        "h5 tag",
+        "h5 element",
+        "heading 5"
+      ],
+      "prior": 0.001
+    },
+    {
+      "canonical": "h6",
+      "aliases": [
+        "h6 tag",
+        "h6 element",
+        "heading 6"
+      ],
+      "prior": 0.001
+    },
+    {
+      "canonical": "ul",
+      "aliases": [
+        "ul tag",
+        "ul element",
+        "unordered list"
+      ],
+      "prior": 0.0152
+    },
+    {
+      "canonical": "ol",
+      "aliases": [
+        "ol tag",
+        "ol element",
+        "ordered list"
+      ],
+      "prior": 0.0081
+    },
+    {
+      "canonical": "li",
+      "aliases": [
+        "li tag",
+        "li element",
+        "list item"
+      ],
+      "prior": 0.0122
+    },
+    {
+      "canonical": "table",
+      "aliases": [
+        "table tag",
+        "table element"
+      ],
+      "prior": 0.0203
+    },
+    {
+      "canonical": "tr",
+      "aliases": [
+        "tr tag",
+        "tr element",
+        "table row"
+      ],
+      "prior": 0.0061
+    },
+    {
+      "canonical": "td",
+      "aliases": [
+        "td tag",
+        "td element",
+        "table data",
+        "table cell"
+      ],
+      "prior": 0.0061
+    },
+    {
+      "canonical": "th",
+      "aliases": [
+        "th tag",
+        "th element",
+        "table header"
+      ],
+      "prior": 0.003
+    },
+    {
+      "canonical": "thead",
+      "aliases": [
+        "thead tag",
+        "thead element"
+      ],
+      "prior": 0.001
+    },
+    {
+      "canonical": "tbody",
+      "aliases": [
+        "tbody tag",
+        "tbody element"
+      ],
+      "prior": 0.001
+    },
+    {
+      "canonical": "tfoot",
+      "aliases": [
+        "tfoot tag",
+        "tfoot element"
+      ],
+      "prior": 0.001
+    },
+    {
+      "canonical": "caption",
+      "aliases": [
+        "caption tag",
+        "caption element"
+      ],
+      "prior": 0.001
+    },
+    {
+      "canonical": "colgroup",
+      "aliases": [
+        "colgroup tag",
+        "colgroup element"
+      ],
+      "prior": 0.001
+    },
+    {
+      "canonical": "col",
+      "aliases": [
+        "col tag",
+        "col element"
+      ],
+      "prior": 0.001
+    },
+    {
+      "canonical": "form",
+      "aliases": [
+        "form tag",
+        "form element"
+      ],
+      "prior": 0.0203
+    },
+    {
+      "canonical": "input",
+      "aliases": [
+        "input tag",
+        "input element"
+      ],
+      "prior": 0.0203
+    },
+    {
+      "canonical": "button",
+      "aliases": [
+        "button tag",
+        "button element"
+      ],
+      "prior": 0.0254
+    },
+    {
+      "canonical": "label",
+      "aliases": [
+        "label tag",
+        "label element"
+      ],
+      "prior": 0.0041
+    },
+    {
+      "canonical": "select",
+      "aliases": [
+        "select tag",
+        "select element"
+      ],
+      "prior": 0.0041
+    },
+    {
+      "canonical": "option",
+      "aliases": [
+        "option tag",
+        "option element"
+      ],
+      "prior": 0.002
+    },
+    {
+      "canonical": "optgroup",
+      "aliases": [
+        "optgroup tag",
+        "optgroup element"
+      ],
+      "prior": 0.001
+    },
+    {
+      "canonical": "textarea",
+      "aliases": [
+        "textarea tag",
+        "textarea element"
+      ],
+      "prior": 0.0041
+    },
+    {
+      "canonical": "fieldset",
+      "aliases": [
+        "fieldset tag",
+        "fieldset element"
+      ],
+      "prior": 0.001
+    },
+    {
+      "canonical": "legend",
+      "aliases": [
+        "legend tag",
+        "legend element"
+      ],
+      "prior": 0.001
+    },
+    {
+      "canonical": "datalist",
+      "aliases": [
+        "datalist tag",
+        "datalist element"
+      ],
+      "prior": 0.001
+    },
+    {
+      "canonical": "output",
+      "aliases": [
+        "output tag",
+        "output element"
+      ],
+      "prior": 0.001
+    },
+    {
+      "canonical": "progress",
+      "aliases": [
+        "progress tag",
+        "progress element"
+      ],
+      "prior": 0.001
+    },
+    {
+      "canonical": "meter",
+      "aliases": [
+        "meter tag",
+        "meter element"
+      ],
+      "prior": 0.001
+    },
+    {
+      "canonical": "header",
+      "aliases": [
+        "header tag",
+        "header element"
+      ],
+      "prior": 0.0081
+    },
+    {
+      "canonical": "footer",
+      "aliases": [
+        "footer tag",
+        "footer element"
+      ],
+      "prior": 0.0061
+    },
+    {
+      "canonical": "nav",
+      "aliases": [
+        "nav tag",
+        "nav element",
+        "navigation"
+      ],
+      "prior": 0.0081
+    },
+    {
+      "canonical": "main",
+      "aliases": [
+        "main tag",
+        "main element"
+      ],
+      "prior": 0.0041
+    },
+    {
+      "canonical": "section",
+      "aliases": [
+        "section tag",
+        "section element"
+      ],
+      "prior": 0.0061
+    },
+    {
+      "canonical": "article",
+      "aliases": [
+        "article tag",
+        "article element"
+      ],
+      "prior": 0.0041
+    },
+    {
+      "canonical": "aside",
+      "aliases": [
+        "aside tag",
+        "aside element"
+      ],
+      "prior": 0.002
+    },
+    {
+      "canonical": "figure",
+      "aliases": [
+        "figure tag",
+        "figure element"
+      ],
+      "prior": 0.001
+    },
+    {
+      "canonical": "figcaption",
+      "aliases": [
+        "figcaption tag",
+        "figcaption element"
+      ],
+      "prior": 0.001
+    },
+    {
+      "canonical": "details",
+      "aliases": [
+        "details tag",
+        "details element"
+      ],
+      "prior": 0.001
+    },
+    {
+      "canonical": "summary",
+      "aliases": [
+        "summary tag",
+        "summary element"
+      ],
+      "prior": 0.001
+    },
+    {
+      "canonical": "dialog",
+      "aliases": [
+        "dialog tag",
+        "dialog element"
+      ],
+      "prior": 0.001
+    },
+    {
+      "canonical": "br",
+      "aliases": [
+        "br tag",
+        "br element",
+        "line break"
+      ],
+      "prior": 0.0152
+    },
+    {
+      "canonical": "hr",
+      "aliases": [
+        "hr tag",
+        "hr element",
+        "horizontal rule"
+      ],
+      "prior": 0.0061
+    },
+    {
+      "canonical": "b",
+      "aliases": [
+        "b tag",
+        "b element",
+        "bold"
+      ],
+      "prior": 0.0081
+    },
+    {
+      "canonical": "i",
+      "aliases": [
+        "i tag",
+        "i element",
+        "italic"
+      ],
+      "prior": 0.0051
+    },
+    {
+      "canonical": "u",
+      "aliases": [
+        "u tag",
+        "u element",
+        "underline"
+      ],
+      "prior": 0.002
+    },
+    {
+      "canonical": "s",
+      "aliases": [
+        "s tag",
+        "s element",
+        "strikethrough"
+      ],
+      "prior": 0.001
+    },
+    {
+      "canonical": "strong",
+      "aliases": [
+        "strong tag",
+        "strong element"
+      ],
+      "prior": 0.0061
+    },
+    {
+      "canonical": "em",
+      "aliases": [
+        "em tag",
+        "em element",
+        "emphasis"
+      ],
+      "prior": 0.003
+    },
+    {
+      "canonical": "small",
+      "aliases": [
+        "small tag",
+        "small element"
+      ],
+      "prior": 0.001
+    },
+    {
+      "canonical": "mark",
+      "aliases": [
+        "mark tag",
+        "mark element"
+      ],
+      "prior": 0.001
+    },
+    {
+      "canonical": "sub",
+      "aliases": [
+        "sub tag",
+        "sub element",
+        "subscript"
+      ],
+      "prior": 0.001
+    },
+    {
+      "canonical": "sup",
+      "aliases": [
+        "sup tag",
+        "sup element",
+        "superscript"
+      ],
+      "prior": 0.001
+    },
+    {
+      "canonical": "code",
+      "aliases": [
+        "code tag",
+        "code element"
+      ],
+      "prior": 0.003
+    },
+    {
+      "canonical": "pre",
+      "aliases": [
+        "pre tag",
+        "pre element",
+        "preformatted text"
+      ],
+      "prior": 0.003
+    },
+    {
+      "canonical": "kbd",
+      "aliases": [
+        "kbd tag",
+        "kbd element",
+        "keyboard input"
+      ],
+      "prior": 0.001
+    },
+    {
+      "canonical": "samp",
+      "aliases": [
+        "samp tag",
+        "samp element"
+      ],
+      "prior": 0.001
+    },
+    {
+      "canonical": "var",
+      "aliases": [
+        "var tag",
+        "var element"
+      ],
+      "prior": 0.001
+    },
+    {
+      "canonical": "blockquote",
+      "aliases": [
+        "blockquote tag",
+        "blockquote element"
+      ],
+      "prior": 0.002
+    },
+    {
+      "canonical": "q",
+      "aliases": [
+        "q tag",
+        "q element",
+        "inline quote"
+      ],
+      "prior": 0.001
+    },
+    {
+      "canonical": "cite",
+      "aliases": [
+        "cite tag",
+        "cite element"
+      ],
+      "prior": 0.001
+    },
+    {
+      "canonical": "abbr",
+      "aliases": [
+        "abbr tag",
+        "abbr element",
+        "abbreviation"
+      ],
+      "prior": 0.001
+    },
+    {
+      "canonical": "address",
+      "aliases": [
+        "address tag",
+        "address element"
+      ],
+      "prior": 0.001
+    },
+    {
+      "canonical": "time",
+      "aliases": [
+        "time tag",
+        "time element"
+      ],
+      "prior": 0.001
+    },
+    {
+      "canonical": "del",
+      "aliases": [
+        "del tag",
+        "del element"
+      ],
+      "prior": 0.001
+    },
+    {
+      "canonical": "ins",
+      "aliases": [
+        "ins tag",
+        "ins element"
+      ],
+      "prior": 0.001
+    },
+    {
+      "canonical": "dfn",
+      "aliases": [
+        "dfn tag",
+        "dfn element",
+        "definition"
+      ],
+      "prior": 0.001
+    },
+    {
+      "canonical": "bdi",
+      "aliases": [
+        "bdi tag",
+        "bdi element"
+      ],
+      "prior": 0.001
+    },
+    {
+      "canonical": "bdo",
+      "aliases": [
+        "bdo tag",
+        "bdo element"
+      ],
+      "prior": 0.001
+    },
+    {
+      "canonical": "ruby",
+      "aliases": [
+        "ruby tag",
+        "ruby element"
+      ],
+      "prior": 0.001
+    },
+    {
+      "canonical": "rt",
+      "aliases": [
+        "rt tag",
+        "rt element"
+      ],
+      "prior": 0.001
+    },
+    {
+      "canonical": "rp",
+      "aliases": [
+        "rp tag",
+        "rp element"
+      ],
+      "prior": 0.001
+    },
+    {
+      "canonical": "wbr",
+      "aliases": [
+        "wbr tag",
+        "wbr element",
+        "word break opportunity"
+      ],
+      "prior": 0.001
+    },
+    {
+      "canonical": "data",
+      "aliases": [
+        "data tag",
+        "data element"
+      ],
+      "prior": 0.001
+    },
+    {
+      "canonical": "dl",
+      "aliases": [
+        "dl tag",
+        "dl element",
+        "description list"
+      ],
+      "prior": 0.001
+    },
+    {
+      "canonical": "dt",
+      "aliases": [
+        "dt tag",
+        "dt element",
+        "description term"
+      ],
+      "prior": 0.001
+    },
+    {
+      "canonical": "dd",
+      "aliases": [
+        "dd tag",
+        "dd element",
+        "description details"
+      ],
+      "prior": 0.001
+    },
+    {
+      "canonical": "iframe",
+      "aliases": [
+        "iframe tag",
+        "iframe element",
+        "inline frame"
+      ],
+      "prior": 0.0101
+    },
+    {
+      "canonical": "embed",
+      "aliases": [
+        "embed tag",
+        "embed element"
+      ],
+      "prior": 0.001
+    },
+    {
+      "canonical": "object",
+      "aliases": [
+        "object tag",
+        "object element"
+      ],
+      "prior": 0.001
+    },
+    {
+      "canonical": "param",
+      "aliases": [
+        "param tag",
+        "param element"
+      ],
+      "prior": 0.001
+    },
+    {
+      "canonical": "video",
+      "aliases": [
+        "video tag",
+        "video element"
+      ],
+      "prior": 0.0081
+    },
+    {
+      "canonical": "audio",
+      "aliases": [
+        "audio tag",
+        "audio element"
+      ],
+      "prior": 0.0041
+    },
+    {
+      "canonical": "source",
+      "aliases": [
+        "source tag",
+        "source element"
+      ],
+      "prior": 0.001
+    },
+    {
+      "canonical": "track",
+      "aliases": [
+        "track tag",
+        "track element"
+      ],
+      "prior": 0.001
+    },
+    {
+      "canonical": "picture",
+      "aliases": [
+        "picture tag",
+        "picture element"
+      ],
+      "prior": 0.001
+    },
+    {
+      "canonical": "canvas",
+      "aliases": [
+        "canvas tag",
+        "canvas element"
+      ],
+      "prior": 0.0061
+    },
+    {
+      "canonical": "svg",
+      "aliases": [
+        "svg tag",
+        "svg element"
+      ],
+      "prior": 0.0041
+    },
+    {
+      "canonical": "math",
+      "aliases": [
+        "math tag",
+        "math element"
+      ],
+      "prior": 0.001
+    },
+    {
+      "canonical": "map",
+      "aliases": [
+        "map tag",
+        "map element"
+      ],
+      "prior": 0.001
+    },
+    {
+      "canonical": "area",
+      "aliases": [
+        "area tag",
+        "area element"
+      ],
+      "prior": 0.001
+    },
+    {
+      "canonical": "template",
+      "aliases": [
+        "template tag",
+        "template element"
+      ],
+      "prior": 0.001
+    },
+    {
+      "canonical": "slot",
+      "aliases": [
+        "slot tag",
+        "slot element"
+      ],
+      "prior": 0.001
+    },
+    {
+      "canonical": "search",
+      "aliases": [
+        "search tag",
+        "search element"
+      ],
+      "prior": 0.001
+    },
+    {
+      "canonical": "hgroup",
+      "aliases": [
+        "hgroup tag",
+        "hgroup element"
+      ],
+      "prior": 0.001
+    },
+    {
+      "canonical": "menu",
+      "aliases": [
+        "menu tag",
+        "menu element"
+      ],
+      "prior": 0.001
+    },
+    {
+      "canonical": "marquee",
+      "aliases": [
+        "marquee tag",
+        "marquee element"
+      ],
+      "prior": 0.003
+    },
+    {
+      "canonical": "blink",
+      "aliases": [
+        "blink tag",
+        "blink element"
+      ],
+      "prior": 0.001
+    },
+    {
+      "canonical": "center",
+      "aliases": [
+        "center tag",
+        "center element"
+      ],
+      "prior": 0.002
+    },
+    {
+      "canonical": "font",
+      "aliases": [
+        "font tag",
+        "font element"
+      ],
+      "prior": 0.001
+    },
+    {
+      "canonical": "frame",
+      "aliases": [
+        "frame tag",
+        "frame element"
+      ],
+      "prior": 0.001
+    },
+    {
+      "canonical": "frameset",
+      "aliases": [
+        "frameset tag",
+        "frameset element"
+      ],
+      "prior": 0.001
+    },
+    {
+      "canonical": "noframes",
+      "aliases": [
+        "noframes tag",
+        "noframes element"
+      ],
+      "prior": 0.001
+    },
+    {
+      "canonical": "big",
+      "aliases": [
+        "big tag",
+        "big element"
+      ],
+      "prior": 0.001
+    },
+    {
+      "canonical": "tt",
+      "aliases": [
+        "tt tag",
+        "tt element"
+      ],
+      "prior": 0.001
+    },
+    {
+      "canonical": "strike",
+      "aliases": [
+        "strike tag",
+        "strike element"
+      ],
+      "prior": 0.001
+    },
+    {
+      "canonical": "acronym",
+      "aliases": [
+        "acronym tag",
+        "acronym element"
+      ],
+      "prior": 0.001
+    },
+    {
+      "canonical": "applet",
+      "aliases": [
+        "applet tag",
+        "applet element"
+      ],
+      "prior": 0.001
+    },
+    {
+      "canonical": "basefont",
+      "aliases": [
+        "basefont tag",
+        "basefont element"
+      ],
+      "prior": 0.001
+    },
+    {
+      "canonical": "dir",
+      "aliases": [
+        "dir tag",
+        "dir element"
+      ],
+      "prior": 0.001
+    },
+    {
+      "canonical": "xmp",
+      "aliases": [
+        "xmp tag",
+        "xmp element"
+      ],
+      "prior": 0.001
+    },
+    {
+      "canonical": "listing",
+      "aliases": [
+        "listing tag",
+        "listing element"
+      ],
+      "prior": 0.001
+    },
+    {
+      "canonical": "plaintext",
+      "aliases": [
+        "plaintext tag",
+        "plaintext element"
+      ],
+      "prior": 0.001
+    },
+    {
+      "canonical": "nobr",
+      "aliases": [
+        "nobr tag",
+        "nobr element"
+      ],
+      "prior": 0.001
+    }
+  ],
+  "pearl": "blink",
+  "sources": [
+    "WHATWG HTML Living Standard",
+    "MDN: HTML elements reference"
+  ],
+  "funFact": "The blink tag never rendered in Internet Explorer, and Firefox finally dropped it in 2013."
+}

@@ -1,0 +1,509 @@
+{
+  "id": "swe-0092",
+  "text": "Name a Kubernetes resource kind",
+  "category": "cloud-devops",
+  "difficulty": "medium",
+  "answerKind": "k8s-kind",
+  "validationRules": "A resource kind from the built-in Kubernetes API or an official Kubernetes SIG API (Gateway API, VerticalPodAutoscaler), current or removed, by name or kubectl short name. Third-party CRDs (Certificate, Application, VirtualService) and non-resource words (cluster, container) do not count.",
+  "forbidden": [
+    "kubernetes",
+    "k8s",
+    "resource",
+    "object",
+    "kind",
+    "container",
+    "cluster"
+  ],
+  "seedAnswers": [
+    {
+      "canonical": "Pod",
+      "aliases": [
+        "po",
+        "pods"
+      ],
+      "prior": 0.22
+    },
+    {
+      "canonical": "Deployment",
+      "aliases": [
+        "deploy",
+        "deployments"
+      ],
+      "prior": 0.13
+    },
+    {
+      "canonical": "Service",
+      "aliases": [
+        "svc",
+        "services"
+      ],
+      "prior": 0.1
+    },
+    {
+      "canonical": "ConfigMap",
+      "aliases": [
+        "cm"
+      ],
+      "prior": 0.05
+    },
+    {
+      "canonical": "Secret",
+      "aliases": [
+        "secrets"
+      ],
+      "prior": 0.05
+    },
+    {
+      "canonical": "Ingress",
+      "aliases": [
+        "ing"
+      ],
+      "prior": 0.05
+    },
+    {
+      "canonical": "StatefulSet",
+      "aliases": [
+        "sts"
+      ],
+      "prior": 0.04
+    },
+    {
+      "canonical": "DaemonSet",
+      "aliases": [
+        "ds"
+      ],
+      "prior": 0.03
+    },
+    {
+      "canonical": "ReplicaSet",
+      "aliases": [
+        "rs"
+      ],
+      "prior": 0.02
+    },
+    {
+      "canonical": "Namespace",
+      "aliases": [
+        "ns"
+      ],
+      "prior": 0.03
+    },
+    {
+      "canonical": "Job",
+      "aliases": [
+        "jobs"
+      ],
+      "prior": 0.015
+    },
+    {
+      "canonical": "CronJob",
+      "aliases": [
+        "cj"
+      ],
+      "prior": 0.015
+    },
+    {
+      "canonical": "PersistentVolume",
+      "aliases": [
+        "pv"
+      ],
+      "prior": 0.01
+    },
+    {
+      "canonical": "PersistentVolumeClaim",
+      "aliases": [
+        "pvc"
+      ],
+      "prior": 0.01
+    },
+    {
+      "canonical": "Node",
+      "aliases": [
+        "no",
+        "nodes"
+      ],
+      "prior": 0.01
+    },
+    {
+      "canonical": "HorizontalPodAutoscaler",
+      "aliases": [
+        "hpa"
+      ],
+      "prior": 0.006
+    },
+    {
+      "canonical": "ServiceAccount",
+      "aliases": [
+        "sa"
+      ],
+      "prior": 0.005
+    },
+    {
+      "canonical": "StorageClass",
+      "aliases": [
+        "sc"
+      ],
+      "prior": 0.0014
+    },
+    {
+      "canonical": "Role",
+      "aliases": [],
+      "prior": 0.0014
+    },
+    {
+      "canonical": "ClusterRole",
+      "aliases": [],
+      "prior": 0.0014
+    },
+    {
+      "canonical": "RoleBinding",
+      "aliases": [],
+      "prior": 0.0014
+    },
+    {
+      "canonical": "ClusterRoleBinding",
+      "aliases": [],
+      "prior": 0.0014
+    },
+    {
+      "canonical": "NetworkPolicy",
+      "aliases": [
+        "netpol"
+      ],
+      "prior": 0.0014
+    },
+    {
+      "canonical": "ReplicationController",
+      "aliases": [
+        "rc"
+      ],
+      "prior": 0.0014
+    },
+    {
+      "canonical": "Endpoints",
+      "aliases": [
+        "ep"
+      ],
+      "prior": 0.0014
+    },
+    {
+      "canonical": "EndpointSlice",
+      "aliases": [],
+      "prior": 0.0014
+    },
+    {
+      "canonical": "LimitRange",
+      "aliases": [
+        "limits"
+      ],
+      "prior": 0.0014
+    },
+    {
+      "canonical": "ResourceQuota",
+      "aliases": [
+        "quota"
+      ],
+      "prior": 0.0014
+    },
+    {
+      "canonical": "PodDisruptionBudget",
+      "aliases": [
+        "pdb"
+      ],
+      "prior": 0.0014
+    },
+    {
+      "canonical": "PriorityClass",
+      "aliases": [
+        "pc"
+      ],
+      "prior": 0.0014
+    },
+    {
+      "canonical": "IngressClass",
+      "aliases": [],
+      "prior": 0.0014
+    },
+    {
+      "canonical": "RuntimeClass",
+      "aliases": [],
+      "prior": 0.0014
+    },
+    {
+      "canonical": "CustomResourceDefinition",
+      "aliases": [
+        "crd",
+        "crds"
+      ],
+      "prior": 0.0014
+    },
+    {
+      "canonical": "MutatingWebhookConfiguration",
+      "aliases": [
+        "mutating webhook"
+      ],
+      "prior": 0.0014
+    },
+    {
+      "canonical": "ValidatingWebhookConfiguration",
+      "aliases": [
+        "validating webhook"
+      ],
+      "prior": 0.0014
+    },
+    {
+      "canonical": "ValidatingAdmissionPolicy",
+      "aliases": [],
+      "prior": 0.0014
+    },
+    {
+      "canonical": "ValidatingAdmissionPolicyBinding",
+      "aliases": [],
+      "prior": 0.0014
+    },
+    {
+      "canonical": "MutatingAdmissionPolicy",
+      "aliases": [],
+      "prior": 0.0014
+    },
+    {
+      "canonical": "Event",
+      "aliases": [
+        "ev",
+        "events"
+      ],
+      "prior": 0.0014
+    },
+    {
+      "canonical": "Lease",
+      "aliases": [
+        "leases"
+      ],
+      "prior": 0.0014
+    },
+    {
+      "canonical": "ControllerRevision",
+      "aliases": [],
+      "prior": 0.0014
+    },
+    {
+      "canonical": "CSIDriver",
+      "aliases": [],
+      "prior": 0.0014
+    },
+    {
+      "canonical": "CSINode",
+      "aliases": [],
+      "prior": 0.0014
+    },
+    {
+      "canonical": "CSIStorageCapacity",
+      "aliases": [],
+      "prior": 0.0014
+    },
+    {
+      "canonical": "VolumeAttachment",
+      "aliases": [],
+      "prior": 0.0014
+    },
+    {
+      "canonical": "VolumeAttributesClass",
+      "aliases": [],
+      "prior": 0.0014
+    },
+    {
+      "canonical": "CertificateSigningRequest",
+      "aliases": [
+        "csr"
+      ],
+      "prior": 0.0014
+    },
+    {
+      "canonical": "TokenReview",
+      "aliases": [],
+      "prior": 0.0014
+    },
+    {
+      "canonical": "TokenRequest",
+      "aliases": [],
+      "prior": 0.0014
+    },
+    {
+      "canonical": "SubjectAccessReview",
+      "aliases": [],
+      "prior": 0.0014
+    },
+    {
+      "canonical": "SelfSubjectAccessReview",
+      "aliases": [],
+      "prior": 0.0014
+    },
+    {
+      "canonical": "LocalSubjectAccessReview",
+      "aliases": [],
+      "prior": 0.0014
+    },
+    {
+      "canonical": "SelfSubjectRulesReview",
+      "aliases": [],
+      "prior": 0.0014
+    },
+    {
+      "canonical": "SelfSubjectReview",
+      "aliases": [],
+      "prior": 0.0014
+    },
+    {
+      "canonical": "APIService",
+      "aliases": [],
+      "prior": 0.0014
+    },
+    {
+      "canonical": "ComponentStatus",
+      "aliases": [
+        "cs"
+      ],
+      "prior": 0.0014
+    },
+    {
+      "canonical": "PodTemplate",
+      "aliases": [],
+      "prior": 0.0014
+    },
+    {
+      "canonical": "Binding",
+      "aliases": [],
+      "prior": 0.0014
+    },
+    {
+      "canonical": "FlowSchema",
+      "aliases": [],
+      "prior": 0.0014
+    },
+    {
+      "canonical": "PriorityLevelConfiguration",
+      "aliases": [],
+      "prior": 0.0014
+    },
+    {
+      "canonical": "Eviction",
+      "aliases": [],
+      "prior": 0.0014
+    },
+    {
+      "canonical": "Scale",
+      "aliases": [],
+      "prior": 0.0014
+    },
+    {
+      "canonical": "ResourceClaim",
+      "aliases": [],
+      "prior": 0.0014
+    },
+    {
+      "canonical": "ResourceClaimTemplate",
+      "aliases": [],
+      "prior": 0.0014
+    },
+    {
+      "canonical": "DeviceClass",
+      "aliases": [],
+      "prior": 0.0014
+    },
+    {
+      "canonical": "ResourceSlice",
+      "aliases": [],
+      "prior": 0.0014
+    },
+    {
+      "canonical": "PodSecurityPolicy",
+      "aliases": [
+        "psp"
+      ],
+      "prior": 0.0014
+    },
+    {
+      "canonical": "PodPreset",
+      "aliases": [],
+      "prior": 0.0014
+    },
+    {
+      "canonical": "ServiceCIDR",
+      "aliases": [],
+      "prior": 0.0014
+    },
+    {
+      "canonical": "IPAddress",
+      "aliases": [],
+      "prior": 0.0014
+    },
+    {
+      "canonical": "ClusterTrustBundle",
+      "aliases": [],
+      "prior": 0.0014
+    },
+    {
+      "canonical": "StorageVersionMigration",
+      "aliases": [],
+      "prior": 0.0014
+    },
+    {
+      "canonical": "Gateway",
+      "aliases": [],
+      "prior": 0.0014
+    },
+    {
+      "canonical": "GatewayClass",
+      "aliases": [],
+      "prior": 0.0014
+    },
+    {
+      "canonical": "HTTPRoute",
+      "aliases": [],
+      "prior": 0.0014
+    },
+    {
+      "canonical": "GRPCRoute",
+      "aliases": [],
+      "prior": 0.0014
+    },
+    {
+      "canonical": "TLSRoute",
+      "aliases": [],
+      "prior": 0.0014
+    },
+    {
+      "canonical": "TCPRoute",
+      "aliases": [],
+      "prior": 0.0014
+    },
+    {
+      "canonical": "UDPRoute",
+      "aliases": [],
+      "prior": 0.0014
+    },
+    {
+      "canonical": "ReferenceGrant",
+      "aliases": [],
+      "prior": 0.0014
+    },
+    {
+      "canonical": "BackendTLSPolicy",
+      "aliases": [],
+      "prior": 0.0014
+    },
+    {
+      "canonical": "VerticalPodAutoscaler",
+      "aliases": [
+        "vpa"
+      ],
+      "prior": 0.0014
+    }
+  ],
+  "pearl": "Lease",
+  "sources": [
+    "Kubernetes API reference",
+    "kubectl api-resources"
+  ],
+  "funFact": "Each kubelet renews a Lease object in kube-node-lease about every 10 seconds to prove its node is alive."
+}

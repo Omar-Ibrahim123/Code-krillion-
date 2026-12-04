@@ -1,0 +1,210 @@
+{
+  "id": "swe-0015",
+  "text": "Name a Python keyword",
+  "category": "languages",
+  "difficulty": "easy",
+  "answerKind": "python-keyword",
+  "validationRules": "A reserved keyword of Python 3, or one of its soft keywords (match, case, type). Built-in functions such as print or len are not keywords.",
+  "forbidden": [
+    "keyword",
+    "python",
+    "python keyword"
+  ],
+  "seedAnswers": [
+    {
+      "canonical": "def",
+      "aliases": [],
+      "prior": 0.1183
+    },
+    {
+      "canonical": "import",
+      "aliases": [],
+      "prior": 0.0788
+    },
+    {
+      "canonical": "class",
+      "aliases": [],
+      "prior": 0.0591
+    },
+    {
+      "canonical": "if",
+      "aliases": [],
+      "prior": 0.0591
+    },
+    {
+      "canonical": "for",
+      "aliases": [],
+      "prior": 0.0591
+    },
+    {
+      "canonical": "lambda",
+      "aliases": [],
+      "prior": 0.0493
+    },
+    {
+      "canonical": "return",
+      "aliases": [],
+      "prior": 0.0394
+    },
+    {
+      "canonical": "while",
+      "aliases": [],
+      "prior": 0.0296
+    },
+    {
+      "canonical": "yield",
+      "aliases": [],
+      "prior": 0.0296
+    },
+    {
+      "canonical": "None",
+      "aliases": [],
+      "prior": 0.0296
+    },
+    {
+      "canonical": "True",
+      "aliases": [],
+      "prior": 0.0197
+    },
+    {
+      "canonical": "False",
+      "aliases": [],
+      "prior": 0.0148
+    },
+    {
+      "canonical": "else",
+      "aliases": [],
+      "prior": 0.0148
+    },
+    {
+      "canonical": "elif",
+      "aliases": [],
+      "prior": 0.0197
+    },
+    {
+      "canonical": "try",
+      "aliases": [],
+      "prior": 0.0197
+    },
+    {
+      "canonical": "except",
+      "aliases": [],
+      "prior": 0.0197
+    },
+    {
+      "canonical": "pass",
+      "aliases": [],
+      "prior": 0.0296
+    },
+    {
+      "canonical": "break",
+      "aliases": [],
+      "prior": 0.0148
+    },
+    {
+      "canonical": "continue",
+      "aliases": [],
+      "prior": 0.0099
+    },
+    {
+      "canonical": "with",
+      "aliases": [],
+      "prior": 0.0197
+    },
+    {
+      "canonical": "as",
+      "aliases": [],
+      "prior": 0.0079
+    },
+    {
+      "canonical": "from",
+      "aliases": [],
+      "prior": 0.0099
+    },
+    {
+      "canonical": "in",
+      "aliases": [],
+      "prior": 0.0099
+    },
+    {
+      "canonical": "is",
+      "aliases": [],
+      "prior": 0.0079
+    },
+    {
+      "canonical": "not",
+      "aliases": [],
+      "prior": 0.0079
+    },
+    {
+      "canonical": "and",
+      "aliases": [],
+      "prior": 0.0079
+    },
+    {
+      "canonical": "or",
+      "aliases": [],
+      "prior": 0.0059
+    },
+    {
+      "canonical": "assert",
+      "aliases": [],
+      "prior": 0.0059
+    },
+    {
+      "canonical": "async",
+      "aliases": [],
+      "prior": 0.0079
+    },
+    {
+      "canonical": "await",
+      "aliases": [],
+      "prior": 0.0059
+    },
+    {
+      "canonical": "del",
+      "aliases": [],
+      "prior": 0.0059
+    },
+    {
+      "canonical": "global",
+      "aliases": [],
+      "prior": 0.0079
+    },
+    {
+      "canonical": "nonlocal",
+      "aliases": [],
+      "prior": 0.0059
+    },
+    {
+      "canonical": "raise",
+      "aliases": [],
+      "prior": 0.0079
+    },
+    {
+      "canonical": "finally",
+      "aliases": [],
+      "prior": 0.0059
+    },
+    {
+      "canonical": "match",
+      "aliases": [],
+      "prior": 0.003
+    },
+    {
+      "canonical": "case",
+      "aliases": [],
+      "prior": 0.002
+    },
+    {
+      "canonical": "type",
+      "aliases": [],
+      "prior": 0.001
+    }
+  ],
+  "pearl": "nonlocal",
+  "sources": [
+    "Python docs: Lexical analysis, Keywords"
+  ],
+  "funFact": "print was a keyword in Python 2 and became a plain function in Python 3."
+}

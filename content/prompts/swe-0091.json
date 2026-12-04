@@ -1,0 +1,342 @@
+{
+  "id": "swe-0091",
+  "text": "Name a JavaScript runtime or engine",
+  "category": "languages",
+  "difficulty": "medium",
+  "answerKind": "js-runtime",
+  "validationRules": "A program that executes JavaScript: an engine (V8, SpiderMonkey) or a runtime built around one (Node.js, Deno, Bun), current or historical. Browsers, frameworks and transpilers (Babel, TypeScript) do not count.",
+  "forbidden": [
+    "javascript",
+    "js",
+    "engine",
+    "runtime",
+    "browser"
+  ],
+  "seedAnswers": [
+    {
+      "canonical": "Node.js",
+      "aliases": [
+        "Node"
+      ],
+      "prior": 0.28
+    },
+    {
+      "canonical": "V8",
+      "aliases": [
+        "Google V8",
+        "V8 engine"
+      ],
+      "prior": 0.14
+    },
+    {
+      "canonical": "Deno",
+      "aliases": [],
+      "prior": 0.09
+    },
+    {
+      "canonical": "Bun",
+      "aliases": [
+        "Bun.js",
+        "Bun runtime"
+      ],
+      "prior": 0.09
+    },
+    {
+      "canonical": "SpiderMonkey",
+      "aliases": [
+        "TraceMonkey",
+        "JägerMonkey",
+        "IonMonkey",
+        "Warp"
+      ],
+      "prior": 0.05
+    },
+    {
+      "canonical": "JavaScriptCore",
+      "aliases": [
+        "JSC",
+        "Nitro",
+        "SquirrelFish",
+        "SquirrelFish Extreme"
+      ],
+      "prior": 0.03
+    },
+    {
+      "canonical": "Chakra",
+      "aliases": [
+        "ChakraCore",
+        "JScript9"
+      ],
+      "prior": 0.015
+    },
+    {
+      "canonical": "Hermes",
+      "aliases": [
+        "Static Hermes"
+      ],
+      "prior": 0.01
+    },
+    {
+      "canonical": "QuickJS",
+      "aliases": [
+        "QuickJS-NG"
+      ],
+      "prior": 0.005
+    },
+    {
+      "canonical": "Rhino",
+      "aliases": [
+        "Mozilla Rhino"
+      ],
+      "prior": 0.005
+    },
+    {
+      "canonical": "Nashorn",
+      "aliases": [
+        "Oracle Nashorn"
+      ],
+      "prior": 0.005
+    },
+    {
+      "canonical": "GraalJS",
+      "aliases": [
+        "GraalVM JavaScript"
+      ],
+      "prior": 0.003
+    },
+    {
+      "canonical": "Duktape",
+      "aliases": [],
+      "prior": 0.003
+    },
+    {
+      "canonical": "JerryScript",
+      "aliases": [],
+      "prior": 0.003
+    },
+    {
+      "canonical": "Espruino",
+      "aliases": [],
+      "prior": 0.003
+    },
+    {
+      "canonical": "Boa",
+      "aliases": [],
+      "prior": 0.003
+    },
+    {
+      "canonical": "LibJS",
+      "aliases": [
+        "Ladybird LibJS"
+      ],
+      "prior": 0.003
+    },
+    {
+      "canonical": "Carakan",
+      "aliases": [],
+      "prior": 0.003
+    },
+    {
+      "canonical": "Futhark",
+      "aliases": [],
+      "prior": 0.003
+    },
+    {
+      "canonical": "Linear A",
+      "aliases": [],
+      "prior": 0.003
+    },
+    {
+      "canonical": "Linear B",
+      "aliases": [],
+      "prior": 0.003
+    },
+    {
+      "canonical": "KJS",
+      "aliases": [
+        "KDE JavaScript"
+      ],
+      "prior": 0.003
+    },
+    {
+      "canonical": "Tamarin",
+      "aliases": [],
+      "prior": 0.003
+    },
+    {
+      "canonical": "JScript",
+      "aliases": [
+        "Windows Script Host",
+        "WSH"
+      ],
+      "prior": 0.003
+    },
+    {
+      "canonical": "Narcissus",
+      "aliases": [],
+      "prior": 0.003
+    },
+    {
+      "canonical": "Escargot",
+      "aliases": [],
+      "prior": 0.003
+    },
+    {
+      "canonical": "XS",
+      "aliases": [
+        "Moddable XS"
+      ],
+      "prior": 0.003
+    },
+    {
+      "canonical": "njs",
+      "aliases": [
+        "nginx JavaScript"
+      ],
+      "prior": 0.003
+    },
+    {
+      "canonical": "Elk",
+      "aliases": [],
+      "prior": 0.003
+    },
+    {
+      "canonical": "mJS",
+      "aliases": [],
+      "prior": 0.003
+    },
+    {
+      "canonical": "Goja",
+      "aliases": [],
+      "prior": 0.003
+    },
+    {
+      "canonical": "Otto",
+      "aliases": [],
+      "prior": 0.003
+    },
+    {
+      "canonical": "Jint",
+      "aliases": [],
+      "prior": 0.003
+    },
+    {
+      "canonical": "Jurassic",
+      "aliases": [],
+      "prior": 0.003
+    },
+    {
+      "canonical": "NiL.JS",
+      "aliases": [],
+      "prior": 0.003
+    },
+    {
+      "canonical": "Engine262",
+      "aliases": [],
+      "prior": 0.003
+    },
+    {
+      "canonical": "Kiesel",
+      "aliases": [],
+      "prior": 0.003
+    },
+    {
+      "canonical": "Porffor",
+      "aliases": [],
+      "prior": 0.003
+    },
+    {
+      "canonical": "Nova",
+      "aliases": [
+        "Nova engine"
+      ],
+      "prior": 0.003
+    },
+    {
+      "canonical": "PrimJS",
+      "aliases": [],
+      "prior": 0.003
+    },
+    {
+      "canonical": "io.js",
+      "aliases": [],
+      "prior": 0.003
+    },
+    {
+      "canonical": "workerd",
+      "aliases": [
+        "Cloudflare Workers runtime",
+        "Cloudflare Workers"
+      ],
+      "prior": 0.003
+    },
+    {
+      "canonical": "LLRT",
+      "aliases": [
+        "Low Latency Runtime"
+      ],
+      "prior": 0.003
+    },
+    {
+      "canonical": "WinterJS",
+      "aliases": [],
+      "prior": 0.003
+    },
+    {
+      "canonical": "txiki.js",
+      "aliases": [
+        "txiki"
+      ],
+      "prior": 0.003
+    },
+    {
+      "canonical": "Electron",
+      "aliases": [],
+      "prior": 0.003
+    },
+    {
+      "canonical": "NW.js",
+      "aliases": [
+        "node-webkit"
+      ],
+      "prior": 0.003
+    },
+    {
+      "canonical": "RingoJS",
+      "aliases": [],
+      "prior": 0.003
+    },
+    {
+      "canonical": "Narwhal",
+      "aliases": [],
+      "prior": 0.003
+    },
+    {
+      "canonical": "Jaxer",
+      "aliases": [
+        "Aptana Jaxer"
+      ],
+      "prior": 0.003
+    },
+    {
+      "canonical": "LiveWire",
+      "aliases": [
+        "Netscape LiveWire"
+      ],
+      "prior": 0.003
+    },
+    {
+      "canonical": "Edge Runtime",
+      "aliases": [
+        "Vercel Edge Runtime"
+      ],
+      "prior": 0.003
+    }
+  ],
+  "pearl": "Rhino",
+  "sources": [
+    "Wikipedia: List of ECMAScript engines",
+    "MDN: JavaScript technologies overview"
+  ],
+  "funFact": "Rhino is named after the animal on the cover of O'Reilly's JavaScript: The Definitive Guide."
+}

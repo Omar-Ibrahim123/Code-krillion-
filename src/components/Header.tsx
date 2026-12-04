@@ -32,7 +32,7 @@ export function PlayHeader({ onHelp, extra }: { onHelp?: () => void; extra?: Rea
     <header className="relative z-20 flex items-center justify-between px-4 pt-5 sm:px-8 lg:px-11 lg:pt-8">
       <div className="flex items-baseline gap-4">
         <Link href="/" aria-label="Trench, today's dive" className="rounded-md">
-          <Wordmark className="h-7 w-auto" />
+          <Wordmark className="text-[26px] leading-none" />
         </Link>
         {extra}
       </div>
@@ -70,7 +70,7 @@ export function NavHeader({ sub }: { sub?: React.ReactNode }) {
     <header className="relative z-20 mx-auto flex w-full max-w-[1400px] flex-wrap items-center justify-between gap-x-6 gap-y-2 px-4 pt-5 sm:px-8 lg:px-12 lg:pt-8">
       <div className="flex min-w-0 items-baseline gap-4">
         <Link href="/" aria-label="Trench, today's dive" className="rounded-md">
-          <Wordmark className="h-8 w-auto" />
+          <Wordmark className="text-[32px] leading-none" />
         </Link>
         {sub ? <span className="truncate font-mono text-sm text-ink-dim">{sub}</span> : null}
       </div>

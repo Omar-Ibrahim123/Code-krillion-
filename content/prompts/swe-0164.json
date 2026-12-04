@@ -1,0 +1,436 @@
+{
+  "id": "swe-0164",
+  "text": "Name a Unix signal",
+  "category": "systems",
+  "difficulty": "hard",
+  "answerKind": "signal",
+  "validationRules": "A signal defined by POSIX or by a Unix-like OS (Linux, BSD, macOS, Solaris, AIX), named with or without the SIG prefix. Numbers are accepted only where POSIX fixes them (1, 2, 3, 6, 9, 14, 15). Generic words like 'signal' do not count.",
+  "forbidden": [
+    "signal",
+    "sig",
+    "interrupt handler"
+  ],
+  "seedAnswers": [
+    {
+      "canonical": "SIGHUP",
+      "aliases": [
+        "hup",
+        "hangup",
+        "signal 1"
+      ],
+      "prior": 0.06
+    },
+    {
+      "canonical": "SIGINT",
+      "aliases": [
+        "int",
+        "interrupt",
+        "signal 2"
+      ],
+      "prior": 0.15
+    },
+    {
+      "canonical": "SIGQUIT",
+      "aliases": [
+        "quit",
+        "signal 3"
+      ],
+      "prior": 0.02
+    },
+    {
+      "canonical": "SIGILL",
+      "aliases": [
+        "ill",
+        "illegal instruction"
+      ],
+      "prior": 0.005
+    },
+    {
+      "canonical": "SIGTRAP",
+      "aliases": [
+        "trap"
+      ],
+      "prior": 0.005
+    },
+    {
+      "canonical": "SIGABRT",
+      "aliases": [
+        "abrt",
+        "abort",
+        "signal 6"
+      ],
+      "prior": 0.02
+    },
+    {
+      "canonical": "SIGIOT",
+      "aliases": [
+        "iot"
+      ],
+      "prior": 0.001
+    },
+    {
+      "canonical": "SIGBUS",
+      "aliases": [
+        "bus",
+        "bus error"
+      ],
+      "prior": 0.008
+    },
+    {
+      "canonical": "SIGFPE",
+      "aliases": [
+        "fpe",
+        "floating point exception"
+      ],
+      "prior": 0.006
+    },
+    {
+      "canonical": "SIGKILL",
+      "aliases": [
+        "kill",
+        "signal 9",
+        "kill -9"
+      ],
+      "prior": 0.2
+    },
+    {
+      "canonical": "SIGUSR1",
+      "aliases": [
+        "usr1",
+        "user signal 1"
+      ],
+      "prior": 0.02
+    },
+    {
+      "canonical": "SIGSEGV",
+      "aliases": [
+        "segv",
+        "segfault",
+        "segmentation fault",
+        "signal 11"
+      ],
+      "prior": 0.08
+    },
+    {
+      "canonical": "SIGUSR2",
+      "aliases": [
+        "usr2",
+        "user signal 2"
+      ],
+      "prior": 0.008
+    },
+    {
+      "canonical": "SIGPIPE",
+      "aliases": [
+        "pipe",
+        "broken pipe",
+        "signal 13"
+      ],
+      "prior": 0.015
+    },
+    {
+      "canonical": "SIGALRM",
+      "aliases": [
+        "alrm",
+        "alarm",
+        "signal 14"
+      ],
+      "prior": 0.006
+    },
+    {
+      "canonical": "SIGTERM",
+      "aliases": [
+        "term",
+        "terminate",
+        "signal 15"
+      ],
+      "prior": 0.15
+    },
+    {
+      "canonical": "SIGSTKFLT",
+      "aliases": [
+        "stkflt",
+        "stack fault"
+      ],
+      "prior": 0.001
+    },
+    {
+      "canonical": "SIGCHLD",
+      "aliases": [
+        "chld",
+        "sigcld",
+        "child"
+      ],
+      "prior": 0.02
+    },
+    {
+      "canonical": "SIGCONT",
+      "aliases": [
+        "cont",
+        "continue"
+      ],
+      "prior": 0.01
+    },
+    {
+      "canonical": "SIGSTOP",
+      "aliases": [
+        "stop",
+        "signal 19"
+      ],
+      "prior": 0.02
+    },
+    {
+      "canonical": "SIGTSTP",
+      "aliases": [
+        "tstp",
+        "terminal stop"
+      ],
+      "prior": 0.008
+    },
+    {
+      "canonical": "SIGTTIN",
+      "aliases": [
+        "ttin"
+      ],
+      "prior": 0.002
+    },
+    {
+      "canonical": "SIGTTOU",
+      "aliases": [
+        "ttou"
+      ],
+      "prior": 0.002
+    },
+    {
+      "canonical": "SIGURG",
+      "aliases": [
+        "urg",
+        "urgent"
+      ],
+      "prior": 0.001
+    },
+    {
+      "canonical": "SIGXCPU",
+      "aliases": [
+        "xcpu"
+      ],
+      "prior": 0.002
+    },
+    {
+      "canonical": "SIGXFSZ",
+      "aliases": [
+        "xfsz"
+      ],
+      "prior": 0.001
+    },
+    {
+      "canonical": "SIGVTALRM",
+      "aliases": [
+        "vtalrm"
+      ],
+      "prior": 0.001
+    },
+    {
+      "canonical": "SIGPROF",
+      "aliases": [
+        "prof"
+      ],
+      "prior": 0.002
+    },
+    {
+      "canonical": "SIGWINCH",
+      "aliases": [
+        "winch",
+        "window change"
+      ],
+      "prior": 0.006
+    },
+    {
+      "canonical": "SIGIO",
+      "aliases": [
+        "io",
+        "sigpoll",
+        "poll"
+      ],
+      "prior": 0.002
+    },
+    {
+      "canonical": "SIGPWR",
+      "aliases": [
+        "pwr",
+        "power failure"
+      ],
+      "prior": 0.001
+    },
+    {
+      "canonical": "SIGSYS",
+      "aliases": [
+        "sys",
+        "sigunused",
+        "bad system call"
+      ],
+      "prior": 0.002
+    },
+    {
+      "canonical": "SIGEMT",
+      "aliases": [
+        "emt"
+      ],
+      "prior": 0.001
+    },
+    {
+      "canonical": "SIGINFO",
+      "aliases": [
+        "info"
+      ],
+      "prior": 0.001
+    },
+    {
+      "canonical": "SIGLOST",
+      "aliases": [
+        "lost"
+      ],
+      "prior": 0.001
+    },
+    {
+      "canonical": "SIGRTMIN",
+      "aliases": [
+        "rtmin",
+        "real-time signal"
+      ],
+      "prior": 0.002
+    },
+    {
+      "canonical": "SIGRTMAX",
+      "aliases": [
+        "rtmax"
+      ],
+      "prior": 0.001
+    },
+    {
+      "canonical": "SIGTHR",
+      "aliases": [
+        "thr"
+      ],
+      "prior": 0.001
+    },
+    {
+      "canonical": "SIGLIBRT",
+      "aliases": [
+        "librt"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "SIGCANCEL",
+      "aliases": [
+        "cancel"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "SIGWAITING",
+      "aliases": [
+        "waiting"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "SIGLWP",
+      "aliases": [
+        "lwp"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "SIGFREEZE",
+      "aliases": [
+        "freeze"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "SIGTHAW",
+      "aliases": [
+        "thaw"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "SIGXRES",
+      "aliases": [
+        "xres"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "SIGJVM1",
+      "aliases": [
+        "jvm1"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "SIGJVM2",
+      "aliases": [
+        "jvm2"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "SIGDANGER",
+      "aliases": [
+        "danger"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "SIGMIGRATE",
+      "aliases": [
+        "migrate"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "SIGPRE",
+      "aliases": [
+        "pre"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "SIGGRANT",
+      "aliases": [
+        "grant"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "SIGRETRACT",
+      "aliases": [
+        "retract"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "SIGSOUND",
+      "aliases": [
+        "sound"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "SIGMSG",
+      "aliases": [
+        "msg"
+      ],
+      "prior": 0.0005
+    }
+  ],
+  "pearl": "SIGWINCH",
+  "sources": [
+    "POSIX signal.h",
+    "man 7 signal"
+  ],
+  "funFact": "SIGKILL and SIGSTOP are the two signals a process can neither catch nor ignore."
+}

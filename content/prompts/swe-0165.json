@@ -1,0 +1,540 @@
+{
+  "id": "swe-0165",
+  "text": "Name a famous software bug or outage",
+  "category": "history",
+  "difficulty": "hard",
+  "answerKind": "incident",
+  "validationRules": "A specific, widely documented software bug, software-caused failure or large outage. Security breaches count only when a software bug was the cause (Heartbleed yes, a phishing breach no). Generic terms like 'off-by-one' or 'race condition' do not count.",
+  "forbidden": [
+    "bug",
+    "outage",
+    "crash",
+    "off-by-one",
+    "race condition",
+    "null pointer"
+  ],
+  "seedAnswers": [
+    {
+      "canonical": "Y2K",
+      "aliases": [
+        "year 2000 problem",
+        "millennium bug",
+        "y2k bug"
+      ],
+      "prior": 0.15
+    },
+    {
+      "canonical": "Year 2038 problem",
+      "aliases": [
+        "y2038",
+        "y2k38",
+        "epochalypse",
+        "2038 problem"
+      ],
+      "prior": 0.04
+    },
+    {
+      "canonical": "Heartbleed",
+      "aliases": [],
+      "prior": 0.1
+    },
+    {
+      "canonical": "Therac-25",
+      "aliases": [],
+      "prior": 0.08
+    },
+    {
+      "canonical": "Ariane 5 Flight 501",
+      "aliases": [
+        "ariane 5",
+        "ariane 501",
+        "ariane"
+      ],
+      "prior": 0.06
+    },
+    {
+      "canonical": "Knight Capital",
+      "aliases": [
+        "knight capital glitch",
+        "knightmare"
+      ],
+      "prior": 0.04
+    },
+    {
+      "canonical": "CrowdStrike outage",
+      "aliases": [
+        "crowdstrike",
+        "crowdstrike 2024",
+        "falcon sensor outage"
+      ],
+      "prior": 0.08
+    },
+    {
+      "canonical": "left-pad",
+      "aliases": [
+        "left-pad incident",
+        "npm left-pad"
+      ],
+      "prior": 0.04
+    },
+    {
+      "canonical": "Mars Climate Orbiter",
+      "aliases": [
+        "mars climate orbiter units bug"
+      ],
+      "prior": 0.04
+    },
+    {
+      "canonical": "Patriot missile failure",
+      "aliases": [
+        "patriot missile",
+        "dhahran patriot bug"
+      ],
+      "prior": 0.02
+    },
+    {
+      "canonical": "Pentium FDIV bug",
+      "aliases": [
+        "fdiv",
+        "pentium fdiv",
+        "pentium bug"
+      ],
+      "prior": 0.02
+    },
+    {
+      "canonical": "Pentium F00F bug",
+      "aliases": [
+        "f00f",
+        "f00f bug"
+      ],
+      "prior": 0.002
+    },
+    {
+      "canonical": "AT&T 1990 long-distance outage",
+      "aliases": [
+        "at&t outage 1990",
+        "at&t crash 1990"
+      ],
+      "prior": 0.004
+    },
+    {
+      "canonical": "Northeast blackout of 2003",
+      "aliases": [
+        "2003 blackout",
+        "northeast blackout"
+      ],
+      "prior": 0.004
+    },
+    {
+      "canonical": "Toyota unintended acceleration",
+      "aliases": [
+        "toyota sudden acceleration"
+      ],
+      "prior": 0.003
+    },
+    {
+      "canonical": "Boeing 737 MAX MCAS",
+      "aliases": [
+        "mcas",
+        "737 max"
+      ],
+      "prior": 0.01
+    },
+    {
+      "canonical": "Mariner 1",
+      "aliases": [
+        "mariner 1 hyphen"
+      ],
+      "prior": 0.004
+    },
+    {
+      "canonical": "Shellshock",
+      "aliases": [
+        "bashdoor"
+      ],
+      "prior": 0.01
+    },
+    {
+      "canonical": "Log4Shell",
+      "aliases": [
+        "log4j",
+        "log4j vulnerability"
+      ],
+      "prior": 0.03
+    },
+    {
+      "canonical": "Cloudbleed",
+      "aliases": [],
+      "prior": 0.003
+    },
+    {
+      "canonical": "Apple goto fail",
+      "aliases": [
+        "goto fail",
+        "goto fail bug"
+      ],
+      "prior": 0.006
+    },
+    {
+      "canonical": "Debian OpenSSL weak keys",
+      "aliases": [
+        "debian openssl bug"
+      ],
+      "prior": 0.002
+    },
+    {
+      "canonical": "macOS root password bug",
+      "aliases": [
+        "iamroot",
+        "blank root password bug"
+      ],
+      "prior": 0.001
+    },
+    {
+      "canonical": "Facebook outage 2021",
+      "aliases": [
+        "facebook bgp outage",
+        "meta outage 2021"
+      ],
+      "prior": 0.008
+    },
+    {
+      "canonical": "AWS S3 outage 2017",
+      "aliases": [
+        "s3 outage",
+        "s3 typo outage"
+      ],
+      "prior": 0.006
+    },
+    {
+      "canonical": "AWS us-east-1 outage 2025",
+      "aliases": [
+        "aws outage 2025",
+        "dynamodb dns outage"
+      ],
+      "prior": 0.004
+    },
+    {
+      "canonical": "Cloudflare regex outage 2019",
+      "aliases": [
+        "cloudflare 2019 outage"
+      ],
+      "prior": 0.003
+    },
+    {
+      "canonical": "Cloudflare outage 2025",
+      "aliases": [
+        "cloudflare bot management outage"
+      ],
+      "prior": 0.002
+    },
+    {
+      "canonical": "Google Cloud outage 2025",
+      "aliases": [
+        "google cloud service control outage"
+      ],
+      "prior": 0.001
+    },
+    {
+      "canonical": "Fastly outage 2021",
+      "aliases": [
+        "fastly"
+      ],
+      "prior": 0.003
+    },
+    {
+      "canonical": "Rogers outage 2022",
+      "aliases": [
+        "rogers outage"
+      ],
+      "prior": 0.001
+    },
+    {
+      "canonical": "Optus outage 2023",
+      "aliases": [
+        "optus outage"
+      ],
+      "prior": 0.001
+    },
+    {
+      "canonical": "GitLab database deletion",
+      "aliases": [
+        "gitlab outage 2017",
+        "gitlab rm -rf"
+      ],
+      "prior": 0.004
+    },
+    {
+      "canonical": "GitHub 2018 outage",
+      "aliases": [
+        "github split brain"
+      ],
+      "prior": 0.001
+    },
+    {
+      "canonical": "Atlassian outage 2022",
+      "aliases": [],
+      "prior": 0.001
+    },
+    {
+      "canonical": "Leap second bug 2012",
+      "aliases": [
+        "2012 leap second",
+        "leap second"
+      ],
+      "prior": 0.003
+    },
+    {
+      "canonical": "Cloudflare leap second bug",
+      "aliases": [
+        "cloudflare leap second 2017"
+      ],
+      "prior": 0.001
+    },
+    {
+      "canonical": "Azure leap day outage 2012",
+      "aliases": [
+        "azure leap year bug"
+      ],
+      "prior": 0.001
+    },
+    {
+      "canonical": "Microsoft Zune leap year freeze",
+      "aliases": [
+        "zune bug",
+        "zune 30"
+      ],
+      "prior": 0.002
+    },
+    {
+      "canonical": "PlayStation 3 2010 clock bug",
+      "aliases": [
+        "ps3 leap year bug"
+      ],
+      "prior": 0.001
+    },
+    {
+      "canonical": "Excel 1900 leap year bug",
+      "aliases": [
+        "excel 1900 bug",
+        "lotus 1-2-3 leap year bug"
+      ],
+      "prior": 0.002
+    },
+    {
+      "canonical": "Excel 2007 65535 display bug",
+      "aliases": [
+        "excel 850*77.1"
+      ],
+      "prior": 0.001
+    },
+    {
+      "canonical": "iPhone 1970 date bug",
+      "aliases": [
+        "1970 bug"
+      ],
+      "prior": 0.001
+    },
+    {
+      "canonical": "Microsoft Exchange Y2K22 bug",
+      "aliases": [
+        "y2k22"
+      ],
+      "prior": 0.001
+    },
+    {
+      "canonical": "GPS week number rollover",
+      "aliases": [
+        "gps rollover"
+      ],
+      "prior": 0.002
+    },
+    {
+      "canonical": "Boeing 787 248-day bug",
+      "aliases": [
+        "boeing 787 reboot bug"
+      ],
+      "prior": 0.001
+    },
+    {
+      "canonical": "Boeing Starliner timer bug",
+      "aliases": [
+        "starliner oft",
+        "starliner"
+      ],
+      "prior": 0.001
+    },
+    {
+      "canonical": "Mars Pathfinder priority inversion",
+      "aliases": [
+        "mars pathfinder"
+      ],
+      "prior": 0.006
+    },
+    {
+      "canonical": "Mars Polar Lander",
+      "aliases": [],
+      "prior": 0.001
+    },
+    {
+      "canonical": "Spirit rover flash memory bug",
+      "aliases": [
+        "spirit rover"
+      ],
+      "prior": 0.001
+    },
+    {
+      "canonical": "Apollo 11 1202 alarm",
+      "aliases": [
+        "1202 alarm",
+        "1201 alarm"
+      ],
+      "prior": 0.003
+    },
+    {
+      "canonical": "Hitomi satellite loss",
+      "aliases": [
+        "hitomi"
+      ],
+      "prior": 0.001
+    },
+    {
+      "canonical": "Schiaparelli lander crash",
+      "aliases": [
+        "schiaparelli"
+      ],
+      "prior": 0.001
+    },
+    {
+      "canonical": "Phobos 1",
+      "aliases": [],
+      "prior": 0.001
+    },
+    {
+      "canonical": "USS Yorktown divide by zero",
+      "aliases": [
+        "uss yorktown"
+      ],
+      "prior": 0.002
+    },
+    {
+      "canonical": "Qantas Flight 72",
+      "aliases": [
+        "qf72"
+      ],
+      "prior": 0.001
+    },
+    {
+      "canonical": "Airbus A400M crash 2015",
+      "aliases": [
+        "a400m"
+      ],
+      "prior": 0.001
+    },
+    {
+      "canonical": "Vancouver Stock Exchange index bug",
+      "aliases": [
+        "vancouver stock exchange"
+      ],
+      "prior": 0.002
+    },
+    {
+      "canonical": "2010 Flash Crash",
+      "aliases": [
+        "flash crash"
+      ],
+      "prior": 0.004
+    },
+    {
+      "canonical": "Post Office Horizon scandal",
+      "aliases": [
+        "horizon scandal",
+        "horizon it"
+      ],
+      "prior": 0.004
+    },
+    {
+      "canonical": "TSB IT migration failure",
+      "aliases": [
+        "tsb meltdown"
+      ],
+      "prior": 0.001
+    },
+    {
+      "canonical": "RBS/NatWest batch failure 2012",
+      "aliases": [
+        "natwest outage 2012"
+      ],
+      "prior": 0.001
+    },
+    {
+      "canonical": "Phoenix pay system",
+      "aliases": [
+        "phoenix pay"
+      ],
+      "prior": 0.001
+    },
+    {
+      "canonical": "Healthcare.gov launch",
+      "aliases": [
+        "healthcare.gov"
+      ],
+      "prior": 0.002
+    },
+    {
+      "canonical": "Denver airport baggage system",
+      "aliases": [
+        "denver baggage system"
+      ],
+      "prior": 0.002
+    },
+    {
+      "canonical": "London Ambulance Service CAD failure",
+      "aliases": [
+        "london ambulance 1992"
+      ],
+      "prior": 0.001
+    },
+    {
+      "canonical": "Southwest Airlines 2022 meltdown",
+      "aliases": [
+        "southwest meltdown"
+      ],
+      "prior": 0.001
+    },
+    {
+      "canonical": "NATS air traffic failure 2023",
+      "aliases": [
+        "uk air traffic control failure 2023"
+      ],
+      "prior": 0.001
+    },
+    {
+      "canonical": "The DAO hack",
+      "aliases": [
+        "the dao"
+      ],
+      "prior": 0.004
+    },
+    {
+      "canonical": "Parity wallet freeze",
+      "aliases": [
+        "parity multisig bug"
+      ],
+      "prior": 0.001
+    },
+    {
+      "canonical": "Bitcoin value overflow incident",
+      "aliases": [
+        "bitcoin overflow bug 2010"
+      ],
+      "prior": 0.001
+    }
+  ],
+  "pearl": "Vancouver Stock Exchange index bug",
+  "sources": [
+    "Wikipedia: List of software bugs",
+    "Wikipedia: List of major Internet outages"
+  ],
+  "funFact": "In 1982 the Vancouver Stock Exchange index lost about half its value in 22 months by truncating instead of rounding after every trade."
+}

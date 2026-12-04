@@ -45,7 +45,7 @@ const ZONE_SCHOOL: Record<Zone, { count: number; palettes: readonly Palette[]; c
           { color: "#e3a03f", accent: "#fff1cf" },
           { color: "#4fbfae", accent: "#d8fff7" },
         ],
-        size: [26, 48],
+        size: [30, 58],
         speed: [22, 46],
         opacity: 0.78,
       },
@@ -58,7 +58,7 @@ const ZONE_SCHOOL: Record<Zone, { count: number; palettes: readonly Palette[]; c
       {
         kind: "reef",
         colors: [{ color: "#b27a35" }, { color: "#3b8d86" }, { color: "#a7505f" }, { color: "#2f6f93" }],
-        size: [24, 44],
+        size: [28, 52],
         speed: [18, 38],
         opacity: 0.62,
       },
@@ -68,8 +68,8 @@ const ZONE_SCHOOL: Record<Zone, { count: number; palettes: readonly Palette[]; c
     count: 8,
     companion: false,
     palettes: [
-      { kind: "glow", colors: [{ color: "#16324a" }, { color: "#1d2c4f", accent: "#9b7bff" }], size: [26, 44], speed: [14, 30], opacity: 0.9 },
-      { kind: "lantern", colors: [{ color: "#2fa898" }], size: [26, 38], speed: [12, 24], opacity: 0.55 },
+      { kind: "glow", colors: [{ color: "#16324a" }, { color: "#1d2c4f", accent: "#9b7bff" }], size: [30, 50], speed: [14, 30], opacity: 0.9 },
+      { kind: "lantern", colors: [{ color: "#2fa898" }], size: [30, 44], speed: [12, 24], opacity: 0.55 },
     ],
   },
   abyssal: {
@@ -79,7 +79,7 @@ const ZONE_SCHOOL: Record<Zone, { count: number; palettes: readonly Palette[]; c
       {
         kind: "lantern",
         colors: [{ color: "#2fc9b6" }, { color: "#8a6cf0" }, { color: "#2fc9b6", accent: "#ffd36b" }],
-        size: [26, 46],
+        size: [32, 54],
         speed: [10, 24],
         opacity: 0.8,
       },
@@ -92,7 +92,7 @@ const ZONE_SCHOOL: Record<Zone, { count: number; palettes: readonly Palette[]; c
       {
         kind: "lantern",
         colors: [{ color: "#3ff2dc" }, { color: "#9b7bff" }, { color: "#3ff2dc", accent: "#ffd36b" }],
-        size: [24, 42],
+        size: [30, 50],
         speed: [8, 20],
         opacity: 0.85,
       },

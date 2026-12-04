@@ -1,0 +1,398 @@
+{
+  "id": "swe-0101",
+  "text": "Name a string algorithm",
+  "category": "algorithms",
+  "difficulty": "medium",
+  "answerKind": "algorithm",
+  "validationRules": "A named algorithm whose main job is searching, matching, comparing, indexing or transforming strings or sequences (KMP, Levenshtein distance, Burrows-Wheeler). General sorting algorithms and string library functions (strcmp, split) do not count.",
+  "forbidden": [
+    "string",
+    "algorithm",
+    "search",
+    "regex",
+    "substring"
+  ],
+  "seedAnswers": [
+    {
+      "canonical": "Knuth-Morris-Pratt algorithm",
+      "aliases": [
+        "KMP",
+        "Knuth-Morris-Pratt"
+      ],
+      "prior": 0.25
+    },
+    {
+      "canonical": "Boyer-Moore algorithm",
+      "aliases": [
+        "Boyer-Moore"
+      ],
+      "prior": 0.15
+    },
+    {
+      "canonical": "Rabin-Karp algorithm",
+      "aliases": [
+        "Rabin-Karp",
+        "Karp-Rabin"
+      ],
+      "prior": 0.12
+    },
+    {
+      "canonical": "Levenshtein distance",
+      "aliases": [
+        "Levenshtein",
+        "edit distance"
+      ],
+      "prior": 0.08
+    },
+    {
+      "canonical": "Naive string search",
+      "aliases": [
+        "brute-force string search",
+        "naive string matching"
+      ],
+      "prior": 0.04
+    },
+    {
+      "canonical": "Z-algorithm",
+      "aliases": [
+        "Z-function",
+        "Z-array"
+      ],
+      "prior": 0.04
+    },
+    {
+      "canonical": "Aho-Corasick algorithm",
+      "aliases": [
+        "Aho-Corasick"
+      ],
+      "prior": 0.03
+    },
+    {
+      "canonical": "Longest common subsequence",
+      "aliases": [
+        "LCS",
+        "LCS algorithm"
+      ],
+      "prior": 0.03
+    },
+    {
+      "canonical": "Manacher's algorithm",
+      "aliases": [
+        "Manacher"
+      ],
+      "prior": 0.02
+    },
+    {
+      "canonical": "Boyer-Moore-Horspool algorithm",
+      "aliases": [
+        "Horspool",
+        "Boyer-Moore-Horspool",
+        "BMH"
+      ],
+      "prior": 0.01
+    },
+    {
+      "canonical": "Ukkonen's algorithm",
+      "aliases": [
+        "Ukkonen"
+      ],
+      "prior": 0.01
+    },
+    {
+      "canonical": "Burrows-Wheeler transform",
+      "aliases": [
+        "BWT",
+        "Burrows-Wheeler"
+      ],
+      "prior": 0.01
+    },
+    {
+      "canonical": "Hamming distance",
+      "aliases": [],
+      "prior": 0.008
+    },
+    {
+      "canonical": "Needleman-Wunsch algorithm",
+      "aliases": [
+        "Needleman-Wunsch"
+      ],
+      "prior": 0.008
+    },
+    {
+      "canonical": "Smith-Waterman algorithm",
+      "aliases": [
+        "Smith-Waterman"
+      ],
+      "prior": 0.008
+    },
+    {
+      "canonical": "Myers' diff algorithm",
+      "aliases": [
+        "Myers diff",
+        "Myers algorithm"
+      ],
+      "prior": 0.006
+    },
+    {
+      "canonical": "Soundex",
+      "aliases": [],
+      "prior": 0.005
+    },
+    {
+      "canonical": "Wagner-Fischer algorithm",
+      "aliases": [
+        "Wagner-Fischer"
+      ],
+      "prior": 0.0016
+    },
+    {
+      "canonical": "Damerau-Levenshtein distance",
+      "aliases": [
+        "Damerau-Levenshtein"
+      ],
+      "prior": 0.0016
+    },
+    {
+      "canonical": "Jaro-Winkler distance",
+      "aliases": [
+        "Jaro-Winkler",
+        "Jaro distance"
+      ],
+      "prior": 0.0016
+    },
+    {
+      "canonical": "Hirschberg's algorithm",
+      "aliases": [
+        "Hirschberg"
+      ],
+      "prior": 0.0016
+    },
+    {
+      "canonical": "Hunt-Szymanski algorithm",
+      "aliases": [
+        "Hunt-Szymanski",
+        "Hunt-McIlroy"
+      ],
+      "prior": 0.0016
+    },
+    {
+      "canonical": "Commentz-Walter algorithm",
+      "aliases": [
+        "Commentz-Walter"
+      ],
+      "prior": 0.0016
+    },
+    {
+      "canonical": "Two-way string-matching algorithm",
+      "aliases": [
+        "two-way algorithm",
+        "Crochemore-Perrin"
+      ],
+      "prior": 0.0016
+    },
+    {
+      "canonical": "Bitap algorithm",
+      "aliases": [
+        "Bitap",
+        "shift-or",
+        "shift-and",
+        "Baeza-Yates-Gonnet"
+      ],
+      "prior": 0.0016
+    },
+    {
+      "canonical": "Sunday algorithm",
+      "aliases": [
+        "Quick Search algorithm",
+        "Sunday's algorithm"
+      ],
+      "prior": 0.0016
+    },
+    {
+      "canonical": "Apostolico-Giancarlo algorithm",
+      "aliases": [
+        "Apostolico-Giancarlo"
+      ],
+      "prior": 0.0016
+    },
+    {
+      "canonical": "Raita algorithm",
+      "aliases": [
+        "Raita"
+      ],
+      "prior": 0.0016
+    },
+    {
+      "canonical": "Turbo Boyer-Moore",
+      "aliases": [],
+      "prior": 0.0016
+    },
+    {
+      "canonical": "Wu-Manber algorithm",
+      "aliases": [
+        "Wu-Manber"
+      ],
+      "prior": 0.0016
+    },
+    {
+      "canonical": "BNDM",
+      "aliases": [
+        "backward nondeterministic DAWG matching"
+      ],
+      "prior": 0.0016
+    },
+    {
+      "canonical": "Backward oracle matching",
+      "aliases": [
+        "BOM"
+      ],
+      "prior": 0.0016
+    },
+    {
+      "canonical": "Weiner's algorithm",
+      "aliases": [
+        "Weiner"
+      ],
+      "prior": 0.0016
+    },
+    {
+      "canonical": "McCreight's algorithm",
+      "aliases": [
+        "McCreight"
+      ],
+      "prior": 0.0016
+    },
+    {
+      "canonical": "Suffix array construction",
+      "aliases": [
+        "suffix array",
+        "suffix sorting"
+      ],
+      "prior": 0.0016
+    },
+    {
+      "canonical": "SA-IS",
+      "aliases": [
+        "induced sorting"
+      ],
+      "prior": 0.0016
+    },
+    {
+      "canonical": "DC3",
+      "aliases": [
+        "skew algorithm",
+        "Kärkkäinen-Sanders"
+      ],
+      "prior": 0.0016
+    },
+    {
+      "canonical": "Kasai's algorithm",
+      "aliases": [
+        "Kasai",
+        "LCP array algorithm"
+      ],
+      "prior": 0.0016
+    },
+    {
+      "canonical": "Suffix automaton",
+      "aliases": [
+        "DAWG",
+        "directed acyclic word graph"
+      ],
+      "prior": 0.0016
+    },
+    {
+      "canonical": "FM-index",
+      "aliases": [],
+      "prior": 0.0016
+    },
+    {
+      "canonical": "Rolling hash",
+      "aliases": [
+        "Rabin fingerprint",
+        "polynomial rolling hash"
+      ],
+      "prior": 0.0016
+    },
+    {
+      "canonical": "Metaphone",
+      "aliases": [],
+      "prior": 0.0016
+    },
+    {
+      "canonical": "Double Metaphone",
+      "aliases": [],
+      "prior": 0.0016
+    },
+    {
+      "canonical": "NYSIIS",
+      "aliases": [],
+      "prior": 0.0016
+    },
+    {
+      "canonical": "Booth's algorithm",
+      "aliases": [
+        "Booth",
+        "lexicographically minimal string rotation"
+      ],
+      "prior": 0.0016
+    },
+    {
+      "canonical": "Duval's algorithm",
+      "aliases": [
+        "Lyndon factorization",
+        "Duval"
+      ],
+      "prior": 0.0016
+    },
+    {
+      "canonical": "Thompson's construction",
+      "aliases": [
+        "Thompson's algorithm",
+        "Thompson NFA"
+      ],
+      "prior": 0.0016
+    },
+    {
+      "canonical": "Glushkov's construction",
+      "aliases": [
+        "Glushkov"
+      ],
+      "prior": 0.0016
+    },
+    {
+      "canonical": "Brzozowski derivatives",
+      "aliases": [
+        "Brzozowski"
+      ],
+      "prior": 0.0016
+    },
+    {
+      "canonical": "Main-Lorentz algorithm",
+      "aliases": [
+        "Main-Lorentz"
+      ],
+      "prior": 0.0016
+    },
+    {
+      "canonical": "Patience diff",
+      "aliases": [
+        "patience diff algorithm"
+      ],
+      "prior": 0.0016
+    },
+    {
+      "canonical": "Ratcliff/Obershelp",
+      "aliases": [
+        "gestalt pattern matching"
+      ],
+      "prior": 0.0016
+    }
+  ],
+  "pearl": "Aho-Corasick algorithm",
+  "sources": [
+    "Wikipedia: String-searching algorithm",
+    "Gusfield: Algorithms on Strings, Trees and Sequences"
+  ],
+  "funFact": "Aho–Corasick was built for a bibliographic search at Bell Labs and became the engine behind Unix fgrep."
+}

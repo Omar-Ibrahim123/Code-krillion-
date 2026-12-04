@@ -1,0 +1,381 @@
+{
+  "id": "swe-0102",
+  "text": "Name a software design principle",
+  "category": "design",
+  "difficulty": "medium",
+  "answerKind": "design-principle",
+  "validationRules": "A named principle or rule of thumb for structuring code (SOLID and its letters, DRY, KISS, YAGNI, Law of Demeter, GRASP principles). Design patterns (Singleton), architectures (MVC) and process practices (TDD, code review) do not count.",
+  "forbidden": [
+    "principle",
+    "design",
+    "clean code",
+    "best practice"
+  ],
+  "seedAnswers": [
+    {
+      "canonical": "DRY",
+      "aliases": [
+        "Don't repeat yourself",
+        "do not repeat yourself"
+      ],
+      "prior": 0.15
+    },
+    {
+      "canonical": "Single responsibility principle",
+      "aliases": [
+        "SRP",
+        "single responsibility"
+      ],
+      "prior": 0.12
+    },
+    {
+      "canonical": "SOLID",
+      "aliases": [
+        "SOLID principles"
+      ],
+      "prior": 0.1
+    },
+    {
+      "canonical": "KISS",
+      "aliases": [
+        "Keep it simple, stupid",
+        "keep it simple"
+      ],
+      "prior": 0.1
+    },
+    {
+      "canonical": "YAGNI",
+      "aliases": [
+        "You aren't gonna need it",
+        "you ain't gonna need it"
+      ],
+      "prior": 0.07
+    },
+    {
+      "canonical": "Open-closed principle",
+      "aliases": [
+        "OCP",
+        "open closed"
+      ],
+      "prior": 0.05
+    },
+    {
+      "canonical": "Liskov substitution principle",
+      "aliases": [
+        "LSP",
+        "Liskov substitution",
+        "Liskov"
+      ],
+      "prior": 0.05
+    },
+    {
+      "canonical": "Dependency inversion principle",
+      "aliases": [
+        "DIP",
+        "dependency inversion"
+      ],
+      "prior": 0.04
+    },
+    {
+      "canonical": "Interface segregation principle",
+      "aliases": [
+        "ISP",
+        "interface segregation"
+      ],
+      "prior": 0.03
+    },
+    {
+      "canonical": "Separation of concerns",
+      "aliases": [
+        "SoC"
+      ],
+      "prior": 0.03
+    },
+    {
+      "canonical": "Composition over inheritance",
+      "aliases": [
+        "composite reuse principle",
+        "favor composition over inheritance"
+      ],
+      "prior": 0.02
+    },
+    {
+      "canonical": "Law of Demeter",
+      "aliases": [
+        "LoD",
+        "principle of least knowledge",
+        "Demeter"
+      ],
+      "prior": 0.015
+    },
+    {
+      "canonical": "Encapsulation",
+      "aliases": [
+        "information hiding"
+      ],
+      "prior": 0.01
+    },
+    {
+      "canonical": "Low coupling",
+      "aliases": [
+        "loose coupling"
+      ],
+      "prior": 0.01
+    },
+    {
+      "canonical": "High cohesion",
+      "aliases": [
+        "cohesion"
+      ],
+      "prior": 0.006
+    },
+    {
+      "canonical": "Inversion of control",
+      "aliases": [
+        "IoC",
+        "Hollywood principle"
+      ],
+      "prior": 0.006
+    },
+    {
+      "canonical": "Principle of least astonishment",
+      "aliases": [
+        "POLA",
+        "principle of least surprise",
+        "least astonishment"
+      ],
+      "prior": 0.005
+    },
+    {
+      "canonical": "Principle of least privilege",
+      "aliases": [
+        "least privilege",
+        "PoLP"
+      ],
+      "prior": 0.004
+    },
+    {
+      "canonical": "Tell, don't ask",
+      "aliases": [],
+      "prior": 0.0018
+    },
+    {
+      "canonical": "Command-query separation",
+      "aliases": [
+        "CQS"
+      ],
+      "prior": 0.0018
+    },
+    {
+      "canonical": "Fail fast",
+      "aliases": [],
+      "prior": 0.0018
+    },
+    {
+      "canonical": "Convention over configuration",
+      "aliases": [
+        "CoC"
+      ],
+      "prior": 0.0018
+    },
+    {
+      "canonical": "Single source of truth",
+      "aliases": [
+        "SSOT",
+        "single point of truth",
+        "SPOT"
+      ],
+      "prior": 0.0018
+    },
+    {
+      "canonical": "Once and only once",
+      "aliases": [
+        "OAOO"
+      ],
+      "prior": 0.0018
+    },
+    {
+      "canonical": "Program to an interface",
+      "aliases": [
+        "program to an interface, not an implementation",
+        "code to interfaces"
+      ],
+      "prior": 0.0018
+    },
+    {
+      "canonical": "Encapsulate what varies",
+      "aliases": [],
+      "prior": 0.0018
+    },
+    {
+      "canonical": "Worse is better",
+      "aliases": [],
+      "prior": 0.0018
+    },
+    {
+      "canonical": "Rule of least power",
+      "aliases": [],
+      "prior": 0.0018
+    },
+    {
+      "canonical": "Uniform access principle",
+      "aliases": [],
+      "prior": 0.0018
+    },
+    {
+      "canonical": "Stable dependencies principle",
+      "aliases": [
+        "SDP"
+      ],
+      "prior": 0.0018
+    },
+    {
+      "canonical": "Stable abstractions principle",
+      "aliases": [
+        "SAP"
+      ],
+      "prior": 0.0018
+    },
+    {
+      "canonical": "Acyclic dependencies principle",
+      "aliases": [
+        "ADP"
+      ],
+      "prior": 0.0018
+    },
+    {
+      "canonical": "Common closure principle",
+      "aliases": [
+        "CCP"
+      ],
+      "prior": 0.0018
+    },
+    {
+      "canonical": "Common reuse principle",
+      "aliases": [
+        "CRP"
+      ],
+      "prior": 0.0018
+    },
+    {
+      "canonical": "Reuse/release equivalence principle",
+      "aliases": [
+        "REP"
+      ],
+      "prior": 0.0018
+    },
+    {
+      "canonical": "Information expert",
+      "aliases": [
+        "expert principle"
+      ],
+      "prior": 0.0018
+    },
+    {
+      "canonical": "Creator",
+      "aliases": [],
+      "prior": 0.0018
+    },
+    {
+      "canonical": "Pure fabrication",
+      "aliases": [],
+      "prior": 0.0018
+    },
+    {
+      "canonical": "Indirection",
+      "aliases": [],
+      "prior": 0.0018
+    },
+    {
+      "canonical": "Protected variations",
+      "aliases": [],
+      "prior": 0.0018
+    },
+    {
+      "canonical": "Design by contract",
+      "aliases": [
+        "DbC"
+      ],
+      "prior": 0.0018
+    },
+    {
+      "canonical": "Make illegal states unrepresentable",
+      "aliases": [],
+      "prior": 0.0018
+    },
+    {
+      "canonical": "Parse, don't validate",
+      "aliases": [],
+      "prior": 0.0018
+    },
+    {
+      "canonical": "AHA",
+      "aliases": [
+        "avoid hasty abstractions"
+      ],
+      "prior": 0.0018
+    },
+    {
+      "canonical": "Rule of three",
+      "aliases": [],
+      "prior": 0.0018
+    },
+    {
+      "canonical": "Boy Scout rule",
+      "aliases": [],
+      "prior": 0.0018
+    },
+    {
+      "canonical": "Orthogonality",
+      "aliases": [],
+      "prior": 0.0018
+    },
+    {
+      "canonical": "Locality of behaviour",
+      "aliases": [
+        "LoB",
+        "locality of behavior"
+      ],
+      "prior": 0.0018
+    },
+    {
+      "canonical": "Explicit is better than implicit",
+      "aliases": [],
+      "prior": 0.0018
+    },
+    {
+      "canonical": "Unix philosophy",
+      "aliases": [
+        "do one thing and do it well"
+      ],
+      "prior": 0.0018
+    },
+    {
+      "canonical": "Functional core, imperative shell",
+      "aliases": [],
+      "prior": 0.0018
+    },
+    {
+      "canonical": "Dependency rule",
+      "aliases": [],
+      "prior": 0.0018
+    },
+    {
+      "canonical": "Principle of least effort",
+      "aliases": [],
+      "prior": 0.0018
+    },
+    {
+      "canonical": "Don't reinvent the wheel",
+      "aliases": [],
+      "prior": 0.0018
+    }
+  ],
+  "pearl": "Law of Demeter",
+  "sources": [
+    "Martin: Agile Software Development, Principles, Patterns, and Practices",
+    "Larman: Applying UML and Patterns (GRASP)",
+    "Hunt & Thomas: The Pragmatic Programmer"
+  ],
+  "funFact": "The Law of Demeter is named after the Demeter Project at Northeastern University, not directly after the goddess."
+}

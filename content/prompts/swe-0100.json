@@ -1,0 +1,437 @@
+{
+  "id": "swe-0100",
+  "text": "Name a tree data structure",
+  "category": "cs-basics",
+  "difficulty": "medium",
+  "answerKind": "data-structure",
+  "validationRules": "A data structure organised as a tree or forest (BST, B-tree, trie, heap, segment tree). Graph algorithms, generic words (node, leaf, forest) and tree-shaped diagrams that are not data structures do not count.",
+  "forbidden": [
+    "tree",
+    "binary",
+    "node",
+    "leaf",
+    "root",
+    "forest"
+  ],
+  "seedAnswers": [
+    {
+      "canonical": "Binary search tree",
+      "aliases": [
+        "BST"
+      ],
+      "prior": 0.2
+    },
+    {
+      "canonical": "Binary tree",
+      "aliases": [],
+      "prior": 0.12
+    },
+    {
+      "canonical": "AVL tree",
+      "aliases": [
+        "AVL"
+      ],
+      "prior": 0.1
+    },
+    {
+      "canonical": "Red-black tree",
+      "aliases": [
+        "RB tree",
+        "red black"
+      ],
+      "prior": 0.1
+    },
+    {
+      "canonical": "B-tree",
+      "aliases": [],
+      "prior": 0.06
+    },
+    {
+      "canonical": "Trie",
+      "aliases": [
+        "prefix tree",
+        "digital tree"
+      ],
+      "prior": 0.06
+    },
+    {
+      "canonical": "Binary heap",
+      "aliases": [
+        "heap",
+        "min-heap",
+        "max-heap"
+      ],
+      "prior": 0.04
+    },
+    {
+      "canonical": "B plus tree",
+      "aliases": [],
+      "prior": 0.03
+    },
+    {
+      "canonical": "Segment tree",
+      "aliases": [],
+      "prior": 0.015
+    },
+    {
+      "canonical": "Splay tree",
+      "aliases": [],
+      "prior": 0.008
+    },
+    {
+      "canonical": "k-d tree",
+      "aliases": [
+        "k-dimensional tree"
+      ],
+      "prior": 0.006
+    },
+    {
+      "canonical": "Quadtree",
+      "aliases": [],
+      "prior": 0.006
+    },
+    {
+      "canonical": "Fenwick tree",
+      "aliases": [
+        "binary indexed tree",
+        "BIT"
+      ],
+      "prior": 0.006
+    },
+    {
+      "canonical": "Suffix tree",
+      "aliases": [],
+      "prior": 0.006
+    },
+    {
+      "canonical": "Radix tree",
+      "aliases": [
+        "Patricia trie",
+        "Patricia tree",
+        "compact prefix tree",
+        "compressed trie"
+      ],
+      "prior": 0.005
+    },
+    {
+      "canonical": "Merkle tree",
+      "aliases": [
+        "hash tree"
+      ],
+      "prior": 0.005
+    },
+    {
+      "canonical": "Abstract syntax tree",
+      "aliases": [
+        "AST"
+      ],
+      "prior": 0.005
+    },
+    {
+      "canonical": "Parse tree",
+      "aliases": [
+        "concrete syntax tree",
+        "derivation tree"
+      ],
+      "prior": 0.002
+    },
+    {
+      "canonical": "B-star tree",
+      "aliases": [],
+      "prior": 0.002
+    },
+    {
+      "canonical": "Binomial heap",
+      "aliases": [],
+      "prior": 0.002
+    },
+    {
+      "canonical": "Fibonacci heap",
+      "aliases": [],
+      "prior": 0.002
+    },
+    {
+      "canonical": "Pairing heap",
+      "aliases": [],
+      "prior": 0.002
+    },
+    {
+      "canonical": "Leftist heap",
+      "aliases": [],
+      "prior": 0.002
+    },
+    {
+      "canonical": "Skew heap",
+      "aliases": [],
+      "prior": 0.002
+    },
+    {
+      "canonical": "d-ary heap",
+      "aliases": [
+        "k-ary heap"
+      ],
+      "prior": 0.002
+    },
+    {
+      "canonical": "Min-max heap",
+      "aliases": [],
+      "prior": 0.002
+    },
+    {
+      "canonical": "Treap",
+      "aliases": [],
+      "prior": 0.002
+    },
+    {
+      "canonical": "Scapegoat tree",
+      "aliases": [],
+      "prior": 0.002
+    },
+    {
+      "canonical": "2-3 tree",
+      "aliases": [],
+      "prior": 0.002
+    },
+    {
+      "canonical": "2-3-4 tree",
+      "aliases": [],
+      "prior": 0.002
+    },
+    {
+      "canonical": "AA tree",
+      "aliases": [],
+      "prior": 0.002
+    },
+    {
+      "canonical": "WAVL tree",
+      "aliases": [],
+      "prior": 0.002
+    },
+    {
+      "canonical": "Weight-balanced tree",
+      "aliases": [],
+      "prior": 0.002
+    },
+    {
+      "canonical": "Left-leaning red-black tree",
+      "aliases": [
+        "LLRB"
+      ],
+      "prior": 0.002
+    },
+    {
+      "canonical": "Interval tree",
+      "aliases": [],
+      "prior": 0.002
+    },
+    {
+      "canonical": "Range tree",
+      "aliases": [],
+      "prior": 0.002
+    },
+    {
+      "canonical": "Octree",
+      "aliases": [],
+      "prior": 0.002
+    },
+    {
+      "canonical": "R-tree",
+      "aliases": [],
+      "prior": 0.002
+    },
+    {
+      "canonical": "R-star tree",
+      "aliases": [],
+      "prior": 0.002
+    },
+    {
+      "canonical": "R-plus tree",
+      "aliases": [],
+      "prior": 0.002
+    },
+    {
+      "canonical": "Hilbert R-tree",
+      "aliases": [],
+      "prior": 0.002
+    },
+    {
+      "canonical": "BSP tree",
+      "aliases": [
+        "binary space partitioning tree"
+      ],
+      "prior": 0.002
+    },
+    {
+      "canonical": "Ball tree",
+      "aliases": [],
+      "prior": 0.002
+    },
+    {
+      "canonical": "Vantage-point tree",
+      "aliases": [
+        "VP tree"
+      ],
+      "prior": 0.002
+    },
+    {
+      "canonical": "M-tree",
+      "aliases": [],
+      "prior": 0.002
+    },
+    {
+      "canonical": "Cover tree",
+      "aliases": [],
+      "prior": 0.002
+    },
+    {
+      "canonical": "BK-tree",
+      "aliases": [
+        "Burkhard-Keller tree"
+      ],
+      "prior": 0.002
+    },
+    {
+      "canonical": "Ternary search tree",
+      "aliases": [],
+      "prior": 0.002
+    },
+    {
+      "canonical": "Van Emde Boas tree",
+      "aliases": [
+        "vEB tree"
+      ],
+      "prior": 0.002
+    },
+    {
+      "canonical": "X-fast trie",
+      "aliases": [],
+      "prior": 0.002
+    },
+    {
+      "canonical": "Y-fast trie",
+      "aliases": [],
+      "prior": 0.002
+    },
+    {
+      "canonical": "Cartesian tree",
+      "aliases": [],
+      "prior": 0.002
+    },
+    {
+      "canonical": "Order statistic tree",
+      "aliases": [],
+      "prior": 0.002
+    },
+    {
+      "canonical": "Link/cut tree",
+      "aliases": [],
+      "prior": 0.002
+    },
+    {
+      "canonical": "Top tree",
+      "aliases": [],
+      "prior": 0.002
+    },
+    {
+      "canonical": "Tango tree",
+      "aliases": [],
+      "prior": 0.002
+    },
+    {
+      "canonical": "Rope",
+      "aliases": [
+        "cord"
+      ],
+      "prior": 0.002
+    },
+    {
+      "canonical": "Finger tree",
+      "aliases": [],
+      "prior": 0.002
+    },
+    {
+      "canonical": "Log-structured merge-tree",
+      "aliases": [
+        "LSM tree"
+      ],
+      "prior": 0.002
+    },
+    {
+      "canonical": "Fractal tree index",
+      "aliases": [
+        "fractal tree"
+      ],
+      "prior": 0.002
+    },
+    {
+      "canonical": "Bw-tree",
+      "aliases": [],
+      "prior": 0.002
+    },
+    {
+      "canonical": "Adaptive radix tree",
+      "aliases": [
+        "ART"
+      ],
+      "prior": 0.002
+    },
+    {
+      "canonical": "Merkle Patricia trie",
+      "aliases": [],
+      "prior": 0.002
+    },
+    {
+      "canonical": "Zip tree",
+      "aliases": [],
+      "prior": 0.002
+    },
+    {
+      "canonical": "Wavelet tree",
+      "aliases": [],
+      "prior": 0.002
+    },
+    {
+      "canonical": "Huffman tree",
+      "aliases": [],
+      "prior": 0.002
+    },
+    {
+      "canonical": "Decision tree",
+      "aliases": [],
+      "prior": 0.002
+    },
+    {
+      "canonical": "Disjoint-set forest",
+      "aliases": [
+        "union-find tree",
+        "union-find"
+      ],
+      "prior": 0.002
+    },
+    {
+      "canonical": "Threaded binary tree",
+      "aliases": [],
+      "prior": 0.002
+    },
+    {
+      "canonical": "Rose tree",
+      "aliases": [
+        "multiway tree",
+        "n-ary tree",
+        "general tree"
+      ],
+      "prior": 0.002
+    },
+    {
+      "canonical": "Dancing tree",
+      "aliases": [],
+      "prior": 0.002
+    }
+  ],
+  "pearl": "Fenwick tree",
+  "sources": [
+    "Wikipedia: List of data structures#Trees",
+    "CLRS: Introduction to Algorithms"
+  ],
+  "funFact": "A Fenwick tree stores prefix sums in a plain array and finds each parent by flipping the lowest set bit."
+}

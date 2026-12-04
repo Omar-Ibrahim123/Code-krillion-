@@ -1,0 +1,476 @@
+{
+  "id": "swe-0093",
+  "text": "Name a React hook",
+  "category": "web",
+  "difficulty": "medium",
+  "answerKind": "react-hook",
+  "validationRules": "A hook exported by React or React DOM (useState, useFormStatus) or by a widely used React library (React Router, Redux, TanStack Query, SWR, React Hook Form). Made-up custom hooks nobody publishes do not count.",
+  "forbidden": [
+    "hook",
+    "hooks",
+    "react",
+    "use"
+  ],
+  "seedAnswers": [
+    {
+      "canonical": "useState",
+      "aliases": [],
+      "prior": 0.28
+    },
+    {
+      "canonical": "useEffect",
+      "aliases": [],
+      "prior": 0.2
+    },
+    {
+      "canonical": "useContext",
+      "aliases": [],
+      "prior": 0.06
+    },
+    {
+      "canonical": "useMemo",
+      "aliases": [],
+      "prior": 0.05
+    },
+    {
+      "canonical": "useCallback",
+      "aliases": [],
+      "prior": 0.05
+    },
+    {
+      "canonical": "useRef",
+      "aliases": [],
+      "prior": 0.05
+    },
+    {
+      "canonical": "useReducer",
+      "aliases": [],
+      "prior": 0.03
+    },
+    {
+      "canonical": "useLayoutEffect",
+      "aliases": [],
+      "prior": 0.01
+    },
+    {
+      "canonical": "useImperativeHandle",
+      "aliases": [],
+      "prior": 0.003
+    },
+    {
+      "canonical": "useDebugValue",
+      "aliases": [],
+      "prior": 0.002
+    },
+    {
+      "canonical": "useId",
+      "aliases": [],
+      "prior": 0.003
+    },
+    {
+      "canonical": "useTransition",
+      "aliases": [],
+      "prior": 0.003
+    },
+    {
+      "canonical": "useDeferredValue",
+      "aliases": [],
+      "prior": 0.002
+    },
+    {
+      "canonical": "useSyncExternalStore",
+      "aliases": [],
+      "prior": 0.002
+    },
+    {
+      "canonical": "useInsertionEffect",
+      "aliases": [],
+      "prior": 0.0015
+    },
+    {
+      "canonical": "useActionState",
+      "aliases": [
+        "useFormState"
+      ],
+      "prior": 0.0015
+    },
+    {
+      "canonical": "useFormStatus",
+      "aliases": [],
+      "prior": 0.0015
+    },
+    {
+      "canonical": "useOptimistic",
+      "aliases": [],
+      "prior": 0.0015
+    },
+    {
+      "canonical": "use",
+      "aliases": [],
+      "prior": 0.0015
+    },
+    {
+      "canonical": "useEffectEvent",
+      "aliases": [],
+      "prior": 0.0015
+    },
+    {
+      "canonical": "useNavigate",
+      "aliases": [],
+      "prior": 0.008
+    },
+    {
+      "canonical": "useParams",
+      "aliases": [],
+      "prior": 0.006
+    },
+    {
+      "canonical": "useLocation",
+      "aliases": [],
+      "prior": 0.0015
+    },
+    {
+      "canonical": "useSearchParams",
+      "aliases": [],
+      "prior": 0.0015
+    },
+    {
+      "canonical": "useHistory",
+      "aliases": [],
+      "prior": 0.0015
+    },
+    {
+      "canonical": "useMatch",
+      "aliases": [
+        "useRouteMatch"
+      ],
+      "prior": 0.0015
+    },
+    {
+      "canonical": "useLoaderData",
+      "aliases": [],
+      "prior": 0.0015
+    },
+    {
+      "canonical": "useActionData",
+      "aliases": [],
+      "prior": 0.0015
+    },
+    {
+      "canonical": "useFetcher",
+      "aliases": [],
+      "prior": 0.0015
+    },
+    {
+      "canonical": "useNavigation",
+      "aliases": [],
+      "prior": 0.0015
+    },
+    {
+      "canonical": "useOutletContext",
+      "aliases": [],
+      "prior": 0.0015
+    },
+    {
+      "canonical": "useRevalidator",
+      "aliases": [],
+      "prior": 0.0015
+    },
+    {
+      "canonical": "useSelector",
+      "aliases": [],
+      "prior": 0.006
+    },
+    {
+      "canonical": "useDispatch",
+      "aliases": [],
+      "prior": 0.004
+    },
+    {
+      "canonical": "useStore",
+      "aliases": [],
+      "prior": 0.0015
+    },
+    {
+      "canonical": "useQuery",
+      "aliases": [],
+      "prior": 0.006
+    },
+    {
+      "canonical": "useMutation",
+      "aliases": [],
+      "prior": 0.0015
+    },
+    {
+      "canonical": "useQueryClient",
+      "aliases": [],
+      "prior": 0.0015
+    },
+    {
+      "canonical": "useInfiniteQuery",
+      "aliases": [],
+      "prior": 0.0015
+    },
+    {
+      "canonical": "useSuspenseQuery",
+      "aliases": [],
+      "prior": 0.0015
+    },
+    {
+      "canonical": "useLazyQuery",
+      "aliases": [],
+      "prior": 0.0015
+    },
+    {
+      "canonical": "useSubscription",
+      "aliases": [],
+      "prior": 0.0015
+    },
+    {
+      "canonical": "useApolloClient",
+      "aliases": [],
+      "prior": 0.0015
+    },
+    {
+      "canonical": "useSWR",
+      "aliases": [],
+      "prior": 0.0015
+    },
+    {
+      "canonical": "useSWRMutation",
+      "aliases": [],
+      "prior": 0.0015
+    },
+    {
+      "canonical": "useForm",
+      "aliases": [],
+      "prior": 0.0015
+    },
+    {
+      "canonical": "useFormContext",
+      "aliases": [],
+      "prior": 0.0015
+    },
+    {
+      "canonical": "useController",
+      "aliases": [],
+      "prior": 0.0015
+    },
+    {
+      "canonical": "useWatch",
+      "aliases": [],
+      "prior": 0.0015
+    },
+    {
+      "canonical": "useFieldArray",
+      "aliases": [],
+      "prior": 0.0015
+    },
+    {
+      "canonical": "useRouter",
+      "aliases": [],
+      "prior": 0.0015
+    },
+    {
+      "canonical": "usePathname",
+      "aliases": [],
+      "prior": 0.0015
+    },
+    {
+      "canonical": "useSelectedLayoutSegment",
+      "aliases": [],
+      "prior": 0.0015
+    },
+    {
+      "canonical": "useTranslation",
+      "aliases": [],
+      "prior": 0.0015
+    },
+    {
+      "canonical": "useIntl",
+      "aliases": [],
+      "prior": 0.0015
+    },
+    {
+      "canonical": "useSpring",
+      "aliases": [],
+      "prior": 0.0015
+    },
+    {
+      "canonical": "useTransition (react-spring)",
+      "aliases": [
+        "useTrail",
+        "useSprings"
+      ],
+      "prior": 0.0015
+    },
+    {
+      "canonical": "useAnimation",
+      "aliases": [
+        "useAnimationControls"
+      ],
+      "prior": 0.0015
+    },
+    {
+      "canonical": "useMotionValue",
+      "aliases": [],
+      "prior": 0.0015
+    },
+    {
+      "canonical": "useScroll",
+      "aliases": [],
+      "prior": 0.0015
+    },
+    {
+      "canonical": "useInView",
+      "aliases": [],
+      "prior": 0.0015
+    },
+    {
+      "canonical": "useLocalStorage",
+      "aliases": [],
+      "prior": 0.0015
+    },
+    {
+      "canonical": "useDebounce",
+      "aliases": [],
+      "prior": 0.0015
+    },
+    {
+      "canonical": "useMediaQuery",
+      "aliases": [],
+      "prior": 0.0015
+    },
+    {
+      "canonical": "usePrevious",
+      "aliases": [],
+      "prior": 0.0015
+    },
+    {
+      "canonical": "useAtom",
+      "aliases": [],
+      "prior": 0.0015
+    },
+    {
+      "canonical": "useAtomValue",
+      "aliases": [],
+      "prior": 0.0015
+    },
+    {
+      "canonical": "useSetAtom",
+      "aliases": [],
+      "prior": 0.0015
+    },
+    {
+      "canonical": "useRecoilState",
+      "aliases": [],
+      "prior": 0.0015
+    },
+    {
+      "canonical": "useRecoilValue",
+      "aliases": [],
+      "prior": 0.0015
+    },
+    {
+      "canonical": "useSnapshot",
+      "aliases": [],
+      "prior": 0.0015
+    },
+    {
+      "canonical": "useImmer",
+      "aliases": [],
+      "prior": 0.0015
+    },
+    {
+      "canonical": "useHotkeys",
+      "aliases": [],
+      "prior": 0.0015
+    },
+    {
+      "canonical": "useDrag",
+      "aliases": [],
+      "prior": 0.0015
+    },
+    {
+      "canonical": "useDrop",
+      "aliases": [],
+      "prior": 0.0015
+    },
+    {
+      "canonical": "useVirtualizer",
+      "aliases": [],
+      "prior": 0.0015
+    },
+    {
+      "canonical": "useReactTable",
+      "aliases": [],
+      "prior": 0.0015
+    },
+    {
+      "canonical": "useFrame",
+      "aliases": [],
+      "prior": 0.0015
+    },
+    {
+      "canonical": "useThree",
+      "aliases": [],
+      "prior": 0.0015
+    },
+    {
+      "canonical": "useLoader",
+      "aliases": [],
+      "prior": 0.0015
+    },
+    {
+      "canonical": "useTheme",
+      "aliases": [],
+      "prior": 0.0015
+    },
+    {
+      "canonical": "useAuth0",
+      "aliases": [],
+      "prior": 0.0015
+    },
+    {
+      "canonical": "useSession",
+      "aliases": [],
+      "prior": 0.0015
+    },
+    {
+      "canonical": "useWindowDimensions",
+      "aliases": [],
+      "prior": 0.0015
+    },
+    {
+      "canonical": "useColorScheme",
+      "aliases": [],
+      "prior": 0.0015
+    },
+    {
+      "canonical": "useFocusEffect",
+      "aliases": [],
+      "prior": 0.0015
+    },
+    {
+      "canonical": "useIsFocused",
+      "aliases": [],
+      "prior": 0.0015
+    },
+    {
+      "canonical": "useMeasure",
+      "aliases": [],
+      "prior": 0.0015
+    },
+    {
+      "canonical": "useToggle",
+      "aliases": [],
+      "prior": 0.0015
+    }
+  ],
+  "pearl": "useSyncExternalStore",
+  "sources": [
+    "react.dev: Built-in React Hooks",
+    "React Router, Redux, TanStack Query docs"
+  ],
+  "funFact": "useSyncExternalStore exists mainly so state libraries such as Redux do not tear under concurrent rendering."
+}

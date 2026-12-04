@@ -1,0 +1,474 @@
+{
+  "id": "swe-0166",
+  "text": "Name a graph algorithm named after a person",
+  "category": "algorithms",
+  "difficulty": "hard",
+  "answerKind": "algorithm",
+  "validationRules": "A recognized graph algorithm whose name contains a person's surname (Dijkstra, Kruskal, Tarjan...). Unnamed techniques (BFS, DFS, topological sort) and theorems or random-graph models do not count.",
+  "forbidden": [
+    "algorithm",
+    "graph",
+    "bfs",
+    "dfs",
+    "breadth-first search",
+    "depth-first search",
+    "topological sort"
+  ],
+  "seedAnswers": [
+    {
+      "canonical": "Dijkstra's algorithm",
+      "aliases": [
+        "dijkstra",
+        "dijkstras"
+      ],
+      "prior": 0.3
+    },
+    {
+      "canonical": "Prim's algorithm",
+      "aliases": [
+        "prim",
+        "prims",
+        "prim-jarník",
+        "jarník's algorithm",
+        "jarnik"
+      ],
+      "prior": 0.08
+    },
+    {
+      "canonical": "Kruskal's algorithm",
+      "aliases": [
+        "kruskal",
+        "kruskals"
+      ],
+      "prior": 0.1
+    },
+    {
+      "canonical": "Bellman-Ford algorithm",
+      "aliases": [
+        "bellman-ford",
+        "bellman-ford-moore"
+      ],
+      "prior": 0.09
+    },
+    {
+      "canonical": "Floyd-Warshall algorithm",
+      "aliases": [
+        "floyd-warshall",
+        "floyd",
+        "roy-warshall",
+        "warshall's algorithm"
+      ],
+      "prior": 0.07
+    },
+    {
+      "canonical": "Tarjan's algorithm",
+      "aliases": [
+        "tarjan",
+        "tarjan's scc",
+        "tarjans"
+      ],
+      "prior": 0.03
+    },
+    {
+      "canonical": "Kosaraju's algorithm",
+      "aliases": [
+        "kosaraju",
+        "kosaraju-sharir"
+      ],
+      "prior": 0.02
+    },
+    {
+      "canonical": "Ford-Fulkerson algorithm",
+      "aliases": [
+        "ford-fulkerson"
+      ],
+      "prior": 0.03
+    },
+    {
+      "canonical": "Edmonds-Karp algorithm",
+      "aliases": [
+        "edmonds-karp"
+      ],
+      "prior": 0.02
+    },
+    {
+      "canonical": "Dinic's algorithm",
+      "aliases": [
+        "dinic",
+        "dinitz",
+        "dinitz's algorithm"
+      ],
+      "prior": 0.008
+    },
+    {
+      "canonical": "Hopcroft-Karp algorithm",
+      "aliases": [
+        "hopcroft-karp"
+      ],
+      "prior": 0.006
+    },
+    {
+      "canonical": "Johnson's algorithm",
+      "aliases": [
+        "johnson",
+        "johnsons"
+      ],
+      "prior": 0.006
+    },
+    {
+      "canonical": "Borůvka's algorithm",
+      "aliases": [
+        "boruvka",
+        "borůvka",
+        "sollin's algorithm"
+      ],
+      "prior": 0.004
+    },
+    {
+      "canonical": "Karger's algorithm",
+      "aliases": [
+        "karger",
+        "karger's min cut"
+      ],
+      "prior": 0.004
+    },
+    {
+      "canonical": "Karger-Stein algorithm",
+      "aliases": [
+        "karger-stein"
+      ],
+      "prior": 0.001
+    },
+    {
+      "canonical": "Stoer-Wagner algorithm",
+      "aliases": [
+        "stoer-wagner"
+      ],
+      "prior": 0.001
+    },
+    {
+      "canonical": "Hierholzer's algorithm",
+      "aliases": [
+        "hierholzer"
+      ],
+      "prior": 0.003
+    },
+    {
+      "canonical": "Fleury's algorithm",
+      "aliases": [
+        "fleury"
+      ],
+      "prior": 0.002
+    },
+    {
+      "canonical": "Christofides algorithm",
+      "aliases": [
+        "christofides",
+        "christofides-serdyukov"
+      ],
+      "prior": 0.003
+    },
+    {
+      "canonical": "Kahn's algorithm",
+      "aliases": [
+        "kahn",
+        "kahns"
+      ],
+      "prior": 0.008
+    },
+    {
+      "canonical": "Edmonds' blossom algorithm",
+      "aliases": [
+        "edmonds blossom",
+        "blossom algorithm",
+        "edmonds' matching algorithm"
+      ],
+      "prior": 0.003
+    },
+    {
+      "canonical": "Hungarian algorithm",
+      "aliases": [
+        "kuhn-munkres",
+        "munkres",
+        "kuhn's algorithm"
+      ],
+      "prior": 0.006
+    },
+    {
+      "canonical": "Gale-Shapley algorithm",
+      "aliases": [
+        "gale-shapley",
+        "deferred acceptance"
+      ],
+      "prior": 0.004
+    },
+    {
+      "canonical": "Chu-Liu/Edmonds algorithm",
+      "aliases": [
+        "chu-liu edmonds",
+        "edmonds' algorithm",
+        "chu-liu"
+      ],
+      "prior": 0.001
+    },
+    {
+      "canonical": "Bron-Kerbosch algorithm",
+      "aliases": [
+        "bron-kerbosch"
+      ],
+      "prior": 0.002
+    },
+    {
+      "canonical": "Welsh-Powell algorithm",
+      "aliases": [
+        "welsh-powell"
+      ],
+      "prior": 0.001
+    },
+    {
+      "canonical": "Brélaz's DSatur",
+      "aliases": [
+        "dsatur",
+        "brelaz"
+      ],
+      "prior": 0.001
+    },
+    {
+      "canonical": "Brandes' algorithm",
+      "aliases": [
+        "brandes"
+      ],
+      "prior": 0.001
+    },
+    {
+      "canonical": "Karp's minimum mean cycle algorithm",
+      "aliases": [
+        "karp's algorithm"
+      ],
+      "prior": 0.001
+    },
+    {
+      "canonical": "Yen's algorithm",
+      "aliases": [
+        "yen",
+        "yen's k shortest paths"
+      ],
+      "prior": 0.002
+    },
+    {
+      "canonical": "Eppstein's algorithm",
+      "aliases": [
+        "eppstein"
+      ],
+      "prior": 0.001
+    },
+    {
+      "canonical": "Suurballe's algorithm",
+      "aliases": [
+        "suurballe"
+      ],
+      "prior": 0.001
+    },
+    {
+      "canonical": "Goldberg-Tarjan push-relabel",
+      "aliases": [
+        "push-relabel",
+        "goldberg-tarjan",
+        "preflow-push"
+      ],
+      "prior": 0.002
+    },
+    {
+      "canonical": "Hopcroft-Tarjan algorithm",
+      "aliases": [
+        "hopcroft-tarjan",
+        "hopcroft-tarjan planarity"
+      ],
+      "prior": 0.001
+    },
+    {
+      "canonical": "Lengauer-Tarjan algorithm",
+      "aliases": [
+        "lengauer-tarjan"
+      ],
+      "prior": 0.001
+    },
+    {
+      "canonical": "Gabow's algorithm",
+      "aliases": [
+        "gabow",
+        "path-based strong component algorithm"
+      ],
+      "prior": 0.001
+    },
+    {
+      "canonical": "Havel-Hakimi algorithm",
+      "aliases": [
+        "havel-hakimi"
+      ],
+      "prior": 0.001
+    },
+    {
+      "canonical": "Boykov-Kolmogorov algorithm",
+      "aliases": [
+        "boykov-kolmogorov"
+      ],
+      "prior": 0.001
+    },
+    {
+      "canonical": "Malhotra-Kumar-Maheshwari algorithm",
+      "aliases": [
+        "mpm algorithm"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Kernighan-Lin algorithm",
+      "aliases": [
+        "kernighan-lin"
+      ],
+      "prior": 0.001
+    },
+    {
+      "canonical": "Fiduccia-Mattheyses algorithm",
+      "aliases": [
+        "fiduccia-mattheyses"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Girvan-Newman algorithm",
+      "aliases": [
+        "girvan-newman"
+      ],
+      "prior": 0.001
+    },
+    {
+      "canonical": "Held-Karp algorithm",
+      "aliases": [
+        "held-karp",
+        "bellman-held-karp"
+      ],
+      "prior": 0.002
+    },
+    {
+      "canonical": "Lin-Kernighan heuristic",
+      "aliases": [
+        "lin-kernighan"
+      ],
+      "prior": 0.001
+    },
+    {
+      "canonical": "Dreyfus-Wagner algorithm",
+      "aliases": [
+        "dreyfus-wagner"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Seidel's algorithm",
+      "aliases": [
+        "seidel"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Thorup's algorithm",
+      "aliases": [
+        "thorup"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Dial's algorithm",
+      "aliases": [
+        "dial"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Lee algorithm",
+      "aliases": [
+        "lee's algorithm",
+        "lee"
+      ],
+      "prior": 0.001
+    },
+    {
+      "canonical": "Moore's algorithm",
+      "aliases": [
+        "moore's bfs"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Gomory-Hu tree",
+      "aliases": [
+        "gomory-hu"
+      ],
+      "prior": 0.001
+    },
+    {
+      "canonical": "Micali-Vazirani algorithm",
+      "aliases": [
+        "micali-vazirani"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Chazelle's algorithm",
+      "aliases": [
+        "chazelle"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Euler tour technique",
+      "aliases": [
+        "euler tour",
+        "euler's algorithm"
+      ],
+      "prior": 0.002
+    },
+    {
+      "canonical": "Floyd's cycle-finding algorithm",
+      "aliases": [
+        "tortoise and hare",
+        "floyd's cycle detection"
+      ],
+      "prior": 0.003
+    },
+    {
+      "canonical": "Brent's cycle detection",
+      "aliases": [
+        "brent's algorithm"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Prüfer sequence",
+      "aliases": [
+        "prufer",
+        "prüfer code"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Cheriyan-Mehlhorn algorithm",
+      "aliases": [
+        "cheriyan-mehlhorn"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "PageRank",
+      "aliases": [],
+      "prior": 0.005
+    }
+  ],
+  "pearl": "PageRank",
+  "sources": [
+    "Wikipedia: List of algorithms (graph algorithms)"
+  ],
+  "funFact": "PageRank is named after Larry Page, not after web pages."
+}

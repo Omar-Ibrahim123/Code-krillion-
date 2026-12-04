@@ -1,0 +1,315 @@
+{
+  "id": "swe-0096",
+  "text": "Name a static site generator",
+  "category": "web",
+  "difficulty": "medium",
+  "answerKind": "ssg",
+  "validationRules": "A tool or framework whose main or first-class output is a folder of pre-built static HTML (Jekyll, Hugo, Eleventy, Astro). Frameworks count when static export is a documented mode (Next.js, Nuxt). CMSs that render on request (WordPress, Ghost) and client-side doc viewers (Docsify) do not count.",
+  "forbidden": [
+    "static site",
+    "generator",
+    "ssg",
+    "html",
+    "markdown"
+  ],
+  "seedAnswers": [
+    {
+      "canonical": "Jekyll",
+      "aliases": [],
+      "prior": 0.17
+    },
+    {
+      "canonical": "Hugo",
+      "aliases": [],
+      "prior": 0.17
+    },
+    {
+      "canonical": "Gatsby",
+      "aliases": [
+        "GatsbyJS"
+      ],
+      "prior": 0.1
+    },
+    {
+      "canonical": "Next.js",
+      "aliases": [
+        "Next"
+      ],
+      "prior": 0.08
+    },
+    {
+      "canonical": "Eleventy",
+      "aliases": [
+        "11ty"
+      ],
+      "prior": 0.06
+    },
+    {
+      "canonical": "Astro",
+      "aliases": [],
+      "prior": 0.06
+    },
+    {
+      "canonical": "Hexo",
+      "aliases": [],
+      "prior": 0.02
+    },
+    {
+      "canonical": "Docusaurus",
+      "aliases": [],
+      "prior": 0.02
+    },
+    {
+      "canonical": "MkDocs",
+      "aliases": [
+        "Material for MkDocs"
+      ],
+      "prior": 0.015
+    },
+    {
+      "canonical": "Pelican",
+      "aliases": [],
+      "prior": 0.01
+    },
+    {
+      "canonical": "Nuxt",
+      "aliases": [
+        "Nuxt.js",
+        "nuxt generate"
+      ],
+      "prior": 0.01
+    },
+    {
+      "canonical": "VuePress",
+      "aliases": [],
+      "prior": 0.008
+    },
+    {
+      "canonical": "VitePress",
+      "aliases": [],
+      "prior": 0.008
+    },
+    {
+      "canonical": "Sphinx",
+      "aliases": [],
+      "prior": 0.008
+    },
+    {
+      "canonical": "Zola",
+      "aliases": [
+        "Gutenberg"
+      ],
+      "prior": 0.005
+    },
+    {
+      "canonical": "Middleman",
+      "aliases": [],
+      "prior": 0.004
+    },
+    {
+      "canonical": "Gridsome",
+      "aliases": [],
+      "prior": 0.003
+    },
+    {
+      "canonical": "Octopress",
+      "aliases": [],
+      "prior": 0.003
+    },
+    {
+      "canonical": "SvelteKit",
+      "aliases": [],
+      "prior": 0.003
+    },
+    {
+      "canonical": "Nanoc",
+      "aliases": [],
+      "prior": 0.003
+    },
+    {
+      "canonical": "Metalsmith",
+      "aliases": [],
+      "prior": 0.003
+    },
+    {
+      "canonical": "Hakyll",
+      "aliases": [],
+      "prior": 0.003
+    },
+    {
+      "canonical": "Lektor",
+      "aliases": [],
+      "prior": 0.003
+    },
+    {
+      "canonical": "Nikola",
+      "aliases": [],
+      "prior": 0.003
+    },
+    {
+      "canonical": "Publii",
+      "aliases": [],
+      "prior": 0.003
+    },
+    {
+      "canonical": "Bridgetown",
+      "aliases": [],
+      "prior": 0.003
+    },
+    {
+      "canonical": "Lume",
+      "aliases": [],
+      "prior": 0.003
+    },
+    {
+      "canonical": "Cobalt",
+      "aliases": [],
+      "prior": 0.003
+    },
+    {
+      "canonical": "Harp",
+      "aliases": [],
+      "prior": 0.003
+    },
+    {
+      "canonical": "Wintersmith",
+      "aliases": [],
+      "prior": 0.003
+    },
+    {
+      "canonical": "Assemble",
+      "aliases": [],
+      "prior": 0.003
+    },
+    {
+      "canonical": "mdBook",
+      "aliases": [],
+      "prior": 0.003
+    },
+    {
+      "canonical": "GitBook",
+      "aliases": [],
+      "prior": 0.003
+    },
+    {
+      "canonical": "Scully",
+      "aliases": [],
+      "prior": 0.003
+    },
+    {
+      "canonical": "Statiq",
+      "aliases": [
+        "Wyam"
+      ],
+      "prior": 0.003
+    },
+    {
+      "canonical": "Franklin.jl",
+      "aliases": [
+        "Franklin"
+      ],
+      "prior": 0.003
+    },
+    {
+      "canonical": "Quarto",
+      "aliases": [],
+      "prior": 0.003
+    },
+    {
+      "canonical": "Jigsaw",
+      "aliases": [],
+      "prior": 0.003
+    },
+    {
+      "canonical": "Sculpin",
+      "aliases": [],
+      "prior": 0.003
+    },
+    {
+      "canonical": "Hyde",
+      "aliases": [],
+      "prior": 0.003
+    },
+    {
+      "canonical": "React Static",
+      "aliases": [],
+      "prior": 0.003
+    },
+    {
+      "canonical": "Phenomic",
+      "aliases": [],
+      "prior": 0.003
+    },
+    {
+      "canonical": "Bookdown",
+      "aliases": [],
+      "prior": 0.003
+    },
+    {
+      "canonical": "Blogdown",
+      "aliases": [],
+      "prior": 0.003
+    },
+    {
+      "canonical": "Antora",
+      "aliases": [],
+      "prior": 0.003
+    },
+    {
+      "canonical": "Pollen",
+      "aliases": [],
+      "prior": 0.003
+    },
+    {
+      "canonical": "JBake",
+      "aliases": [],
+      "prior": 0.003
+    },
+    {
+      "canonical": "Cuttlebelle",
+      "aliases": [],
+      "prior": 0.003
+    },
+    {
+      "canonical": "Rspress",
+      "aliases": [],
+      "prior": 0.003
+    },
+    {
+      "canonical": "Starlight",
+      "aliases": [],
+      "prior": 0.003
+    },
+    {
+      "canonical": "Elder.js",
+      "aliases": [],
+      "prior": 0.003
+    },
+    {
+      "canonical": "DocPad",
+      "aliases": [],
+      "prior": 0.003
+    },
+    {
+      "canonical": "Nextra",
+      "aliases": [],
+      "prior": 0.003
+    },
+    {
+      "canonical": "Soupault",
+      "aliases": [],
+      "prior": 0.003
+    },
+    {
+      "canonical": "Saber",
+      "aliases": [],
+      "prior": 0.003
+    }
+  ],
+  "pearl": "Hakyll",
+  "sources": [
+    "Jamstack.org: Site generators",
+    "Wikipedia: Static site generator"
+  ],
+  "funFact": "Hakyll sites are Haskell programs, so you compile your blog before it compiles your posts."
+}

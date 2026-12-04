@@ -1,0 +1,519 @@
+{
+  "id": "swe-0105",
+  "text": "Name a machine learning algorithm or model family",
+  "category": "data-ai",
+  "difficulty": "medium",
+  "answerKind": "ml-algorithm",
+  "validationRules": "A named learning algorithm or model family, supervised, unsupervised or reinforcement (random forest, k-means, LSTM, Q-learning). Libraries (scikit-learn, PyTorch), specific products (ChatGPT) and generic words (AI, model, training) do not count.",
+  "forbidden": [
+    "machine learning",
+    "ml",
+    "ai",
+    "model",
+    "algorithm",
+    "training",
+    "deep learning"
+  ],
+  "seedAnswers": [
+    {
+      "canonical": "Linear regression",
+      "aliases": [],
+      "prior": 0.12
+    },
+    {
+      "canonical": "Logistic regression",
+      "aliases": [],
+      "prior": 0.08
+    },
+    {
+      "canonical": "Random forest",
+      "aliases": [],
+      "prior": 0.08
+    },
+    {
+      "canonical": "Decision tree",
+      "aliases": [
+        "CART",
+        "classification and regression tree"
+      ],
+      "prior": 0.07
+    },
+    {
+      "canonical": "k-means clustering",
+      "aliases": [
+        "k-means"
+      ],
+      "prior": 0.07
+    },
+    {
+      "canonical": "Support vector machine",
+      "aliases": [
+        "SVM",
+        "support vector machines",
+        "SVC"
+      ],
+      "prior": 0.07
+    },
+    {
+      "canonical": "k-nearest neighbors",
+      "aliases": [
+        "KNN",
+        "nearest neighbors",
+        "k nearest neighbours"
+      ],
+      "prior": 0.06
+    },
+    {
+      "canonical": "Naive Bayes",
+      "aliases": [],
+      "prior": 0.04
+    },
+    {
+      "canonical": "Neural network",
+      "aliases": [
+        "artificial neural network",
+        "ANN"
+      ],
+      "prior": 0.05
+    },
+    {
+      "canonical": "XGBoost",
+      "aliases": [],
+      "prior": 0.02
+    },
+    {
+      "canonical": "Gradient boosting",
+      "aliases": [
+        "GBM",
+        "gradient boosted trees",
+        "gradient boosting machine",
+        "GBDT"
+      ],
+      "prior": 0.02
+    },
+    {
+      "canonical": "Principal component analysis",
+      "aliases": [
+        "PCA"
+      ],
+      "prior": 0.02
+    },
+    {
+      "canonical": "Convolutional neural network",
+      "aliases": [
+        "CNN",
+        "ConvNet"
+      ],
+      "prior": 0.015
+    },
+    {
+      "canonical": "Transformer",
+      "aliases": [],
+      "prior": 0.01
+    },
+    {
+      "canonical": "Long short-term memory",
+      "aliases": [
+        "LSTM"
+      ],
+      "prior": 0.008
+    },
+    {
+      "canonical": "Gradient descent",
+      "aliases": [
+        "SGD",
+        "stochastic gradient descent"
+      ],
+      "prior": 0.01
+    },
+    {
+      "canonical": "DBSCAN",
+      "aliases": [],
+      "prior": 0.006
+    },
+    {
+      "canonical": "Perceptron",
+      "aliases": [],
+      "prior": 0.006
+    },
+    {
+      "canonical": "Generative adversarial network",
+      "aliases": [
+        "GAN"
+      ],
+      "prior": 0.006
+    },
+    {
+      "canonical": "Q-learning",
+      "aliases": [],
+      "prior": 0.006
+    },
+    {
+      "canonical": "AdaBoost",
+      "aliases": [],
+      "prior": 0.005
+    },
+    {
+      "canonical": "Backpropagation",
+      "aliases": [
+        "backprop"
+      ],
+      "prior": 0.004
+    },
+    {
+      "canonical": "LightGBM",
+      "aliases": [],
+      "prior": 0.0019
+    },
+    {
+      "canonical": "CatBoost",
+      "aliases": [],
+      "prior": 0.0019
+    },
+    {
+      "canonical": "ID3",
+      "aliases": [],
+      "prior": 0.0019
+    },
+    {
+      "canonical": "C4.5",
+      "aliases": [],
+      "prior": 0.0019
+    },
+    {
+      "canonical": "k-medoids",
+      "aliases": [
+        "PAM"
+      ],
+      "prior": 0.0019
+    },
+    {
+      "canonical": "HDBSCAN",
+      "aliases": [],
+      "prior": 0.0019
+    },
+    {
+      "canonical": "OPTICS",
+      "aliases": [],
+      "prior": 0.0019
+    },
+    {
+      "canonical": "Hierarchical clustering",
+      "aliases": [
+        "agglomerative clustering"
+      ],
+      "prior": 0.0019
+    },
+    {
+      "canonical": "Gaussian mixture model",
+      "aliases": [
+        "GMM"
+      ],
+      "prior": 0.0019
+    },
+    {
+      "canonical": "Expectation-maximization",
+      "aliases": [
+        "EM algorithm"
+      ],
+      "prior": 0.0019
+    },
+    {
+      "canonical": "t-SNE",
+      "aliases": [],
+      "prior": 0.0019
+    },
+    {
+      "canonical": "UMAP",
+      "aliases": [],
+      "prior": 0.0019
+    },
+    {
+      "canonical": "Linear discriminant analysis",
+      "aliases": [],
+      "prior": 0.0019
+    },
+    {
+      "canonical": "Quadratic discriminant analysis",
+      "aliases": [
+        "QDA"
+      ],
+      "prior": 0.0019
+    },
+    {
+      "canonical": "Latent Dirichlet allocation",
+      "aliases": [],
+      "prior": 0.0019
+    },
+    {
+      "canonical": "Ridge regression",
+      "aliases": [
+        "Tikhonov regularization"
+      ],
+      "prior": 0.0019
+    },
+    {
+      "canonical": "Lasso regression",
+      "aliases": [
+        "Lasso"
+      ],
+      "prior": 0.0019
+    },
+    {
+      "canonical": "Elastic net",
+      "aliases": [],
+      "prior": 0.0019
+    },
+    {
+      "canonical": "Polynomial regression",
+      "aliases": [],
+      "prior": 0.0019
+    },
+    {
+      "canonical": "Multilayer perceptron",
+      "aliases": [
+        "MLP"
+      ],
+      "prior": 0.0019
+    },
+    {
+      "canonical": "Recurrent neural network",
+      "aliases": [
+        "RNN"
+      ],
+      "prior": 0.0019
+    },
+    {
+      "canonical": "Gated recurrent unit",
+      "aliases": [
+        "GRU"
+      ],
+      "prior": 0.0019
+    },
+    {
+      "canonical": "Autoencoder",
+      "aliases": [],
+      "prior": 0.0019
+    },
+    {
+      "canonical": "Variational autoencoder",
+      "aliases": [
+        "VAE"
+      ],
+      "prior": 0.0019
+    },
+    {
+      "canonical": "Diffusion model",
+      "aliases": [
+        "denoising diffusion",
+        "DDPM"
+      ],
+      "prior": 0.0019
+    },
+    {
+      "canonical": "SARSA",
+      "aliases": [],
+      "prior": 0.0019
+    },
+    {
+      "canonical": "Deep Q-network",
+      "aliases": [
+        "DQN"
+      ],
+      "prior": 0.0019
+    },
+    {
+      "canonical": "REINFORCE",
+      "aliases": [
+        "policy gradient"
+      ],
+      "prior": 0.0019
+    },
+    {
+      "canonical": "Proximal policy optimization",
+      "aliases": [
+        "PPO"
+      ],
+      "prior": 0.0019
+    },
+    {
+      "canonical": "Actor-critic",
+      "aliases": [
+        "A2C",
+        "A3C"
+      ],
+      "prior": 0.0019
+    },
+    {
+      "canonical": "Monte Carlo tree search",
+      "aliases": [
+        "MCTS"
+      ],
+      "prior": 0.0019
+    },
+    {
+      "canonical": "Hidden Markov model",
+      "aliases": [
+        "HMM"
+      ],
+      "prior": 0.0019
+    },
+    {
+      "canonical": "Conditional random field",
+      "aliases": [
+        "CRF"
+      ],
+      "prior": 0.0019
+    },
+    {
+      "canonical": "Bayesian network",
+      "aliases": [
+        "Bayes net",
+        "belief network"
+      ],
+      "prior": 0.0019
+    },
+    {
+      "canonical": "Gaussian process",
+      "aliases": [
+        "GP regression"
+      ],
+      "prior": 0.0019
+    },
+    {
+      "canonical": "Isolation forest",
+      "aliases": [],
+      "prior": 0.0019
+    },
+    {
+      "canonical": "One-class SVM",
+      "aliases": [],
+      "prior": 0.0019
+    },
+    {
+      "canonical": "Mean shift",
+      "aliases": [],
+      "prior": 0.0019
+    },
+    {
+      "canonical": "Spectral clustering",
+      "aliases": [],
+      "prior": 0.0019
+    },
+    {
+      "canonical": "Affinity propagation",
+      "aliases": [],
+      "prior": 0.0019
+    },
+    {
+      "canonical": "Apriori algorithm",
+      "aliases": [
+        "Apriori"
+      ],
+      "prior": 0.0019
+    },
+    {
+      "canonical": "FP-growth",
+      "aliases": [],
+      "prior": 0.0019
+    },
+    {
+      "canonical": "Collaborative filtering",
+      "aliases": [],
+      "prior": 0.0019
+    },
+    {
+      "canonical": "Matrix factorization",
+      "aliases": [
+        "SVD++",
+        "Funk SVD"
+      ],
+      "prior": 0.0019
+    },
+    {
+      "canonical": "Independent component analysis",
+      "aliases": [
+        "ICA"
+      ],
+      "prior": 0.0019
+    },
+    {
+      "canonical": "Non-negative matrix factorization",
+      "aliases": [
+        "NMF"
+      ],
+      "prior": 0.0019
+    },
+    {
+      "canonical": "Self-organizing map",
+      "aliases": [
+        "SOM",
+        "Kohonen map"
+      ],
+      "prior": 0.0019
+    },
+    {
+      "canonical": "Restricted Boltzmann machine",
+      "aliases": [
+        "RBM"
+      ],
+      "prior": 0.0019
+    },
+    {
+      "canonical": "Hopfield network",
+      "aliases": [],
+      "prior": 0.0019
+    },
+    {
+      "canonical": "Word2vec",
+      "aliases": [],
+      "prior": 0.0019
+    },
+    {
+      "canonical": "GloVe",
+      "aliases": [],
+      "prior": 0.0019
+    },
+    {
+      "canonical": "Extra trees",
+      "aliases": [
+        "extremely randomized trees"
+      ],
+      "prior": 0.0019
+    },
+    {
+      "canonical": "Bagging",
+      "aliases": [
+        "bootstrap aggregating"
+      ],
+      "prior": 0.0019
+    },
+    {
+      "canonical": "Stacking",
+      "aliases": [
+        "stacked generalization"
+      ],
+      "prior": 0.0019
+    },
+    {
+      "canonical": "Graph neural network",
+      "aliases": [
+        "GNN"
+      ],
+      "prior": 0.0019
+    },
+    {
+      "canonical": "Mixture of experts",
+      "aliases": [
+        "MoE"
+      ],
+      "prior": 0.0019
+    }
+  ],
+  "pearl": "Perceptron",
+  "sources": [
+    "Hastie, Tibshirani, Friedman: The Elements of Statistical Learning",
+    "scikit-learn: User Guide"
+  ],
+  "funFact": "The 1958 Mark I Perceptron stored its weights in motor-driven potentiometers."
+}

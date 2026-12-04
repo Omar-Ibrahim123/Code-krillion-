@@ -1,0 +1,464 @@
+{
+  "id": "swe-0095",
+  "text": "Name a Docker CLI command",
+  "category": "tools",
+  "difficulty": "medium",
+  "answerKind": "cli-command",
+  "validationRules": "A top-level docker subcommand or management command (docker run, docker compose, docker buildx), with or without the leading 'docker'. Flags, Dockerfile instructions (FROM, COPY) and commands of other tools (kubectl, podman) do not count.",
+  "forbidden": [
+    "docker",
+    "container",
+    "image",
+    "command"
+  ],
+  "seedAnswers": [
+    {
+      "canonical": "docker run",
+      "aliases": [
+        "run"
+      ],
+      "prior": 0.22
+    },
+    {
+      "canonical": "docker build",
+      "aliases": [
+        "build"
+      ],
+      "prior": 0.1
+    },
+    {
+      "canonical": "docker ps",
+      "aliases": [
+        "ps"
+      ],
+      "prior": 0.08
+    },
+    {
+      "canonical": "docker pull",
+      "aliases": [
+        "pull"
+      ],
+      "prior": 0.06
+    },
+    {
+      "canonical": "docker push",
+      "aliases": [
+        "push"
+      ],
+      "prior": 0.04
+    },
+    {
+      "canonical": "docker exec",
+      "aliases": [
+        "exec"
+      ],
+      "prior": 0.05
+    },
+    {
+      "canonical": "docker images",
+      "aliases": [
+        "images"
+      ],
+      "prior": 0.04
+    },
+    {
+      "canonical": "docker compose",
+      "aliases": [
+        "compose"
+      ],
+      "prior": 0.05
+    },
+    {
+      "canonical": "docker stop",
+      "aliases": [
+        "stop"
+      ],
+      "prior": 0.03
+    },
+    {
+      "canonical": "docker rm",
+      "aliases": [
+        "rm"
+      ],
+      "prior": 0.02
+    },
+    {
+      "canonical": "docker logs",
+      "aliases": [
+        "logs"
+      ],
+      "prior": 0.03
+    },
+    {
+      "canonical": "docker start",
+      "aliases": [
+        "start"
+      ],
+      "prior": 0.01
+    },
+    {
+      "canonical": "docker restart",
+      "aliases": [
+        "restart"
+      ],
+      "prior": 0.0025
+    },
+    {
+      "canonical": "docker inspect",
+      "aliases": [
+        "inspect"
+      ],
+      "prior": 0.01
+    },
+    {
+      "canonical": "docker rmi",
+      "aliases": [
+        "rmi"
+      ],
+      "prior": 0.01
+    },
+    {
+      "canonical": "docker login",
+      "aliases": [
+        "login"
+      ],
+      "prior": 0.008
+    },
+    {
+      "canonical": "docker logout",
+      "aliases": [
+        "logout"
+      ],
+      "prior": 0.0025
+    },
+    {
+      "canonical": "docker tag",
+      "aliases": [
+        "tag"
+      ],
+      "prior": 0.005
+    },
+    {
+      "canonical": "docker commit",
+      "aliases": [
+        "commit"
+      ],
+      "prior": 0.0025
+    },
+    {
+      "canonical": "docker cp",
+      "aliases": [
+        "cp"
+      ],
+      "prior": 0.0025
+    },
+    {
+      "canonical": "docker create",
+      "aliases": [
+        "create"
+      ],
+      "prior": 0.0025
+    },
+    {
+      "canonical": "docker attach",
+      "aliases": [
+        "attach"
+      ],
+      "prior": 0.0025
+    },
+    {
+      "canonical": "docker kill",
+      "aliases": [
+        "kill"
+      ],
+      "prior": 0.0025
+    },
+    {
+      "canonical": "docker pause",
+      "aliases": [
+        "pause"
+      ],
+      "prior": 0.0025
+    },
+    {
+      "canonical": "docker unpause",
+      "aliases": [
+        "unpause"
+      ],
+      "prior": 0.0025
+    },
+    {
+      "canonical": "docker top",
+      "aliases": [
+        "top"
+      ],
+      "prior": 0.0025
+    },
+    {
+      "canonical": "docker stats",
+      "aliases": [
+        "stats"
+      ],
+      "prior": 0.0025
+    },
+    {
+      "canonical": "docker port",
+      "aliases": [
+        "port"
+      ],
+      "prior": 0.0025
+    },
+    {
+      "canonical": "docker rename",
+      "aliases": [
+        "rename"
+      ],
+      "prior": 0.0025
+    },
+    {
+      "canonical": "docker update",
+      "aliases": [
+        "update"
+      ],
+      "prior": 0.0025
+    },
+    {
+      "canonical": "docker wait",
+      "aliases": [
+        "wait"
+      ],
+      "prior": 0.0025
+    },
+    {
+      "canonical": "docker export",
+      "aliases": [
+        "export"
+      ],
+      "prior": 0.0025
+    },
+    {
+      "canonical": "docker import",
+      "aliases": [
+        "import"
+      ],
+      "prior": 0.0025
+    },
+    {
+      "canonical": "docker save",
+      "aliases": [
+        "save"
+      ],
+      "prior": 0.0025
+    },
+    {
+      "canonical": "docker load",
+      "aliases": [
+        "load"
+      ],
+      "prior": 0.0025
+    },
+    {
+      "canonical": "docker history",
+      "aliases": [
+        "history"
+      ],
+      "prior": 0.0025
+    },
+    {
+      "canonical": "docker diff",
+      "aliases": [
+        "diff"
+      ],
+      "prior": 0.0025
+    },
+    {
+      "canonical": "docker events",
+      "aliases": [
+        "events"
+      ],
+      "prior": 0.0025
+    },
+    {
+      "canonical": "docker info",
+      "aliases": [
+        "info"
+      ],
+      "prior": 0.0025
+    },
+    {
+      "canonical": "docker version",
+      "aliases": [
+        "version"
+      ],
+      "prior": 0.0025
+    },
+    {
+      "canonical": "docker search",
+      "aliases": [
+        "search"
+      ],
+      "prior": 0.0025
+    },
+    {
+      "canonical": "docker system",
+      "aliases": [
+        "system",
+        "docker system prune",
+        "prune"
+      ],
+      "prior": 0.0025
+    },
+    {
+      "canonical": "docker network",
+      "aliases": [
+        "network"
+      ],
+      "prior": 0.0025
+    },
+    {
+      "canonical": "docker volume",
+      "aliases": [
+        "volume"
+      ],
+      "prior": 0.0025
+    },
+    {
+      "canonical": "docker container",
+      "aliases": [
+        "container"
+      ],
+      "prior": 0.0025
+    },
+    {
+      "canonical": "docker image",
+      "aliases": [
+        "image"
+      ],
+      "prior": 0.0025
+    },
+    {
+      "canonical": "docker builder",
+      "aliases": [
+        "builder"
+      ],
+      "prior": 0.0025
+    },
+    {
+      "canonical": "docker buildx",
+      "aliases": [
+        "buildx"
+      ],
+      "prior": 0.0025
+    },
+    {
+      "canonical": "docker swarm",
+      "aliases": [
+        "swarm"
+      ],
+      "prior": 0.0025
+    },
+    {
+      "canonical": "docker service",
+      "aliases": [
+        "service"
+      ],
+      "prior": 0.0025
+    },
+    {
+      "canonical": "docker stack",
+      "aliases": [
+        "stack"
+      ],
+      "prior": 0.0025
+    },
+    {
+      "canonical": "docker node",
+      "aliases": [
+        "node"
+      ],
+      "prior": 0.0025
+    },
+    {
+      "canonical": "docker secret",
+      "aliases": [
+        "secret"
+      ],
+      "prior": 0.0025
+    },
+    {
+      "canonical": "docker config",
+      "aliases": [
+        "config"
+      ],
+      "prior": 0.0025
+    },
+    {
+      "canonical": "docker context",
+      "aliases": [
+        "context"
+      ],
+      "prior": 0.0025
+    },
+    {
+      "canonical": "docker plugin",
+      "aliases": [
+        "plugin"
+      ],
+      "prior": 0.0025
+    },
+    {
+      "canonical": "docker manifest",
+      "aliases": [
+        "manifest"
+      ],
+      "prior": 0.0025
+    },
+    {
+      "canonical": "docker trust",
+      "aliases": [
+        "trust"
+      ],
+      "prior": 0.0025
+    },
+    {
+      "canonical": "docker scout",
+      "aliases": [
+        "scout"
+      ],
+      "prior": 0.0025
+    },
+    {
+      "canonical": "docker init",
+      "aliases": [
+        "init"
+      ],
+      "prior": 0.0025
+    },
+    {
+      "canonical": "docker debug",
+      "aliases": [
+        "debug"
+      ],
+      "prior": 0.0025
+    },
+    {
+      "canonical": "docker checkpoint",
+      "aliases": [
+        "checkpoint"
+      ],
+      "prior": 0.0025
+    },
+    {
+      "canonical": "docker model",
+      "aliases": [
+        "model"
+      ],
+      "prior": 0.0025
+    }
+  ],
+  "pearl": "docker diff",
+  "sources": [
+    "Docker docs: docker CLI reference"
+  ],
+  "funFact": "docker diff lists the files a container added (A), changed (C) or deleted (D) compared with its image."
+}

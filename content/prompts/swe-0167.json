@@ -1,0 +1,2034 @@
+{
+  "id": "swe-0167",
+  "text": "Name a Linux system call",
+  "category": "systems",
+  "difficulty": "hard",
+  "answerKind": "syscall",
+  "validationRules": "A system call in the mainline Linux kernel syscall table on any architecture. libc wrappers count when they map to a syscall of the same name. Library functions that are not syscalls (printf, malloc, fopen) do not count.",
+  "forbidden": [
+    "syscall",
+    "system call",
+    "printf",
+    "malloc",
+    "fopen",
+    "free"
+  ],
+  "seedAnswers": [
+    {
+      "canonical": "read",
+      "aliases": [
+        "sys_read"
+      ],
+      "prior": 0.1043
+    },
+    {
+      "canonical": "write",
+      "aliases": [
+        "sys_write"
+      ],
+      "prior": 0.0963
+    },
+    {
+      "canonical": "open",
+      "aliases": [
+        "sys_open"
+      ],
+      "prior": 0.0803
+    },
+    {
+      "canonical": "openat",
+      "aliases": [
+        "sys_openat"
+      ],
+      "prior": 0.0064
+    },
+    {
+      "canonical": "openat2",
+      "aliases": [
+        "sys_openat2"
+      ],
+      "prior": 0.0008
+    },
+    {
+      "canonical": "close",
+      "aliases": [
+        "sys_close"
+      ],
+      "prior": 0.0321
+    },
+    {
+      "canonical": "fork",
+      "aliases": [
+        "sys_fork"
+      ],
+      "prior": 0.0722
+    },
+    {
+      "canonical": "vfork",
+      "aliases": [
+        "sys_vfork"
+      ],
+      "prior": 0.0032
+    },
+    {
+      "canonical": "clone",
+      "aliases": [
+        "sys_clone"
+      ],
+      "prior": 0.012
+    },
+    {
+      "canonical": "clone3",
+      "aliases": [
+        "sys_clone3"
+      ],
+      "prior": 0.0016
+    },
+    {
+      "canonical": "execve",
+      "aliases": [
+        "exec",
+        "sys_execve"
+      ],
+      "prior": 0.0401
+    },
+    {
+      "canonical": "execveat",
+      "aliases": [
+        "sys_execveat"
+      ],
+      "prior": 0.0008
+    },
+    {
+      "canonical": "exit",
+      "aliases": [
+        "sys_exit"
+      ],
+      "prior": 0.0161
+    },
+    {
+      "canonical": "exit_group",
+      "aliases": [
+        "sys_exit_group"
+      ],
+      "prior": 0.0016
+    },
+    {
+      "canonical": "wait4",
+      "aliases": [
+        "sys_wait4"
+      ],
+      "prior": 0.0032
+    },
+    {
+      "canonical": "waitid",
+      "aliases": [
+        "sys_waitid"
+      ],
+      "prior": 0.0016
+    },
+    {
+      "canonical": "waitpid",
+      "aliases": [
+        "sys_waitpid"
+      ],
+      "prior": 0.0064
+    },
+    {
+      "canonical": "kill",
+      "aliases": [
+        "sys_kill"
+      ],
+      "prior": 0.012
+    },
+    {
+      "canonical": "tkill",
+      "aliases": [
+        "sys_tkill"
+      ],
+      "prior": 0.0008
+    },
+    {
+      "canonical": "tgkill",
+      "aliases": [
+        "sys_tgkill"
+      ],
+      "prior": 0.0008
+    },
+    {
+      "canonical": "mmap",
+      "aliases": [
+        "sys_mmap"
+      ],
+      "prior": 0.0321
+    },
+    {
+      "canonical": "munmap",
+      "aliases": [
+        "sys_munmap"
+      ],
+      "prior": 0.004
+    },
+    {
+      "canonical": "mprotect",
+      "aliases": [
+        "sys_mprotect"
+      ],
+      "prior": 0.0032
+    },
+    {
+      "canonical": "mremap",
+      "aliases": [
+        "sys_mremap"
+      ],
+      "prior": 0.0008
+    },
+    {
+      "canonical": "msync",
+      "aliases": [
+        "sys_msync"
+      ],
+      "prior": 0.0008
+    },
+    {
+      "canonical": "madvise",
+      "aliases": [
+        "sys_madvise"
+      ],
+      "prior": 0.0024
+    },
+    {
+      "canonical": "mincore",
+      "aliases": [
+        "sys_mincore"
+      ],
+      "prior": 0.0008
+    },
+    {
+      "canonical": "brk",
+      "aliases": [
+        "sbrk",
+        "sys_brk"
+      ],
+      "prior": 0.008
+    },
+    {
+      "canonical": "ioctl",
+      "aliases": [
+        "sys_ioctl"
+      ],
+      "prior": 0.0241
+    },
+    {
+      "canonical": "fcntl",
+      "aliases": [
+        "sys_fcntl"
+      ],
+      "prior": 0.0048
+    },
+    {
+      "canonical": "lseek",
+      "aliases": [
+        "sys_lseek"
+      ],
+      "prior": 0.0048
+    },
+    {
+      "canonical": "stat",
+      "aliases": [
+        "sys_stat"
+      ],
+      "prior": 0.0064
+    },
+    {
+      "canonical": "fstat",
+      "aliases": [
+        "sys_fstat"
+      ],
+      "prior": 0.0032
+    },
+    {
+      "canonical": "lstat",
+      "aliases": [
+        "sys_lstat"
+      ],
+      "prior": 0.0016
+    },
+    {
+      "canonical": "statx",
+      "aliases": [
+        "sys_statx"
+      ],
+      "prior": 0.0008
+    },
+    {
+      "canonical": "newfstatat",
+      "aliases": [
+        "sys_newfstatat"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "pread64",
+      "aliases": [
+        "pread",
+        "sys_pread64"
+      ],
+      "prior": 0.0016
+    },
+    {
+      "canonical": "pwrite64",
+      "aliases": [
+        "pwrite",
+        "sys_pwrite64"
+      ],
+      "prior": 0.0016
+    },
+    {
+      "canonical": "readv",
+      "aliases": [
+        "sys_readv"
+      ],
+      "prior": 0.0016
+    },
+    {
+      "canonical": "writev",
+      "aliases": [
+        "sys_writev"
+      ],
+      "prior": 0.0016
+    },
+    {
+      "canonical": "preadv2",
+      "aliases": [
+        "preadv",
+        "sys_preadv2"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "pwritev2",
+      "aliases": [
+        "pwritev",
+        "sys_pwritev2"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "pipe",
+      "aliases": [
+        "sys_pipe"
+      ],
+      "prior": 0.0064
+    },
+    {
+      "canonical": "pipe2",
+      "aliases": [
+        "sys_pipe2"
+      ],
+      "prior": 0.0008
+    },
+    {
+      "canonical": "dup",
+      "aliases": [
+        "sys_dup"
+      ],
+      "prior": 0.0032
+    },
+    {
+      "canonical": "dup2",
+      "aliases": [
+        "sys_dup2"
+      ],
+      "prior": 0.004
+    },
+    {
+      "canonical": "dup3",
+      "aliases": [
+        "sys_dup3"
+      ],
+      "prior": 0.0008
+    },
+    {
+      "canonical": "select",
+      "aliases": [
+        "sys_select"
+      ],
+      "prior": 0.0064
+    },
+    {
+      "canonical": "pselect6",
+      "aliases": [
+        "pselect",
+        "sys_pselect6"
+      ],
+      "prior": 0.0008
+    },
+    {
+      "canonical": "poll",
+      "aliases": [
+        "sys_poll"
+      ],
+      "prior": 0.0048
+    },
+    {
+      "canonical": "ppoll",
+      "aliases": [
+        "sys_ppoll"
+      ],
+      "prior": 0.0008
+    },
+    {
+      "canonical": "epoll_create",
+      "aliases": [
+        "epoll",
+        "sys_epoll_create"
+      ],
+      "prior": 0.0048
+    },
+    {
+      "canonical": "epoll_create1",
+      "aliases": [
+        "sys_epoll_create1"
+      ],
+      "prior": 0.0008
+    },
+    {
+      "canonical": "epoll_ctl",
+      "aliases": [
+        "sys_epoll_ctl"
+      ],
+      "prior": 0.0016
+    },
+    {
+      "canonical": "epoll_wait",
+      "aliases": [
+        "sys_epoll_wait"
+      ],
+      "prior": 0.0032
+    },
+    {
+      "canonical": "epoll_pwait",
+      "aliases": [
+        "sys_epoll_pwait"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "epoll_pwait2",
+      "aliases": [
+        "sys_epoll_pwait2"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "io_uring_setup",
+      "aliases": [
+        "io_uring",
+        "sys_io_uring_setup"
+      ],
+      "prior": 0.0032
+    },
+    {
+      "canonical": "io_uring_enter",
+      "aliases": [
+        "sys_io_uring_enter"
+      ],
+      "prior": 0.0008
+    },
+    {
+      "canonical": "io_uring_register",
+      "aliases": [
+        "sys_io_uring_register"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "io_setup",
+      "aliases": [
+        "sys_io_setup"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "io_submit",
+      "aliases": [
+        "sys_io_submit"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "io_getevents",
+      "aliases": [
+        "sys_io_getevents"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "socket",
+      "aliases": [
+        "sys_socket"
+      ],
+      "prior": 0.012
+    },
+    {
+      "canonical": "socketpair",
+      "aliases": [
+        "sys_socketpair"
+      ],
+      "prior": 0.0008
+    },
+    {
+      "canonical": "bind",
+      "aliases": [
+        "sys_bind"
+      ],
+      "prior": 0.0048
+    },
+    {
+      "canonical": "listen",
+      "aliases": [
+        "sys_listen"
+      ],
+      "prior": 0.0048
+    },
+    {
+      "canonical": "accept",
+      "aliases": [
+        "sys_accept"
+      ],
+      "prior": 0.0048
+    },
+    {
+      "canonical": "accept4",
+      "aliases": [
+        "sys_accept4"
+      ],
+      "prior": 0.0008
+    },
+    {
+      "canonical": "connect",
+      "aliases": [
+        "sys_connect"
+      ],
+      "prior": 0.0048
+    },
+    {
+      "canonical": "sendto",
+      "aliases": [
+        "sys_sendto"
+      ],
+      "prior": 0.0016
+    },
+    {
+      "canonical": "recvfrom",
+      "aliases": [
+        "sys_recvfrom"
+      ],
+      "prior": 0.0016
+    },
+    {
+      "canonical": "sendmsg",
+      "aliases": [
+        "sys_sendmsg"
+      ],
+      "prior": 0.0016
+    },
+    {
+      "canonical": "recvmsg",
+      "aliases": [
+        "sys_recvmsg"
+      ],
+      "prior": 0.0016
+    },
+    {
+      "canonical": "sendmmsg",
+      "aliases": [
+        "sys_sendmmsg"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "recvmmsg",
+      "aliases": [
+        "sys_recvmmsg"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "shutdown",
+      "aliases": [
+        "sys_shutdown"
+      ],
+      "prior": 0.0016
+    },
+    {
+      "canonical": "setsockopt",
+      "aliases": [
+        "sys_setsockopt"
+      ],
+      "prior": 0.0016
+    },
+    {
+      "canonical": "getsockopt",
+      "aliases": [
+        "sys_getsockopt"
+      ],
+      "prior": 0.0008
+    },
+    {
+      "canonical": "getsockname",
+      "aliases": [
+        "sys_getsockname"
+      ],
+      "prior": 0.0008
+    },
+    {
+      "canonical": "getpeername",
+      "aliases": [
+        "sys_getpeername"
+      ],
+      "prior": 0.0008
+    },
+    {
+      "canonical": "sendfile",
+      "aliases": [
+        "sys_sendfile"
+      ],
+      "prior": 0.0024
+    },
+    {
+      "canonical": "splice",
+      "aliases": [
+        "sys_splice"
+      ],
+      "prior": 0.0008
+    },
+    {
+      "canonical": "tee",
+      "aliases": [
+        "tee syscall",
+        "sys_tee"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "vmsplice",
+      "aliases": [
+        "sys_vmsplice"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "copy_file_range",
+      "aliases": [
+        "sys_copy_file_range"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "getpid",
+      "aliases": [
+        "sys_getpid"
+      ],
+      "prior": 0.008
+    },
+    {
+      "canonical": "getppid",
+      "aliases": [
+        "sys_getppid"
+      ],
+      "prior": 0.0016
+    },
+    {
+      "canonical": "gettid",
+      "aliases": [
+        "sys_gettid"
+      ],
+      "prior": 0.0016
+    },
+    {
+      "canonical": "getuid",
+      "aliases": [
+        "sys_getuid"
+      ],
+      "prior": 0.0024
+    },
+    {
+      "canonical": "geteuid",
+      "aliases": [
+        "sys_geteuid"
+      ],
+      "prior": 0.0008
+    },
+    {
+      "canonical": "getgid",
+      "aliases": [
+        "sys_getgid"
+      ],
+      "prior": 0.0008
+    },
+    {
+      "canonical": "getegid",
+      "aliases": [
+        "sys_getegid"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "setuid",
+      "aliases": [
+        "sys_setuid"
+      ],
+      "prior": 0.0024
+    },
+    {
+      "canonical": "setgid",
+      "aliases": [
+        "sys_setgid"
+      ],
+      "prior": 0.0008
+    },
+    {
+      "canonical": "setreuid",
+      "aliases": [
+        "sys_setreuid"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "setresuid",
+      "aliases": [
+        "sys_setresuid"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "getresuid",
+      "aliases": [
+        "sys_getresuid"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "setfsuid",
+      "aliases": [
+        "sys_setfsuid"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "setsid",
+      "aliases": [
+        "sys_setsid"
+      ],
+      "prior": 0.0016
+    },
+    {
+      "canonical": "getsid",
+      "aliases": [
+        "sys_getsid"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "setpgid",
+      "aliases": [
+        "sys_setpgid"
+      ],
+      "prior": 0.0008
+    },
+    {
+      "canonical": "getpgid",
+      "aliases": [
+        "sys_getpgid"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "getpgrp",
+      "aliases": [
+        "sys_getpgrp"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "getgroups",
+      "aliases": [
+        "sys_getgroups"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "setgroups",
+      "aliases": [
+        "sys_setgroups"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "capget",
+      "aliases": [
+        "sys_capget"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "capset",
+      "aliases": [
+        "sys_capset"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "prctl",
+      "aliases": [
+        "sys_prctl"
+      ],
+      "prior": 0.0016
+    },
+    {
+      "canonical": "arch_prctl",
+      "aliases": [
+        "sys_arch_prctl"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "ptrace",
+      "aliases": [
+        "sys_ptrace"
+      ],
+      "prior": 0.0048
+    },
+    {
+      "canonical": "seccomp",
+      "aliases": [
+        "sys_seccomp"
+      ],
+      "prior": 0.0016
+    },
+    {
+      "canonical": "bpf",
+      "aliases": [
+        "sys_bpf"
+      ],
+      "prior": 0.0024
+    },
+    {
+      "canonical": "perf_event_open",
+      "aliases": [
+        "sys_perf_event_open"
+      ],
+      "prior": 0.0008
+    },
+    {
+      "canonical": "unshare",
+      "aliases": [
+        "sys_unshare"
+      ],
+      "prior": 0.0016
+    },
+    {
+      "canonical": "setns",
+      "aliases": [
+        "sys_setns"
+      ],
+      "prior": 0.0008
+    },
+    {
+      "canonical": "pivot_root",
+      "aliases": [
+        "sys_pivot_root"
+      ],
+      "prior": 0.0008
+    },
+    {
+      "canonical": "chroot",
+      "aliases": [
+        "sys_chroot"
+      ],
+      "prior": 0.0032
+    },
+    {
+      "canonical": "mount",
+      "aliases": [
+        "sys_mount"
+      ],
+      "prior": 0.0032
+    },
+    {
+      "canonical": "umount2",
+      "aliases": [
+        "umount",
+        "sys_umount2"
+      ],
+      "prior": 0.0016
+    },
+    {
+      "canonical": "fsopen",
+      "aliases": [
+        "sys_fsopen"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "fsmount",
+      "aliases": [
+        "sys_fsmount"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "move_mount",
+      "aliases": [
+        "sys_move_mount"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "open_tree",
+      "aliases": [
+        "sys_open_tree"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "mount_setattr",
+      "aliases": [
+        "sys_mount_setattr"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "chdir",
+      "aliases": [
+        "sys_chdir"
+      ],
+      "prior": 0.0024
+    },
+    {
+      "canonical": "fchdir",
+      "aliases": [
+        "sys_fchdir"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "getcwd",
+      "aliases": [
+        "sys_getcwd"
+      ],
+      "prior": 0.0016
+    },
+    {
+      "canonical": "mkdir",
+      "aliases": [
+        "sys_mkdir"
+      ],
+      "prior": 0.0032
+    },
+    {
+      "canonical": "mkdirat",
+      "aliases": [
+        "sys_mkdirat"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "rmdir",
+      "aliases": [
+        "sys_rmdir"
+      ],
+      "prior": 0.0016
+    },
+    {
+      "canonical": "rename",
+      "aliases": [
+        "sys_rename"
+      ],
+      "prior": 0.0016
+    },
+    {
+      "canonical": "renameat2",
+      "aliases": [
+        "renameat",
+        "sys_renameat2"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "link",
+      "aliases": [
+        "sys_link"
+      ],
+      "prior": 0.0008
+    },
+    {
+      "canonical": "linkat",
+      "aliases": [
+        "sys_linkat"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "unlink",
+      "aliases": [
+        "sys_unlink"
+      ],
+      "prior": 0.0032
+    },
+    {
+      "canonical": "unlinkat",
+      "aliases": [
+        "sys_unlinkat"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "symlink",
+      "aliases": [
+        "sys_symlink"
+      ],
+      "prior": 0.0008
+    },
+    {
+      "canonical": "symlinkat",
+      "aliases": [
+        "sys_symlinkat"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "readlink",
+      "aliases": [
+        "sys_readlink"
+      ],
+      "prior": 0.0008
+    },
+    {
+      "canonical": "readlinkat",
+      "aliases": [
+        "sys_readlinkat"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "chmod",
+      "aliases": [
+        "sys_chmod"
+      ],
+      "prior": 0.0024
+    },
+    {
+      "canonical": "fchmod",
+      "aliases": [
+        "sys_fchmod"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "fchmodat",
+      "aliases": [
+        "sys_fchmodat"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "chown",
+      "aliases": [
+        "sys_chown"
+      ],
+      "prior": 0.0016
+    },
+    {
+      "canonical": "fchown",
+      "aliases": [
+        "sys_fchown"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "lchown",
+      "aliases": [
+        "sys_lchown"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "fchownat",
+      "aliases": [
+        "sys_fchownat"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "umask",
+      "aliases": [
+        "sys_umask"
+      ],
+      "prior": 0.0008
+    },
+    {
+      "canonical": "access",
+      "aliases": [
+        "sys_access"
+      ],
+      "prior": 0.0016
+    },
+    {
+      "canonical": "faccessat2",
+      "aliases": [
+        "faccessat",
+        "sys_faccessat2"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "truncate",
+      "aliases": [
+        "sys_truncate"
+      ],
+      "prior": 0.0008
+    },
+    {
+      "canonical": "ftruncate",
+      "aliases": [
+        "sys_ftruncate"
+      ],
+      "prior": 0.0008
+    },
+    {
+      "canonical": "fallocate",
+      "aliases": [
+        "sys_fallocate"
+      ],
+      "prior": 0.0008
+    },
+    {
+      "canonical": "fsync",
+      "aliases": [
+        "sys_fsync"
+      ],
+      "prior": 0.0032
+    },
+    {
+      "canonical": "fdatasync",
+      "aliases": [
+        "sys_fdatasync"
+      ],
+      "prior": 0.0008
+    },
+    {
+      "canonical": "sync",
+      "aliases": [
+        "sys_sync"
+      ],
+      "prior": 0.0016
+    },
+    {
+      "canonical": "syncfs",
+      "aliases": [
+        "sys_syncfs"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "sync_file_range",
+      "aliases": [
+        "sys_sync_file_range"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "flock",
+      "aliases": [
+        "sys_flock"
+      ],
+      "prior": 0.0016
+    },
+    {
+      "canonical": "getdents64",
+      "aliases": [
+        "getdents",
+        "sys_getdents64"
+      ],
+      "prior": 0.0008
+    },
+    {
+      "canonical": "mknod",
+      "aliases": [
+        "sys_mknod"
+      ],
+      "prior": 0.0008
+    },
+    {
+      "canonical": "mknodat",
+      "aliases": [
+        "sys_mknodat"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "utimensat",
+      "aliases": [
+        "utime",
+        "utimes",
+        "sys_utimensat"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "statfs",
+      "aliases": [
+        "sys_statfs"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "fstatfs",
+      "aliases": [
+        "sys_fstatfs"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "setxattr",
+      "aliases": [
+        "sys_setxattr"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "getxattr",
+      "aliases": [
+        "sys_getxattr"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "listxattr",
+      "aliases": [
+        "sys_listxattr"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "removexattr",
+      "aliases": [
+        "sys_removexattr"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "inotify_init",
+      "aliases": [
+        "inotify",
+        "sys_inotify_init"
+      ],
+      "prior": 0.0016
+    },
+    {
+      "canonical": "inotify_add_watch",
+      "aliases": [
+        "sys_inotify_add_watch"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "inotify_rm_watch",
+      "aliases": [
+        "sys_inotify_rm_watch"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "fanotify_init",
+      "aliases": [
+        "fanotify",
+        "sys_fanotify_init"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "fanotify_mark",
+      "aliases": [
+        "sys_fanotify_mark"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "eventfd2",
+      "aliases": [
+        "eventfd",
+        "sys_eventfd2"
+      ],
+      "prior": 0.0008
+    },
+    {
+      "canonical": "signalfd4",
+      "aliases": [
+        "signalfd",
+        "sys_signalfd4"
+      ],
+      "prior": 0.0008
+    },
+    {
+      "canonical": "timerfd_create",
+      "aliases": [
+        "timerfd",
+        "sys_timerfd_create"
+      ],
+      "prior": 0.0008
+    },
+    {
+      "canonical": "memfd_create",
+      "aliases": [
+        "sys_memfd_create"
+      ],
+      "prior": 0.0008
+    },
+    {
+      "canonical": "memfd_secret",
+      "aliases": [
+        "sys_memfd_secret"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "userfaultfd",
+      "aliases": [
+        "sys_userfaultfd"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "pidfd_open",
+      "aliases": [
+        "pidfd",
+        "sys_pidfd_open"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "pidfd_send_signal",
+      "aliases": [
+        "sys_pidfd_send_signal"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "pidfd_getfd",
+      "aliases": [
+        "sys_pidfd_getfd"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "close_range",
+      "aliases": [
+        "sys_close_range"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "futex",
+      "aliases": [
+        "sys_futex"
+      ],
+      "prior": 0.0048
+    },
+    {
+      "canonical": "futex_waitv",
+      "aliases": [
+        "sys_futex_waitv"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "set_tid_address",
+      "aliases": [
+        "sys_set_tid_address"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "set_robust_list",
+      "aliases": [
+        "sys_set_robust_list"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "rseq",
+      "aliases": [
+        "sys_rseq"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "membarrier",
+      "aliases": [
+        "sys_membarrier"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "rt_sigaction",
+      "aliases": [
+        "sigaction",
+        "sys_rt_sigaction"
+      ],
+      "prior": 0.0024
+    },
+    {
+      "canonical": "rt_sigprocmask",
+      "aliases": [
+        "sigprocmask",
+        "sys_rt_sigprocmask"
+      ],
+      "prior": 0.0008
+    },
+    {
+      "canonical": "rt_sigreturn",
+      "aliases": [
+        "sigreturn",
+        "sys_rt_sigreturn"
+      ],
+      "prior": 0.0008
+    },
+    {
+      "canonical": "rt_sigsuspend",
+      "aliases": [
+        "sigsuspend",
+        "sys_rt_sigsuspend"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "rt_sigpending",
+      "aliases": [
+        "sigpending",
+        "sys_rt_sigpending"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "rt_sigtimedwait",
+      "aliases": [
+        "sys_rt_sigtimedwait"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "rt_sigqueueinfo",
+      "aliases": [
+        "sys_rt_sigqueueinfo"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "sigaltstack",
+      "aliases": [
+        "sys_sigaltstack"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "pause",
+      "aliases": [
+        "sys_pause"
+      ],
+      "prior": 0.0008
+    },
+    {
+      "canonical": "alarm",
+      "aliases": [
+        "sys_alarm"
+      ],
+      "prior": 0.0008
+    },
+    {
+      "canonical": "nanosleep",
+      "aliases": [
+        "sleep",
+        "sys_nanosleep"
+      ],
+      "prior": 0.0024
+    },
+    {
+      "canonical": "clock_nanosleep",
+      "aliases": [
+        "sys_clock_nanosleep"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "clock_gettime",
+      "aliases": [
+        "sys_clock_gettime"
+      ],
+      "prior": 0.0016
+    },
+    {
+      "canonical": "clock_settime",
+      "aliases": [
+        "sys_clock_settime"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "clock_getres",
+      "aliases": [
+        "sys_clock_getres"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "gettimeofday",
+      "aliases": [
+        "sys_gettimeofday"
+      ],
+      "prior": 0.0024
+    },
+    {
+      "canonical": "settimeofday",
+      "aliases": [
+        "sys_settimeofday"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "time",
+      "aliases": [
+        "sys_time"
+      ],
+      "prior": 0.0016
+    },
+    {
+      "canonical": "times",
+      "aliases": [
+        "sys_times"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "getitimer",
+      "aliases": [
+        "sys_getitimer"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "setitimer",
+      "aliases": [
+        "sys_setitimer"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "timer_create",
+      "aliases": [
+        "sys_timer_create"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "timer_settime",
+      "aliases": [
+        "sys_timer_settime"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "adjtimex",
+      "aliases": [
+        "sys_adjtimex"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "getrlimit",
+      "aliases": [
+        "sys_getrlimit"
+      ],
+      "prior": 0.0008
+    },
+    {
+      "canonical": "setrlimit",
+      "aliases": [
+        "sys_setrlimit"
+      ],
+      "prior": 0.0008
+    },
+    {
+      "canonical": "prlimit64",
+      "aliases": [
+        "prlimit",
+        "sys_prlimit64"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "getrusage",
+      "aliases": [
+        "sys_getrusage"
+      ],
+      "prior": 0.0008
+    },
+    {
+      "canonical": "sysinfo",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "uname",
+      "aliases": [
+        "sys_uname"
+      ],
+      "prior": 0.0016
+    },
+    {
+      "canonical": "sethostname",
+      "aliases": [
+        "sys_sethostname"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "setdomainname",
+      "aliases": [
+        "sys_setdomainname"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "getpriority",
+      "aliases": [
+        "sys_getpriority"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "setpriority",
+      "aliases": [
+        "sys_setpriority"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "sched_yield",
+      "aliases": [
+        "sys_sched_yield"
+      ],
+      "prior": 0.0016
+    },
+    {
+      "canonical": "sched_setaffinity",
+      "aliases": [
+        "sys_sched_setaffinity"
+      ],
+      "prior": 0.0008
+    },
+    {
+      "canonical": "sched_getaffinity",
+      "aliases": [
+        "sys_sched_getaffinity"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "sched_setscheduler",
+      "aliases": [
+        "sys_sched_setscheduler"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "sched_setattr",
+      "aliases": [
+        "sys_sched_setattr"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "mlock",
+      "aliases": [
+        "sys_mlock"
+      ],
+      "prior": 0.0008
+    },
+    {
+      "canonical": "munlock",
+      "aliases": [
+        "sys_munlock"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "mlockall",
+      "aliases": [
+        "sys_mlockall"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "mlock2",
+      "aliases": [
+        "sys_mlock2"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "mbind",
+      "aliases": [
+        "sys_mbind"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "set_mempolicy",
+      "aliases": [
+        "sys_set_mempolicy"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "move_pages",
+      "aliases": [
+        "sys_move_pages"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "migrate_pages",
+      "aliases": [
+        "sys_migrate_pages"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "process_vm_readv",
+      "aliases": [
+        "sys_process_vm_readv"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "process_vm_writev",
+      "aliases": [
+        "sys_process_vm_writev"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "process_madvise",
+      "aliases": [
+        "sys_process_madvise"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "kcmp",
+      "aliases": [
+        "sys_kcmp"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "getrandom",
+      "aliases": [
+        "sys_getrandom"
+      ],
+      "prior": 0.0016
+    },
+    {
+      "canonical": "shmget",
+      "aliases": [
+        "sys_shmget"
+      ],
+      "prior": 0.0016
+    },
+    {
+      "canonical": "shmat",
+      "aliases": [
+        "sys_shmat"
+      ],
+      "prior": 0.0008
+    },
+    {
+      "canonical": "shmdt",
+      "aliases": [
+        "sys_shmdt"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "shmctl",
+      "aliases": [
+        "sys_shmctl"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "semget",
+      "aliases": [
+        "sys_semget"
+      ],
+      "prior": 0.0008
+    },
+    {
+      "canonical": "semop",
+      "aliases": [
+        "sys_semop"
+      ],
+      "prior": 0.0008
+    },
+    {
+      "canonical": "semctl",
+      "aliases": [
+        "sys_semctl"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "msgget",
+      "aliases": [
+        "sys_msgget"
+      ],
+      "prior": 0.0008
+    },
+    {
+      "canonical": "msgsnd",
+      "aliases": [
+        "sys_msgsnd"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "msgrcv",
+      "aliases": [
+        "sys_msgrcv"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "msgctl",
+      "aliases": [
+        "sys_msgctl"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "mq_open",
+      "aliases": [
+        "sys_mq_open"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "reboot",
+      "aliases": [
+        "sys_reboot"
+      ],
+      "prior": 0.0016
+    },
+    {
+      "canonical": "kexec_load",
+      "aliases": [
+        "kexec",
+        "sys_kexec_load"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "init_module",
+      "aliases": [
+        "sys_init_module"
+      ],
+      "prior": 0.0008
+    },
+    {
+      "canonical": "finit_module",
+      "aliases": [
+        "sys_finit_module"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "delete_module",
+      "aliases": [
+        "sys_delete_module"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "swapon",
+      "aliases": [
+        "sys_swapon"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "swapoff",
+      "aliases": [
+        "sys_swapoff"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "acct",
+      "aliases": [
+        "sys_acct"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "quotactl",
+      "aliases": [
+        "sys_quotactl"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "personality",
+      "aliases": [
+        "sys_personality"
+      ],
+      "prior": 0.0008
+    },
+    {
+      "canonical": "vhangup",
+      "aliases": [
+        "sys_vhangup"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "iopl",
+      "aliases": [
+        "sys_iopl"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "ioperm",
+      "aliases": [
+        "sys_ioperm"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "modify_ldt",
+      "aliases": [
+        "sys_modify_ldt"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "name_to_handle_at",
+      "aliases": [
+        "sys_name_to_handle_at"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "open_by_handle_at",
+      "aliases": [
+        "sys_open_by_handle_at"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "add_key",
+      "aliases": [
+        "sys_add_key"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "keyctl",
+      "aliases": [
+        "sys_keyctl"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "ioprio_set",
+      "aliases": [
+        "sys_ioprio_set"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "landlock_create_ruleset",
+      "aliases": [
+        "landlock",
+        "sys_landlock_create_ruleset"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "landlock_restrict_self",
+      "aliases": [
+        "sys_landlock_restrict_self"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "pkey_alloc",
+      "aliases": [
+        "sys_pkey_alloc"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "pkey_mprotect",
+      "aliases": [
+        "sys_pkey_mprotect"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "mseal",
+      "aliases": [
+        "sys_mseal"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "cachestat",
+      "aliases": [
+        "sys_cachestat"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "restart_syscall",
+      "aliases": [
+        "sys_restart_syscall"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "remap_file_pages",
+      "aliases": [
+        "sys_remap_file_pages"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "readahead",
+      "aliases": [
+        "sys_readahead"
+      ],
+      "prior": 0.0004
+    }
+  ],
+  "pearl": "personality",
+  "sources": [
+    "man 2 syscalls",
+    "Linux syscall tables"
+  ],
+  "funFact": "personality(2) lets a process ask Linux to pretend to be a different Unix, a relic of running binaries from other systems."
+}

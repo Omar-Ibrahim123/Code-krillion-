@@ -1,0 +1,401 @@
+{
+  "id": "swe-0107",
+  "text": "Name an ORM or ODM library",
+  "category": "databases",
+  "difficulty": "medium",
+  "answerKind": "orm",
+  "validationRules": "A library that maps database rows or documents to objects in a programming language, including micro-ORMs (Dapper) and document mappers (Mongoose). Raw drivers, pure query builders (Knex, jOOQ) and databases themselves do not count.",
+  "forbidden": [
+    "orm",
+    "odm",
+    "mapper",
+    "sql",
+    "database"
+  ],
+  "seedAnswers": [
+    {
+      "canonical": "Hibernate",
+      "aliases": [
+        "Hibernate ORM"
+      ],
+      "prior": 0.15
+    },
+    {
+      "canonical": "SQLAlchemy",
+      "aliases": [],
+      "prior": 0.11
+    },
+    {
+      "canonical": "Entity Framework",
+      "aliases": [
+        "EF",
+        "EF Core",
+        "Entity Framework Core"
+      ],
+      "prior": 0.08
+    },
+    {
+      "canonical": "Active Record",
+      "aliases": [
+        "Rails ActiveRecord"
+      ],
+      "prior": 0.08
+    },
+    {
+      "canonical": "Django ORM",
+      "aliases": [
+        "Django models"
+      ],
+      "prior": 0.07
+    },
+    {
+      "canonical": "Prisma",
+      "aliases": [],
+      "prior": 0.07
+    },
+    {
+      "canonical": "Sequelize",
+      "aliases": [],
+      "prior": 0.05
+    },
+    {
+      "canonical": "TypeORM",
+      "aliases": [],
+      "prior": 0.04
+    },
+    {
+      "canonical": "Drizzle ORM",
+      "aliases": [
+        "Drizzle"
+      ],
+      "prior": 0.03
+    },
+    {
+      "canonical": "Eloquent",
+      "aliases": [
+        "Laravel Eloquent"
+      ],
+      "prior": 0.03
+    },
+    {
+      "canonical": "Doctrine",
+      "aliases": [
+        "Doctrine ORM"
+      ],
+      "prior": 0.02
+    },
+    {
+      "canonical": "GORM",
+      "aliases": [
+        "Go GORM"
+      ],
+      "prior": 0.02
+    },
+    {
+      "canonical": "Mongoose",
+      "aliases": [],
+      "prior": 0.015
+    },
+    {
+      "canonical": "Dapper",
+      "aliases": [],
+      "prior": 0.01
+    },
+    {
+      "canonical": "MyBatis",
+      "aliases": [
+        "iBATIS"
+      ],
+      "prior": 0.01
+    },
+    {
+      "canonical": "NHibernate",
+      "aliases": [],
+      "prior": 0.008
+    },
+    {
+      "canonical": "Peewee",
+      "aliases": [],
+      "prior": 0.0017
+    },
+    {
+      "canonical": "Pony ORM",
+      "aliases": [
+        "Pony"
+      ],
+      "prior": 0.0017
+    },
+    {
+      "canonical": "Tortoise ORM",
+      "aliases": [],
+      "prior": 0.0017
+    },
+    {
+      "canonical": "SQLModel",
+      "aliases": [],
+      "prior": 0.0017
+    },
+    {
+      "canonical": "Ecto",
+      "aliases": [],
+      "prior": 0.0017
+    },
+    {
+      "canonical": "Diesel",
+      "aliases": [],
+      "prior": 0.0017
+    },
+    {
+      "canonical": "SeaORM",
+      "aliases": [],
+      "prior": 0.0017
+    },
+    {
+      "canonical": "MikroORM",
+      "aliases": [],
+      "prior": 0.0017
+    },
+    {
+      "canonical": "Objection.js",
+      "aliases": [
+        "Objection"
+      ],
+      "prior": 0.0017
+    },
+    {
+      "canonical": "Bookshelf.js",
+      "aliases": [
+        "Bookshelf"
+      ],
+      "prior": 0.0017
+    },
+    {
+      "canonical": "Waterline",
+      "aliases": [],
+      "prior": 0.0017
+    },
+    {
+      "canonical": "Spring Data JPA",
+      "aliases": [
+        "Spring Data"
+      ],
+      "prior": 0.0017
+    },
+    {
+      "canonical": "EclipseLink",
+      "aliases": [],
+      "prior": 0.0017
+    },
+    {
+      "canonical": "OpenJPA",
+      "aliases": [
+        "Apache OpenJPA"
+      ],
+      "prior": 0.0017
+    },
+    {
+      "canonical": "Ebean",
+      "aliases": [],
+      "prior": 0.0017
+    },
+    {
+      "canonical": "Exposed",
+      "aliases": [],
+      "prior": 0.0017
+    },
+    {
+      "canonical": "Room",
+      "aliases": [],
+      "prior": 0.0017
+    },
+    {
+      "canonical": "Core Data",
+      "aliases": [],
+      "prior": 0.0017
+    },
+    {
+      "canonical": "greenDAO",
+      "aliases": [],
+      "prior": 0.0017
+    },
+    {
+      "canonical": "ORMLite",
+      "aliases": [],
+      "prior": 0.0017
+    },
+    {
+      "canonical": "Sequel",
+      "aliases": [],
+      "prior": 0.0017
+    },
+    {
+      "canonical": "DataMapper",
+      "aliases": [],
+      "prior": 0.0017
+    },
+    {
+      "canonical": "ROM",
+      "aliases": [
+        "Ruby Object Mapper",
+        "rom-rb"
+      ],
+      "prior": 0.0017
+    },
+    {
+      "canonical": "Propel",
+      "aliases": [],
+      "prior": 0.0017
+    },
+    {
+      "canonical": "RedBeanPHP",
+      "aliases": [
+        "RedBean"
+      ],
+      "prior": 0.0017
+    },
+    {
+      "canonical": "Cycle ORM",
+      "aliases": [],
+      "prior": 0.0017
+    },
+    {
+      "canonical": "Ent",
+      "aliases": [
+        "entgo"
+      ],
+      "prior": 0.0017
+    },
+    {
+      "canonical": "SQLBoiler",
+      "aliases": [],
+      "prior": 0.0017
+    },
+    {
+      "canonical": "XORM",
+      "aliases": [],
+      "prior": 0.0017
+    },
+    {
+      "canonical": "Beego ORM",
+      "aliases": [],
+      "prior": 0.0017
+    },
+    {
+      "canonical": "Bun",
+      "aliases": [
+        "uptrace bun"
+      ],
+      "prior": 0.0017
+    },
+    {
+      "canonical": "Storm",
+      "aliases": [],
+      "prior": 0.0017
+    },
+    {
+      "canonical": "SQLObject",
+      "aliases": [],
+      "prior": 0.0017
+    },
+    {
+      "canonical": "Orator",
+      "aliases": [],
+      "prior": 0.0017
+    },
+    {
+      "canonical": "LLBLGen Pro",
+      "aliases": [
+        "LLBLGen"
+      ],
+      "prior": 0.0017
+    },
+    {
+      "canonical": "LINQ to SQL",
+      "aliases": [],
+      "prior": 0.0017
+    },
+    {
+      "canonical": "SubSonic",
+      "aliases": [],
+      "prior": 0.0017
+    },
+    {
+      "canonical": "PetaPoco",
+      "aliases": [],
+      "prior": 0.0017
+    },
+    {
+      "canonical": "ServiceStack.OrmLite",
+      "aliases": [],
+      "prior": 0.0017
+    },
+    {
+      "canonical": "RepoDB",
+      "aliases": [],
+      "prior": 0.0017
+    },
+    {
+      "canonical": "Slick",
+      "aliases": [],
+      "prior": 0.0017
+    },
+    {
+      "canonical": "Quill",
+      "aliases": [],
+      "prior": 0.0017
+    },
+    {
+      "canonical": "Squeryl",
+      "aliases": [],
+      "prior": 0.0017
+    },
+    {
+      "canonical": "Toucan",
+      "aliases": [],
+      "prior": 0.0017
+    },
+    {
+      "canonical": "Lucid",
+      "aliases": [
+        "AdonisJS Lucid"
+      ],
+      "prior": 0.0017
+    },
+    {
+      "canonical": "Mongoid",
+      "aliases": [],
+      "prior": 0.0017
+    },
+    {
+      "canonical": "MongoEngine",
+      "aliases": [],
+      "prior": 0.0017
+    },
+    {
+      "canonical": "Morphia",
+      "aliases": [],
+      "prior": 0.0017
+    },
+    {
+      "canonical": "Grails GORM",
+      "aliases": [],
+      "prior": 0.0017
+    },
+    {
+      "canonical": "Masonite ORM",
+      "aliases": [],
+      "prior": 0.0017
+    },
+    {
+      "canonical": "Typegoose",
+      "aliases": [],
+      "prior": 0.0017
+    }
+  ],
+  "pearl": "Dapper",
+  "sources": [
+    "Wikipedia: List of object-relational mapping software",
+    "Project documentation for each library"
+  ],
+  "funFact": "Dapper was written at Stack Overflow after LINQ to SQL proved too slow for its busiest pages."
+}

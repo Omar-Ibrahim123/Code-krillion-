@@ -1,0 +1,457 @@
+{
+  "id": "swe-0103",
+  "text": "Name a software license",
+  "category": "practice",
+  "difficulty": "medium",
+  "answerKind": "license",
+  "validationRules": "A named license used for software or code (open source, source-available, public-domain dedication or well-known joke license). Versions of one license family count as the same answer. Generic words (proprietary, open source, freeware) do not count.",
+  "forbidden": [
+    "license",
+    "licence",
+    "open source",
+    "proprietary",
+    "freeware",
+    "copyright"
+  ],
+  "seedAnswers": [
+    {
+      "canonical": "MIT License",
+      "aliases": [
+        "MIT",
+        "Expat license"
+      ],
+      "prior": 0.32
+    },
+    {
+      "canonical": "GNU General Public License",
+      "aliases": [
+        "GPL",
+        "GNU GPL",
+        "GPLv2",
+        "GPLv3",
+        "GPL-2.0",
+        "GPL-3.0",
+        "GPL 2",
+        "GPL 3"
+      ],
+      "prior": 0.18
+    },
+    {
+      "canonical": "Apache License",
+      "aliases": [
+        "Apache",
+        "Apache 2.0",
+        "ASL",
+        "Apache License 2.0"
+      ],
+      "prior": 0.13
+    },
+    {
+      "canonical": "BSD License",
+      "aliases": [
+        "BSD",
+        "BSD 2-clause",
+        "BSD 3-clause",
+        "BSD 4-clause",
+        "Simplified BSD",
+        "New BSD",
+        "Modified BSD",
+        "FreeBSD License"
+      ],
+      "prior": 0.07
+    },
+    {
+      "canonical": "GNU Lesser General Public License",
+      "aliases": [
+        "LGPL",
+        "GNU LGPL",
+        "Library GPL",
+        "LGPLv3",
+        "LGPLv2.1"
+      ],
+      "prior": 0.02
+    },
+    {
+      "canonical": "GNU Affero General Public License",
+      "aliases": [
+        "AGPL",
+        "AGPLv3",
+        "Affero GPL",
+        "GNU AGPL"
+      ],
+      "prior": 0.02
+    },
+    {
+      "canonical": "Mozilla Public License",
+      "aliases": [
+        "MPL",
+        "MPL 2.0"
+      ],
+      "prior": 0.02
+    },
+    {
+      "canonical": "The Unlicense",
+      "aliases": [],
+      "prior": 0.01
+    },
+    {
+      "canonical": "CC0",
+      "aliases": [
+        "Creative Commons Zero",
+        "CC0 1.0"
+      ],
+      "prior": 0.008
+    },
+    {
+      "canonical": "WTFPL",
+      "aliases": [
+        "Do What The F*ck You Want To Public License"
+      ],
+      "prior": 0.008
+    },
+    {
+      "canonical": "ISC License",
+      "aliases": [
+        "ISC"
+      ],
+      "prior": 0.006
+    },
+    {
+      "canonical": "CC BY",
+      "aliases": [
+        "Creative Commons Attribution",
+        "CC BY 4.0",
+        "Creative Commons"
+      ],
+      "prior": 0.006
+    },
+    {
+      "canonical": "CC BY-SA",
+      "aliases": [
+        "Creative Commons Attribution-ShareAlike",
+        "CC BY-SA 4.0"
+      ],
+      "prior": 0.0017
+    },
+    {
+      "canonical": "Eclipse Public License",
+      "aliases": [
+        "EPL",
+        "EPL 2.0"
+      ],
+      "prior": 0.004
+    },
+    {
+      "canonical": "Common Development and Distribution License",
+      "aliases": [
+        "CDDL"
+      ],
+      "prior": 0.0017
+    },
+    {
+      "canonical": "zlib License",
+      "aliases": [
+        "zlib",
+        "zlib/libpng license"
+      ],
+      "prior": 0.0017
+    },
+    {
+      "canonical": "Boost Software License",
+      "aliases": [
+        "Boost license",
+        "BSL-1.0"
+      ],
+      "prior": 0.0017
+    },
+    {
+      "canonical": "Artistic License",
+      "aliases": [
+        "Perl Artistic License",
+        "Artistic License 2.0"
+      ],
+      "prior": 0.0017
+    },
+    {
+      "canonical": "PostgreSQL License",
+      "aliases": [],
+      "prior": 0.0017
+    },
+    {
+      "canonical": "Python Software Foundation License",
+      "aliases": [
+        "PSF License",
+        "PSFL",
+        "Python license"
+      ],
+      "prior": 0.0017
+    },
+    {
+      "canonical": "PHP License",
+      "aliases": [],
+      "prior": 0.0017
+    },
+    {
+      "canonical": "OpenSSL License",
+      "aliases": [
+        "SSLeay License"
+      ],
+      "prior": 0.0017
+    },
+    {
+      "canonical": "Server Side Public License",
+      "aliases": [
+        "SSPL"
+      ],
+      "prior": 0.0017
+    },
+    {
+      "canonical": "Business Source License",
+      "aliases": [
+        "BUSL",
+        "BSL 1.1"
+      ],
+      "prior": 0.0017
+    },
+    {
+      "canonical": "Elastic License",
+      "aliases": [
+        "ELv2",
+        "Elastic License 2.0"
+      ],
+      "prior": 0.0017
+    },
+    {
+      "canonical": "Commons Clause",
+      "aliases": [],
+      "prior": 0.0017
+    },
+    {
+      "canonical": "Functional Source License",
+      "aliases": [
+        "FSL"
+      ],
+      "prior": 0.0017
+    },
+    {
+      "canonical": "PolyForm Noncommercial",
+      "aliases": [
+        "PolyForm",
+        "PolyForm Shield",
+        "PolyForm Small Business"
+      ],
+      "prior": 0.0017
+    },
+    {
+      "canonical": "European Union Public Licence",
+      "aliases": [
+        "EUPL"
+      ],
+      "prior": 0.0017
+    },
+    {
+      "canonical": "Microsoft Public License",
+      "aliases": [
+        "Ms-PL"
+      ],
+      "prior": 0.0017
+    },
+    {
+      "canonical": "Microsoft Reciprocal License",
+      "aliases": [
+        "Ms-RL"
+      ],
+      "prior": 0.0017
+    },
+    {
+      "canonical": "Zero-Clause BSD",
+      "aliases": [
+        "0BSD",
+        "BSD 0-clause"
+      ],
+      "prior": 0.0017
+    },
+    {
+      "canonical": "Academic Free License",
+      "aliases": [
+        "AFL"
+      ],
+      "prior": 0.0017
+    },
+    {
+      "canonical": "Open Software License",
+      "aliases": [
+        "OSL"
+      ],
+      "prior": 0.0017
+    },
+    {
+      "canonical": "Common Public License",
+      "aliases": [
+        "CPL"
+      ],
+      "prior": 0.0017
+    },
+    {
+      "canonical": "IBM Public License",
+      "aliases": [
+        "IPL"
+      ],
+      "prior": 0.0017
+    },
+    {
+      "canonical": "Sleepycat License",
+      "aliases": [],
+      "prior": 0.0017
+    },
+    {
+      "canonical": "X11 License",
+      "aliases": [
+        "MIT/X11"
+      ],
+      "prior": 0.0017
+    },
+    {
+      "canonical": "NCSA License",
+      "aliases": [
+        "University of Illinois/NCSA Open Source License"
+      ],
+      "prior": 0.0017
+    },
+    {
+      "canonical": "JSON License",
+      "aliases": [],
+      "prior": 0.0017
+    },
+    {
+      "canonical": "Beerware",
+      "aliases": [
+        "Beer-ware license"
+      ],
+      "prior": 0.0017
+    },
+    {
+      "canonical": "CeCILL",
+      "aliases": [],
+      "prior": 0.0017
+    },
+    {
+      "canonical": "MirOS License",
+      "aliases": [],
+      "prior": 0.0017
+    },
+    {
+      "canonical": "Fair License",
+      "aliases": [],
+      "prior": 0.0017
+    },
+    {
+      "canonical": "Anti 996 License",
+      "aliases": [
+        "996.ICU license"
+      ],
+      "prior": 0.0017
+    },
+    {
+      "canonical": "Hippocratic License",
+      "aliases": [],
+      "prior": 0.0017
+    },
+    {
+      "canonical": "Blue Oak Model License",
+      "aliases": [
+        "Blue Oak"
+      ],
+      "prior": 0.0017
+    },
+    {
+      "canonical": "SIL Open Font License",
+      "aliases": [
+        "OFL",
+        "Open Font License"
+      ],
+      "prior": 0.0017
+    },
+    {
+      "canonical": "GNU Free Documentation License",
+      "aliases": [
+        "GFDL",
+        "FDL"
+      ],
+      "prior": 0.0017
+    },
+    {
+      "canonical": "Universal Permissive License",
+      "aliases": [
+        "UPL"
+      ],
+      "prior": 0.0017
+    },
+    {
+      "canonical": "Vim License",
+      "aliases": [
+        "charityware"
+      ],
+      "prior": 0.0017
+    },
+    {
+      "canonical": "Educational Community License",
+      "aliases": [
+        "ECL"
+      ],
+      "prior": 0.0017
+    },
+    {
+      "canonical": "Zope Public License",
+      "aliases": [
+        "ZPL"
+      ],
+      "prior": 0.0017
+    },
+    {
+      "canonical": "Apple Public Source License",
+      "aliases": [
+        "APSL"
+      ],
+      "prior": 0.0017
+    },
+    {
+      "canonical": "Netscape Public License",
+      "aliases": [
+        "NPL"
+      ],
+      "prior": 0.0017
+    },
+    {
+      "canonical": "Q Public License",
+      "aliases": [
+        "QPL"
+      ],
+      "prior": 0.0017
+    },
+    {
+      "canonical": "Open Database License",
+      "aliases": [
+        "ODbL"
+      ],
+      "prior": 0.0017
+    },
+    {
+      "canonical": "Ruby License",
+      "aliases": [],
+      "prior": 0.0017
+    },
+    {
+      "canonical": "Fair Source License",
+      "aliases": [],
+      "prior": 0.0017
+    }
+  ],
+  "pearl": "JSON License",
+  "sources": [
+    "SPDX License List",
+    "OSI: Approved Licenses",
+    "GNU: Various Licenses and Comments about Them"
+  ],
+  "funFact": "The JSON License says the software shall be used for Good, not Evil, so Debian and Fedora treat it as non-free."
+}
