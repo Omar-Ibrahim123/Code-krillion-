@@ -1,0 +1,23 @@
+# Decisions
+
+One line per decision, newest last.
+
+- 2026-12-03 · Name is **Trench**; mechanics follow the rarest-answer genre, but name, art, copy and layout are original.
+- 2026-12-03 · Desktop first (designed at 1440 × 900); single column below 1024 px.
+- 2026-12-03 · 6 prompts a day (2 easy, 2 medium, 2 hard, all different categories), one answer each; points × 18 m = depth, max 10,800 m.
+- 2026-12-03 · The play screen never shows past answers; answers appear only on Results.
+- 2026-12-03 · Results show a Gaussian-smoothed curve of everyone's depth with a YOU marker and percentile.
+- 2026-12-03 · Owner added a **20-second clock per prompt**. Running out counts as Surface (0 m).
+- 2026-12-03 · The clock is server-side: `POST /api/start` starts it and is the only way to reveal the current prompt's text; answers later than 20 s + 2.5 s grace are surfaced. Each next prompt is started by the client after the sink animation, so a player who leaves between prompts doesn't lose time.
+- 2026-12-03 · Claude validation is optional. Without `ANTHROPIC_API_KEY`, answers not in the curated list (after aliases and autocorrect) are rejected with "Not on our charts".
+- 2026-12-03 · Lock check runs before the engine (not after it) so no LLM call is ever spent on a closed prompt. Same outcome as the spec's order.
+- 2026-12-03 · Autocorrect locks immediately, so there is no "Undo, I meant what I typed" after locking (it would break "no going back"). The player sees "Corrected to X".
+- 2026-12-03 · Autocorrect never corrects into a target key of 4 characters or fewer (keeps "javas" from becoming "Java"), on top of the spec's "keys of 4 or fewer are never corrected".
+- 2026-12-03 · A "choose" pick is accepted only if it was one of the options for the same text.
+- 2026-12-03 · Correction is "alias" whenever the text isn't the canonical name up to case ("quick sort" → alias, "QuickSort" → none).
+- 2026-12-03 · Schedule is deterministic from the date: bank split into cycles (pool size / 2 days); each cycle deals every prompt once with 6 distinct categories. `content/schedule.json` overrides specific dates.
+- 2026-12-03 · Prompt content is bundled at build time (`content/bank.generated.json`) and synced into Postgres lazily when a day is first used, so a deploy only needs migrations.
+- 2026-12-03 · Migrations run in `npm run build` when `DATABASE_URL` is set (Vercel + Neon).
+- 2026-12-03 · Player cookie secret falls back to a hash of `DATABASE_URL` when `PLAYER_COOKIE_SECRET` is unset, so the game works before secrets are configured.
+- 2026-12-03 · Live depth is fixed at commit time (`depth_live_m`); results rows show each answer's current share; rollover recomputes everything as final.
+- 2026-12-03 · Validator uses Claude Haiku 5.5 with structured output and effort "low". Haiku 5.5 rejects non-default temperature, so no temperature is sent.

@@ -13,7 +13,6 @@ export type SfxOptions = { depthM?: number; depthAddedM?: number; tier?: string 
 export type SfxLogEntry = { name: Sfx; muted: boolean; at: number };
 
 declare global {
-  // eslint-disable-next-line no-var
   var __trenchSfx: SfxLogEntry[] | undefined;
   interface Window {
     webkitAudioContext?: typeof AudioContext;
