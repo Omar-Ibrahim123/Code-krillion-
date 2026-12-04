@@ -1,0 +1,27 @@
+/* Trench design tokens. Colours are plain CSS variables; app/globals.css maps them to Tailwind utilities. */
+:root {
+  /* Water column, surface to bottom */
+  --surface: #0e4b5a;
+  --mid: #082a3a;
+  --deep: #03111c;
+  --trench: #010509;
+
+  /* Accents */
+  --cyan: #3ff2dc;
+  --violet: #9b7bff;
+  --coral: #ff7a8a;
+  --gold: #ffd36b;
+
+  /* Text. ink 18.5:1 on --trench, 8.8:1 on --surface; ink-dim 13.1:1 / 6.2:1. */
+  --ink: #eaf6f7;
+  --ink-dim: #b6d4d9;
+
+  /* Ambient light, 1 at the surface → 0.04 at 10,800 m. OceanBackground animates it. */
+  --light: 1;
+
+  /* Reef fish palette (decorative only, never text) */
+  --reef-amber: #e3a03f;
+  --reef-teal: #4fbfae;
+  --reef-coral: #e46f7e;
+  --reef-blue: #3f93b5;
+}

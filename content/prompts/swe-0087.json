@@ -1,0 +1,253 @@
+{
+  "id": "swe-0087",
+  "text": "Name a terminal text editor",
+  "category": "tools",
+  "difficulty": "medium",
+  "answerKind": "editor",
+  "validationRules": "A text editor that runs inside a terminal or console (full-screen or line-oriented). Editors that are GUI-only (VS Code, Sublime Text, Notepad) do not count; Emacs counts because it runs in a terminal.",
+  "forbidden": [
+    "editor",
+    "text editor",
+    "terminal"
+  ],
+  "seedAnswers": [
+    {
+      "canonical": "Vim",
+      "aliases": [
+        "vi improved"
+      ],
+      "prior": 0.3
+    },
+    {
+      "canonical": "Neovim",
+      "aliases": [
+        "nvim"
+      ],
+      "prior": 0.08
+    },
+    {
+      "canonical": "GNU Emacs",
+      "aliases": [
+        "Emacs",
+        "emacs -nw"
+      ],
+      "prior": 0.15
+    },
+    {
+      "canonical": "GNU nano",
+      "aliases": [
+        "nano"
+      ],
+      "prior": 0.15
+    },
+    {
+      "canonical": "vi",
+      "aliases": [],
+      "prior": 0.06
+    },
+    {
+      "canonical": "ed",
+      "aliases": [],
+      "prior": 0.01
+    },
+    {
+      "canonical": "Pico",
+      "aliases": [],
+      "prior": 0.005
+    },
+    {
+      "canonical": "micro",
+      "aliases": [],
+      "prior": 0.01
+    },
+    {
+      "canonical": "Helix",
+      "aliases": [
+        "hx"
+      ],
+      "prior": 0.01
+    },
+    {
+      "canonical": "Kakoune",
+      "aliases": [
+        "kak"
+      ],
+      "prior": 0.003
+    },
+    {
+      "canonical": "JOE",
+      "aliases": [
+        "Joe's Own Editor"
+      ],
+      "prior": 0.003
+    },
+    {
+      "canonical": "mg",
+      "aliases": [
+        "Micro GNU Emacs"
+      ],
+      "prior": 0.003
+    },
+    {
+      "canonical": "JED",
+      "aliases": [],
+      "prior": 0.003
+    },
+    {
+      "canonical": "ne",
+      "aliases": [
+        "nice editor"
+      ],
+      "prior": 0.003
+    },
+    {
+      "canonical": "Amp",
+      "aliases": [],
+      "prior": 0.003
+    },
+    {
+      "canonical": "Kilo",
+      "aliases": [],
+      "prior": 0.003
+    },
+    {
+      "canonical": "mcedit",
+      "aliases": [
+        "Midnight Commander editor"
+      ],
+      "prior": 0.003
+    },
+    {
+      "canonical": "vis",
+      "aliases": [],
+      "prior": 0.003
+    },
+    {
+      "canonical": "ex",
+      "aliases": [],
+      "prior": 0.003
+    },
+    {
+      "canonical": "Elvis",
+      "aliases": [],
+      "prior": 0.003
+    },
+    {
+      "canonical": "nvi",
+      "aliases": [],
+      "prior": 0.003
+    },
+    {
+      "canonical": "Vile",
+      "aliases": [
+        "vi like emacs"
+      ],
+      "prior": 0.003
+    },
+    {
+      "canonical": "JOVE",
+      "aliases": [
+        "Jonathan's Own Version of Emacs"
+      ],
+      "prior": 0.003
+    },
+    {
+      "canonical": "Zile",
+      "aliases": [],
+      "prior": 0.003
+    },
+    {
+      "canonical": "XEmacs",
+      "aliases": [],
+      "prior": 0.003
+    },
+    {
+      "canonical": "Ox",
+      "aliases": [],
+      "prior": 0.003
+    },
+    {
+      "canonical": "dte",
+      "aliases": [],
+      "prior": 0.003
+    },
+    {
+      "canonical": "Tilde",
+      "aliases": [],
+      "prior": 0.003
+    },
+    {
+      "canonical": "mle",
+      "aliases": [],
+      "prior": 0.003
+    },
+    {
+      "canonical": "Textadept",
+      "aliases": [],
+      "prior": 0.003
+    },
+    {
+      "canonical": "ee",
+      "aliases": [
+        "Easy Editor"
+      ],
+      "prior": 0.003
+    },
+    {
+      "canonical": "Lem",
+      "aliases": [],
+      "prior": 0.003
+    },
+    {
+      "canonical": "TECO",
+      "aliases": [
+        "Text Editor and Corrector"
+      ],
+      "prior": 0.003
+    },
+    {
+      "canonical": "edlin",
+      "aliases": [],
+      "prior": 0.003
+    },
+    {
+      "canonical": "MS-DOS Editor",
+      "aliases": [
+        "EDIT",
+        "edit.com"
+      ],
+      "prior": 0.003
+    },
+    {
+      "canonical": "Yi",
+      "aliases": [],
+      "prior": 0.003
+    },
+    {
+      "canonical": "le",
+      "aliases": [],
+      "prior": 0.003
+    },
+    {
+      "canonical": "aoeui",
+      "aliases": [],
+      "prior": 0.003
+    },
+    {
+      "canonical": "Diakonos",
+      "aliases": [],
+      "prior": 0.003
+    },
+    {
+      "canonical": "Mined",
+      "aliases": [],
+      "prior": 0.003
+    }
+  ],
+  "pearl": "TECO",
+  "sources": [
+    "Wikipedia: List of text editors",
+    "Wikipedia: Comparison of text editors"
+  ],
+  "funFact": "The original Emacs started in 1976 as a set of macros for TECO."
+}

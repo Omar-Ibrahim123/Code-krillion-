@@ -1,0 +1,164 @@
+{
+  "id": "swe-0082",
+  "text": "Name a Gang of Four design pattern",
+  "category": "design",
+  "difficulty": "medium",
+  "answerKind": "design-pattern",
+  "validationRules": "One of the 23 patterns catalogued in Design Patterns (Gamma, Helm, Johnson, Vlissides, 1994), or an 'also known as' name the book gives for one. Patterns from other catalogues (MVC, Repository, Dependency Injection) do not count.",
+  "forbidden": [
+    "pattern",
+    "design pattern",
+    "gang of four",
+    "gof"
+  ],
+  "seedAnswers": [
+    {
+      "canonical": "Singleton",
+      "aliases": [],
+      "prior": 0.22
+    },
+    {
+      "canonical": "Observer",
+      "aliases": [
+        "Publish-Subscribe",
+        "pub/sub",
+        "Dependents"
+      ],
+      "prior": 0.11
+    },
+    {
+      "canonical": "Factory Method",
+      "aliases": [
+        "Factory",
+        "Virtual Constructor",
+        "Factory pattern"
+      ],
+      "prior": 0.09
+    },
+    {
+      "canonical": "Strategy",
+      "aliases": [
+        "Policy"
+      ],
+      "prior": 0.07
+    },
+    {
+      "canonical": "Decorator",
+      "aliases": [],
+      "prior": 0.06
+    },
+    {
+      "canonical": "Adapter",
+      "aliases": [],
+      "prior": 0.06
+    },
+    {
+      "canonical": "Builder",
+      "aliases": [],
+      "prior": 0.05
+    },
+    {
+      "canonical": "Abstract Factory",
+      "aliases": [
+        "Kit"
+      ],
+      "prior": 0.02
+    },
+    {
+      "canonical": "Facade",
+      "aliases": [
+        "Façade"
+      ],
+      "prior": 0.03
+    },
+    {
+      "canonical": "Proxy",
+      "aliases": [
+        "Surrogate"
+      ],
+      "prior": 0.02
+    },
+    {
+      "canonical": "Command",
+      "aliases": [
+        "Action",
+        "Transaction"
+      ],
+      "prior": 0.02
+    },
+    {
+      "canonical": "Iterator",
+      "aliases": [
+        "Cursor"
+      ],
+      "prior": 0.02
+    },
+    {
+      "canonical": "Visitor",
+      "aliases": [],
+      "prior": 0.015
+    },
+    {
+      "canonical": "Composite",
+      "aliases": [],
+      "prior": 0.012
+    },
+    {
+      "canonical": "Prototype",
+      "aliases": [],
+      "prior": 0.01
+    },
+    {
+      "canonical": "State",
+      "aliases": [
+        "Objects for States"
+      ],
+      "prior": 0.01
+    },
+    {
+      "canonical": "Template Method",
+      "aliases": [],
+      "prior": 0.008
+    },
+    {
+      "canonical": "Chain of Responsibility",
+      "aliases": [],
+      "prior": 0.006
+    },
+    {
+      "canonical": "Mediator",
+      "aliases": [],
+      "prior": 0.005
+    },
+    {
+      "canonical": "Bridge",
+      "aliases": [
+        "Handle/Body"
+      ],
+      "prior": 0.004
+    },
+    {
+      "canonical": "Flyweight",
+      "aliases": [],
+      "prior": 0.004
+    },
+    {
+      "canonical": "Memento",
+      "aliases": [
+        "Token"
+      ],
+      "prior": 0.003
+    },
+    {
+      "canonical": "Interpreter",
+      "aliases": [],
+      "prior": 0.002
+    }
+  ],
+  "pearl": "Flyweight",
+  "sources": [
+    "Gamma, Helm, Johnson, Vlissides: Design Patterns (1994)",
+    "Wikipedia: Design Patterns"
+  ],
+  "funFact": "The Flyweight chapter's running example shares one object per character glyph across a whole document."
+}

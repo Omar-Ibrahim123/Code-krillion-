@@ -1,0 +1,202 @@
+{
+  "id": "swe-0088",
+  "text": "Name a Big-O complexity class",
+  "category": "cs-basics",
+  "difficulty": "medium",
+  "answerKind": "complexity-class",
+  "validationRules": "A standard asymptotic growth rate used in Big-O analysis, given by its name (linear) or its notation (O(n)). Specific algorithms and complexity-theory classes like P or NP do not count.",
+  "forbidden": [
+    "big o",
+    "big-o",
+    "complexity",
+    "o"
+  ],
+  "seedAnswers": [
+    {
+      "canonical": "Constant O(1)",
+      "aliases": [
+        "O(1)",
+        "constant",
+        "constant time"
+      ],
+      "prior": 0.2
+    },
+    {
+      "canonical": "Linear O(n)",
+      "aliases": [
+        "O(n)",
+        "linear",
+        "linear time",
+        "n"
+      ],
+      "prior": 0.15
+    },
+    {
+      "canonical": "Logarithmic O(log n)",
+      "aliases": [
+        "O(log n)",
+        "logarithmic",
+        "log n",
+        "log time"
+      ],
+      "prior": 0.12
+    },
+    {
+      "canonical": "Linearithmic O(n log n)",
+      "aliases": [
+        "O(n log n)",
+        "n log n",
+        "linearithmic",
+        "loglinear",
+        "quasilinear"
+      ],
+      "prior": 0.1
+    },
+    {
+      "canonical": "Quadratic O(n^2)",
+      "aliases": [
+        "O(n^2)",
+        "quadratic",
+        "n squared",
+        "n^2"
+      ],
+      "prior": 0.1
+    },
+    {
+      "canonical": "Cubic O(n^3)",
+      "aliases": [
+        "O(n^3)",
+        "cubic",
+        "n cubed",
+        "n^3"
+      ],
+      "prior": 0.03
+    },
+    {
+      "canonical": "Exponential O(2^n)",
+      "aliases": [
+        "O(2^n)",
+        "exponential",
+        "2^n",
+        "O(c^n)"
+      ],
+      "prior": 0.06
+    },
+    {
+      "canonical": "Factorial O(n!)",
+      "aliases": [
+        "factorial",
+        "O(n factorial)",
+        "n factorial"
+      ],
+      "prior": 0.04
+    },
+    {
+      "canonical": "Polynomial O(n^k)",
+      "aliases": [
+        "O(n^k)",
+        "O(n^c)",
+        "polynomial"
+      ],
+      "prior": 0.02
+    },
+    {
+      "canonical": "Square root O(√n)",
+      "aliases": [
+        "O(sqrt n)",
+        "square root",
+        "sqrt n",
+        "O(n^0.5)"
+      ],
+      "prior": 0.004
+    },
+    {
+      "canonical": "Double logarithmic O(log log n)",
+      "aliases": [
+        "O(log log n)",
+        "log log n",
+        "double logarithmic"
+      ],
+      "prior": 0.003
+    },
+    {
+      "canonical": "Polylogarithmic O((log n)^k)",
+      "aliases": [
+        "O(log^k n)",
+        "polylogarithmic",
+        "polylog"
+      ],
+      "prior": 0.003
+    },
+    {
+      "canonical": "Iterated logarithm O(log* n)",
+      "aliases": [
+        "O(log star n)",
+        "iterated logarithm",
+        "log star"
+      ],
+      "prior": 0.003
+    },
+    {
+      "canonical": "Inverse Ackermann O(α(n))",
+      "aliases": [
+        "O(alpha(n))",
+        "inverse Ackermann",
+        "alpha(n)"
+      ],
+      "prior": 0.003
+    },
+    {
+      "canonical": "Double exponential O(2^(2^n))",
+      "aliases": [
+        "double exponential",
+        "O(2^2^n)"
+      ],
+      "prior": 0.003
+    },
+    {
+      "canonical": "Quasi-polynomial O(2^(log n)^k)",
+      "aliases": [
+        "quasi-polynomial"
+      ],
+      "prior": 0.003
+    },
+    {
+      "canonical": "Subexponential",
+      "aliases": [],
+      "prior": 0.003
+    },
+    {
+      "canonical": "Sublinear O(o(n))",
+      "aliases": [
+        "sublinear"
+      ],
+      "prior": 0.003
+    },
+    {
+      "canonical": "Pseudo-polynomial",
+      "aliases": [],
+      "prior": 0.003
+    },
+    {
+      "canonical": "O(n log log n)",
+      "aliases": [
+        "n log log n"
+      ],
+      "prior": 0.003
+    },
+    {
+      "canonical": "O(n^2 log n)",
+      "aliases": [
+        "n^2 log n"
+      ],
+      "prior": 0.003
+    }
+  ],
+  "pearl": "Inverse Ackermann O(α(n))",
+  "sources": [
+    "Wikipedia: Big O notation",
+    "Wikipedia: Time complexity"
+  ],
+  "funFact": "Union-find with path compression and union by rank runs in inverse-Ackermann amortized time, which is at most 4 for any input that fits in the universe."
+}

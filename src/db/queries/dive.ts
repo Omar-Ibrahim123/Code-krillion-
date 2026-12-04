@@ -301,7 +301,7 @@ export async function expireIfNeeded(db: Db, playerId: string, date: string, now
   return r.kind === "surfaced";
 }
 
-export interface StoredAnswerRow {
+export type StoredAnswerRow = {
   slot: number;
   status: string;
   raw_text: string;
@@ -315,7 +315,7 @@ export interface StoredAnswerRow {
   prior: number | null;
   count: number | null;
   players: number | null;
-}
+};
 
 export async function getPlayerAnswers(db: Db, playerId: string, date: string): Promise<StoredAnswerRow[]> {
   const r = await db.execute<StoredAnswerRow>(sql`

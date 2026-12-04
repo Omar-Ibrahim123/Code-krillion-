@@ -159,3 +159,28 @@ export const AdminActionSchema = z.object({
 export const RolloverResponseSchema = z.object({ finalized: z.string(), answers: z.number().int() });
 
 export const ErrorResponseSchema = z.object({ error: z.string(), retryAfterMs: z.number().optional() });
+
+export const PracticeResponseSchema = z.object({
+  date: z.string(),
+  number: z.number().int(),
+  prompts: z.array(z.object({ slot: z.number().int(), id: z.string(), text: z.string(), category: z.string(), difficulty: z.string() })),
+});
+export type PracticeResponse = z.infer<typeof PracticeResponseSchema>;
+
+export const AdminQueueItemSchema = z.object({
+  verdictId: z.string(),
+  promptId: z.string(),
+  promptText: z.string(),
+  raw: z.string(),
+  inputKey: z.string(),
+  verdict: z.string(),
+  reason: z.string(),
+  confidence: z.number(),
+  createdAt: z.string(),
+  canonicals: z.array(z.object({ id: z.string(), display: z.string() })),
+});
+export const AdminQueueResponseSchema = z.object({
+  items: z.array(AdminQueueItemSchema),
+  frequentInvalid: z.array(z.object({ promptId: z.string(), promptText: z.string(), raw: z.string(), count: z.number().int() })),
+});
+export type AdminQueueResponse = z.infer<typeof AdminQueueResponseSchema>;

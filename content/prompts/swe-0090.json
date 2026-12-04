@@ -1,0 +1,376 @@
+{
+  "id": "swe-0090",
+  "text": "Name an HTTP request header",
+  "category": "web",
+  "difficulty": "medium",
+  "answerKind": "http-header",
+  "validationRules": "A header field a client sends in an HTTP request, standard or widely used non-standard (X-Forwarded-For). Response-only headers (Set-Cookie, Location, ETag) do not count.",
+  "forbidden": [
+    "header",
+    "http",
+    "request"
+  ],
+  "seedAnswers": [
+    {
+      "canonical": "Host",
+      "aliases": [],
+      "prior": 0.06
+    },
+    {
+      "canonical": "User-Agent",
+      "aliases": [
+        "UA"
+      ],
+      "prior": 0.1
+    },
+    {
+      "canonical": "Accept",
+      "aliases": [],
+      "prior": 0.05
+    },
+    {
+      "canonical": "Accept-Encoding",
+      "aliases": [],
+      "prior": 0.03
+    },
+    {
+      "canonical": "Accept-Language",
+      "aliases": [],
+      "prior": 0.02
+    },
+    {
+      "canonical": "Accept-Charset",
+      "aliases": [],
+      "prior": 0.003
+    },
+    {
+      "canonical": "Authorization",
+      "aliases": [
+        "Auth header"
+      ],
+      "prior": 0.12
+    },
+    {
+      "canonical": "Cookie",
+      "aliases": [],
+      "prior": 0.08
+    },
+    {
+      "canonical": "Content-Type",
+      "aliases": [],
+      "prior": 0.1
+    },
+    {
+      "canonical": "Content-Length",
+      "aliases": [],
+      "prior": 0.03
+    },
+    {
+      "canonical": "Content-Encoding",
+      "aliases": [],
+      "prior": 0.003
+    },
+    {
+      "canonical": "Content-Language",
+      "aliases": [],
+      "prior": 0.003
+    },
+    {
+      "canonical": "Cache-Control",
+      "aliases": [],
+      "prior": 0.02
+    },
+    {
+      "canonical": "Connection",
+      "aliases": [],
+      "prior": 0.008
+    },
+    {
+      "canonical": "Referer",
+      "aliases": [
+        "Referrer"
+      ],
+      "prior": 0.04
+    },
+    {
+      "canonical": "Origin",
+      "aliases": [],
+      "prior": 0.02
+    },
+    {
+      "canonical": "If-None-Match",
+      "aliases": [],
+      "prior": 0.006
+    },
+    {
+      "canonical": "If-Modified-Since",
+      "aliases": [],
+      "prior": 0.006
+    },
+    {
+      "canonical": "If-Match",
+      "aliases": [],
+      "prior": 0.003
+    },
+    {
+      "canonical": "If-Unmodified-Since",
+      "aliases": [],
+      "prior": 0.003
+    },
+    {
+      "canonical": "If-Range",
+      "aliases": [],
+      "prior": 0.003
+    },
+    {
+      "canonical": "Range",
+      "aliases": [],
+      "prior": 0.003
+    },
+    {
+      "canonical": "Upgrade",
+      "aliases": [],
+      "prior": 0.003
+    },
+    {
+      "canonical": "Pragma",
+      "aliases": [],
+      "prior": 0.003
+    },
+    {
+      "canonical": "Expect",
+      "aliases": [],
+      "prior": 0.003
+    },
+    {
+      "canonical": "From",
+      "aliases": [],
+      "prior": 0.003
+    },
+    {
+      "canonical": "TE",
+      "aliases": [],
+      "prior": 0.003
+    },
+    {
+      "canonical": "Trailer",
+      "aliases": [],
+      "prior": 0.003
+    },
+    {
+      "canonical": "Transfer-Encoding",
+      "aliases": [],
+      "prior": 0.003
+    },
+    {
+      "canonical": "Via",
+      "aliases": [],
+      "prior": 0.003
+    },
+    {
+      "canonical": "Max-Forwards",
+      "aliases": [],
+      "prior": 0.003
+    },
+    {
+      "canonical": "Proxy-Authorization",
+      "aliases": [],
+      "prior": 0.003
+    },
+    {
+      "canonical": "Forwarded",
+      "aliases": [],
+      "prior": 0.003
+    },
+    {
+      "canonical": "X-Forwarded-For",
+      "aliases": [
+        "XFF"
+      ],
+      "prior": 0.01
+    },
+    {
+      "canonical": "X-Forwarded-Host",
+      "aliases": [],
+      "prior": 0.003
+    },
+    {
+      "canonical": "X-Forwarded-Proto",
+      "aliases": [],
+      "prior": 0.003
+    },
+    {
+      "canonical": "X-Requested-With",
+      "aliases": [],
+      "prior": 0.003
+    },
+    {
+      "canonical": "X-Real-IP",
+      "aliases": [],
+      "prior": 0.003
+    },
+    {
+      "canonical": "DNT",
+      "aliases": [
+        "Do Not Track"
+      ],
+      "prior": 0.003
+    },
+    {
+      "canonical": "Sec-GPC",
+      "aliases": [
+        "Global Privacy Control"
+      ],
+      "prior": 0.003
+    },
+    {
+      "canonical": "Upgrade-Insecure-Requests",
+      "aliases": [],
+      "prior": 0.003
+    },
+    {
+      "canonical": "Sec-Fetch-Site",
+      "aliases": [],
+      "prior": 0.003
+    },
+    {
+      "canonical": "Sec-Fetch-Mode",
+      "aliases": [],
+      "prior": 0.003
+    },
+    {
+      "canonical": "Sec-Fetch-Dest",
+      "aliases": [],
+      "prior": 0.003
+    },
+    {
+      "canonical": "Sec-Fetch-User",
+      "aliases": [],
+      "prior": 0.003
+    },
+    {
+      "canonical": "Sec-CH-UA",
+      "aliases": [],
+      "prior": 0.003
+    },
+    {
+      "canonical": "Sec-WebSocket-Key",
+      "aliases": [],
+      "prior": 0.003
+    },
+    {
+      "canonical": "Sec-WebSocket-Version",
+      "aliases": [],
+      "prior": 0.003
+    },
+    {
+      "canonical": "Sec-WebSocket-Protocol",
+      "aliases": [],
+      "prior": 0.003
+    },
+    {
+      "canonical": "Sec-WebSocket-Extensions",
+      "aliases": [],
+      "prior": 0.003
+    },
+    {
+      "canonical": "Access-Control-Request-Method",
+      "aliases": [],
+      "prior": 0.003
+    },
+    {
+      "canonical": "Access-Control-Request-Headers",
+      "aliases": [],
+      "prior": 0.003
+    },
+    {
+      "canonical": "Date",
+      "aliases": [],
+      "prior": 0.003
+    },
+    {
+      "canonical": "Keep-Alive",
+      "aliases": [],
+      "prior": 0.003
+    },
+    {
+      "canonical": "Priority",
+      "aliases": [],
+      "prior": 0.003
+    },
+    {
+      "canonical": "Early-Data",
+      "aliases": [],
+      "prior": 0.003
+    },
+    {
+      "canonical": "Save-Data",
+      "aliases": [],
+      "prior": 0.003
+    },
+    {
+      "canonical": "Content-MD5",
+      "aliases": [],
+      "prior": 0.003
+    },
+    {
+      "canonical": "X-CSRF-Token",
+      "aliases": [
+        "X-XSRF-Token",
+        "CSRF token header"
+      ],
+      "prior": 0.003
+    },
+    {
+      "canonical": "X-Request-ID",
+      "aliases": [
+        "X-Correlation-ID",
+        "Request-Id"
+      ],
+      "prior": 0.003
+    },
+    {
+      "canonical": "X-API-Key",
+      "aliases": [
+        "API key header"
+      ],
+      "prior": 0.003
+    },
+    {
+      "canonical": "X-HTTP-Method-Override",
+      "aliases": [],
+      "prior": 0.003
+    },
+    {
+      "canonical": "Idempotency-Key",
+      "aliases": [],
+      "prior": 0.003
+    },
+    {
+      "canonical": "Prefer",
+      "aliases": [],
+      "prior": 0.003
+    },
+    {
+      "canonical": "Want-Digest",
+      "aliases": [],
+      "prior": 0.003
+    },
+    {
+      "canonical": "Content-Digest",
+      "aliases": [],
+      "prior": 0.003
+    },
+    {
+      "canonical": "Proxy-Connection",
+      "aliases": [],
+      "prior": 0.003
+    }
+  ],
+  "pearl": "Referer",
+  "sources": [
+    "MDN: HTTP headers",
+    "RFC 9110: HTTP Semantics"
+  ],
+  "funFact": "The Referer header is misspelled in the original HTTP specification, and the misspelling stuck."
+}

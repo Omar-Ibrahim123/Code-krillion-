@@ -33,12 +33,6 @@ export async function processDive(input: DiveInput, ctx: EngineCtx): Promise<Eng
   const { index } = ctx;
   const raw = cleanDisplay(input.text);
 
-  // Explicit choice from an ambiguous autocorrect.
-  if (input.choice) {
-    const c = index.canonicals.get(input.choice);
-    if (c) return { kind: "valid", canonicalId: c.id, display: c.display, correction: "autocorrect", correctedFrom: raw || undefined };
-  }
-
   // 1. Guard.
   if (!raw) return { kind: "invalid", reason: REASONS.empty };
   if (raw.length > INPUT_MAX_CHARS) return { kind: "invalid", reason: REASONS.tooLong };
@@ -49,6 +43,15 @@ export async function processDive(input: DiveInput, ctx: EngineCtx): Promise<Eng
   if (!key) return { kind: "invalid", reason: REASONS.empty };
   if (isAbusive(raw, key)) return { kind: "invalid", reason: REASONS.abusive };
   if (index.forbidden.has(key)) return { kind: "invalid", reason: REASONS.forbidden };
+
+  // Explicit pick from an earlier "choose" response: only one of the offered options.
+  if (input.choice) {
+    const ac = autocorrect(index, key);
+    if (ac.kind === "many" && ac.canonicalIds.includes(input.choice)) {
+      const c = index.canonicals.get(input.choice)!;
+      return { kind: "valid", canonicalId: c.id, display: c.display, correction: "autocorrect", correctedFrom: raw };
+    }
+  }
 
   // 3. Exact and alias lookup.
   const hit = lookupKey(index, ctx.globalAliases, key);
