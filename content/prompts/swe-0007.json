@@ -1,0 +1,527 @@
+{
+  "id": "swe-0007",
+  "text": "Name a frontend JavaScript framework or UI library",
+  "category": "web",
+  "difficulty": "easy",
+  "answerKind": "frontend-framework",
+  "validationRules": "A framework, meta-framework or UI component library used to build browser frontends with JavaScript or code compiled for the browser. Plain languages, bundlers and backend-only frameworks do not count.",
+  "forbidden": [
+    "javascript",
+    "js",
+    "framework",
+    "library",
+    "frontend",
+    "ui library"
+  ],
+  "seedAnswers": [
+    {
+      "canonical": "React",
+      "aliases": [
+        "react.js"
+      ],
+      "prior": 0.3099
+    },
+    {
+      "canonical": "Vue",
+      "aliases": [
+        "vuejs",
+        "vue 3"
+      ],
+      "prior": 0.1446
+    },
+    {
+      "canonical": "Angular",
+      "aliases": [
+        "angular 2"
+      ],
+      "prior": 0.124
+    },
+    {
+      "canonical": "AngularJS",
+      "aliases": [
+        "angular 1"
+      ],
+      "prior": 0.0155
+    },
+    {
+      "canonical": "Svelte",
+      "aliases": [],
+      "prior": 0.0517
+    },
+    {
+      "canonical": "SvelteKit",
+      "aliases": [],
+      "prior": 0.0052
+    },
+    {
+      "canonical": "Next.js",
+      "aliases": [
+        "next"
+      ],
+      "prior": 0.031
+    },
+    {
+      "canonical": "Nuxt",
+      "aliases": [
+        "nuxt.js"
+      ],
+      "prior": 0.0062
+    },
+    {
+      "canonical": "Remix",
+      "aliases": [],
+      "prior": 0.0031
+    },
+    {
+      "canonical": "Gatsby",
+      "aliases": [],
+      "prior": 0.0021
+    },
+    {
+      "canonical": "Astro",
+      "aliases": [],
+      "prior": 0.0041
+    },
+    {
+      "canonical": "SolidJS",
+      "aliases": [
+        "solid"
+      ],
+      "prior": 0.0103
+    },
+    {
+      "canonical": "Preact",
+      "aliases": [],
+      "prior": 0.0062
+    },
+    {
+      "canonical": "Ember.js",
+      "aliases": [
+        "ember"
+      ],
+      "prior": 0.0083
+    },
+    {
+      "canonical": "Backbone.js",
+      "aliases": [
+        "backbone"
+      ],
+      "prior": 0.0062
+    },
+    {
+      "canonical": "jQuery",
+      "aliases": [],
+      "prior": 0.0413
+    },
+    {
+      "canonical": "Alpine.js",
+      "aliases": [
+        "alpine"
+      ],
+      "prior": 0.0041
+    },
+    {
+      "canonical": "Lit",
+      "aliases": [
+        "lit-element",
+        "lit-html"
+      ],
+      "prior": 0.0021
+    },
+    {
+      "canonical": "Polymer",
+      "aliases": [],
+      "prior": 0.001
+    },
+    {
+      "canonical": "Stencil",
+      "aliases": [
+        "stenciljs"
+      ],
+      "prior": 0.001
+    },
+    {
+      "canonical": "Qwik",
+      "aliases": [],
+      "prior": 0.0021
+    },
+    {
+      "canonical": "Mithril",
+      "aliases": [
+        "mithril.js"
+      ],
+      "prior": 0.001
+    },
+    {
+      "canonical": "Inferno",
+      "aliases": [
+        "inferno.js"
+      ],
+      "prior": 0.001
+    },
+    {
+      "canonical": "Aurelia",
+      "aliases": [],
+      "prior": 0.001
+    },
+    {
+      "canonical": "Knockout.js",
+      "aliases": [
+        "knockout"
+      ],
+      "prior": 0.0021
+    },
+    {
+      "canonical": "Dojo Toolkit",
+      "aliases": [
+        "dojo"
+      ],
+      "prior": 0.001
+    },
+    {
+      "canonical": "Ext JS",
+      "aliases": [
+        "sencha ext js",
+        "sencha"
+      ],
+      "prior": 0.001
+    },
+    {
+      "canonical": "Meteor",
+      "aliases": [],
+      "prior": 0.0015
+    },
+    {
+      "canonical": "Marko",
+      "aliases": [],
+      "prior": 0.001
+    },
+    {
+      "canonical": "Riot.js",
+      "aliases": [
+        "riot"
+      ],
+      "prior": 0.001
+    },
+    {
+      "canonical": "Hyperapp",
+      "aliases": [],
+      "prior": 0.001
+    },
+    {
+      "canonical": "htmx",
+      "aliases": [],
+      "prior": 0.0083
+    },
+    {
+      "canonical": "Stimulus",
+      "aliases": [
+        "stimulusjs"
+      ],
+      "prior": 0.001
+    },
+    {
+      "canonical": "Hotwire",
+      "aliases": [
+        "turbo",
+        "turbolinks"
+      ],
+      "prior": 0.001
+    },
+    {
+      "canonical": "Elm",
+      "aliases": [],
+      "prior": 0.0021
+    },
+    {
+      "canonical": "Blazor",
+      "aliases": [],
+      "prior": 0.0031
+    },
+    {
+      "canonical": "Yew",
+      "aliases": [],
+      "prior": 0.001
+    },
+    {
+      "canonical": "Leptos",
+      "aliases": [],
+      "prior": 0.001
+    },
+    {
+      "canonical": "Dioxus",
+      "aliases": [],
+      "prior": 0.001
+    },
+    {
+      "canonical": "Material UI",
+      "aliases": [
+        "mui"
+      ],
+      "prior": 0.0052
+    },
+    {
+      "canonical": "Bootstrap",
+      "aliases": [
+        "twitter bootstrap"
+      ],
+      "prior": 0.0103
+    },
+    {
+      "canonical": "Tailwind CSS",
+      "aliases": [
+        "tailwind"
+      ],
+      "prior": 0.0083
+    },
+    {
+      "canonical": "Chakra UI",
+      "aliases": [
+        "chakra"
+      ],
+      "prior": 0.001
+    },
+    {
+      "canonical": "Ant Design",
+      "aliases": [
+        "antd"
+      ],
+      "prior": 0.001
+    },
+    {
+      "canonical": "Semantic UI",
+      "aliases": [],
+      "prior": 0.001
+    },
+    {
+      "canonical": "Foundation",
+      "aliases": [
+        "zurb foundation"
+      ],
+      "prior": 0.001
+    },
+    {
+      "canonical": "Bulma",
+      "aliases": [],
+      "prior": 0.001
+    },
+    {
+      "canonical": "Vuetify",
+      "aliases": [],
+      "prior": 0.001
+    },
+    {
+      "canonical": "Quasar",
+      "aliases": [],
+      "prior": 0.001
+    },
+    {
+      "canonical": "PrimeNG",
+      "aliases": [
+        "primereact",
+        "primevue",
+        "primefaces"
+      ],
+      "prior": 0.001
+    },
+    {
+      "canonical": "shadcn/ui",
+      "aliases": [
+        "shadcn"
+      ],
+      "prior": 0.0021
+    },
+    {
+      "canonical": "Radix UI",
+      "aliases": [
+        "radix"
+      ],
+      "prior": 0.001
+    },
+    {
+      "canonical": "Headless UI",
+      "aliases": [],
+      "prior": 0.001
+    },
+    {
+      "canonical": "Mantine",
+      "aliases": [],
+      "prior": 0.001
+    },
+    {
+      "canonical": "React Bootstrap",
+      "aliases": [],
+      "prior": 0.001
+    },
+    {
+      "canonical": "Blueprint",
+      "aliases": [
+        "blueprintjs"
+      ],
+      "prior": 0.001
+    },
+    {
+      "canonical": "Fluent UI",
+      "aliases": [],
+      "prior": 0.001
+    },
+    {
+      "canonical": "Element Plus",
+      "aliases": [
+        "element ui"
+      ],
+      "prior": 0.001
+    },
+    {
+      "canonical": "Ionic",
+      "aliases": [],
+      "prior": 0.001
+    },
+    {
+      "canonical": "Framework7",
+      "aliases": [],
+      "prior": 0.001
+    },
+    {
+      "canonical": "Onsen UI",
+      "aliases": [],
+      "prior": 0.001
+    },
+    {
+      "canonical": "jQuery UI",
+      "aliases": [],
+      "prior": 0.001
+    },
+    {
+      "canonical": "jQuery Mobile",
+      "aliases": [],
+      "prior": 0.001
+    },
+    {
+      "canonical": "YUI",
+      "aliases": [
+        "yahoo ui library"
+      ],
+      "prior": 0.001
+    },
+    {
+      "canonical": "MooTools",
+      "aliases": [],
+      "prior": 0.001
+    },
+    {
+      "canonical": "Prototype",
+      "aliases": [
+        "prototype.js"
+      ],
+      "prior": 0.001
+    },
+    {
+      "canonical": "script.aculo.us",
+      "aliases": [],
+      "prior": 0.001
+    },
+    {
+      "canonical": "Vaadin",
+      "aliases": [],
+      "prior": 0.001
+    },
+    {
+      "canonical": "Google Web Toolkit",
+      "aliases": [
+        "gwt"
+      ],
+      "prior": 0.001
+    },
+    {
+      "canonical": "Cycle.js",
+      "aliases": [],
+      "prior": 0.001
+    },
+    {
+      "canonical": "Choo",
+      "aliases": [],
+      "prior": 0.001
+    },
+    {
+      "canonical": "Ractive.js",
+      "aliases": [
+        "ractive"
+      ],
+      "prior": 0.001
+    },
+    {
+      "canonical": "SproutCore",
+      "aliases": [],
+      "prior": 0.001
+    },
+    {
+      "canonical": "Enyo",
+      "aliases": [],
+      "prior": 0.001
+    },
+    {
+      "canonical": "Kendo UI",
+      "aliases": [],
+      "prior": 0.001
+    },
+    {
+      "canonical": "Webix",
+      "aliases": [],
+      "prior": 0.001
+    },
+    {
+      "canonical": "React Native",
+      "aliases": [],
+      "prior": 0.0031
+    },
+    {
+      "canonical": "NativeScript",
+      "aliases": [],
+      "prior": 0.001
+    },
+    {
+      "canonical": "Analog",
+      "aliases": [],
+      "prior": 0.001
+    },
+    {
+      "canonical": "SolidStart",
+      "aliases": [],
+      "prior": 0.001
+    },
+    {
+      "canonical": "Fresh",
+      "aliases": [],
+      "prior": 0.001
+    },
+    {
+      "canonical": "Petite-vue",
+      "aliases": [],
+      "prior": 0.001
+    },
+    {
+      "canonical": "Million.js",
+      "aliases": [
+        "million"
+      ],
+      "prior": 0.001
+    },
+    {
+      "canonical": "Redux",
+      "aliases": [],
+      "prior": 0.001
+    },
+    {
+      "canonical": "Hyperscript",
+      "aliases": [],
+      "prior": 0.001
+    }
+  ],
+  "pearl": "Mithril",
+  "sources": [
+    "State of JS survey",
+    "Wikipedia: Comparison of JavaScript-based web frameworks"
+  ],
+  "funFact": "jQuery still ships on a large share of the web, long after its obituaries were written."
+}

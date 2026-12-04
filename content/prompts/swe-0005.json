@@ -1,0 +1,949 @@
+{
+  "id": "swe-0005",
+  "text": "Name a Linux shell command",
+  "category": "tools",
+  "difficulty": "easy",
+  "answerKind": "shell-command",
+  "validationRules": "A command or shell builtin commonly available on Linux systems (coreutils, util-linux, procps, common networking and package tools, shell builtins). Command names only; flags and full pipelines do not count.",
+  "forbidden": [
+    "command",
+    "linux",
+    "shell command",
+    "terminal",
+    "cli",
+    "unix"
+  ],
+  "seedAnswers": [
+    {
+      "canonical": "ls",
+      "aliases": [],
+      "prior": 0.1303
+    },
+    {
+      "canonical": "cd",
+      "aliases": [],
+      "prior": 0.0931
+    },
+    {
+      "canonical": "pwd",
+      "aliases": [],
+      "prior": 0.0279
+    },
+    {
+      "canonical": "mkdir",
+      "aliases": [],
+      "prior": 0.0279
+    },
+    {
+      "canonical": "rmdir",
+      "aliases": [],
+      "prior": 0.0028
+    },
+    {
+      "canonical": "rm",
+      "aliases": [],
+      "prior": 0.0372
+    },
+    {
+      "canonical": "cp",
+      "aliases": [],
+      "prior": 0.0186
+    },
+    {
+      "canonical": "mv",
+      "aliases": [],
+      "prior": 0.014
+    },
+    {
+      "canonical": "touch",
+      "aliases": [],
+      "prior": 0.014
+    },
+    {
+      "canonical": "cat",
+      "aliases": [],
+      "prior": 0.0279
+    },
+    {
+      "canonical": "less",
+      "aliases": [],
+      "prior": 0.0047
+    },
+    {
+      "canonical": "more",
+      "aliases": [],
+      "prior": 0.0019
+    },
+    {
+      "canonical": "head",
+      "aliases": [],
+      "prior": 0.0047
+    },
+    {
+      "canonical": "tail",
+      "aliases": [],
+      "prior": 0.0074
+    },
+    {
+      "canonical": "grep",
+      "aliases": [],
+      "prior": 0.0745
+    },
+    {
+      "canonical": "find",
+      "aliases": [],
+      "prior": 0.014
+    },
+    {
+      "canonical": "locate",
+      "aliases": [],
+      "prior": 0.001
+    },
+    {
+      "canonical": "which",
+      "aliases": [],
+      "prior": 0.0028
+    },
+    {
+      "canonical": "whereis",
+      "aliases": [],
+      "prior": 0.001
+    },
+    {
+      "canonical": "man",
+      "aliases": [],
+      "prior": 0.0093
+    },
+    {
+      "canonical": "info",
+      "aliases": [],
+      "prior": 0.001
+    },
+    {
+      "canonical": "echo",
+      "aliases": [],
+      "prior": 0.014
+    },
+    {
+      "canonical": "printf",
+      "aliases": [],
+      "prior": 0.001
+    },
+    {
+      "canonical": "chmod",
+      "aliases": [],
+      "prior": 0.0233
+    },
+    {
+      "canonical": "chown",
+      "aliases": [],
+      "prior": 0.0074
+    },
+    {
+      "canonical": "chgrp",
+      "aliases": [],
+      "prior": 0.001
+    },
+    {
+      "canonical": "ln",
+      "aliases": [],
+      "prior": 0.0019
+    },
+    {
+      "canonical": "ps",
+      "aliases": [],
+      "prior": 0.0093
+    },
+    {
+      "canonical": "top",
+      "aliases": [],
+      "prior": 0.0093
+    },
+    {
+      "canonical": "htop",
+      "aliases": [],
+      "prior": 0.0047
+    },
+    {
+      "canonical": "kill",
+      "aliases": [],
+      "prior": 0.014
+    },
+    {
+      "canonical": "killall",
+      "aliases": [],
+      "prior": 0.0019
+    },
+    {
+      "canonical": "pkill",
+      "aliases": [],
+      "prior": 0.001
+    },
+    {
+      "canonical": "pgrep",
+      "aliases": [],
+      "prior": 0.001
+    },
+    {
+      "canonical": "nohup",
+      "aliases": [],
+      "prior": 0.001
+    },
+    {
+      "canonical": "jobs",
+      "aliases": [],
+      "prior": 0.001
+    },
+    {
+      "canonical": "bg",
+      "aliases": [],
+      "prior": 0.001
+    },
+    {
+      "canonical": "fg",
+      "aliases": [],
+      "prior": 0.001
+    },
+    {
+      "canonical": "df",
+      "aliases": [],
+      "prior": 0.0028
+    },
+    {
+      "canonical": "du",
+      "aliases": [],
+      "prior": 0.0028
+    },
+    {
+      "canonical": "free",
+      "aliases": [],
+      "prior": 0.001
+    },
+    {
+      "canonical": "uname",
+      "aliases": [],
+      "prior": 0.0019
+    },
+    {
+      "canonical": "uptime",
+      "aliases": [],
+      "prior": 0.001
+    },
+    {
+      "canonical": "whoami",
+      "aliases": [],
+      "prior": 0.0056
+    },
+    {
+      "canonical": "who",
+      "aliases": [],
+      "prior": 0.001
+    },
+    {
+      "canonical": "id",
+      "aliases": [],
+      "prior": 0.001
+    },
+    {
+      "canonical": "sudo",
+      "aliases": [],
+      "prior": 0.0372
+    },
+    {
+      "canonical": "su",
+      "aliases": [],
+      "prior": 0.0028
+    },
+    {
+      "canonical": "passwd",
+      "aliases": [],
+      "prior": 0.001
+    },
+    {
+      "canonical": "useradd",
+      "aliases": [],
+      "prior": 0.001
+    },
+    {
+      "canonical": "usermod",
+      "aliases": [],
+      "prior": 0.001
+    },
+    {
+      "canonical": "tar",
+      "aliases": [],
+      "prior": 0.0074
+    },
+    {
+      "canonical": "gzip",
+      "aliases": [],
+      "prior": 0.0019
+    },
+    {
+      "canonical": "gunzip",
+      "aliases": [],
+      "prior": 0.001
+    },
+    {
+      "canonical": "zip",
+      "aliases": [],
+      "prior": 0.001
+    },
+    {
+      "canonical": "unzip",
+      "aliases": [],
+      "prior": 0.001
+    },
+    {
+      "canonical": "xz",
+      "aliases": [],
+      "prior": 0.001
+    },
+    {
+      "canonical": "ssh",
+      "aliases": [],
+      "prior": 0.0093
+    },
+    {
+      "canonical": "scp",
+      "aliases": [],
+      "prior": 0.0028
+    },
+    {
+      "canonical": "sftp",
+      "aliases": [],
+      "prior": 0.001
+    },
+    {
+      "canonical": "rsync",
+      "aliases": [],
+      "prior": 0.0019
+    },
+    {
+      "canonical": "curl",
+      "aliases": [],
+      "prior": 0.0074
+    },
+    {
+      "canonical": "wget",
+      "aliases": [],
+      "prior": 0.0037
+    },
+    {
+      "canonical": "ping",
+      "aliases": [],
+      "prior": 0.0047
+    },
+    {
+      "canonical": "traceroute",
+      "aliases": [],
+      "prior": 0.001
+    },
+    {
+      "canonical": "ifconfig",
+      "aliases": [],
+      "prior": 0.0019
+    },
+    {
+      "canonical": "ip",
+      "aliases": [
+        "ip addr",
+        "ip a"
+      ],
+      "prior": 0.001
+    },
+    {
+      "canonical": "netstat",
+      "aliases": [],
+      "prior": 0.001
+    },
+    {
+      "canonical": "dig",
+      "aliases": [],
+      "prior": 0.001
+    },
+    {
+      "canonical": "nslookup",
+      "aliases": [],
+      "prior": 0.001
+    },
+    {
+      "canonical": "hostname",
+      "aliases": [],
+      "prior": 0.001
+    },
+    {
+      "canonical": "sed",
+      "aliases": [],
+      "prior": 0.0074
+    },
+    {
+      "canonical": "awk",
+      "aliases": [],
+      "prior": 0.0074
+    },
+    {
+      "canonical": "sort",
+      "aliases": [],
+      "prior": 0.0019
+    },
+    {
+      "canonical": "uniq",
+      "aliases": [],
+      "prior": 0.001
+    },
+    {
+      "canonical": "wc",
+      "aliases": [],
+      "prior": 0.0019
+    },
+    {
+      "canonical": "cut",
+      "aliases": [],
+      "prior": 0.001
+    },
+    {
+      "canonical": "tr",
+      "aliases": [],
+      "prior": 0.001
+    },
+    {
+      "canonical": "paste",
+      "aliases": [],
+      "prior": 0.001
+    },
+    {
+      "canonical": "join",
+      "aliases": [],
+      "prior": 0.001
+    },
+    {
+      "canonical": "diff",
+      "aliases": [],
+      "prior": 0.0019
+    },
+    {
+      "canonical": "cmp",
+      "aliases": [],
+      "prior": 0.001
+    },
+    {
+      "canonical": "tee",
+      "aliases": [],
+      "prior": 0.001
+    },
+    {
+      "canonical": "xargs",
+      "aliases": [],
+      "prior": 0.0019
+    },
+    {
+      "canonical": "env",
+      "aliases": [],
+      "prior": 0.001
+    },
+    {
+      "canonical": "export",
+      "aliases": [],
+      "prior": 0.0019
+    },
+    {
+      "canonical": "alias",
+      "aliases": [],
+      "prior": 0.001
+    },
+    {
+      "canonical": "unalias",
+      "aliases": [],
+      "prior": 0.001
+    },
+    {
+      "canonical": "history",
+      "aliases": [],
+      "prior": 0.0019
+    },
+    {
+      "canonical": "clear",
+      "aliases": [],
+      "prior": 0.0047
+    },
+    {
+      "canonical": "date",
+      "aliases": [],
+      "prior": 0.001
+    },
+    {
+      "canonical": "cal",
+      "aliases": [],
+      "prior": 0.001
+    },
+    {
+      "canonical": "sleep",
+      "aliases": [],
+      "prior": 0.001
+    },
+    {
+      "canonical": "watch",
+      "aliases": [],
+      "prior": 0.001
+    },
+    {
+      "canonical": "time",
+      "aliases": [],
+      "prior": 0.001
+    },
+    {
+      "canonical": "crontab",
+      "aliases": [],
+      "prior": 0.001
+    },
+    {
+      "canonical": "systemctl",
+      "aliases": [],
+      "prior": 0.0028
+    },
+    {
+      "canonical": "journalctl",
+      "aliases": [],
+      "prior": 0.001
+    },
+    {
+      "canonical": "mount",
+      "aliases": [],
+      "prior": 0.001
+    },
+    {
+      "canonical": "umount",
+      "aliases": [],
+      "prior": 0.001
+    },
+    {
+      "canonical": "lsblk",
+      "aliases": [],
+      "prior": 0.001
+    },
+    {
+      "canonical": "fdisk",
+      "aliases": [],
+      "prior": 0.001
+    },
+    {
+      "canonical": "mkfs",
+      "aliases": [],
+      "prior": 0.001
+    },
+    {
+      "canonical": "fsck",
+      "aliases": [],
+      "prior": 0.001
+    },
+    {
+      "canonical": "dd",
+      "aliases": [],
+      "prior": 0.001
+    },
+    {
+      "canonical": "chroot",
+      "aliases": [],
+      "prior": 0.001
+    },
+    {
+      "canonical": "lsof",
+      "aliases": [],
+      "prior": 0.001
+    },
+    {
+      "canonical": "strace",
+      "aliases": [],
+      "prior": 0.001
+    },
+    {
+      "canonical": "dmesg",
+      "aliases": [],
+      "prior": 0.001
+    },
+    {
+      "canonical": "lscpu",
+      "aliases": [],
+      "prior": 0.001
+    },
+    {
+      "canonical": "lsusb",
+      "aliases": [],
+      "prior": 0.001
+    },
+    {
+      "canonical": "lspci",
+      "aliases": [],
+      "prior": 0.001
+    },
+    {
+      "canonical": "shutdown",
+      "aliases": [],
+      "prior": 0.001
+    },
+    {
+      "canonical": "reboot",
+      "aliases": [],
+      "prior": 0.001
+    },
+    {
+      "canonical": "exit",
+      "aliases": [],
+      "prior": 0.001
+    },
+    {
+      "canonical": "source",
+      "aliases": [],
+      "prior": 0.001
+    },
+    {
+      "canonical": "file",
+      "aliases": [],
+      "prior": 0.001
+    },
+    {
+      "canonical": "stat",
+      "aliases": [],
+      "prior": 0.001
+    },
+    {
+      "canonical": "basename",
+      "aliases": [],
+      "prior": 0.001
+    },
+    {
+      "canonical": "dirname",
+      "aliases": [],
+      "prior": 0.001
+    },
+    {
+      "canonical": "md5sum",
+      "aliases": [],
+      "prior": 0.001
+    },
+    {
+      "canonical": "sha256sum",
+      "aliases": [],
+      "prior": 0.001
+    },
+    {
+      "canonical": "base64",
+      "aliases": [],
+      "prior": 0.001
+    },
+    {
+      "canonical": "hexdump",
+      "aliases": [],
+      "prior": 0.001
+    },
+    {
+      "canonical": "xxd",
+      "aliases": [],
+      "prior": 0.001
+    },
+    {
+      "canonical": "strings",
+      "aliases": [],
+      "prior": 0.001
+    },
+    {
+      "canonical": "column",
+      "aliases": [],
+      "prior": 0.001
+    },
+    {
+      "canonical": "split",
+      "aliases": [],
+      "prior": 0.001
+    },
+    {
+      "canonical": "shuf",
+      "aliases": [],
+      "prior": 0.001
+    },
+    {
+      "canonical": "seq",
+      "aliases": [],
+      "prior": 0.001
+    },
+    {
+      "canonical": "yes",
+      "aliases": [],
+      "prior": 0.001
+    },
+    {
+      "canonical": "true",
+      "aliases": [],
+      "prior": 0.001
+    },
+    {
+      "canonical": "false",
+      "aliases": [],
+      "prior": 0.001
+    },
+    {
+      "canonical": "test",
+      "aliases": [],
+      "prior": 0.001
+    },
+    {
+      "canonical": "expr",
+      "aliases": [],
+      "prior": 0.001
+    },
+    {
+      "canonical": "bc",
+      "aliases": [],
+      "prior": 0.001
+    },
+    {
+      "canonical": "tac",
+      "aliases": [],
+      "prior": 0.001
+    },
+    {
+      "canonical": "vi",
+      "aliases": [],
+      "prior": 0.0028
+    },
+    {
+      "canonical": "vim",
+      "aliases": [],
+      "prior": 0.0093
+    },
+    {
+      "canonical": "nano",
+      "aliases": [],
+      "prior": 0.0047
+    },
+    {
+      "canonical": "screen",
+      "aliases": [],
+      "prior": 0.001
+    },
+    {
+      "canonical": "tmux",
+      "aliases": [],
+      "prior": 0.001
+    },
+    {
+      "canonical": "apt",
+      "aliases": [],
+      "prior": 0.0047
+    },
+    {
+      "canonical": "apt-get",
+      "aliases": [],
+      "prior": 0.0028
+    },
+    {
+      "canonical": "yum",
+      "aliases": [],
+      "prior": 0.001
+    },
+    {
+      "canonical": "dnf",
+      "aliases": [],
+      "prior": 0.001
+    },
+    {
+      "canonical": "pacman",
+      "aliases": [],
+      "prior": 0.001
+    },
+    {
+      "canonical": "zypper",
+      "aliases": [],
+      "prior": 0.001
+    },
+    {
+      "canonical": "rpm",
+      "aliases": [],
+      "prior": 0.001
+    },
+    {
+      "canonical": "dpkg",
+      "aliases": [],
+      "prior": 0.001
+    },
+    {
+      "canonical": "snap",
+      "aliases": [],
+      "prior": 0.001
+    },
+    {
+      "canonical": "make",
+      "aliases": [],
+      "prior": 0.001
+    },
+    {
+      "canonical": "gcc",
+      "aliases": [],
+      "prior": 0.001
+    },
+    {
+      "canonical": "ssh-keygen",
+      "aliases": [],
+      "prior": 0.001
+    },
+    {
+      "canonical": "gpg",
+      "aliases": [],
+      "prior": 0.001
+    },
+    {
+      "canonical": "openssl",
+      "aliases": [],
+      "prior": 0.001
+    },
+    {
+      "canonical": "iptables",
+      "aliases": [],
+      "prior": 0.001
+    },
+    {
+      "canonical": "ufw",
+      "aliases": [],
+      "prior": 0.001
+    },
+    {
+      "canonical": "telnet",
+      "aliases": [],
+      "prior": 0.001
+    },
+    {
+      "canonical": "ftp",
+      "aliases": [],
+      "prior": 0.001
+    },
+    {
+      "canonical": "tree",
+      "aliases": [],
+      "prior": 0.001
+    },
+    {
+      "canonical": "last",
+      "aliases": [],
+      "prior": 0.001
+    },
+    {
+      "canonical": "finger",
+      "aliases": [],
+      "prior": 0.001
+    },
+    {
+      "canonical": "visudo",
+      "aliases": [],
+      "prior": 0.001
+    },
+    {
+      "canonical": "umask",
+      "aliases": [],
+      "prior": 0.001
+    },
+    {
+      "canonical": "ulimit",
+      "aliases": [],
+      "prior": 0.001
+    },
+    {
+      "canonical": "sync",
+      "aliases": [],
+      "prior": 0.001
+    },
+    {
+      "canonical": "parted",
+      "aliases": [],
+      "prior": 0.001
+    },
+    {
+      "canonical": "iostat",
+      "aliases": [],
+      "prior": 0.001
+    },
+    {
+      "canonical": "vmstat",
+      "aliases": [],
+      "prior": 0.001
+    },
+    {
+      "canonical": "nproc",
+      "aliases": [],
+      "prior": 0.001
+    },
+    {
+      "canonical": "printenv",
+      "aliases": [],
+      "prior": 0.001
+    },
+    {
+      "canonical": "ldd",
+      "aliases": [],
+      "prior": 0.001
+    },
+    {
+      "canonical": "objdump",
+      "aliases": [],
+      "prior": 0.001
+    },
+    {
+      "canonical": "shred",
+      "aliases": [],
+      "prior": 0.001
+    },
+    {
+      "canonical": "pidof",
+      "aliases": [],
+      "prior": 0.001
+    },
+    {
+      "canonical": "pstree",
+      "aliases": [],
+      "prior": 0.001
+    },
+    {
+      "canonical": "timeout",
+      "aliases": [],
+      "prior": 0.001
+    },
+    {
+      "canonical": "bash",
+      "aliases": [],
+      "prior": 0.0019
+    },
+    {
+      "canonical": "sh",
+      "aliases": [],
+      "prior": 0.001
+    },
+    {
+      "canonical": "zsh",
+      "aliases": [],
+      "prior": 0.001
+    },
+    {
+      "canonical": "git",
+      "aliases": [],
+      "prior": 0.0028
+    },
+    {
+      "canonical": "jq",
+      "aliases": [],
+      "prior": 0.001
+    },
+    {
+      "canonical": "nc",
+      "aliases": [
+        "netcat"
+      ],
+      "prior": 0.001
+    }
+  ],
+  "pearl": "tac",
+  "sources": [
+    "GNU coreutils manual",
+    "man7.org: Linux man pages"
+  ],
+  "funFact": "tac is cat spelled backwards, and prints files last line first."
+}

@@ -1,0 +1,550 @@
+{
+  "id": "swe-0002",
+  "text": "Name an HTTP status code (number or name)",
+  "category": "web",
+  "difficulty": "easy",
+  "answerKind": "http-status",
+  "validationRules": "A status code registered in the IANA HTTP Status Code Registry, given as its number, its reason phrase or both. 418 I'm a teapot also counts. Unregistered vendor codes do not.",
+  "forbidden": [
+    "http",
+    "status",
+    "status code",
+    "code",
+    "error",
+    "http status"
+  ],
+  "seedAnswers": [
+    {
+      "canonical": "100 Continue",
+      "aliases": [
+        "100",
+        "continue"
+      ],
+      "prior": 0.0041
+    },
+    {
+      "canonical": "101 Switching Protocols",
+      "aliases": [
+        "101",
+        "switching protocols"
+      ],
+      "prior": 0.0041
+    },
+    {
+      "canonical": "102 Processing",
+      "aliases": [
+        "102",
+        "processing"
+      ],
+      "prior": 0.001
+    },
+    {
+      "canonical": "103 Early Hints",
+      "aliases": [
+        "103",
+        "early hints"
+      ],
+      "prior": 0.001
+    },
+    {
+      "canonical": "104 Upload Resumption Supported",
+      "aliases": [
+        "104",
+        "upload resumption supported"
+      ],
+      "prior": 0.001
+    },
+    {
+      "canonical": "200 OK",
+      "aliases": [
+        "200",
+        "ok"
+      ],
+      "prior": 0.2264
+    },
+    {
+      "canonical": "201 Created",
+      "aliases": [
+        "201",
+        "created"
+      ],
+      "prior": 0.0206
+    },
+    {
+      "canonical": "202 Accepted",
+      "aliases": [
+        "202",
+        "accepted"
+      ],
+      "prior": 0.0062
+    },
+    {
+      "canonical": "203 Non-Authoritative Information",
+      "aliases": [
+        "203",
+        "non-authoritative information",
+        "non authoritative info"
+      ],
+      "prior": 0.001
+    },
+    {
+      "canonical": "204 No Content",
+      "aliases": [
+        "204",
+        "no content"
+      ],
+      "prior": 0.0103
+    },
+    {
+      "canonical": "205 Reset Content",
+      "aliases": [
+        "205",
+        "reset content"
+      ],
+      "prior": 0.001
+    },
+    {
+      "canonical": "206 Partial Content",
+      "aliases": [
+        "206",
+        "partial content"
+      ],
+      "prior": 0.0021
+    },
+    {
+      "canonical": "207 Multi-Status",
+      "aliases": [
+        "207",
+        "multi-status"
+      ],
+      "prior": 0.001
+    },
+    {
+      "canonical": "208 Already Reported",
+      "aliases": [
+        "208",
+        "already reported"
+      ],
+      "prior": 0.001
+    },
+    {
+      "canonical": "226 IM Used",
+      "aliases": [
+        "226",
+        "im used"
+      ],
+      "prior": 0.001
+    },
+    {
+      "canonical": "300 Multiple Choices",
+      "aliases": [
+        "300",
+        "multiple choices"
+      ],
+      "prior": 0.001
+    },
+    {
+      "canonical": "301 Moved Permanently",
+      "aliases": [
+        "301",
+        "moved permanently"
+      ],
+      "prior": 0.0206
+    },
+    {
+      "canonical": "302 Found",
+      "aliases": [
+        "302",
+        "found",
+        "moved temporarily"
+      ],
+      "prior": 0.0103
+    },
+    {
+      "canonical": "303 See Other",
+      "aliases": [
+        "303",
+        "see other"
+      ],
+      "prior": 0.001
+    },
+    {
+      "canonical": "304 Not Modified",
+      "aliases": [
+        "304",
+        "not modified"
+      ],
+      "prior": 0.0051
+    },
+    {
+      "canonical": "305 Use Proxy",
+      "aliases": [
+        "305",
+        "use proxy"
+      ],
+      "prior": 0.001
+    },
+    {
+      "canonical": "306 Switch Proxy",
+      "aliases": [
+        "306",
+        "switch proxy",
+        "306 unused"
+      ],
+      "prior": 0.001
+    },
+    {
+      "canonical": "307 Temporary Redirect",
+      "aliases": [
+        "307",
+        "temporary redirect"
+      ],
+      "prior": 0.0021
+    },
+    {
+      "canonical": "308 Permanent Redirect",
+      "aliases": [
+        "308",
+        "permanent redirect"
+      ],
+      "prior": 0.001
+    },
+    {
+      "canonical": "400 Bad Request",
+      "aliases": [
+        "400",
+        "bad request"
+      ],
+      "prior": 0.0309
+    },
+    {
+      "canonical": "401 Unauthorized",
+      "aliases": [
+        "401",
+        "unauthorized",
+        "unauthorised"
+      ],
+      "prior": 0.0412
+    },
+    {
+      "canonical": "402 Payment Required",
+      "aliases": [
+        "402",
+        "payment required"
+      ],
+      "prior": 0.0031
+    },
+    {
+      "canonical": "403 Forbidden",
+      "aliases": [
+        "403",
+        "forbidden"
+      ],
+      "prior": 0.0412
+    },
+    {
+      "canonical": "404 Not Found",
+      "aliases": [
+        "404",
+        "not found",
+        "page not found"
+      ],
+      "prior": 0.2264
+    },
+    {
+      "canonical": "405 Method Not Allowed",
+      "aliases": [
+        "405",
+        "method not allowed"
+      ],
+      "prior": 0.0051
+    },
+    {
+      "canonical": "406 Not Acceptable",
+      "aliases": [
+        "406",
+        "not acceptable"
+      ],
+      "prior": 0.001
+    },
+    {
+      "canonical": "407 Proxy Authentication Required",
+      "aliases": [
+        "407",
+        "proxy authentication required"
+      ],
+      "prior": 0.001
+    },
+    {
+      "canonical": "408 Request Timeout",
+      "aliases": [
+        "408",
+        "request timeout"
+      ],
+      "prior": 0.0031
+    },
+    {
+      "canonical": "409 Conflict",
+      "aliases": [
+        "409",
+        "conflict"
+      ],
+      "prior": 0.0041
+    },
+    {
+      "canonical": "410 Gone",
+      "aliases": [
+        "410",
+        "gone"
+      ],
+      "prior": 0.0021
+    },
+    {
+      "canonical": "411 Length Required",
+      "aliases": [
+        "411",
+        "length required"
+      ],
+      "prior": 0.001
+    },
+    {
+      "canonical": "412 Precondition Failed",
+      "aliases": [
+        "412",
+        "precondition failed"
+      ],
+      "prior": 0.001
+    },
+    {
+      "canonical": "413 Content Too Large",
+      "aliases": [
+        "413",
+        "content too large",
+        "payload too large",
+        "request entity too large"
+      ],
+      "prior": 0.001
+    },
+    {
+      "canonical": "414 URI Too Long",
+      "aliases": [
+        "414",
+        "uri too long",
+        "request-uri too long",
+        "url too long"
+      ],
+      "prior": 0.001
+    },
+    {
+      "canonical": "415 Unsupported Media Type",
+      "aliases": [
+        "415",
+        "unsupported media type"
+      ],
+      "prior": 0.001
+    },
+    {
+      "canonical": "416 Range Not Satisfiable",
+      "aliases": [
+        "416",
+        "range not satisfiable",
+        "requested range not satisfiable"
+      ],
+      "prior": 0.001
+    },
+    {
+      "canonical": "417 Expectation Failed",
+      "aliases": [
+        "417",
+        "expectation failed"
+      ],
+      "prior": 0.001
+    },
+    {
+      "canonical": "418 I'm a teapot",
+      "aliases": [
+        "418",
+        "i'm a teapot",
+        "teapot"
+      ],
+      "prior": 0.0309
+    },
+    {
+      "canonical": "421 Misdirected Request",
+      "aliases": [
+        "421",
+        "misdirected request"
+      ],
+      "prior": 0.001
+    },
+    {
+      "canonical": "422 Unprocessable Content",
+      "aliases": [
+        "422",
+        "unprocessable content",
+        "unprocessable entity"
+      ],
+      "prior": 0.0041
+    },
+    {
+      "canonical": "423 Locked",
+      "aliases": [
+        "423",
+        "locked"
+      ],
+      "prior": 0.001
+    },
+    {
+      "canonical": "424 Failed Dependency",
+      "aliases": [
+        "424",
+        "failed dependency"
+      ],
+      "prior": 0.001
+    },
+    {
+      "canonical": "425 Too Early",
+      "aliases": [
+        "425",
+        "too early"
+      ],
+      "prior": 0.001
+    },
+    {
+      "canonical": "426 Upgrade Required",
+      "aliases": [
+        "426",
+        "upgrade required"
+      ],
+      "prior": 0.001
+    },
+    {
+      "canonical": "428 Precondition Required",
+      "aliases": [
+        "428",
+        "precondition required"
+      ],
+      "prior": 0.001
+    },
+    {
+      "canonical": "429 Too Many Requests",
+      "aliases": [
+        "429",
+        "too many requests"
+      ],
+      "prior": 0.0103
+    },
+    {
+      "canonical": "431 Request Header Fields Too Large",
+      "aliases": [
+        "431",
+        "request header fields too large"
+      ],
+      "prior": 0.001
+    },
+    {
+      "canonical": "451 Unavailable For Legal Reasons",
+      "aliases": [
+        "451",
+        "unavailable for legal reasons"
+      ],
+      "prior": 0.0031
+    },
+    {
+      "canonical": "500 Internal Server Error",
+      "aliases": [
+        "500",
+        "internal server error",
+        "server error"
+      ],
+      "prior": 0.0823
+    },
+    {
+      "canonical": "501 Not Implemented",
+      "aliases": [
+        "501",
+        "not implemented"
+      ],
+      "prior": 0.0031
+    },
+    {
+      "canonical": "502 Bad Gateway",
+      "aliases": [
+        "502",
+        "bad gateway"
+      ],
+      "prior": 0.0154
+    },
+    {
+      "canonical": "503 Service Unavailable",
+      "aliases": [
+        "503",
+        "service unavailable"
+      ],
+      "prior": 0.0103
+    },
+    {
+      "canonical": "504 Gateway Timeout",
+      "aliases": [
+        "504",
+        "gateway timeout"
+      ],
+      "prior": 0.0062
+    },
+    {
+      "canonical": "505 HTTP Version Not Supported",
+      "aliases": [
+        "505",
+        "http version not supported"
+      ],
+      "prior": 0.001
+    },
+    {
+      "canonical": "506 Variant Also Negotiates",
+      "aliases": [
+        "506",
+        "variant also negotiates"
+      ],
+      "prior": 0.001
+    },
+    {
+      "canonical": "507 Insufficient Storage",
+      "aliases": [
+        "507",
+        "insufficient storage"
+      ],
+      "prior": 0.001
+    },
+    {
+      "canonical": "508 Loop Detected",
+      "aliases": [
+        "508",
+        "loop detected"
+      ],
+      "prior": 0.001
+    },
+    {
+      "canonical": "510 Not Extended",
+      "aliases": [
+        "510",
+        "not extended"
+      ],
+      "prior": 0.001
+    },
+    {
+      "canonical": "511 Network Authentication Required",
+      "aliases": [
+        "511",
+        "network authentication required"
+      ],
+      "prior": 0.001
+    }
+  ],
+  "pearl": "451 Unavailable For Legal Reasons",
+  "sources": [
+    "IANA: HTTP Status Code Registry",
+    "RFC 9110",
+    "RFC 2324"
+  ],
+  "funFact": "451 is a nod to Fahrenheit 451, the temperature at which paper burns."
+}

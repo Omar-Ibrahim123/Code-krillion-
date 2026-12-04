@@ -1,0 +1,742 @@
+{
+  "id": "swe-0006",
+  "text": "Name a SQL keyword",
+  "category": "databases",
+  "difficulty": "easy",
+  "answerKind": "sql-keyword",
+  "validationRules": "A reserved or non-reserved keyword of standard SQL or a major dialect (PostgreSQL, MySQL, SQL Server, Oracle, SQLite), including multi-word clauses like GROUP BY. Table names and invented words do not count.",
+  "forbidden": [
+    "sql",
+    "keyword",
+    "query",
+    "statement"
+  ],
+  "seedAnswers": [
+    {
+      "canonical": "SELECT",
+      "aliases": [],
+      "prior": 0.262
+    },
+    {
+      "canonical": "FROM",
+      "aliases": [],
+      "prior": 0.0629
+    },
+    {
+      "canonical": "WHERE",
+      "aliases": [],
+      "prior": 0.0943
+    },
+    {
+      "canonical": "INSERT",
+      "aliases": [
+        "insert into"
+      ],
+      "prior": 0.0419
+    },
+    {
+      "canonical": "UPDATE",
+      "aliases": [],
+      "prior": 0.0314
+    },
+    {
+      "canonical": "DELETE",
+      "aliases": [
+        "delete from"
+      ],
+      "prior": 0.0314
+    },
+    {
+      "canonical": "JOIN",
+      "aliases": [],
+      "prior": 0.0629
+    },
+    {
+      "canonical": "INNER JOIN",
+      "aliases": [
+        "inner"
+      ],
+      "prior": 0.0105
+    },
+    {
+      "canonical": "LEFT JOIN",
+      "aliases": [
+        "left",
+        "left outer join"
+      ],
+      "prior": 0.0105
+    },
+    {
+      "canonical": "RIGHT JOIN",
+      "aliases": [
+        "right",
+        "right outer join"
+      ],
+      "prior": 0.0031
+    },
+    {
+      "canonical": "FULL OUTER JOIN",
+      "aliases": [
+        "full join",
+        "full"
+      ],
+      "prior": 0.0021
+    },
+    {
+      "canonical": "OUTER",
+      "aliases": [],
+      "prior": 0.001
+    },
+    {
+      "canonical": "CROSS JOIN",
+      "aliases": [
+        "cross"
+      ],
+      "prior": 0.001
+    },
+    {
+      "canonical": "NATURAL JOIN",
+      "aliases": [
+        "natural"
+      ],
+      "prior": 0.001
+    },
+    {
+      "canonical": "GROUP BY",
+      "aliases": [
+        "group"
+      ],
+      "prior": 0.021
+    },
+    {
+      "canonical": "ORDER BY",
+      "aliases": [
+        "order"
+      ],
+      "prior": 0.021
+    },
+    {
+      "canonical": "HAVING",
+      "aliases": [],
+      "prior": 0.0105
+    },
+    {
+      "canonical": "LIMIT",
+      "aliases": [],
+      "prior": 0.0084
+    },
+    {
+      "canonical": "OFFSET",
+      "aliases": [],
+      "prior": 0.001
+    },
+    {
+      "canonical": "DISTINCT",
+      "aliases": [],
+      "prior": 0.0084
+    },
+    {
+      "canonical": "AS",
+      "aliases": [],
+      "prior": 0.0042
+    },
+    {
+      "canonical": "ON",
+      "aliases": [],
+      "prior": 0.0021
+    },
+    {
+      "canonical": "AND",
+      "aliases": [],
+      "prior": 0.0031
+    },
+    {
+      "canonical": "OR",
+      "aliases": [],
+      "prior": 0.0021
+    },
+    {
+      "canonical": "NOT",
+      "aliases": [],
+      "prior": 0.0021
+    },
+    {
+      "canonical": "IN",
+      "aliases": [],
+      "prior": 0.0021
+    },
+    {
+      "canonical": "BETWEEN",
+      "aliases": [],
+      "prior": 0.0021
+    },
+    {
+      "canonical": "LIKE",
+      "aliases": [],
+      "prior": 0.0052
+    },
+    {
+      "canonical": "ILIKE",
+      "aliases": [],
+      "prior": 0.001
+    },
+    {
+      "canonical": "IS",
+      "aliases": [],
+      "prior": 0.001
+    },
+    {
+      "canonical": "NULL",
+      "aliases": [
+        "is null"
+      ],
+      "prior": 0.0042
+    },
+    {
+      "canonical": "EXISTS",
+      "aliases": [],
+      "prior": 0.0021
+    },
+    {
+      "canonical": "UNION",
+      "aliases": [
+        "union all"
+      ],
+      "prior": 0.0063
+    },
+    {
+      "canonical": "INTERSECT",
+      "aliases": [],
+      "prior": 0.001
+    },
+    {
+      "canonical": "EXCEPT",
+      "aliases": [],
+      "prior": 0.001
+    },
+    {
+      "canonical": "MINUS",
+      "aliases": [],
+      "prior": 0.001
+    },
+    {
+      "canonical": "CREATE",
+      "aliases": [
+        "create table"
+      ],
+      "prior": 0.021
+    },
+    {
+      "canonical": "ALTER",
+      "aliases": [
+        "alter table"
+      ],
+      "prior": 0.0063
+    },
+    {
+      "canonical": "DROP",
+      "aliases": [
+        "drop table"
+      ],
+      "prior": 0.0126
+    },
+    {
+      "canonical": "TRUNCATE",
+      "aliases": [],
+      "prior": 0.0031
+    },
+    {
+      "canonical": "TABLE",
+      "aliases": [],
+      "prior": 0.0021
+    },
+    {
+      "canonical": "INDEX",
+      "aliases": [
+        "create index"
+      ],
+      "prior": 0.0021
+    },
+    {
+      "canonical": "VIEW",
+      "aliases": [],
+      "prior": 0.001
+    },
+    {
+      "canonical": "DATABASE",
+      "aliases": [],
+      "prior": 0.001
+    },
+    {
+      "canonical": "SCHEMA",
+      "aliases": [],
+      "prior": 0.001
+    },
+    {
+      "canonical": "PRIMARY KEY",
+      "aliases": [
+        "primary"
+      ],
+      "prior": 0.0042
+    },
+    {
+      "canonical": "FOREIGN KEY",
+      "aliases": [
+        "foreign"
+      ],
+      "prior": 0.0021
+    },
+    {
+      "canonical": "REFERENCES",
+      "aliases": [],
+      "prior": 0.001
+    },
+    {
+      "canonical": "UNIQUE",
+      "aliases": [],
+      "prior": 0.001
+    },
+    {
+      "canonical": "CHECK",
+      "aliases": [],
+      "prior": 0.001
+    },
+    {
+      "canonical": "DEFAULT",
+      "aliases": [],
+      "prior": 0.001
+    },
+    {
+      "canonical": "CONSTRAINT",
+      "aliases": [],
+      "prior": 0.001
+    },
+    {
+      "canonical": "CASCADE",
+      "aliases": [],
+      "prior": 0.001
+    },
+    {
+      "canonical": "VALUES",
+      "aliases": [],
+      "prior": 0.0021
+    },
+    {
+      "canonical": "INTO",
+      "aliases": [],
+      "prior": 0.001
+    },
+    {
+      "canonical": "SET",
+      "aliases": [],
+      "prior": 0.001
+    },
+    {
+      "canonical": "CASE",
+      "aliases": [],
+      "prior": 0.0031
+    },
+    {
+      "canonical": "WHEN",
+      "aliases": [],
+      "prior": 0.001
+    },
+    {
+      "canonical": "THEN",
+      "aliases": [],
+      "prior": 0.001
+    },
+    {
+      "canonical": "ELSE",
+      "aliases": [],
+      "prior": 0.001
+    },
+    {
+      "canonical": "END",
+      "aliases": [],
+      "prior": 0.001
+    },
+    {
+      "canonical": "BEGIN",
+      "aliases": [],
+      "prior": 0.001
+    },
+    {
+      "canonical": "COMMIT",
+      "aliases": [],
+      "prior": 0.0031
+    },
+    {
+      "canonical": "ROLLBACK",
+      "aliases": [],
+      "prior": 0.0031
+    },
+    {
+      "canonical": "SAVEPOINT",
+      "aliases": [],
+      "prior": 0.001
+    },
+    {
+      "canonical": "TRANSACTION",
+      "aliases": [
+        "begin transaction"
+      ],
+      "prior": 0.001
+    },
+    {
+      "canonical": "GRANT",
+      "aliases": [],
+      "prior": 0.001
+    },
+    {
+      "canonical": "REVOKE",
+      "aliases": [],
+      "prior": 0.001
+    },
+    {
+      "canonical": "WITH",
+      "aliases": [
+        "cte"
+      ],
+      "prior": 0.0021
+    },
+    {
+      "canonical": "RECURSIVE",
+      "aliases": [
+        "with recursive"
+      ],
+      "prior": 0.001
+    },
+    {
+      "canonical": "OVER",
+      "aliases": [],
+      "prior": 0.001
+    },
+    {
+      "canonical": "PARTITION BY",
+      "aliases": [
+        "partition"
+      ],
+      "prior": 0.001
+    },
+    {
+      "canonical": "WINDOW",
+      "aliases": [],
+      "prior": 0.001
+    },
+    {
+      "canonical": "ROWS",
+      "aliases": [],
+      "prior": 0.001
+    },
+    {
+      "canonical": "RANGE",
+      "aliases": [],
+      "prior": 0.001
+    },
+    {
+      "canonical": "ASC",
+      "aliases": [
+        "ascending"
+      ],
+      "prior": 0.001
+    },
+    {
+      "canonical": "DESC",
+      "aliases": [
+        "descending"
+      ],
+      "prior": 0.001
+    },
+    {
+      "canonical": "TOP",
+      "aliases": [],
+      "prior": 0.001
+    },
+    {
+      "canonical": "FETCH",
+      "aliases": [
+        "fetch first"
+      ],
+      "prior": 0.001
+    },
+    {
+      "canonical": "ALL",
+      "aliases": [],
+      "prior": 0.001
+    },
+    {
+      "canonical": "ANY",
+      "aliases": [],
+      "prior": 0.001
+    },
+    {
+      "canonical": "SOME",
+      "aliases": [],
+      "prior": 0.001
+    },
+    {
+      "canonical": "COUNT",
+      "aliases": [],
+      "prior": 0.0042
+    },
+    {
+      "canonical": "SUM",
+      "aliases": [],
+      "prior": 0.001
+    },
+    {
+      "canonical": "AVG",
+      "aliases": [],
+      "prior": 0.001
+    },
+    {
+      "canonical": "MIN",
+      "aliases": [],
+      "prior": 0.001
+    },
+    {
+      "canonical": "MAX",
+      "aliases": [],
+      "prior": 0.001
+    },
+    {
+      "canonical": "CAST",
+      "aliases": [],
+      "prior": 0.001
+    },
+    {
+      "canonical": "COALESCE",
+      "aliases": [],
+      "prior": 0.001
+    },
+    {
+      "canonical": "NULLIF",
+      "aliases": [],
+      "prior": 0.001
+    },
+    {
+      "canonical": "TRIGGER",
+      "aliases": [],
+      "prior": 0.001
+    },
+    {
+      "canonical": "PROCEDURE",
+      "aliases": [
+        "stored procedure"
+      ],
+      "prior": 0.001
+    },
+    {
+      "canonical": "FUNCTION",
+      "aliases": [],
+      "prior": 0.001
+    },
+    {
+      "canonical": "DECLARE",
+      "aliases": [],
+      "prior": 0.001
+    },
+    {
+      "canonical": "CURSOR",
+      "aliases": [],
+      "prior": 0.001
+    },
+    {
+      "canonical": "RETURNING",
+      "aliases": [],
+      "prior": 0.001
+    },
+    {
+      "canonical": "MERGE",
+      "aliases": [],
+      "prior": 0.001
+    },
+    {
+      "canonical": "REPLACE",
+      "aliases": [],
+      "prior": 0.001
+    },
+    {
+      "canonical": "EXPLAIN",
+      "aliases": [],
+      "prior": 0.001
+    },
+    {
+      "canonical": "ANALYZE",
+      "aliases": [],
+      "prior": 0.001
+    },
+    {
+      "canonical": "VACUUM",
+      "aliases": [],
+      "prior": 0.001
+    },
+    {
+      "canonical": "USING",
+      "aliases": [],
+      "prior": 0.001
+    },
+    {
+      "canonical": "LATERAL",
+      "aliases": [],
+      "prior": 0.001
+    },
+    {
+      "canonical": "ADD",
+      "aliases": [],
+      "prior": 0.001
+    },
+    {
+      "canonical": "COLUMN",
+      "aliases": [],
+      "prior": 0.001
+    },
+    {
+      "canonical": "RENAME",
+      "aliases": [],
+      "prior": 0.001
+    },
+    {
+      "canonical": "MODIFY",
+      "aliases": [],
+      "prior": 0.001
+    },
+    {
+      "canonical": "AUTO_INCREMENT",
+      "aliases": [],
+      "prior": 0.001
+    },
+    {
+      "canonical": "IDENTITY",
+      "aliases": [],
+      "prior": 0.001
+    },
+    {
+      "canonical": "KEY",
+      "aliases": [],
+      "prior": 0.001
+    },
+    {
+      "canonical": "USE",
+      "aliases": [],
+      "prior": 0.001
+    },
+    {
+      "canonical": "SHOW",
+      "aliases": [],
+      "prior": 0.001
+    },
+    {
+      "canonical": "DESCRIBE",
+      "aliases": [],
+      "prior": 0.001
+    },
+    {
+      "canonical": "TEMPORARY",
+      "aliases": [
+        "temp"
+      ],
+      "prior": 0.001
+    },
+    {
+      "canonical": "IF EXISTS",
+      "aliases": [
+        "if not exists"
+      ],
+      "prior": 0.001
+    },
+    {
+      "canonical": "LOCK",
+      "aliases": [],
+      "prior": 0.001
+    },
+    {
+      "canonical": "ESCAPE",
+      "aliases": [],
+      "prior": 0.001
+    },
+    {
+      "canonical": "COLLATE",
+      "aliases": [],
+      "prior": 0.001
+    },
+    {
+      "canonical": "FILTER",
+      "aliases": [],
+      "prior": 0.001
+    },
+    {
+      "canonical": "ROLLUP",
+      "aliases": [],
+      "prior": 0.001
+    },
+    {
+      "canonical": "CUBE",
+      "aliases": [],
+      "prior": 0.001
+    },
+    {
+      "canonical": "GROUPING SETS",
+      "aliases": [],
+      "prior": 0.001
+    },
+    {
+      "canonical": "CONFLICT",
+      "aliases": [
+        "on conflict"
+      ],
+      "prior": 0.001
+    },
+    {
+      "canonical": "INTEGER",
+      "aliases": [
+        "int"
+      ],
+      "prior": 0.001
+    },
+    {
+      "canonical": "VARCHAR",
+      "aliases": [],
+      "prior": 0.001
+    },
+    {
+      "canonical": "CHAR",
+      "aliases": [],
+      "prior": 0.001
+    },
+    {
+      "canonical": "DATE",
+      "aliases": [],
+      "prior": 0.001
+    },
+    {
+      "canonical": "TIMESTAMP",
+      "aliases": [],
+      "prior": 0.001
+    },
+    {
+      "canonical": "BOOLEAN",
+      "aliases": [],
+      "prior": 0.001
+    },
+    {
+      "canonical": "DECIMAL",
+      "aliases": [
+        "numeric"
+      ],
+      "prior": 0.001
+    },
+    {
+      "canonical": "FLOAT",
+      "aliases": [],
+      "prior": 0.001
+    }
+  ],
+  "pearl": "LATERAL",
+  "sources": [
+    "ISO/IEC 9075 SQL reserved words",
+    "PostgreSQL docs: SQL Key Words"
+  ],
+  "funFact": "SQL was first called SEQUEL, until a trademark dispute took the vowels away."
+}

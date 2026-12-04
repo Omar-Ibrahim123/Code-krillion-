@@ -57,7 +57,9 @@ export async function processDive(input: DiveInput, ctx: EngineCtx): Promise<Eng
   const hit = lookupKey(index, ctx.globalAliases, key);
   if (hit) {
     const c = index.canonicals.get(hit.canonicalId)!;
-    return { kind: "valid", canonicalId: c.id, display: c.display, correction: hit.viaAlias ? "alias" : "none" };
+    // "alias" whenever the player's text isn't the canonical name up to case.
+    const exact = !hit.viaAlias && raw.toLowerCase() === c.display.toLowerCase();
+    return { kind: "valid", canonicalId: c.id, display: c.display, correction: exact ? "none" : "alias" };
   }
 
   // 4. Verdict cache.

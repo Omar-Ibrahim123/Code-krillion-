@@ -4,16 +4,18 @@
   "private": true,
   "scripts": {
     "dev": "next dev",
-    "build": "next build",
+    "build": "tsx scripts/build-bank.ts && tsx scripts/migrate.ts && next build",
     "start": "next start",
     "lint": "eslint",
     "typecheck": "tsc --noEmit",
     "test": "vitest run",
     "test:e2e": "playwright test --trace off",
     "check:content": "tsx scripts/check-content.ts",
+    "bank": "tsx scripts/build-bank.ts",
     "db:generate": "drizzle-kit generate",
     "db:migrate": "tsx scripts/migrate.ts",
-    "db:seed": "tsx scripts/seed-prompts.ts"
+    "db:seed": "tsx scripts/seed-prompts.ts",
+    "simulate": "tsx scripts/simulate-day.ts"
   },
   "dependencies": {
     "@anthropic-ai/sdk": "1.16.0",
