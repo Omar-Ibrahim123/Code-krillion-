@@ -53,7 +53,7 @@ export function PlayStage(p: StageProps) {
   const playing = p.phase === "playing";
 
   useEffect(() => {
-    if (playing) inputRef.current?.focus();
+    if (playing) inputRef.current?.focus({ preventScroll: true });
     if (p.phase === "begin" || p.phase === "continue") beginRef.current?.focus({ preventScroll: true });
   }, [playing, p.phase, p.slot]);
 
@@ -97,7 +97,8 @@ export function PlayStage(p: StageProps) {
   const zone = zoneInfo(p.zoneBanner?.zone ?? zoneForDepth(p.depthM));
   const cooling = p.cooldownLeftMs > 0;
   return (
-    <main className="relative flex flex-1 flex-col items-center px-3 pb-3 sm:px-6">
+    // clipped so the question sliding in from below never makes the page scroll
+    <main className="relative flex flex-1 flex-col items-center overflow-y-clip px-3 pb-3 sm:px-6">
       <DepthMeter depth={p.depthM} />
 
       {/* the score, called out while the bug falls */}
