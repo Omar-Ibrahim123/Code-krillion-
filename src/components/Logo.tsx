@@ -1,28 +1,45 @@
-/** The wordmark, drawn by hand on a 7×9 grid: two lines of cast metal with a lit top edge. */
+/** The wordmark: CORE is solid, DUMP is losing its bytes. Drawn by hand on an 8-row grid. */
 const L: Record<string, string[]> = {
-  B: ["######.", "#######", "##...##", "##...##", "######.", "##...##", "##...##", "#######", "######."],
-  A: ["..###..", ".#####.", "##...##", "##...##", "##...##", "#######", "#######", "##...##", "##...##"],
-  R: ["######.", "#######", "##...##", "##...##", "######.", "#####..", "##.###.", "##..###", "##...##"],
-  E: ["#######", "#######", "##.....", "##.....", "#####..", "##.....", "##.....", "#######", "#######"],
-  M: ["##...##", "###.###", "#######", "#######", "##.#.##", "##...##", "##...##", "##...##", "##...##"],
-  T: ["#######", "#######", "..##...", "..##...", "..##...", "..##...", "..##...", "..##...", "..##..."],
-  L: ["##.....", "##.....", "##.....", "##.....", "##.....", "##.....", "##.....", "#######", "#######"],
+  C: [".#####", "######", "##..##", "##....", "##....", "##..##", "######", ".#####"],
+  O: [".####.", "######", "##..##", "##..##", "##..##", "##..##", "######", ".####."],
+  R: ["#####.", "######", "##..##", "##..##", "#####.", "####..", "##.##.", "##..##"],
+  E: ["######", "######", "##....", "#####.", "#####.", "##....", "######", "######"],
+  D: ["#####.", "######", "##..##", "##..##", "##..##", "##..##", "######", "#####."],
+  U: ["##..##", "##..##", "##..##", "##..##", "##..##", "##..##", "######", ".####."],
+  M: ["##...##", "###.###", "#######", "##.#.##", "##...##", "##...##", "##...##", "##...##"],
+  P: ["#####.", "######", "##..##", "##..##", "######", "#####.", "##....", "##...."],
 };
-const SHADE = ["#fffaf0", "#f3e9cf", "#f3e9cf", "#d7d5da", "#a9a7b0", "#d7d5da", "#a9a7b0", "#8b8897", "#6d6a7a"];
+const HEAT = ["#ffd23f", "#ffd23f", "#ffd23f", "#ff9a3c", "#ff9a3c", "#e5432f", "#e5432f", "#e5432f"];
+const W = 29;
+
+function cells() {
+  const out: { x: number; y: number; c: string }[] = [];
+  const word = (s: string, top: number, dump: boolean) => {
+    let x = Math.floor((W - [...s].reduce((n, ch) => n + L[ch][0].length + 1, -1)) / 2);
+    for (const ch of s) {
+      L[ch].forEach((row, y) =>
+        [...row].forEach((p, i) => {
+          if (p !== "#") return;
+          // the last two rows come loose: the same cells every time
+          const n = ((x + i) * 7 + y * 13) % 10;
+          const loose = dump && ((y === 6 && n < 3) || (y === 7 && n < 6));
+          out.push({ x: x + i, y: top + y + (loose ? 1 + (((x + i) * 5 + y) % 4) : 0), c: dump ? HEAT[y] : "#fffaf0" });
+        }),
+      );
+      x += L[ch][0].length + 1;
+    }
+  };
+  word("CORE", 0, false);
+  word("DUMP", 10, true);
+  return out;
+}
+const CELLS = cells();
 
 export function Logo({ className }: { className?: string }) {
-  const cells: { x: number; y: number; c: string }[] = [];
-  const word = (s: string, ox: number, oy: number) =>
-    [...s].forEach((ch, i) => L[ch].forEach((row, y) => [...row].forEach((p, x) => p === "#" && cells.push({ x: ox + i * 8 + x, y: oy + y, c: SHADE[y] }))));
-  word("BARE", 5, 1);
-  word("METAL", 1, 12);
   return (
-    <svg viewBox="0 0 41 23" shapeRendering="crispEdges" className={className} aria-hidden="true">
-      {cells.map((k) => (
-        <rect key={`o${k.x}-${k.y}`} x={k.x - 0.5} y={k.y - 0.5} width={2} height={2.6} fill="#1b1426" />
-      ))}
-      {cells.map((k) => (
-        <rect key={`${k.x}-${k.y}`} x={k.x} y={k.y} width={1} height={1} fill={k.c} />
+    <svg viewBox={`-1 -1 ${W + 2} 24`} shapeRendering="crispEdges" className={className} aria-hidden="true">
+      {CELLS.map((k, i) => (
+        <rect key={i} x={k.x} y={k.y} width={1} height={1} fill={k.c} />
       ))}
     </svg>
   );

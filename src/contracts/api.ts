@@ -3,7 +3,7 @@ import { z } from "zod";
 export const TierSchema = z.enum(["common", "uncommon", "rare", "deep", "unique"]);
 export const AnswerTierSchema = z.union([TierSchema, z.literal("pearl"), z.literal("surfaced")]);
 export const CorrectionSchema = z.enum(["none", "alias", "autocorrect", "llm"]);
-export const ZoneSchema = z.enum(["apps", "kernel", "memory", "logic", "silicon"]);
+export const ZoneSchema = z.enum(["desktop", "editor", "terminal", "memory", "raw"]);
 
 export const AnswerSchema = z.object({
   slot: z.number().int().min(1).max(6),

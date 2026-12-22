@@ -30,9 +30,9 @@ export function fmtDate(date: string): string {
 
 /** One flat colour per zone, taken from the world art. Used for fills, never for text. */
 export const ZONE_COLOR: Record<Zone, string> = {
-  apps: "#46b3a6",
-  kernel: "#2540b8",
-  memory: "#7a3a5c",
-  logic: "#17654a",
-  silicon: "#3a2a4a",
+  desktop: "#d9849a",
+  editor: "#8f86ff",
+  terminal: "#3fbf5c",
+  memory: "#5b8cff",
+  raw: "#e5432f",
 };

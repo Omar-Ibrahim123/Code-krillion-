@@ -1,8 +1,8 @@
-# Bare Metal
+# Core Dump
 
 I've always wanted to play Krillion for programming. Here's my attempt at it.
 
-Six coding questions a day, twenty seconds each. The rarer your answer, the further you fall into the machine.
+Six coding questions a day, twenty seconds each. The rarer your answer, the deeper you fall into the computer.
 
 ```bash
 npm install

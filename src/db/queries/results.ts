@@ -113,7 +113,7 @@ export async function playerStats(db: Db, playerId: string, today: string): Prom
   );
   const done = dives.rows.filter((d) => Number(d.slots_done) >= PROMPTS_PER_DAY);
   const depthOf = (d: { depth_live_m: number; depth_final_m: number | null }) => Number(d.depth_final_m ?? d.depth_live_m);
-  const zoneCounts: Record<Zone, number> = { apps: 0, kernel: 0, memory: 0, logic: 0, silicon: 0 };
+  const zoneCounts: Record<Zone, number> = { desktop: 0, editor: 0, terminal: 0, memory: 0, raw: 0 };
   for (const d of done) zoneCounts[zoneForDepth(depthOf(d))]++;
 
   const tierCounts: Record<Tier | "pearl" | "surfaced", number> = {

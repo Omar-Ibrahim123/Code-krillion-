@@ -24,7 +24,7 @@ export const AnswerInput = forwardRef<HTMLInputElement, Props>(function AnswerIn
 ) {
   return (
     <div
-      className="inset flex min-w-0 flex-1 items-center"
+      className="answer inset flex min-w-0 flex-1 items-center"
       // restart the shake without remounting the input (that would drop focus)
       ref={(el) => {
         if (!el || el.dataset.shake === String(shakeKey)) return;
@@ -62,8 +62,8 @@ export const AnswerInput = forwardRef<HTMLInputElement, Props>(function AnswerIn
             if (onAccept()) e.preventDefault();
           }
         }}
-        style={{ caretShape: "block", caretColor: "var(--color-blue)" } as React.CSSProperties}
-        className="h-[60px] w-full min-w-0 border-0 bg-transparent px-5 font-body text-[22px] text-ink sm:text-[27.5px]"
+        style={{ caretShape: "block", caretColor: "currentColor" } as React.CSSProperties}
+        className="h-14 w-full min-w-0 border-0 bg-transparent px-3 text-inherit"
       />
     </div>
   );

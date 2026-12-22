@@ -33,7 +33,7 @@ export function ShareButton({ number, depthM, slots }: { number: number; depthM:
   return (
     <div>
       <button type="button" data-testid="share-button" onClick={() => void onClick()} className="btn btn-go">
-        <span aria-live="polite">{state === "copied" ? "Copied" : state === "failed" ? "Copy it below" : "Share"}</span>
+        <span aria-live="polite">{state === "copied" ? "Copied" : state === "failed" ? "Copy it below" : "Copy result"}</span>
       </button>
       {fallback ? (
         <textarea readOnly value={fallback} aria-label="Share text" onFocus={(e) => e.currentTarget.select()} className="inset mt-3 h-28 w-full p-4" />

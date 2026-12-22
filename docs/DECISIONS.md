@@ -32,3 +32,6 @@ One line per decision, newest last.
 - 2026-12-22 · Bank is 120 prompts (40 per difficulty): 20 days without a repeat. Near-duplicate prompts across difficulties were removed.
 - 2026-12-22 · Owner's bar for questions: anyone with computer knowledge can answer, a rare answer takes real knowledge. 48 specialist prompts retired, 24 everyday ones added, tiers re-dealt: 96 active (32 per difficulty), 16 days without a repeat. Retired prompts stay in the bank so past days still work.
 - 2026-12-22 · Typos too big to fix silently now get "Did you mean…?" instead of a rejection. Not auto-applied, because an answer locks.
+- 2026-12-22 · Owner picked a new look, **Core Dump**, over Bare Metal: the screen itself is the computer, and each zone is a rawer view of it (desktop, editor, terminal, memory, raw bits). Same moth, rules and zone depths. Depth is counted in bytes. This replaces the Bare Metal look, fonts and beige plastic UI.
+- 2026-12-22 · Zone ids renamed to `desktop, editor, terminal, memory, raw`. `dive_results.zone_final` is written but never read, so old rows need no migration.
+- 2026-12-22 · Kept from Bare Metal on purpose: the `bm_pid` cookie, its secret salt and the schedule seed, so players keep their streaks and days keep their questions.

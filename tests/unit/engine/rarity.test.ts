@@ -59,15 +59,15 @@ describe("rarity", () => {
   });
 
   it("zones at every boundary", () => {
-    expect(zoneForDepth(0)).toBe("apps");
-    expect(zoneForDepth(1999)).toBe("apps");
-    expect(zoneForDepth(2000)).toBe("kernel");
-    expect(zoneForDepth(3999)).toBe("kernel");
-    expect(zoneForDepth(4000)).toBe("memory");
-    expect(zoneForDepth(6499)).toBe("memory");
-    expect(zoneForDepth(6500)).toBe("logic");
-    expect(zoneForDepth(8999)).toBe("logic");
-    expect(zoneForDepth(9000)).toBe("silicon");
-    expect(zoneForDepth(MAX_DEPTH_M)).toBe("silicon");
+    expect(zoneForDepth(0)).toBe("desktop");
+    expect(zoneForDepth(1999)).toBe("desktop");
+    expect(zoneForDepth(2000)).toBe("editor");
+    expect(zoneForDepth(3999)).toBe("editor");
+    expect(zoneForDepth(4000)).toBe("terminal");
+    expect(zoneForDepth(6499)).toBe("terminal");
+    expect(zoneForDepth(6500)).toBe("memory");
+    expect(zoneForDepth(8999)).toBe("memory");
+    expect(zoneForDepth(9000)).toBe("raw");
+    expect(zoneForDepth(MAX_DEPTH_M)).toBe("raw");
   });
 });

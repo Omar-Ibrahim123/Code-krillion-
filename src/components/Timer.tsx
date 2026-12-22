@@ -51,17 +51,17 @@ export function Timer({
   const warn = left <= WARN_S;
   return (
     <div className="flex items-center gap-3" data-testid="timer" data-seconds={left}>
-      <div className="inset grid h-6 flex-1 gap-[3px] p-[6px]" style={{ gridTemplateColumns: `repeat(${total}, 1fr)` }} aria-hidden="true">
+      <div className="grid h-4 flex-1 gap-1" style={{ gridTemplateColumns: `repeat(${total}, 1fr)` }} aria-hidden="true">
         {Array.from({ length: total }, (_, i) => (
-          <span key={i} className={i < left ? (warn ? "bg-red" : "bg-blue") : ""} />
+          <span key={i} className={i < left ? (warn ? "bg-bad" : "bg-acc") : "bg-line"} />
         ))}
       </div>
       <span
         role="timer"
         aria-label={`${left} seconds left`}
-        className={"w-8 text-right font-display text-[26px] leading-none " + (warn ? "text-red" : "")}
+        className={"w-[3ch] text-right leading-none " + (warn ? "text-bad" : "")}
       >
-        {left}
+        {left}s
       </span>
     </div>
   );

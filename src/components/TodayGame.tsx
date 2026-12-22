@@ -32,12 +32,12 @@ export function TodayGame() {
   const cont = stage.phase === "continue";
   const title = stage.phase === "begin" || stage.phase === "loading";
   return (
-    <Scene depth={depthM} perched={title}>
-      <Header bare={title || cont} playing={!title && !cont} onHelp={() => setHelp(true)} />
+    <Scene depth={depthM} hideBug={title || cont}>
+      <Header playing={!title && !cont} slot={stage.slot} depth={title ? undefined : depthM} onHelp={() => setHelp(true)} />
       <PlayStage
         {...stage}
         onBegin={begin}
-        beginTitle={cont ? `Question ${stage.slot} of 6 is waiting` : "Six coding questions a day. The rarer your answer, the further you fall."}
+        beginTitle={cont ? `Question ${stage.slot} of 6 is waiting` : "Six coding questions a day. The rarer your answer, the deeper you fall."}
         beginNote={cont ? "The clock starts when you press the button." : number ? `Run #${number}. Twenty seconds a question.` : undefined}
       />
       <HowToPlayModal open={help} onClose={closeHelp} />

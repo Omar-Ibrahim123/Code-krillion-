@@ -1,24 +1,22 @@
 import { MAX_DEPTH_M, ZONES } from "@/src/config/game";
 
 /** World units are virtual pixels. The canvas is drawn small and scaled up by whole numbers. */
-export const PX_PER_LAYER = 0.3;
-/** Room above the computer's lid (y < 0) and solid metal under the last layer. */
-export const SKY = 260;
-export const FLOOR = 240;
-export const DEPTH_PX = MAX_DEPTH_M * PX_PER_LAYER;
-export const WORLD_H = SKY + DEPTH_PX + FLOOR;
-/** Where the bug sits before the run starts: on top of the monitor. */
-export const PERCH_Y = -97;
-/** Just inside the lid. Depth 0 maps here. */
-export const ENTRY_Y = 44;
+export const PX_PER_BYTE = 0.6;
+/** Where the bug starts, below the top edge of the desktop. */
+export const ENTRY_Y = 130;
+/** Black screen under the last byte. */
+export const FLOOR = 340;
+export const bugY = (depth: number) => ENTRY_Y + depth * PX_PER_BYTE;
+export const BOTTOM_Y = bugY(MAX_DEPTH_M) + 20;
+export const WORLD_H = BOTTOM_Y + FLOOR;
 
-export const zoneTop = (i: number) => (i < ZONES.length ? ZONES[i].minM * PX_PER_LAYER : DEPTH_PX);
-export const bugY = (depth: number) => ENTRY_Y + depth * PX_PER_LAYER * ((DEPTH_PX - ENTRY_Y - 8) / DEPTH_PX);
+/** Zones change exactly where the bug is when the depth crosses the cutoff. */
+export const zoneTop = (i: number) => (i <= 0 ? 0 : i < ZONES.length ? bugY(ZONES[i].minM) : BOTTOM_Y);
 
 export type View = { w: number; h: number; scale: number };
 
-/** About 225 virtual pixels tall on a laptop, never less than 130 wide on a phone. */
+/** 450 virtual pixels tall on a laptop: about what a screen had when windows looked like this. */
 export function viewFor(cssW: number, cssH: number): View {
-  const scale = Math.max(2, Math.round(Math.min(cssH / 225, cssW / 128)));
+  const scale = Math.max(2, Math.round(cssH / 450));
   return { w: Math.ceil(cssW / scale), h: Math.ceil(cssH / scale), scale };
 }

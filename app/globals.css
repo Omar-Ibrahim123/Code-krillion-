@@ -1,52 +1,146 @@
 @import "tailwindcss";
 
-/* One theme: a beige machine in front of a painted world. Colours mirror src/world/palette.ts. */
-@theme {
-  --color-ink: #1b1426;
-  --color-ink-2: #51465a;
+/* The screen is a computer. One bitmap font at whole multiples of 11px, one UI pixel = 2px.
+   Panels take their colours from the layer they sit in: see "skins". World colours: src/world/palette.ts. */
+@theme inline {
+  --color-ink: #14101f;
   --color-cream: #f3e9cf;
-  --color-plate: #d9ccaa;
-  --color-plate-lo: #ab9a75;
-  --color-plate-dk: #7b6c50;
-  --color-paper: #fffaf0;
-  --color-blue: #2540b8;
-  --color-blue-dk: #1a2b86;
-  --color-red: #b8321f;
-  --color-yellow: #f6c945;
+  --color-yellow: #ffd23f;
+  --color-fg: var(--fg);
+  --color-bg: var(--bg);
+  --color-dim: var(--dim);
+  --color-line: var(--line);
+  --color-acc: var(--acc);
+  --color-bad: var(--bad);
+  --color-field: var(--field);
+  --color-hover: var(--hover);
 
-  --font-display: "Jersey 15", "Courier New", monospace;
-  --font-body: "Departure Mono", ui-monospace, Menlo, monospace;
+  --font-display: var(--font-mono);
+  --font-body: var(--font-mono);
+  --font-mono: "Departure Mono", ui-monospace, Menlo, monospace;
 }
 
+/* ---------- skins ---------- */
+
+:root,
+[data-skin="desktop"] {
+  --bg: #c9c5cf;
+  --fg: #14101f;
+  --dim: #4a4556;
+  --line: #86818f;
+  --acc: #2b45d4;
+  --bad: #a01c10;
+  --field: #fffaf0;
+  --field-fg: #14101f;
+  --hover: #dcd9e1;
+  --btn: #c9c5cf;
+  --go: #c9c5cf;
+  --go-fg: #14101f;
+}
+[data-skin="editor"] {
+  --bg: #121027;
+  --fg: #fffaf0;
+  --dim: #9aa4e0;
+  --line: #3a3670;
+  --acc: #ffd23f;
+  --bad: #ff8a7a;
+  --field: #1d1b3a;
+  --field-fg: #a8e06a;
+  --hover: #1d1b3a;
+  --btn: #2b2858;
+  --go: #4fd06a;
+  --go-fg: #14101f;
+}
+[data-skin="terminal"] {
+  --bg: #07120c;
+  --fg: #d8ffe0;
+  --dim: #4fd06a;
+  --line: #1f4a30;
+  --acc: #4fd06a;
+  --bad: #ff8a7a;
+  --field: #07120c;
+  --field-fg: #fffaf0;
+  --hover: #143020;
+  --btn: #143020;
+  --go: #4fd06a;
+  --go-fg: #07120c;
+}
+[data-skin="memory"] {
+  --bg: #1c2fa8;
+  --fg: #fffaf0;
+  --dim: #8fe3f2;
+  --line: #5a6cd0;
+  --acc: #ffd23f;
+  --bad: #ffb8aa;
+  --field: #131c6e;
+  --field-fg: #fffaf0;
+  --hover: #2439bd;
+  --btn: #131c6e;
+  --go: #ffd23f;
+  --go-fg: #14101f;
+}
+[data-skin="raw"] {
+  --bg: #14101f;
+  --fg: #fffaf0;
+  --dim: #bdb7ca;
+  --line: #4a4556;
+  --acc: #ff7eb0;
+  --bad: #ff8a7a;
+  --field: #000;
+  --field-fg: #fffaf0;
+  --hover: #2a2438;
+  --btn: #2a2438;
+  --go: #fffaf0;
+  --go-fg: #14101f;
+}
+
+/* On big screens the world is drawn at 3x or 4x, so the UI grows to stay on the same pixels.
+   Breakpoints match viewFor() in src/world/layout.ts. --vh is one real vh inside the zoomed UI. */
 :root {
-  /* One UI pixel. Matches the canvas scale on a laptop. */
-  --px: 4px;
+  --ui: 1;
+  --vh: calc(1dvh / var(--ui));
 }
-@media (max-width: 640px) {
+@media (min-width: 1600px) and (min-height: 1125px) {
   :root {
-    --px: 3px;
+    --ui: 1.5;
   }
+}
+@media (min-width: 2200px) and (min-height: 1575px) {
+  :root {
+    --ui: 2;
+  }
+}
+.ui {
+  zoom: var(--ui);
+  min-height: calc(100 * var(--vh));
 }
 
 html {
   color-scheme: light;
-  background: #1b1426;
+  background: #14101f;
 }
 body {
   margin: 0;
   min-height: 100dvh;
-  color: var(--color-ink);
-  font-family: var(--font-body);
+  color: var(--fg);
+  font-family: var(--font-mono);
   font-size: 16.5px;
-  line-height: 1.5;
+  line-height: 1.2728;
   overflow-x: hidden;
 }
-h1,
-h2,
-h3 {
-  font-family: var(--font-display);
-  font-weight: 400;
-  line-height: 0.95;
+@media (min-width: 1024px) {
+  body {
+    font-size: 22px;
+  }
+}
+@layer base {
+  h1,
+  h2,
+  h3,
+  strong {
+    font-size: inherit;
+    font-weight: 400;
+  }
 }
 ::selection {
   background: var(--color-yellow);
@@ -61,141 +155,302 @@ h3 {
 }
 
 @layer components {
-/* ---------- plastic ---------- */
+  /* 2x and up: headings in the same font, on the same pixels */
+  .t2 {
+    font-size: 2em;
+    line-height: 1.1819;
+  }
 
-/* Notched pixel corners: four shadows make the outline, two inset shadows make the bevel. */
-.plate {
-  background: var(--color-plate);
-  box-shadow:
-    0 calc(var(--px) * -1) 0 0 var(--color-ink),
-    0 var(--px) 0 0 var(--color-ink),
-    calc(var(--px) * -1) 0 0 0 var(--color-ink),
-    var(--px) 0 0 0 var(--color-ink),
-    inset var(--px) var(--px) 0 0 var(--color-cream),
-    inset calc(var(--px) * -1) calc(var(--px) * -1) 0 0 var(--color-plate-lo);
-  margin: var(--px);
-}
-.inset {
-  background: var(--color-paper);
-  box-shadow:
-    inset var(--px) var(--px) 0 0 var(--color-plate-dk),
-    inset calc(var(--px) * -1) calc(var(--px) * -1) 0 0 var(--color-cream);
-}
-.btn {
-  display: inline-flex;
-  align-items: center;
-  justify-content: center;
-  gap: 10px;
-  margin: var(--px);
-  padding: 12px 22px;
-  font-family: var(--font-display);
-  font-size: 27px;
-  font-weight: 400;
-  line-height: 1;
-  text-decoration: none;
-  cursor: pointer;
-  color: var(--color-ink);
-  background: var(--color-plate);
-  --hi: var(--color-cream);
-  --lo: var(--color-plate-lo);
-  box-shadow:
-    0 calc(var(--px) * -1) 0 0 var(--color-ink),
-    0 var(--px) 0 0 var(--color-ink),
-    calc(var(--px) * -1) 0 0 0 var(--color-ink),
-    var(--px) 0 0 0 var(--color-ink),
-    inset var(--px) var(--px) 0 0 var(--hi),
-    inset calc(var(--px) * -1) calc(var(--px) * -1) 0 0 var(--lo);
-}
-.btn-go {
-  color: #fffaf0;
-  background: #c33a28;
-  --hi: #ee7a5a;
-  --lo: #8f2430;
-}
-.btn:hover {
-  filter: brightness(1.06);
-}
-.btn:active,
-.btn[data-down="true"] {
-  --hi: var(--color-plate-lo);
-  --lo: var(--color-cream);
-  padding-top: 15px;
-  padding-bottom: 9px;
-}
-.btn-go:active {
-  --hi: #8f2430;
-  --lo: #ee7a5a;
-}
-.btn:disabled {
-  opacity: 0.6;
-  cursor: default;
-}
-.btn-sm {
-  padding: 7px 13px;
-  font-size: 22px;
-}
-.btn-sm:active {
-  padding-top: 9px;
-  padding-bottom: 5px;
-}
-a.txt,
-button.txt {
-  color: inherit;
-  text-decoration: underline;
-  text-decoration-thickness: 2px;
-  text-underline-offset: 4px;
-  cursor: pointer;
-}
-a.txt:hover,
-button.txt:hover {
-  color: var(--color-blue);
-}
-kbd {
-  display: inline-block;
-  padding: 0 6px;
-  font: inherit;
-  background: var(--color-cream);
-  box-shadow: 0 2px 0 0 var(--color-plate-dk);
-}
-:focus-visible {
-  outline: var(--px) solid var(--color-yellow);
-  outline-offset: var(--px);
-}
-input:focus-visible {
-  outline: none;
-}
+  /* ---------- panels ---------- */
+  .panel {
+    position: relative;
+    color: var(--fg);
+    background: var(--bg);
+  }
+  .bar {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 16px;
+    white-space: nowrap;
+  }
+  .bar > * {
+    overflow: hidden;
+    text-overflow: ellipsis;
+  }
+  .bar > .right {
+    flex-shrink: 0;
+  }
+  .keys {
+    display: none;
+  }
 
-/* ---------- words painted straight onto the world ---------- */
+  /* desktop: a window with bevelled edges */
+  .panel[data-skin="desktop"],
+  .bevel {
+    box-shadow:
+      inset 2px 2px 0 0 #f4f2f6,
+      inset -2px -2px 0 0 #14101f,
+      inset -4px -4px 0 0 #86818f;
+  }
+  .panel[data-skin="desktop"] {
+    padding: 6px 8px 8px 6px;
+  }
+  .panel[data-skin="desktop"] > .bar {
+    height: 32px;
+    padding: 0 4px 0 8px;
+    color: #fffaf0;
+    background: #2b45d4;
+  }
+  .panel[data-skin="desktop"] > .bar .keys {
+    display: block;
+    flex-shrink: 0;
+  }
 
-.sky {
-  font-family: var(--font-display);
-  font-weight: 400;
-  color: #fffaf0;
-  --o: 3px;
-  text-shadow:
-    var(--o) 0 0 #1b1426,
-    calc(var(--o) * -1) 0 0 #1b1426,
-    0 var(--o) 0 #1b1426,
-    0 calc(var(--o) * -1) 0 #1b1426,
-    var(--o) var(--o) 0 #1b1426,
-    calc(var(--o) * -1) var(--o) 0 #1b1426,
-    var(--o) calc(var(--o) * -1) 0 #1b1426,
-    calc(var(--o) * -1) calc(var(--o) * -1) 0 #1b1426,
-    0 calc(var(--o) * 2) 0 #1b1426,
-    var(--o) calc(var(--o) * 2) 0 #1b1426,
-    calc(var(--o) * -1) calc(var(--o) * 2) 0 #1b1426;
-}
+  /* editor: a floating pane with a tab strip */
+  .panel[data-skin="editor"] {
+    border: 2px solid #ff7eb0;
+    box-shadow: 10px 10px 0 0 #0c0a1c;
+  }
+  .panel[data-skin="editor"] > .bar {
+    height: 40px;
+    padding: 0 20px;
+    background: #2b2858;
+  }
+  .panel[data-skin="editor"] > .bar .right {
+    color: #ffd23f;
+  }
+
+  /* terminal and memory: a box drawn with double lines, the title sitting on the line */
+  .panel[data-skin="terminal"],
+  .panel[data-skin="memory"] {
+    --rule: #4fd06a;
+    padding: 14px;
+    box-shadow:
+      inset 0 0 0 6px var(--bg),
+      inset 0 0 0 8px var(--rule),
+      inset 0 0 0 12px var(--bg),
+      inset 0 0 0 14px var(--rule),
+      10px 10px 0 0 #14101f;
+  }
+  .panel[data-skin="memory"] {
+    --rule: #fffaf0;
+  }
+  .panel[data-skin="terminal"] > .bar,
+  .panel[data-skin="memory"] > .bar {
+    position: absolute;
+    inset: -4px 28px auto;
+    line-height: 28px;
+    color: var(--rule);
+  }
+  .panel[data-skin="terminal"] > .bar > :not(.keys),
+  .panel[data-skin="memory"] > .bar > :not(.keys) {
+    padding: 0 12px;
+    background: linear-gradient(var(--bg), var(--bg)) no-repeat 0 4px / 100% 20px;
+  }
+
+  /* raw bits: the colours have come apart */
+  .panel[data-skin="raw"] {
+    border: 4px solid #fffaf0;
+    box-shadow:
+      8px 0 0 0 #5fd3e8,
+      -8px 0 0 0 #e5432f;
+  }
+  .panel[data-skin="raw"] > .bar {
+    height: 36px;
+    padding: 0 16px;
+    color: #14101f;
+    background: #fffaf0;
+  }
+
+  /* ---------- parts ---------- */
+  .inset {
+    color: var(--field-fg);
+    background: var(--field);
+    border: 2px solid var(--line);
+  }
+  [data-skin="desktop"] .inset {
+    border: 0;
+    box-shadow:
+      inset 2px 2px 0 0 #86818f,
+      inset -2px -2px 0 0 #f4f2f6,
+      inset 4px 4px 0 0 #14101f;
+  }
+  [data-skin="terminal"] .answer.inset {
+    border-color: transparent;
+  }
+  .answer::before {
+    flex-shrink: 0;
+    color: var(--dim);
+  }
+  [data-skin="editor"] .answer::before {
+    content: 'answer = "';
+    padding-left: 14px;
+  }
+  [data-skin="editor"] .answer input {
+    padding-left: 0;
+  }
+  [data-skin="terminal"] .answer::before {
+    content: ">";
+    color: #ffd23f;
+    padding-left: 2px;
+  }
+  [data-skin="memory"] .answer::before {
+    content: "write:";
+    padding-left: 14px;
+  }
+  [data-skin="raw"] .answer::before {
+    content: "$";
+    padding-left: 14px;
+  }
+  @media (max-width: 640px) {
+    [data-skin="editor"] .answer::before {
+      content: '"';
+    }
+  }
+
+  .btn {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+    min-height: 44px;
+    padding: 6px 20px;
+    font: inherit;
+    line-height: 1;
+    text-decoration: none;
+    cursor: pointer;
+    color: var(--fg);
+    background: var(--btn);
+  }
+  .btn-go {
+    color: var(--go-fg);
+    background: var(--go);
+    box-shadow: 0 4px 0 0 #14101f;
+  }
+  .btn-sm {
+    min-height: 36px;
+    padding: 4px 14px;
+  }
+  .btn:hover:not(:disabled) {
+    filter: brightness(1.08);
+  }
+  .btn:active:not(:disabled) {
+    translate: 0 2px;
+  }
+  .btn:disabled {
+    opacity: 0.6;
+    cursor: default;
+  }
+  [data-skin="desktop"] .btn {
+    box-shadow:
+      inset 2px 2px 0 0 #f4f2f6,
+      inset -2px -2px 0 0 #14101f,
+      inset -4px -4px 0 0 #86818f;
+  }
+  [data-skin="desktop"] .btn-go {
+    outline: 2px solid #14101f;
+  }
+  [data-skin="desktop"] .btn:active:not(:disabled),
+  [data-skin="desktop"] .btn[data-down="true"] {
+    translate: none;
+    background: #f4f2f6;
+    box-shadow:
+      inset 2px 2px 0 0 #14101f,
+      inset 4px 4px 0 0 #86818f,
+      inset -2px -2px 0 0 #f4f2f6;
+  }
+
+  a.txt,
+  button.txt {
+    color: inherit;
+    text-decoration: underline;
+    text-decoration-thickness: 2px;
+    text-underline-offset: 4px;
+    cursor: pointer;
+  }
+  a.txt:hover,
+  button.txt:hover {
+    color: var(--acc);
+  }
+  kbd {
+    display: inline-block;
+    padding: 0 6px;
+    font: inherit;
+    color: var(--field-fg);
+    background: var(--field);
+    border: 2px solid var(--line);
+    line-height: 1.1;
+  }
+  :focus-visible,
+  [data-skin="desktop"] .btn-go:focus-visible {
+    outline: 4px solid var(--color-yellow);
+    outline-offset: 2px;
+  }
+  /* buttons that take focus by themselves show it the old way: a dotted line inside */
+  .btn.dotted:focus-visible {
+    outline: 2px solid #14101f;
+    outline-offset: 0;
+  }
+  .btn.dotted:focus-visible > span {
+    outline: 2px dotted currentColor;
+    outline-offset: 8px;
+  }
+  input:focus-visible {
+    outline: none;
+  }
+
+  /* ---------- words painted straight onto the screen ---------- */
+  .sky {
+    --o: 4px;
+    color: #fffaf0;
+    line-height: 1;
+    text-shadow:
+      var(--o) 0 0 #14101f,
+      calc(var(--o) * -1) 0 0 #14101f,
+      0 var(--o) 0 #14101f,
+      0 calc(var(--o) * -1) 0 #14101f,
+      var(--o) var(--o) 0 #14101f,
+      calc(var(--o) * -1) var(--o) 0 #14101f,
+      var(--o) calc(var(--o) * -1) 0 #14101f,
+      calc(var(--o) * -1) calc(var(--o) * -1) 0 #14101f,
+      0 calc(var(--o) * 2) 0 #14101f,
+      var(--o) calc(var(--o) * 2) 0 #14101f,
+      calc(var(--o) * -1) calc(var(--o) * 2) 0 #14101f;
+  }
+  .sky.big {
+    --o: 8px;
+    font-size: clamp(66px, 9.2vw, 132px);
+  }
+  .sky.mid {
+    font-size: clamp(33px, 3.1vw, 44px);
+  }
+  /* smaller words get a solid strip, or the busier layers swallow them */
+  .strip {
+    padding: 6px 18px;
+    color: #fffaf0;
+    background: #14101f;
+    font-size: clamp(22px, 2.3vw, 33px);
+    line-height: 1.2;
+  }
 }
 
 /* ---------- movement: always in steps, never in curves ---------- */
 
-@keyframes rise {
-  from {
-    transform: translateY(60vh);
+/* windows don't slide, they open: a sliver, then half, then all of it */
+@keyframes open-win {
+  0% {
+    clip-path: inset(48% 40% 48% 40%);
+  }
+  40% {
+    clip-path: inset(30% 20% 30% 20%);
+  }
+  75% {
+    clip-path: inset(10% 6% 10% 6%);
   }
 }
-.rise {
-  animation: rise 0.36s steps(9, end);
+.open-win {
+  animation: open-win 0.2s steps(1, end);
 }
 @keyframes pop {
   0% {

@@ -6,7 +6,7 @@
 
 import { MAX_DEPTH_M } from "@/src/config/game";
 
-export type Sfx = "submit" | "sink" | "tier" | "pearl" | "invalid" | "zone" | "surface" | "tick";
+export type Sfx = "submit" | "sink" | "tier" | "pearl" | "invalid" | "zone" | "surface" | "tick" | "boot";
 
 export type SfxOptions = { depthM?: number; depthAddedM?: number; tier?: string };
 
@@ -20,7 +20,7 @@ declare global {
 }
 
 const MASTER_VOLUME = 0.45;
-const STORAGE_KEY = "baremetal:muted";
+const STORAGE_KEY = "coredump:muted";
 const MAX_LEN_S = 1.45;
 const CUTOFF_SURFACE_HZ = 16000;
 const CUTOFF_BOTTOM_HZ = 1800;
@@ -141,7 +141,7 @@ function playSubmit(e: Engine, t: number): void {
 }
 
 function playSink(e: Engine, t: number, depthAddedM: number): void {
-  // Stepped fall: each step is a floor going past. Bigger drops fall longer.
+  // Stepped fall: each step is a window going past. Bigger drops fall longer.
   const k = Math.max(0, Math.min(1, depthAddedM / 1800));
   const steps = 5 + Math.round(13 * k);
   for (let i = 0; i < steps; i++) blip(e, t + i * 0.055, NOTE(-i * 1.5, 620), 0.045, 0.07);
@@ -182,7 +182,8 @@ function playInvalid(e: Engine, t: number): void {
 }
 
 function playZone(e: Engine, t: number): void {
-  // Breaking through a slab.
+  // The picture tears: a burst of wrong data, then something heavy settling.
+  for (let i = 0; i < 14; i++) blip(e, t + i * 0.028, 110 * Math.pow(2, Math.floor(Math.random() * 10) / 2), 0.022, 0.09);
   noiseBurst(e, t, { filter: "lowpass", freq: 900, to: 120, dur: 0.45, attack: 0.002, release: 0.42, peak: 0.6 });
   tone(e, t, { type: "square", freq: 90, to: 36, glide: 0.3, attack: 0.002, release: 0.35, peak: 0.22 });
   [0.07, 0.15, 0.26].forEach((d, i) => noiseBurst(e, t + d, { filter: "bandpass", freq: 1800 - i * 400, q: 2, dur: 0.05, attack: 0.001, release: 0.05, peak: 0.2 }));
@@ -191,6 +192,12 @@ function playZone(e: Engine, t: number): void {
 function playSurface(e: Engine, t: number): void {
   blip(e, t, 330, 0.09, 0.1, "triangle");
   blip(e, t + 0.11, 247, 0.16, 0.1, "triangle");
+}
+
+/** The self-test beep, then the disk waking up. */
+function playBoot(e: Engine, t: number): void {
+  blip(e, t, 988, 0.12, 0.12);
+  [0.24, 0.29, 0.37, 0.4, 0.49].forEach((d) => noiseBurst(e, t + d, { filter: "bandpass", freq: 1300, q: 3, dur: 0.025, attack: 0.001, release: 0.025, peak: 0.22 }));
 }
 
 function playTick(e: Engine, t: number): void {
@@ -248,6 +255,8 @@ export const sfx = {
           return playSurface(e, t);
         case "tick":
           return playTick(e, t);
+        case "boot":
+          return playBoot(e, t);
       }
     } catch {
       // Audio is decoration; never let it break the game.

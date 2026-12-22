@@ -43,15 +43,15 @@ export const TIER_EMOJI: Record<Tier | "pearl" | "surfaced", string> = {
   surfaced: "⏩",
 };
 
-/** Layers of the machine, top to bottom. Depth is counted in layers of abstraction. */
-export type Zone = "apps" | "kernel" | "memory" | "logic" | "silicon";
-/** Zone by total depth (lower bound inclusive). */
-export const ZONES: readonly { zone: Zone; name: string; minM: number; verdict: string }[] = [
-  { zone: "apps", name: "Applications", minM: 0, verdict: "Still up here with the pop-ups." },
-  { zone: "kernel", name: "The Kernel", minM: 2000, verdict: "Past the taskbar, into the plumbing." },
-  { zone: "memory", name: "Memory", minM: 4000, verdict: "Through the firewall. Someone will remember this." },
-  { zone: "logic", name: "Logic", minM: 6500, verdict: "Gates, copper, and very few people." },
-  { zone: "silicon", name: "Silicon", minM: 9000, verdict: "Nothing left to abstract. That's bare metal." },
+/** Five ways of looking at the same machine, each one rawer. Depth is counted in bytes. */
+export type Zone = "desktop" | "editor" | "terminal" | "memory" | "raw";
+/** Zone by total depth (lower bound inclusive). `where` finishes "7,344 bytes deep, in ...". */
+export const ZONES: readonly { zone: Zone; name: string; where: string; minM: number; verdict: string }[] = [
+  { zone: "desktop", name: "Desktop", where: "on the desktop", minM: 0, verdict: "Still up here with the pop-ups." },
+  { zone: "editor", name: "Editor", where: "in the editor", minM: 2000, verdict: "You opened the file and saw what was in it." },
+  { zone: "terminal", name: "Terminal", where: "in the terminal", minM: 4000, verdict: "No mouse down here." },
+  { zone: "memory", name: "Memory", where: "in memory", minM: 6500, verdict: "Nobody comes here unless something is wrong." },
+  { zone: "raw", name: "Raw bits", where: "in the raw bits", minM: 9000, verdict: "Segmentation fault (core dumped)" },
 ];
 
 export const INVALID_TRIES_BEFORE_COOLDOWN = 5;

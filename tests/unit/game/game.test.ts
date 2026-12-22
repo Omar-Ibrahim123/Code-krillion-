@@ -62,7 +62,7 @@ describe("share text", () => {
       ],
       "https://game.example",
     );
-    expect(t).toBe("Bare Metal #142 · 8,496 layers down · Logic\n📄 🔧 📘 🥚 🧙 💎\nhttps://game.example");
+    expect(t).toBe("Core Dump #142 · 8,496 bytes deep, in memory\n📄 🔧 📘 🥚 🧙 💎\nhttps://game.example");
   });
 });
 
