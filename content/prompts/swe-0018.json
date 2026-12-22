@@ -2,7 +2,7 @@
   "id": "swe-0018",
   "text": "Name a network protocol",
   "category": "networking",
-  "difficulty": "easy",
+  "difficulty": "medium",
   "answerKind": "network-protocol",
   "validationRules": "A named communication protocol at any layer of the network stack: link, internet, transport, routing, application, security, messaging or IoT. Products, ports, port numbers and file formats do not count.",
   "forbidden": [

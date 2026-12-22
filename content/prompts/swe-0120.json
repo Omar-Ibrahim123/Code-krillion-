@@ -2,7 +2,7 @@
   "id": "swe-0120",
   "text": "Name a SQL data type",
   "category": "databases",
-  "difficulty": "medium",
+  "difficulty": "hard",
   "answerKind": "sql-type",
   "validationRules": "A column or value data type in the SQL standard or in any widely used SQL database or warehouse (PostgreSQL, MySQL, SQL Server, Oracle, SQLite, Db2, Snowflake, BigQuery, ClickHouse and similar). Length and precision may be included or left out. Constraints, keywords and null do not count.",
   "forbidden": [

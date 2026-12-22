@@ -2,7 +2,7 @@
   "id": "swe-0083",
   "text": "Name a NoSQL database",
   "category": "databases",
-  "difficulty": "medium",
+  "difficulty": "hard",
   "answerKind": "database",
   "validationRules": "A non-relational database or data store: document, key-value, wide-column, graph, multi-model, time-series or embedded key-value engine. Managed cloud NoSQL services count. Relational databases do not count; multi-model products are judged on their main model.",
   "forbidden": [

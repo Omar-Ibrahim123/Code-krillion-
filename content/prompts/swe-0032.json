@@ -2,7 +2,7 @@
   "id": "swe-0032",
   "text": "Name something from Agile or Scrum",
   "category": "practice",
-  "difficulty": "easy",
+  "difficulty": "medium",
   "answerKind": "agile-term",
   "validationRules": "A role, event, artefact, value, metric, technique or named framework used in Agile, Scrum, Kanban, XP or scaled agile work.",
   "forbidden": [

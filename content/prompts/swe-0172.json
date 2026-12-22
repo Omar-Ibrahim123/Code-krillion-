@@ -933,5 +933,6 @@
     "Wikipedia: Scheme (programming language)",
     "Project documentation"
   ],
-  "funFact": "Lisp first ran on an IBM 704, whose word layout gave car and cdr their names."
+  "funFact": "Lisp first ran on an IBM 704, whose word layout gave car and cdr their names.",
+  "retired": true
 }

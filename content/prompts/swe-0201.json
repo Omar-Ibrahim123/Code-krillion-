@@ -1,0 +1,727 @@
+{
+  "id": "swe-0201",
+  "text": "Name a social media app or site",
+  "category": "web",
+  "difficulty": "easy",
+  "answerKind": "social-app",
+  "validationRules": "A social network, community, forum or content-sharing app or site where people post or follow each other, current or shut down.",
+  "forbidden": [
+    "social media",
+    "app",
+    "website",
+    "site"
+  ],
+  "seedAnswers": [
+    {
+      "canonical": "Instagram",
+      "aliases": [
+        "insta",
+        "ig"
+      ],
+      "prior": 0.19
+    },
+    {
+      "canonical": "TikTok",
+      "aliases": [
+        "douyin"
+      ],
+      "prior": 0.133
+    },
+    {
+      "canonical": "Facebook",
+      "aliases": [
+        "fb",
+        "meta"
+      ],
+      "prior": 0.1235
+    },
+    {
+      "canonical": "X (Twitter)",
+      "aliases": [
+        "twitter",
+        "x",
+        "x.com"
+      ],
+      "prior": 0.095
+    },
+    {
+      "canonical": "Snapchat",
+      "aliases": [
+        "snap"
+      ],
+      "prior": 0.057
+    },
+    {
+      "canonical": "Reddit",
+      "aliases": [],
+      "prior": 0.057
+    },
+    {
+      "canonical": "YouTube",
+      "aliases": [
+        "yt",
+        "youtube shorts"
+      ],
+      "prior": 0.038
+    },
+    {
+      "canonical": "LinkedIn",
+      "aliases": [],
+      "prior": 0.0285
+    },
+    {
+      "canonical": "Discord",
+      "aliases": [],
+      "prior": 0.019
+    },
+    {
+      "canonical": "Threads",
+      "aliases": [
+        "meta threads"
+      ],
+      "prior": 0.0095
+    },
+    {
+      "canonical": "Pinterest",
+      "aliases": [],
+      "prior": 0.0142
+    },
+    {
+      "canonical": "Myspace",
+      "aliases": [],
+      "prior": 0.0142
+    },
+    {
+      "canonical": "BeReal",
+      "aliases": [],
+      "prior": 0.0076
+    },
+    {
+      "canonical": "Bluesky",
+      "aliases": [
+        "bsky"
+      ],
+      "prior": 0.0076
+    },
+    {
+      "canonical": "WhatsApp",
+      "aliases": [],
+      "prior": 0.0076
+    },
+    {
+      "canonical": "Tumblr",
+      "aliases": [
+        "tumbler"
+      ],
+      "prior": 0.0076
+    },
+    {
+      "canonical": "Twitch",
+      "aliases": [],
+      "prior": 0.0057
+    },
+    {
+      "canonical": "Vine",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "WeChat",
+      "aliases": [
+        "weixin"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Telegram",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Weibo",
+      "aliases": [
+        "sina weibo"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "VK",
+      "aliases": [
+        "vkontakte"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Google Plus",
+      "aliases": [
+        "g plus"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Quora",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Orkut",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Flickr",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Truth Social",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Clubhouse",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Bebo",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "hi5",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "RedNote",
+      "aliases": [
+        "xiaohongshu",
+        "little red book"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Hacker News",
+      "aliases": [
+        "hn",
+        "ycombinator"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Stack Overflow",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "GitHub",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "4chan",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Foursquare",
+      "aliases": [
+        "swarm"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Friends Reunited",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Classmates.com",
+      "aliases": [
+        "classmates"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Musical.ly",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Triller",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Mastodon",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Lemmy",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Friendster",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Digg",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Yik Yak",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Periscope",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Path",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Ello",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Kik",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Medium",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Substack",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Nextdoor",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Meetup",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Strava",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Letterboxd",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Goodreads",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "DeviantArt",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Behance",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Dribbble",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "SoundCloud",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Vero",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Gab",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Parler",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Rumble",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Lemon8",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Kuaishou",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Bilibili",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Niconico",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Mixi",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Ameba",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "KakaoStory",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Cyworld",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Odnoklassniki",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "LiveJournal",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Xanga",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "GeoCities",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Habbo",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Neopets",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Gaia Online",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Slashdot",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Fark",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "StumbleUpon",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Delicious",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Pixelfed",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Misskey",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "PeerTube",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Diaspora",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Minds",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "MeWe",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Koo",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "ShareChat",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Moj",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Viber",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Signal",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Line",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Snapfish",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Plurk",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Jaiku",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Google Buzz",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Ping",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Houseparty",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Marco Polo",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Poparazzi",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Dispo",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Gas",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Lapse",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Locket",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Airbuds",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Untappd",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Ravelry",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Wattpad",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Archive of Our Own",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Newgrounds",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Vimeo",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Dailymotion",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Imgur",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "9GAG",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Tinder",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Bumble",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Hinge",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Blind",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Fishbowl",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Xing",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Glassdoor",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Patreon",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "OnlyFans",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Fizz",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Amino",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Photobucket",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Something Awful",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Product Hunt",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Lobsters",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "DEV Community",
+      "aliases": [],
+      "prior": 0.0005
+    }
+  ],
+  "pearl": "Friendster",
+  "sources": [
+    "Written from general knowledge; not checked against a source list"
+  ],
+  "funFact": "Friendster was asking people to add friends in 2002, two years before Facebook."
+}

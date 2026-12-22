@@ -1,0 +1,727 @@
+{
+  "id": "swe-0205",
+  "text": "Name a part inside a computer",
+  "category": "systems",
+  "difficulty": "easy",
+  "answerKind": "computer-part",
+  "validationRules": "A physical component found inside a desktop, laptop or server case, including parts of those components. Peripherals such as a mouse or monitor do not count.",
+  "forbidden": [
+    "computer",
+    "part",
+    "hardware",
+    "chip",
+    "monitor",
+    "keyboard",
+    "mouse"
+  ],
+  "seedAnswers": [
+    {
+      "canonical": "CPU",
+      "aliases": [
+        "processor",
+        "central processing unit",
+        "cpu chip",
+        "microprocessor"
+      ],
+      "prior": 0.2139
+    },
+    {
+      "canonical": "RAM",
+      "aliases": [
+        "memory",
+        "random access memory",
+        "ram stick",
+        "memory stick",
+        "dram",
+        "ddr4",
+        "ddr5",
+        "dimm",
+        "sodimm"
+      ],
+      "prior": 0.1653
+    },
+    {
+      "canonical": "GPU",
+      "aliases": [
+        "graphics card",
+        "video card",
+        "graphics processing unit",
+        "graphics processor"
+      ],
+      "prior": 0.1555
+    },
+    {
+      "canonical": "Motherboard",
+      "aliases": [
+        "mobo",
+        "mainboard",
+        "logic board"
+      ],
+      "prior": 0.1361
+    },
+    {
+      "canonical": "Hard drive",
+      "aliases": [
+        "hdd",
+        "hard disk",
+        "hard disk drive"
+      ],
+      "prior": 0.0486
+    },
+    {
+      "canonical": "SSD",
+      "aliases": [
+        "solid state drive",
+        "nvme",
+        "nvme ssd",
+        "m.2",
+        "m2 ssd"
+      ],
+      "prior": 0.0389
+    },
+    {
+      "canonical": "Power supply",
+      "aliases": [
+        "psu",
+        "power supply unit"
+      ],
+      "prior": 0.0292
+    },
+    {
+      "canonical": "Fan",
+      "aliases": [
+        "cooling fan",
+        "case fan",
+        "cpu fan"
+      ],
+      "prior": 0.0243
+    },
+    {
+      "canonical": "Heatsink",
+      "aliases": [
+        "cooler",
+        "cpu cooler"
+      ],
+      "prior": 0.0117
+    },
+    {
+      "canonical": "Cache",
+      "aliases": [
+        "cpu cache",
+        "l1 cache",
+        "l2 cache",
+        "l3 cache"
+      ],
+      "prior": 0.0058
+    },
+    {
+      "canonical": "Sound card",
+      "aliases": [
+        "audio card"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Network card",
+      "aliases": [
+        "nic",
+        "network interface card",
+        "ethernet card",
+        "network adapter"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Wi-Fi card",
+      "aliases": [
+        "wireless card",
+        "wifi adapter",
+        "wifi module"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Optical drive",
+      "aliases": [
+        "cd drive",
+        "dvd drive",
+        "disc drive",
+        "blu ray drive",
+        "cd rom",
+        "cd rom drive"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Floppy drive",
+      "aliases": [
+        "floppy disk drive",
+        "floppy"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "CMOS battery",
+      "aliases": [
+        "cmos",
+        "coin cell",
+        "clock battery",
+        "bios battery",
+        "cr2032"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "BIOS chip",
+      "aliases": [
+        "bios",
+        "uefi",
+        "rom",
+        "bios rom",
+        "eeprom",
+        "flash chip"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "ALU",
+      "aliases": [
+        "arithmetic logic unit"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Control unit",
+      "aliases": [
+        "cu"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "CPU socket",
+      "aliases": [
+        "socket",
+        "lga",
+        "am5",
+        "am4",
+        "lga socket"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "RAM slot",
+      "aliases": [
+        "dimm slot",
+        "memory slot"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "PCIe slot",
+      "aliases": [
+        "pci slot",
+        "pci express slot",
+        "expansion slot",
+        "pcie",
+        "agp slot",
+        "isa slot"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "M.2 slot",
+      "aliases": [
+        "nvme slot"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "SATA cable",
+      "aliases": [
+        "sata",
+        "sata port",
+        "ide cable",
+        "ribbon cable"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Thermal paste",
+      "aliases": [
+        "thermal compound",
+        "thermal pad",
+        "thermal interface material"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Liquid cooler",
+      "aliases": [
+        "water cooling",
+        "aio",
+        "liquid cooling",
+        "radiator",
+        "water block",
+        "water cooler",
+        "pump"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Chipset",
+      "aliases": [
+        "northbridge",
+        "southbridge",
+        "pch",
+        "platform controller hub"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Transistor",
+      "aliases": [
+        "transistors",
+        "mosfet"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Capacitor",
+      "aliases": [
+        "capacitors"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Resistor",
+      "aliases": [
+        "resistors"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Inductor",
+      "aliases": [
+        "choke",
+        "coil"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Voltage regulator module",
+      "aliases": [
+        "vrm",
+        "voltage regulator"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "CPU core",
+      "aliases": [
+        "core",
+        "cores"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Register",
+      "aliases": [
+        "registers",
+        "cpu register"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "TPM",
+      "aliases": [
+        "trusted platform module",
+        "tpm chip"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Clock crystal",
+      "aliases": [
+        "crystal oscillator",
+        "clock",
+        "oscillator",
+        "clock generator",
+        "quartz crystal"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Battery",
+      "aliases": [
+        "laptop battery",
+        "li ion battery"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Speaker",
+      "aliases": [
+        "pc speaker",
+        "beeper",
+        "internal speaker",
+        "speakers"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Heat pipe",
+      "aliases": [
+        "vapor chamber",
+        "vapour chamber"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Front panel connector",
+      "aliases": [
+        "front panel header",
+        "power button cable"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "RAID controller",
+      "aliases": [
+        "raid card"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Capture card",
+      "aliases": [
+        "tv tuner card",
+        "tv tuner"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Bluetooth module",
+      "aliases": [
+        "bluetooth card",
+        "bluetooth"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "NPU",
+      "aliases": [
+        "neural processing unit",
+        "neural engine",
+        "tpu"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Hard drive platter",
+      "aliases": [
+        "platter",
+        "disk platter"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Read/write head",
+      "aliases": [
+        "drive head"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Bus",
+      "aliases": [
+        "system bus",
+        "data bus",
+        "front side bus",
+        "address bus"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Screws",
+      "aliases": [
+        "screw",
+        "standoff",
+        "standoffs",
+        "motherboard standoff"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Memory controller",
+      "aliases": [
+        "imc"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Circuit board",
+      "aliases": [
+        "pcb",
+        "printed circuit board"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Antenna",
+      "aliases": [
+        "wifi antenna"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Cables",
+      "aliases": [
+        "cable",
+        "wires",
+        "wiring",
+        "power cable",
+        "24 pin cable"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "I/O shield",
+      "aliases": [
+        "io plate",
+        "backplate"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Drive bay",
+      "aliases": [
+        "hard drive bay",
+        "drive cage"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "RGB strip",
+      "aliases": [
+        "rgb",
+        "rgb lights",
+        "led strip",
+        "led"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Integrated graphics",
+      "aliases": [
+        "igpu",
+        "onboard graphics"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "VRAM",
+      "aliases": [
+        "video memory",
+        "gddr6"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "FPU",
+      "aliases": [
+        "floating point unit",
+        "math coprocessor",
+        "coprocessor"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Webcam module",
+      "aliases": [
+        "webcam",
+        "camera"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Trackpad ribbon cable",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Hinge",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Daughterboard",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Riser card",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Jumper",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Fuse",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Diode",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "MMU",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "TLB",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Branch predictor",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Heat spreader",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "CPU die",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Dust filter",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "BIOS jumper",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "USB header",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Fan header",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Power button",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Reset button",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Fan controller",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Hot-swap backplane",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Baseboard management controller",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "SIM tray",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Super I/O chip",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Real-time clock",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "NAND flash",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "DRAM cache",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Actuator arm",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Spindle motor",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Modem",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Ethernet port",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Audio jack",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Transformer",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "GPU support bracket",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Zero insertion force socket",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Thunderbolt card",
+      "aliases": [],
+      "prior": 0.0005
+    }
+  ],
+  "pearl": "CMOS battery",
+  "sources": [
+    "Written from general knowledge; not checked against a source list"
+  ],
+  "funFact": "A dead CMOS battery is why an old PC thinks it is the day it was made."
+}

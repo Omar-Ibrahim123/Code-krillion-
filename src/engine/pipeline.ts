@@ -1,6 +1,6 @@
 import { INPUT_MAX_CHARS, INPUT_MAX_WORDS, LLM_CONFIDENCE_MIN } from "@/src/config/game";
 import { lookupKey } from "./aliases";
-import { autocorrect } from "./autocorrect";
+import { autocorrect, nearMisses } from "./autocorrect";
 import { isAbusive } from "./moderation";
 import { cleanDisplay, normalizeKey, wordCount } from "./normalize";
 import { LlmVerdictSchema, withTimeout } from "./validate-llm";
@@ -47,7 +47,8 @@ export async function processDive(input: DiveInput, ctx: EngineCtx): Promise<Eng
   // Explicit pick from an earlier "choose" response: only one of the offered options.
   if (input.choice) {
     const ac = autocorrect(index, key);
-    if (ac.kind === "many" && ac.canonicalIds.includes(input.choice)) {
+    const offered = ac.kind === "many" ? ac.canonicalIds : ac.kind === "none" ? nearMisses(index, key) : [];
+    if (offered.includes(input.choice)) {
       const c = index.canonicals.get(input.choice)!;
       return { kind: "valid", canonicalId: c.id, display: c.display, correction: "autocorrect", correctedFrom: raw };
     }
@@ -62,6 +63,13 @@ export async function processDive(input: DiveInput, ctx: EngineCtx): Promise<Eng
     return { kind: "valid", canonicalId: c.id, display: c.display, correction: exact ? "none" : "alias" };
   }
 
+  // A rejection for "not on the list" first offers anything it might be a typo of.
+  const reject = (reason: string): EngineResult => {
+    const ids = input.noAutocorrect || autocorrect(index, key).kind !== "none" ? [] : nearMisses(index, key);
+    if (!ids.length) return { kind: "invalid", reason };
+    return { kind: "choose", options: ids.map((id) => ({ id, display: index.canonicals.get(id)!.display })) };
+  };
+
   // 4. Verdict cache.
   const cached = await ctx.getVerdict(index.promptId, key);
   if (cached) {
@@ -70,7 +78,7 @@ export async function processDive(input: DiveInput, ctx: EngineCtx): Promise<Eng
       if (c) return { kind: "valid", canonicalId: c.id, display: c.display, correction: "llm" };
     }
     if (cached.verdict === "review") return { kind: "invalid", reason: REASONS.review, queued: true };
-    if (cached.verdict === "invalid") return { kind: "invalid", reason: cached.reason || REASONS.notOnList };
+    if (cached.verdict === "invalid") return reject(cached.reason || REASONS.notOnList);
   }
 
   // 5. Autocorrect.
@@ -89,7 +97,7 @@ export async function processDive(input: DiveInput, ctx: EngineCtx): Promise<Eng
   }
 
   // 6. LLM validation (optional: without a key, unknown answers are rejected).
-  if (!ctx.llm) return { kind: "invalid", reason: REASONS.notOnList };
+  if (!ctx.llm) return reject(REASONS.notOnList);
 
   let verdict;
   try {
@@ -141,7 +149,7 @@ export async function processDive(input: DiveInput, ctx: EngineCtx): Promise<Eng
   if (verdict.verdict === "invalid" && verdict.confidence >= LLM_CONFIDENCE_MIN) {
     const reason = verdict.reason.slice(0, 120) || REASONS.notOnList;
     await save({ verdict: "invalid", canonicalId: null, reason });
-    return { kind: "invalid", reason };
+    return reject(reason);
   }
 
   // Review, or low confidence: reject for now and queue for an admin.

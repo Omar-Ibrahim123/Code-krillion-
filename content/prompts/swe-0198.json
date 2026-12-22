@@ -1598,5 +1598,6 @@
     "CNCF Landscape: Observability",
     "Wikipedia: Comparison of network monitoring systems"
   ],
-  "funFact": "Prometheus began at SoundCloud in 2012 and joined the CNCF in 2016 as its second project, after Kubernetes."
+  "funFact": "Prometheus began at SoundCloud in 2012 and joined the CNCF in 2016 as its second project, after Kubernetes.",
+  "retired": true
 }

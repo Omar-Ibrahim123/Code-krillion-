@@ -72,3 +72,14 @@ export function allowedDistance(keyLength: number): number {
   if (keyLength <= 8) return 1;
   return 2;
 }
+
+/**
+ * Wider distance for "did you mean" offers. The player has to confirm these,
+ * so they can be looser than the automatic fix.
+ */
+export function offerDistance(keyLength: number): number {
+  if (keyLength <= 3) return 0;
+  if (keyLength === 4) return 1;
+  if (keyLength <= 8) return 2;
+  return 3;
+}

@@ -7,6 +7,7 @@ export interface SchedulablePrompt {
   id: string;
   category: string;
   difficulty: Difficulty;
+  retired?: boolean;
 }
 
 const SCHEDULE_EPOCH = "2026-01-01";
@@ -19,7 +20,7 @@ const SCHEDULE_EPOCH = "2026-01-01";
  */
 export function scheduleForDate(date: string, bank: readonly SchedulablePrompt[]): string[] {
   const pools: Record<Difficulty, SchedulablePrompt[]> = { easy: [], medium: [], hard: [] };
-  for (const p of [...bank].sort((a, b) => a.id.localeCompare(b.id))) pools[p.difficulty].push(p);
+  for (const p of [...bank].sort((a, b) => a.id.localeCompare(b.id))) if (!p.retired) pools[p.difficulty].push(p);
   const perDay = { easy: 0, medium: 0, hard: 0 } as Record<Difficulty, number>;
   for (const d of SLOT_DIFFICULTY) perDay[d]++;
   const cycleLen = Math.max(

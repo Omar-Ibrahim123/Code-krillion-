@@ -2,7 +2,7 @@
   "id": "swe-0021",
   "text": "Name a computer science pioneer",
   "category": "history",
-  "difficulty": "easy",
+  "difficulty": "hard",
   "answerKind": "person",
   "validationRules": "A real person widely credited with foundational contributions to computing, computer science, programming languages, networking, cryptography or AI. Fictional characters and people known only as executives or investors do not count.",
   "forbidden": [

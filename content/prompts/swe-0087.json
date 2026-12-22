@@ -2,7 +2,7 @@
   "id": "swe-0087",
   "text": "Name a terminal text editor",
   "category": "tools",
-  "difficulty": "medium",
+  "difficulty": "hard",
   "answerKind": "editor",
   "validationRules": "A text editor that runs inside a terminal or console (full-screen or line-oriented). Editors that are GUI-only (VS Code, Sublime Text, Notepad) do not count; Emacs counts because it runs in a terminal.",
   "forbidden": [

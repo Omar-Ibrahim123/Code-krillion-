@@ -2,7 +2,7 @@
   "id": "swe-0115",
   "text": "Name a CSS framework or component library",
   "category": "web",
-  "difficulty": "medium",
+  "difficulty": "hard",
   "answerKind": "css-framework",
   "validationRules": "A named CSS framework, utility framework, CSS reset or UI component library for the web, including React, Vue, Angular, Svelte and web component libraries. CSS preprocessors and CSS-in-JS tools are accepted because players commonly name them. JavaScript frameworks alone (React, Vue) do not count.",
   "forbidden": [

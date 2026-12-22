@@ -2,7 +2,7 @@
   "id": "swe-0100",
   "text": "Name a tree data structure",
   "category": "cs-basics",
-  "difficulty": "medium",
+  "difficulty": "hard",
   "answerKind": "data-structure",
   "validationRules": "A data structure organised as a tree or forest (BST, B-tree, trie, heap, segment tree). Graph algorithms, generic words (node, leaf, forest) and tree-shaped diagrams that are not data structures do not count.",
   "forbidden": [

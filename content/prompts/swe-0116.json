@@ -2,7 +2,7 @@
   "id": "swe-0116",
   "text": "Name an image file format",
   "category": "cs-basics",
-  "difficulty": "medium",
+  "difficulty": "easy",
   "answerKind": "file-format",
   "validationRules": "A named file format that stores still, animated, layered or vector images, given by its name or its file extension, including camera raw, texture, scientific and editor project formats. Page and document formats that carry vector artwork (PDF, EPS) are accepted. Compression algorithms alone and video-only formats do not count.",
   "forbidden": [

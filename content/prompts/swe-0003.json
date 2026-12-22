@@ -2,7 +2,7 @@
   "id": "swe-0003",
   "text": "Name a Git command",
   "category": "tools",
-  "difficulty": "easy",
+  "difficulty": "medium",
   "answerKind": "git-command",
   "validationRules": "A Git subcommand shipped with Git (porcelain or plumbing), with or without the 'git' prefix. git lfs and gitk also count. Options, flags and aliases a user defined do not.",
   "forbidden": [

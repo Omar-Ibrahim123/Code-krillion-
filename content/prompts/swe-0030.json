@@ -2,7 +2,7 @@
   "id": "swe-0030",
   "text": "Name a relational database",
   "category": "databases",
-  "difficulty": "easy",
+  "difficulty": "medium",
   "answerKind": "relational-database",
   "validationRules": "A relational (SQL) database management system, past or present, including managed cloud versions, distributed SQL systems and SQL data warehouses. Document, key-value and graph stores do not count.",
   "forbidden": [

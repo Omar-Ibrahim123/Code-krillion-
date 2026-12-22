@@ -2,7 +2,7 @@
   "id": "swe-0027",
   "text": "Name a Java keyword",
   "category": "languages",
-  "difficulty": "easy",
+  "difficulty": "medium",
   "answerKind": "keyword",
   "validationRules": "A reserved or contextual keyword in the Java Language Specification, including the reserved literals true, false and null and the unused goto and const. Class names such as String and method names such as main do not count.",
   "forbidden": [

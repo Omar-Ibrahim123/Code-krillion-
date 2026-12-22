@@ -1,8 +1,8 @@
 {
   "id": "swe-0088",
-  "text": "Name a Big-O complexity class",
+  "text": "Name a Big-O time complexity",
   "category": "cs-basics",
-  "difficulty": "medium",
+  "difficulty": "hard",
   "answerKind": "complexity-class",
   "validationRules": "A standard asymptotic growth rate used in Big-O analysis, given by its name (linear) or its notation (O(n)). Specific algorithms and complexity-theory classes like P or NP do not count.",
   "forbidden": [

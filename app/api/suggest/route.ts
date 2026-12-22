@@ -4,7 +4,7 @@ import { getDb } from "@/src/db/client";
 import { ensureDay, getDay, loadIndex } from "@/src/db/queries/content";
 import { getDiveState } from "@/src/db/queries/dive";
 import { lookupKey } from "@/src/engine/aliases";
-import { autocorrect } from "@/src/engine/autocorrect";
+import { autocorrect, nearMisses } from "@/src/engine/autocorrect";
 import { cleanDisplay, normalizeKey } from "@/src/engine/normalize";
 import { utcDate } from "@/src/game/day";
 import { error, json, requestNow } from "@/src/lib/http";
@@ -37,5 +37,7 @@ export async function GET(req: Request) {
   const index = await loadIndex(db, entry.prompt);
   if (index.forbidden.has(key) || lookupKey(index, GLOBAL_ALIASES, key)) return json({ suggestion: null });
   const ac = autocorrect(index, key);
-  return json({ suggestion: ac.kind === "one" ? index.canonicals.get(ac.canonicalId)!.display : null });
+  const near = ac.kind === "none" && key.length >= 5 ? nearMisses(index, key) : [];
+  const id = ac.kind === "one" ? ac.canonicalId : near.length === 1 ? near[0] : null;
+  return json({ suggestion: id ? index.canonicals.get(id)!.display : null });
 }

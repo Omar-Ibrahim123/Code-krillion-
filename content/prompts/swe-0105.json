@@ -515,5 +515,6 @@
     "Hastie, Tibshirani, Friedman: The Elements of Statistical Learning",
     "scikit-learn: User Guide"
   ],
-  "funFact": "The 1958 Mark I Perceptron stored its weights in motor-driven potentiometers."
+  "funFact": "The 1958 Mark I Perceptron stored its weights in motor-driven potentiometers.",
+  "retired": true
 }

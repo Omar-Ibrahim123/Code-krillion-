@@ -2,7 +2,7 @@
   "id": "swe-0038",
   "text": "Name a machine learning library or framework",
   "category": "data-ai",
-  "difficulty": "easy",
+  "difficulty": "hard",
   "answerKind": "ml-library",
   "validationRules": "A software library, framework or toolkit used to build, train, serve, track or evaluate machine learning models, including core numeric packages (NumPy, pandas) and LLM frameworks. Model names and programming languages do not count.",
   "forbidden": [

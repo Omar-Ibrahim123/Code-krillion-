@@ -1,5 +1,5 @@
 import { doubleMetaphone } from "double-metaphone";
-import { allowedDistance, damerauLevenshtein, jaroWinkler } from "./fuzzy";
+import { allowedDistance, damerauLevenshtein, jaroWinkler, offerDistance } from "./fuzzy";
 import type { AnswerIndex } from "./types";
 
 export type AutocorrectResult =
@@ -50,4 +50,30 @@ export function autocorrect(index: AnswerIndex, key: string): AutocorrectResult 
   if (phon.length && unique(phon).length === 1) return { kind: "one", canonicalId: phon[0].canonicalId, matchedKey: phon[0].key };
   if (phon.length) tied = phon;
   return { kind: "many", canonicalIds: unique(tied).slice(0, 3) };
+}
+
+/** Below this similarity an offer looks random, and would leak answers to anyone mashing keys. */
+const OFFER_MIN_SIMILARITY = 0.82;
+
+/**
+ * Answers close enough to ask "did you mean?" but too far to fix on our own,
+ * best first, at most 3. Call it only when `autocorrect` found nothing.
+ */
+export function nearMisses(index: AnswerIndex, key: string): string[] {
+  const max = offerDistance(key.length);
+  if (max === 0) return [];
+  const best = new Map<string, { d: number; jw: number }>();
+  for (const [k, canonicalId] of index.byKey) {
+    if (k.length < 4) continue;
+    const d = damerauLevenshtein(key, k, max);
+    if (d > max || d === 0) continue;
+    const jw = jaroWinkler(key, k);
+    if (jw < OFFER_MIN_SIMILARITY) continue;
+    const prev = best.get(canonicalId);
+    if (!prev || d < prev.d || (d === prev.d && jw > prev.jw)) best.set(canonicalId, { d, jw });
+  }
+  return [...best.entries()]
+    .sort(([, a], [, b]) => a.d - b.d || b.jw - a.jw)
+    .slice(0, 3)
+    .map(([id]) => id);
 }

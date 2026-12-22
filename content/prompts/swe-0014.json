@@ -2,7 +2,7 @@
   "id": "swe-0014",
   "text": "Name a JavaScript array method",
   "category": "languages",
-  "difficulty": "easy",
+  "difficulty": "hard",
   "answerKind": "js-array-method",
   "validationRules": "A method on Array.prototype or a static Array method from the ECMAScript standard. Properties like length and methods from libraries (lodash) do not count.",
   "forbidden": [

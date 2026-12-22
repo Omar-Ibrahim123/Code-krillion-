@@ -1052,5 +1052,6 @@
     "LLVM documentation: Analysis and Transform Passes",
     "GCC documentation: Options That Control Optimization"
   ],
-  "funFact": "Fran Allen, who won the 2006 Turing Award, was honoured for work on optimizing compilers."
+  "funFact": "Fran Allen, who won the 2006 Turing Award, was honoured for work on optimizing compilers.",
+  "retired": true
 }

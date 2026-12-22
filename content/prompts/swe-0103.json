@@ -2,7 +2,7 @@
   "id": "swe-0103",
   "text": "Name a software license",
   "category": "practice",
-  "difficulty": "medium",
+  "difficulty": "hard",
   "answerKind": "license",
   "validationRules": "A named license used for software or code (open source, source-available, public-domain dedication or well-known joke license). Versions of one license family count as the same answer. Generic words (proprietary, open source, freeware) do not count.",
   "forbidden": [

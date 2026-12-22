@@ -614,5 +614,6 @@
     "Berenson et al., A Critique of ANSI SQL Isolation Levels",
     "Wikipedia: Consistency model"
   ],
-  "funFact": "PostgreSQL accepts READ UNCOMMITTED but treats it as READ COMMITTED."
+  "funFact": "PostgreSQL accepts READ UNCOMMITTED but treats it as READ COMMITTED.",
+  "retired": true
 }

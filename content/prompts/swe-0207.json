@@ -1,0 +1,866 @@
+{
+  "id": "swe-0207",
+  "text": "Name a film or show about computers, hackers or AI",
+  "category": "history",
+  "difficulty": "easy",
+  "answerKind": "tech-screen",
+  "validationRules": "A film, TV series or documentary in which computers, hacking, programming, artificial intelligence, robots or the tech industry are central to the plot.",
+  "forbidden": [
+    "movie",
+    "film",
+    "tv show",
+    "show"
+  ],
+  "seedAnswers": [
+    {
+      "canonical": "The Matrix",
+      "aliases": [
+        "the matrix reloaded",
+        "matrix resurrections"
+      ],
+      "prior": 0.1954
+    },
+    {
+      "canonical": "Mr. Robot",
+      "aliases": [
+        "mister robot"
+      ],
+      "prior": 0.127
+    },
+    {
+      "canonical": "The Social Network",
+      "aliases": [],
+      "prior": 0.0879
+    },
+    {
+      "canonical": "The Terminator",
+      "aliases": [
+        "terminator 2",
+        "judgment day",
+        "t2"
+      ],
+      "prior": 0.0684
+    },
+    {
+      "canonical": "Silicon Valley",
+      "aliases": [],
+      "prior": 0.0586
+    },
+    {
+      "canonical": "Black Mirror",
+      "aliases": [],
+      "prior": 0.0488
+    },
+    {
+      "canonical": "Ex Machina",
+      "aliases": [],
+      "prior": 0.0488
+    },
+    {
+      "canonical": "The Imitation Game",
+      "aliases": [],
+      "prior": 0.0293
+    },
+    {
+      "canonical": "Hackers",
+      "aliases": [],
+      "prior": 0.0195
+    },
+    {
+      "canonical": "WarGames",
+      "aliases": [],
+      "prior": 0.0195
+    },
+    {
+      "canonical": "Tron",
+      "aliases": [
+        "tron legacy",
+        "tron ares"
+      ],
+      "prior": 0.0195
+    },
+    {
+      "canonical": "I, Robot",
+      "aliases": [],
+      "prior": 0.0195
+    },
+    {
+      "canonical": "Her",
+      "aliases": [],
+      "prior": 0.0195
+    },
+    {
+      "canonical": "2001: A Space Odyssey",
+      "aliases": [
+        "2001",
+        "space odyssey"
+      ],
+      "prior": 0.0147
+    },
+    {
+      "canonical": "Blade Runner",
+      "aliases": [
+        "blade runner 2049"
+      ],
+      "prior": 0.0117
+    },
+    {
+      "canonical": "WALL-E",
+      "aliases": [],
+      "prior": 0.0117
+    },
+    {
+      "canonical": "Iron Man",
+      "aliases": [
+        "avengers age of ultron",
+        "age of ultron"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "M3GAN",
+      "aliases": [
+        "megan"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Ready Player One",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Westworld",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Person of Interest",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "The IT Crowd",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Halt and Catch Fire",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Ghost in the Shell",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Steve Jobs",
+      "aliases": [
+        "jobs",
+        "steve jobs movie"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Snowden",
+      "aliases": [
+        "citizenfour"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "A.I. Artificial Intelligence",
+      "aliases": [
+        "ai",
+        "a i"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Big Hero 6",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "The Mitchells vs. the Machines",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Pirates of Silicon Valley",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Next",
+      "aliases": [
+        "nxt"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Free Guy",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Wreck-It Ralph",
+      "aliases": [
+        "ralph breaks the internet"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Mission: Impossible - Dead Reckoning",
+      "aliases": [
+        "mission impossible",
+        "dead reckoning",
+        "mission impossible final reckoning"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Live Free or Die Hard",
+      "aliases": [
+        "die hard 4",
+        "die hard 4.0"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "The Girl with the Dragon Tattoo",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "CSI: Cyber",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Star Trek",
+      "aliases": [
+        "star trek the next generation",
+        "tng"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Battlestar Galactica",
+      "aliases": [
+        "bsg"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Tron: Uprising",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Sword Art Online",
+      "aliases": [
+        "sao"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Serial Experiments Lain",
+      "aliases": [
+        "lain"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Psycho-Pass",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "AlphaGo",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "RoboCop",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Transformers",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Sneakers",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "The Net",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Hidden Figures",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Pi",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Swordfish",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Blackhat",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Eagle Eye",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Transcendence",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Chappie",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Upgrade",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "The Circle",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Searching",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Unfriended",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Office Space",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "The Lawnmower Man",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Johnny Mnemonic",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Existenz",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "The Thirteenth Floor",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Source Code",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Moon",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Alita: Battle Angel",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "The Creator",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Atlas",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Archive",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "I Am Mother",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Bicentennial Man",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Short Circuit",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Electric Dreams",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Weird Science",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Metropolis",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Colossus: The Forbin Project",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Demon Seed",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Alphaville",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Westworld 1973",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Futureworld",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Minority Report",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "The Internship",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "The Fifth Estate",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Who Am I",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Tetris",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "BlackBerry",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Triumph of the Nerds",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Revolution OS",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "The Internet's Own Boy",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "The Great Hack",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "The Social Dilemma",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Coded Bias",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Indie Game: The Movie",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Print the Legend",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Startup.com",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "The Inventor",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "WeCrashed",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Super Pumped",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "The Dropout",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "StartUp",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Devs",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Humans",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Altered Carbon",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Love, Death & Robots",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Severance",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Pantheon",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Mythic Quest",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Betas",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Scorpion",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Chuck",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Alias",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "24",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Leverage",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Arrow",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "The Lone Gunmen",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Max Headroom",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Automan",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Knight Rider",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "ReBoot",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Code Lyoko",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Digimon",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Cyberchase",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Summer Wars",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Dennou Coil",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Steins;Gate",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Den-noh Coil",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Cyberpunk: Edgerunners",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Akira",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Ergo Proxy",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Vivy",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Plastic Memories",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Chobits",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Real Steel",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Robots",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "The Iron Giant",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Subservience",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Companion",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Afraid",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Tau",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Morgan",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Simone",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Jexi",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Superintelligence",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Leave the World Behind",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Zero Day",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "The Undeclared War",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "The Billion Dollar Code",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Code 8",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Untraceable",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Firewall",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Antitrust",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Enemy of the State",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Takedown",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Nirvana",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Virtuosity",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Better Off Ted",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Murderbot",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Raised by Wolves",
+      "aliases": [],
+      "prior": 0.0005
+    }
+  ],
+  "pearl": "Sneakers",
+  "sources": [
+    "Written from general knowledge; not checked against a source list"
+  ],
+  "funFact": "WarGames alarmed Ronald Reagan enough that he asked his generals whether it could really happen."
+}

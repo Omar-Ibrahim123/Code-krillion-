@@ -2,7 +2,7 @@
   "id": "swe-0118",
   "text": "Name a programming language named after a person",
   "category": "history",
-  "difficulty": "medium",
+  "difficulty": "hard",
   "answerKind": "programming-language",
   "validationRules": "A programming language, query language or language-centred system named after a person, by first name, surname or initials, including dialects that keep the person's name and languages named after a fictional character. Languages whose names only look like a person's name (Julia, Ruby, Dylan, Perl) do not count.",
   "forbidden": [

@@ -1378,5 +1378,6 @@
     "Ongaro and Ousterhout, In Search of an Understandable Consensus Algorithm",
     "Lynch, Distributed Algorithms"
   ],
-  "funFact": "Leslie Lamport's Paxos paper was submitted in 1990 and published in 1998."
+  "funFact": "Leslie Lamport's Paxos paper was submitted in 1990 and published in 1998.",
+  "retired": true
 }

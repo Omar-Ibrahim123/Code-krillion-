@@ -1641,5 +1641,6 @@
     "NVD",
     "Vendor advisories"
   ],
-  "funFact": "Heartbleed let an attacker read up to 64 KB of server memory per request."
+  "funFact": "Heartbleed let an attacker read up to 64 KB of server memory per request.",
+  "retired": true
 }

@@ -30,3 +30,5 @@ One line per decision, newest last.
 - 2026-12-22 · A player's own answer is left out of the count when scoring them; otherwise nobody could pass 73 points until hundreds had played.
 - 2026-12-22 · Under 20 finishers the results curve is an estimate from the priors, and labelled as one.
 - 2026-12-22 · Bank is 120 prompts (40 per difficulty): 20 days without a repeat. Near-duplicate prompts across difficulties were removed.
+- 2026-12-22 · Owner's bar for questions: anyone with computer knowledge can answer, a rare answer takes real knowledge. 48 specialist prompts retired, 24 everyday ones added, tiers re-dealt: 96 active (32 per difficulty), 16 days without a repeat. Retired prompts stay in the bank so past days still work.
+- 2026-12-22 · Typos too big to fix silently now get "Did you mean…?" instead of a rejection. Not auto-applied, because an answer locks.

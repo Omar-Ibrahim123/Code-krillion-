@@ -806,5 +806,6 @@
     "Wikipedia: Routing protocol",
     "Wikipedia: List of ad hoc routing protocols"
   ],
-  "funFact": "BGP was first sketched on napkins, which earned it the name two-napkin protocol."
+  "funFact": "BGP was first sketched on napkins, which earned it the name two-napkin protocol.",
+  "retired": true
 }

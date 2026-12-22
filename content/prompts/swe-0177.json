@@ -1253,5 +1253,6 @@
     "Unmesh Joshi: Patterns of Distributed Systems",
     "microservices.io"
   ],
-  "funFact": "The strangler fig pattern is named after fig vines Martin Fowler saw growing over trees in Queensland."
+  "funFact": "The strangler fig pattern is named after fig vines Martin Fowler saw growing over trees in Queensland.",
+  "retired": true
 }

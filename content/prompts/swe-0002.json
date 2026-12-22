@@ -2,7 +2,7 @@
   "id": "swe-0002",
   "text": "Name an HTTP status code (number or name)",
   "category": "web",
-  "difficulty": "easy",
+  "difficulty": "medium",
   "answerKind": "http-status",
   "validationRules": "A status code registered in the IANA HTTP Status Code Registry, given as its number, its reason phrase or both. 418 I'm a teapot also counts. Unregistered vendor codes do not.",
   "forbidden": [

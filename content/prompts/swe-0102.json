@@ -377,5 +377,6 @@
     "Larman: Applying UML and Patterns (GRASP)",
     "Hunt & Thomas: The Pragmatic Programmer"
   ],
-  "funFact": "The Law of Demeter is named after the Demeter Project at Northeastern University, not directly after the goddess."
+  "funFact": "The Law of Demeter is named after the Demeter Project at Northeastern University, not directly after the goddess.",
+  "retired": true
 }

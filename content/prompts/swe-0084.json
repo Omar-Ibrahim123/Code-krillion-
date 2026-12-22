@@ -2,7 +2,7 @@
   "id": "swe-0084",
   "text": "Name an AWS service",
   "category": "cloud-devops",
-  "difficulty": "medium",
+  "difficulty": "hard",
   "answerKind": "cloud-service",
   "validationRules": "A current or former Amazon Web Services product sold as a named service, with or without its Amazon/AWS prefix, or its standard abbreviation (S3, EC2, SQS). Generic concepts (region, availability zone, instance) and non-AWS products do not count.",
   "forbidden": [

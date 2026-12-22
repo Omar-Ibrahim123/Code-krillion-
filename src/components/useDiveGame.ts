@@ -284,8 +284,10 @@ export function useDiveGame(mode: DiveMode) {
 
   // ---------- diving ----------
   const dive = useCallback(
-    async (choice?: string) => {
+    async (picked?: string) => {
       if (phaseRef.current !== "playing" || busyRef.current) return;
+      // Enter again on a single "did you mean" takes it (editing the text clears the offer).
+      const choice = picked ?? (options?.length === 1 ? options[0].id : undefined);
       if (cooldownUntil > Date.now()) return;
       const text = input.trim();
       if (!text) {
@@ -353,7 +355,7 @@ export function useDiveGame(mode: DiveMode) {
         void surface(true);
       }
     },
-    [afterLock, cooldownUntil, input, load, practice, surface],
+    [afterLock, cooldownUntil, input, load, options, practice, surface],
   );
 
   // ---------- cooldown countdown ----------

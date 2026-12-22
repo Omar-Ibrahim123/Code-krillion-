@@ -1562,5 +1562,6 @@
     "CNCF landscape",
     "cncf.io/projects"
   ],
-  "funFact": "Prometheus was the second project to join the CNCF, after Kubernetes."
+  "funFact": "Prometheus was the second project to join the CNCF, after Kubernetes.",
+  "retired": true
 }

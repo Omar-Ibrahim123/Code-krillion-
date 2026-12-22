@@ -2,7 +2,7 @@
   "id": "swe-0040",
   "text": "Name a port or connector found on computers",
   "category": "systems",
-  "difficulty": "easy",
+  "difficulty": "medium",
   "answerKind": "connector",
   "validationRules": "A physical port, socket, slot or connector used on or inside computers, past or present, including laptops, servers, consoles and phones. Network port numbers do not count.",
   "forbidden": [

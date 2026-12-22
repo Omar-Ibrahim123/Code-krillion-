@@ -2002,5 +2002,6 @@
     "Wikipedia: List of tools for static code analysis",
     "analysis-tools.dev"
   ],
-  "funFact": "The original lint was written by Stephen Johnson at Bell Labs in 1978 to check C code."
+  "funFact": "The original lint was written by Stephen Johnson at Bell Labs in 1978 to check C code.",
+  "retired": true
 }

@@ -2,7 +2,7 @@
   "id": "swe-0089",
   "text": "Name a graph algorithm",
   "category": "algorithms",
-  "difficulty": "medium",
+  "difficulty": "hard",
   "answerKind": "algorithm",
   "validationRules": "A named algorithm that operates on graphs: traversal, shortest paths, spanning trees, flows, matching, connectivity, coloring, ranking or community detection. Data structures (adjacency list) and problem names without an algorithm (TSP) do not count.",
   "forbidden": [

@@ -1589,5 +1589,6 @@
   "sources": [
     "MDN Web Docs: Web APIs"
   ],
-  "funFact": "Firefox stopped exposing the Battery Status API to web pages over tracking concerns."
+  "funFact": "Firefox stopped exposing the Battery Status API to web pages over tracking concerns.",
+  "retired": true
 }

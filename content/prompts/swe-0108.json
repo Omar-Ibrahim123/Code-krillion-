@@ -1033,5 +1033,6 @@
     "syscalls(2) Linux manual page",
     "Linux kernel: arch/x86/entry/syscalls/syscall_64.tbl"
   ],
-  "funFact": "futex lets threads sleep in the kernel only when a lock is contended; the uncontended path never leaves user space."
+  "funFact": "futex lets threads sleep in the kernel only when a lock is contended; the uncontended path never leaves user space.",
+  "retired": true
 }

@@ -2,7 +2,7 @@
   "id": "swe-0037",
   "text": "Name a company that makes computer chips",
   "category": "systems",
-  "difficulty": "easy",
+  "difficulty": "medium",
   "answerKind": "company",
   "validationRules": "A company, past or present, that designs or manufactures semiconductors: CPUs, GPUs, memory, microcontrollers, networking or AI chips. Firms that design chips for their own products (Apple, Google) count, as do foundries. Product names count as their maker.",
   "forbidden": [

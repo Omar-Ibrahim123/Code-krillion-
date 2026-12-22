@@ -873,5 +873,6 @@
     "RFC 5681",
     "RFC 9438 (CUBIC)"
   ],
-  "funFact": "Van Jacobson and Michael Karels published the paper behind slow start in 1988, after a series of internet congestion collapses."
+  "funFact": "Van Jacobson and Michael Karels published the paper behind slow start in 1988, after a series of internet congestion collapses.",
+  "retired": true
 }

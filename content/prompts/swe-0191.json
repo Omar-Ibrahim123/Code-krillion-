@@ -2162,5 +2162,6 @@
     "Papers with Code datasets",
     "UCI Machine Learning Repository"
   ],
-  "funFact": "The Iris flower dataset was published by Ronald Fisher in 1936."
+  "funFact": "The Iris flower dataset was published by Ronald Fisher in 1936.",
+  "retired": true
 }

@@ -494,5 +494,6 @@
     "RFC 1035",
     "RFC 1876"
   ],
-  "funFact": "LOC records, from RFC 1876, store a host's latitude, longitude and altitude in DNS."
+  "funFact": "LOC records, from RFC 1876, store a host's latitude, longitude and altitude in DNS.",
+  "retired": true
 }

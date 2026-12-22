@@ -320,5 +320,6 @@
     "Wikipedia: Comparison of continuous integration software",
     "CNCF Landscape: CI/CD"
   ],
-  "funFact": "Jenkins began in 2011 as a fork of Hudson after a naming dispute with Oracle."
+  "funFact": "Jenkins began in 2011 as a fork of Hudson after a naming dispute with Oracle.",
+  "retired": true
 }

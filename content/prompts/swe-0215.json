@@ -1,0 +1,1035 @@
+{
+  "id": "swe-0215",
+  "text": "Name something that connects to Wi-Fi",
+  "category": "networking",
+  "difficulty": "easy",
+  "answerKind": "wifi-device",
+  "validationRules": "A kind of device, appliance or named gadget that commonly connects to a Wi-Fi network. Smart versions of ordinary objects count.",
+  "forbidden": [
+    "wifi",
+    "internet",
+    "device",
+    "electronics",
+    "anything"
+  ],
+  "seedAnswers": [
+    {
+      "canonical": "Phone",
+      "aliases": [
+        "smartphone",
+        "iphone",
+        "cell phone",
+        "mobile phone",
+        "android phone",
+        "mobile",
+        "android"
+      ],
+      "prior": 0.1834
+    },
+    {
+      "canonical": "Laptop",
+      "aliases": [
+        "macbook",
+        "chromebook",
+        "notebook"
+      ],
+      "prior": 0.1375
+    },
+    {
+      "canonical": "TV",
+      "aliases": [
+        "smart tv",
+        "television",
+        "smart television"
+      ],
+      "prior": 0.0734
+    },
+    {
+      "canonical": "Computer",
+      "aliases": [
+        "pc",
+        "desktop",
+        "desktop computer",
+        "imac"
+      ],
+      "prior": 0.0734
+    },
+    {
+      "canonical": "Tablet",
+      "aliases": [
+        "ipad",
+        "kindle fire"
+      ],
+      "prior": 0.0459
+    },
+    {
+      "canonical": "Printer",
+      "aliases": [
+        "wireless printer",
+        "wifi printer"
+      ],
+      "prior": 0.0459
+    },
+    {
+      "canonical": "Fridge",
+      "aliases": [
+        "smart fridge",
+        "refrigerator",
+        "smart refrigerator"
+      ],
+      "prior": 0.0459
+    },
+    {
+      "canonical": "Game console",
+      "aliases": [
+        "xbox",
+        "ps5",
+        "playstation",
+        "nintendo switch",
+        "switch",
+        "console",
+        "ps4",
+        "wii",
+        "gaming console",
+        "nintendo ds"
+      ],
+      "prior": 0.0459
+    },
+    {
+      "canonical": "Smart watch",
+      "aliases": [
+        "watch",
+        "apple watch",
+        "fitbit",
+        "fitness tracker"
+      ],
+      "prior": 0.0275
+    },
+    {
+      "canonical": "Smart speaker",
+      "aliases": [
+        "alexa",
+        "echo",
+        "google home",
+        "homepod",
+        "amazon echo",
+        "speaker",
+        "speakers",
+        "echo dot",
+        "sonos",
+        "google nest"
+      ],
+      "prior": 0.0275
+    },
+    {
+      "canonical": "Router",
+      "aliases": [
+        "wifi router",
+        "modem",
+        "mesh router"
+      ],
+      "prior": 0.0183
+    },
+    {
+      "canonical": "Light bulb",
+      "aliases": [
+        "smart bulb",
+        "smart light",
+        "lights",
+        "smart lights",
+        "philips hue",
+        "bulb",
+        "smart light bulb",
+        "hue",
+        "lamp",
+        "led strip"
+      ],
+      "prior": 0.0183
+    },
+    {
+      "canonical": "Security camera",
+      "aliases": [
+        "camera",
+        "cctv",
+        "webcam",
+        "ip camera",
+        "home camera",
+        "nest cam",
+        "wyze cam"
+      ],
+      "prior": 0.0137
+    },
+    {
+      "canonical": "Doorbell",
+      "aliases": [
+        "ring",
+        "ring doorbell",
+        "video doorbell",
+        "smart doorbell"
+      ],
+      "prior": 0.0137
+    },
+    {
+      "canonical": "Thermostat",
+      "aliases": [
+        "nest",
+        "smart thermostat",
+        "nest thermostat",
+        "ecobee"
+      ],
+      "prior": 0.0137
+    },
+    {
+      "canonical": "Car",
+      "aliases": [
+        "tesla",
+        "electric car",
+        "vehicle",
+        "ev"
+      ],
+      "prior": 0.011
+    },
+    {
+      "canonical": "Robot vacuum",
+      "aliases": [
+        "roomba",
+        "vacuum",
+        "robot vacuum cleaner",
+        "vacuum cleaner",
+        "smart vacuum"
+      ],
+      "prior": 0.011
+    },
+    {
+      "canonical": "E-reader",
+      "aliases": [
+        "kindle",
+        "kobo"
+      ],
+      "prior": 0.0074
+    },
+    {
+      "canonical": "Streaming stick",
+      "aliases": [
+        "chromecast",
+        "roku",
+        "fire stick",
+        "apple tv",
+        "fire tv",
+        "streaming box"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Raspberry Pi",
+      "aliases": [
+        "raspi",
+        "pi"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Smart plug",
+      "aliases": [
+        "plug",
+        "smart outlet",
+        "outlet",
+        "smart switch",
+        "power outlet",
+        "light switch"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Washing machine",
+      "aliases": [
+        "washer",
+        "smart washer",
+        "washing machines",
+        "laundry machine"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Dryer",
+      "aliases": [
+        "tumble dryer",
+        "smart dryer"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Dishwasher",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Microwave",
+      "aliases": [
+        "smart microwave"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Oven",
+      "aliases": [
+        "smart oven",
+        "stove"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Smart toaster",
+      "aliases": [
+        "toaster"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Coffee maker",
+      "aliases": [
+        "coffee machine",
+        "smart coffee maker",
+        "espresso machine"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Kettle",
+      "aliases": [
+        "smart kettle"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Door lock",
+      "aliases": [
+        "smart lock",
+        "lock",
+        "smart door lock"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Baby monitor",
+      "aliases": [
+        "babycam"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Drone",
+      "aliases": [
+        "drones",
+        "quadcopter"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "VR headset",
+      "aliases": [
+        "meta quest",
+        "oculus",
+        "quest",
+        "oculus quest",
+        "vr",
+        "apple vision pro",
+        "quest 3"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Smart glasses",
+      "aliases": [
+        "google glass",
+        "ray ban meta",
+        "glasses",
+        "meta glasses"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Air conditioner",
+      "aliases": [
+        "ac",
+        "air con",
+        "smart ac",
+        "heat pump"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Digital photo frame",
+      "aliases": [
+        "photo frame",
+        "picture frame",
+        "smart frame",
+        "digital frame"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Scale",
+      "aliases": [
+        "smart scale",
+        "bathroom scale",
+        "weighing scale"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Garage door opener",
+      "aliases": [
+        "garage door",
+        "garage",
+        "garage opener"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Sprinkler",
+      "aliases": [
+        "sprinkler system",
+        "irrigation controller",
+        "smart sprinkler",
+        "garden sprinkler"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Smoke detector",
+      "aliases": [
+        "smoke alarm",
+        "nest protect",
+        "fire alarm",
+        "carbon monoxide detector"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Air purifier",
+      "aliases": [
+        "air filter",
+        "dyson",
+        "purifier"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Pet feeder",
+      "aliases": [
+        "automatic pet feeder",
+        "cat feeder",
+        "dog feeder",
+        "pet camera"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Exercise bike",
+      "aliases": [
+        "peloton",
+        "treadmill",
+        "exercise machine"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Toothbrush",
+      "aliases": [
+        "smart toothbrush",
+        "electric toothbrush"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Arduino",
+      "aliases": [
+        "esp32",
+        "esp8266",
+        "microcontroller",
+        "arduino uno",
+        "pico w",
+        "raspberry pi pico"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Projector",
+      "aliases": [
+        "smart projector"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Server",
+      "aliases": [
+        "home server",
+        "nas",
+        "network attached storage"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Wi-Fi extender",
+      "aliases": [
+        "repeater",
+        "range extender",
+        "wifi booster",
+        "wifi repeater",
+        "access point",
+        "mesh node",
+        "extender"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Digital camera",
+      "aliases": [
+        "dslr",
+        "gopro",
+        "action camera",
+        "mirrorless camera"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Alarm system",
+      "aliases": [
+        "security system",
+        "home alarm",
+        "burglar alarm",
+        "alarm"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Smart mirror",
+      "aliases": [
+        "mirror"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Sensor",
+      "aliases": [
+        "motion sensor",
+        "temperature sensor",
+        "door sensor",
+        "water leak sensor",
+        "leak detector",
+        "leak sensor"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Blinds",
+      "aliases": [
+        "smart blinds",
+        "curtains",
+        "smart curtains",
+        "window blinds"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Robot lawn mower",
+      "aliases": [
+        "lawn mower",
+        "robot mower",
+        "mower"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Payment terminal",
+      "aliases": [
+        "card reader",
+        "credit card machine",
+        "pos terminal",
+        "cash register",
+        "pos",
+        "card machine",
+        "square reader"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "3D printer",
+      "aliases": [
+        "3d printer bambu",
+        "bambu lab",
+        "bambu"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Smart mattress",
+      "aliases": [
+        "bed",
+        "mattress",
+        "eight sleep",
+        "smart bed"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Sous vide",
+      "aliases": [
+        "sous vide cooker",
+        "anova"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Toilet",
+      "aliases": [
+        "smart toilet",
+        "toto toilet",
+        "bidet"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Set-top box",
+      "aliases": [
+        "cable box",
+        "dvr",
+        "tivo"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Weather station",
+      "aliases": [
+        "weather sensor",
+        "barometer"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Solar inverter",
+      "aliases": [
+        "solar panel",
+        "solar panels",
+        "inverter"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "EV charger",
+      "aliases": [
+        "car charger",
+        "charging station",
+        "charger",
+        "tesla charger"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Handheld game console",
+      "aliases": [
+        "steam deck",
+        "psp",
+        "ps vita",
+        "3ds",
+        "nintendo 3ds"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Smart display",
+      "aliases": [
+        "echo show",
+        "nest hub",
+        "google nest hub"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "MP3 player",
+      "aliases": [
+        "ipod touch",
+        "ipod"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Air fryer",
+      "aliases": [
+        "cosori"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Barbecue",
+      "aliases": [
+        "bbq",
+        "grill",
+        "smoker",
+        "traeger",
+        "pellet grill"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Headphones",
+      "aliases": [
+        "headset",
+        "earbuds",
+        "airpods"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Ceiling fan",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Water heater",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Humidifier",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Dehumidifier",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Fish tank",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Aquarium light",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Slow cooker",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Pressure cooker",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Rice cooker",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Wine cooler",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Freezer",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Vending machine",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "ATM",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Parking meter",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Traffic light",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Billboard",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Digital sign",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Scanner",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Fax machine",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Whiteboard",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Calculator",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Clock",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Alarm clock",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Radio",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Turntable",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Soundbar",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Guitar amp",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Piano",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Hot tub",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Pool pump",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Fireplace",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Space heater",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Radiator valve",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Water bottle",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Egg tray",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Umbrella",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Hearing aid",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Pacemaker",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Insulin pump",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Blood pressure monitor",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "MRI machine",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Barcode scanner",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Point-to-point bridge",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Robot arm",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Robot dog",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Airplane",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Train",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Bus",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "E-scooter",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Electricity meter",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Litter box",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Bird feeder",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Trail camera",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Dash cam",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Telescope",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Tamagotchi",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Doll",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Jukebox",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Arcade machine",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Kiosk",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Smart ring",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Intercom",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Walkie-talkie",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Garbage can",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Tractor",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Elevator",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Salt dispenser",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Juicer",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Candle",
+      "aliases": [],
+      "prior": 0.0005
+    }
+  ],
+  "pearl": "Smart toaster",
+  "sources": [
+    "Written from general knowledge; not checked against a source list"
+  ],
+  "funFact": "The Trojan Room coffee pot at Cambridge went online in 1993, so a coffee machine beat almost everything to the web."
+}

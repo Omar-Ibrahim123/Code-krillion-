@@ -907,5 +907,6 @@
     "Keras documentation: Optimizers",
     "arXiv"
   ],
-  "funFact": "RMSProp was never published as a paper; it comes from lecture slides by Geoffrey Hinton."
+  "funFact": "RMSProp was never published as a paper; it comes from lecture slides by Geoffrey Hinton.",
+  "retired": true
 }

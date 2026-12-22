@@ -2,7 +2,7 @@
   "id": "swe-0028",
   "text": "Name a game engine",
   "category": "tools",
-  "difficulty": "easy",
+  "difficulty": "medium",
   "answerKind": "game-engine",
   "validationRules": "Software for building video games: a commercial, open-source or in-house engine, or a game framework or library commonly called one. Games themselves count only where the engine shares the name.",
   "forbidden": [

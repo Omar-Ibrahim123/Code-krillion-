@@ -62,3 +62,21 @@ test("no page scrolls sideways on a small phone", async ({ page }) => {
     expect(await page.evaluate(() => document.documentElement.scrollWidth)).toBeLessThanOrEqual(360);
   }
 });
+
+test("typos: small ones are fixed, big ones are offered and taken with Enter", async ({ page }) => {
+  await page.setExtraHTTPHeaders({ "x-game-now": "2026-12-24T12:00:00Z" }); // question 1: a programming language
+  await begin(page);
+  const input = page.getByTestId("dive-input");
+  await expect(page.getByTestId("prompt-text")).toHaveText("Name a programming language");
+  await input.fill("pytohm");
+  await input.press("Enter");
+  await expect(page.getByTestId("choices")).toContainText("Did you mean");
+  await expect(page.getByTestId("choices").getByRole("button")).toHaveText("Python");
+  if (process.env.SHOT) await page.screenshot({ path: process.env.SHOT });
+  await input.press("Enter");
+  await expect(page.getByTestId("depth-flash")).toContainText("Python");
+  await expect(page.getByTestId("prompt-text")).toContainText("prove who you are", { timeout: 6_000 });
+  await input.fill("pasword");
+  await input.press("Enter");
+  await expect(page.getByTestId("depth-flash")).toContainText("Password");
+});

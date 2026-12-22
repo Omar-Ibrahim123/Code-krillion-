@@ -1578,5 +1578,6 @@
     "programmingfonts.org",
     "Google Fonts: Monospace"
   ],
-  "funFact": "Courier was drawn for IBM typewriters in the 1950s by Howard Kettler."
+  "funFact": "Courier was drawn for IBM typewriters in the 1950s by Howard Kettler.",
+  "retired": true
 }

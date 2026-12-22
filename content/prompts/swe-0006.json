@@ -2,7 +2,7 @@
   "id": "swe-0006",
   "text": "Name a SQL keyword",
   "category": "databases",
-  "difficulty": "easy",
+  "difficulty": "medium",
   "answerKind": "sql-keyword",
   "validationRules": "A reserved or non-reserved keyword of standard SQL or a major dialect (PostgreSQL, MySQL, SQL Server, Oracle, SQLite), including multi-word clauses like GROUP BY. Table names and invented words do not count.",
   "forbidden": [

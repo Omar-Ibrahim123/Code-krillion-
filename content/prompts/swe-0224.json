@@ -1,0 +1,724 @@
+{
+  "id": "swe-0224",
+  "text": "Name a unit for measuring data",
+  "category": "cs-basics",
+  "difficulty": "easy",
+  "answerKind": "data-unit",
+  "validationRules": "A unit of digital information, data rate or storage, including prefixes in bits or bytes, machine-sized units and historic or joking ones. A bare number does not count.",
+  "forbidden": [
+    "data",
+    "unit",
+    "measure",
+    "number"
+  ],
+  "seedAnswers": [
+    {
+      "canonical": "Byte",
+      "aliases": [
+        "bytes",
+        "b",
+        "octet"
+      ],
+      "prior": 0.177
+    },
+    {
+      "canonical": "Gigabyte",
+      "aliases": [
+        "gb",
+        "gigabytes",
+        "gig",
+        "gigs"
+      ],
+      "prior": 0.177
+    },
+    {
+      "canonical": "Megabyte",
+      "aliases": [
+        "mb",
+        "megabytes",
+        "meg"
+      ],
+      "prior": 0.1211
+    },
+    {
+      "canonical": "Bit",
+      "aliases": [
+        "bits",
+        "binary digit"
+      ],
+      "prior": 0.1211
+    },
+    {
+      "canonical": "Terabyte",
+      "aliases": [
+        "tb",
+        "terabytes"
+      ],
+      "prior": 0.0839
+    },
+    {
+      "canonical": "Kilobyte",
+      "aliases": [
+        "kb",
+        "kilobytes",
+        "k"
+      ],
+      "prior": 0.0745
+    },
+    {
+      "canonical": "Petabyte",
+      "aliases": [
+        "pb",
+        "petabytes"
+      ],
+      "prior": 0.028
+    },
+    {
+      "canonical": "Exabyte",
+      "aliases": [
+        "eb",
+        "exabytes"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Zettabyte",
+      "aliases": [
+        "zb",
+        "zettabytes",
+        "zetabyte"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Yottabyte",
+      "aliases": [
+        "yb",
+        "yottabytes",
+        "yotabyte"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Ronnabyte",
+      "aliases": [
+        "rb",
+        "ronnabytes"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Quettabyte",
+      "aliases": [
+        "qb",
+        "quettabytes"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Nibble",
+      "aliases": [
+        "nybble",
+        "nybl",
+        "half byte",
+        "nyble",
+        "nibbles"
+      ],
+      "prior": 0.014
+    },
+    {
+      "canonical": "Megabit",
+      "aliases": [
+        "mbit",
+        "megabits"
+      ],
+      "prior": 0.0093
+    },
+    {
+      "canonical": "Gigabit",
+      "aliases": [
+        "gbit",
+        "gigabits"
+      ],
+      "prior": 0.0093
+    },
+    {
+      "canonical": "Kilobit",
+      "aliases": [
+        "kbit",
+        "kilobits"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Terabit",
+      "aliases": [
+        "tbit",
+        "terabits"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Petabit",
+      "aliases": [
+        "pbit",
+        "petabits"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Exabit",
+      "aliases": [
+        "exabits"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Zettabit",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Yottabit",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Megabits per second",
+      "aliases": [
+        "mbps",
+        "mb/s",
+        "megabit per second"
+      ],
+      "prior": 0.0093
+    },
+    {
+      "canonical": "Gigabits per second",
+      "aliases": [
+        "gbps",
+        "gb/s",
+        "gigabit per second"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Kilobits per second",
+      "aliases": [
+        "kbps",
+        "kb/s",
+        "kilobit per second"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Terabits per second",
+      "aliases": [
+        "tbps"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Bits per second",
+      "aliases": [
+        "bps",
+        "bit rate"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Megabytes per second",
+      "aliases": [
+        "megabyte per second"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Gigabytes per second",
+      "aliases": [
+        "gigabyte per second"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Bytes per second",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Baud",
+      "aliases": [
+        "baud rate",
+        "bauds"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Kibibyte",
+      "aliases": [
+        "kib",
+        "kibibytes"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Mebibyte",
+      "aliases": [
+        "mib",
+        "mebibytes"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Gibibyte",
+      "aliases": [
+        "gib",
+        "gibibytes"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Tebibyte",
+      "aliases": [
+        "tib",
+        "tebibytes"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Pebibyte",
+      "aliases": [
+        "pib"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Exbibyte",
+      "aliases": [
+        "eib"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Zebibyte",
+      "aliases": [
+        "zib"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Yobibyte",
+      "aliases": [
+        "yib"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Kibibit",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Mebibit",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Gibibit",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Word",
+      "aliases": [
+        "machine word",
+        "words"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Double word",
+      "aliases": [
+        "dword",
+        "long word"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Quad word",
+      "aliases": [
+        "qword"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Half word",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Block",
+      "aliases": [
+        "disk block",
+        "blocks"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Sector",
+      "aliases": [
+        "disk sector",
+        "sectors"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Page",
+      "aliases": [
+        "memory page",
+        "pages"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Packet",
+      "aliases": [
+        "packets",
+        "datagram"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Frame",
+      "aliases": [
+        "frames"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Cluster",
+      "aliases": [
+        "allocation unit"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Cache line",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Token",
+      "aliases": [
+        "tokens"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Qubit",
+      "aliases": [
+        "quantum bit",
+        "qubits",
+        "qbit"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Shannon",
+      "aliases": [
+        "sh"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Nat",
+      "aliases": [
+        "nats",
+        "nit",
+        "nepit"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Hartley",
+      "aliases": [
+        "ban",
+        "dit",
+        "decit"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Trit",
+      "aliases": [
+        "ternary digit",
+        "trits"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Tryte",
+      "aliases": [
+        "trytes"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Character",
+      "aliases": [
+        "char",
+        "chars",
+        "characters"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Pixel",
+      "aliases": [
+        "pixels",
+        "megapixel",
+        "megapixels"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "DPI",
+      "aliases": [
+        "dots per inch",
+        "ppi",
+        "pixels per inch"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Library of Congress",
+      "aliases": [
+        "libraries of congress"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Floppy disk",
+      "aliases": [
+        "floppy",
+        "floppies",
+        "floppy disks"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Hellabyte",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Brontobyte",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Geopbyte",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Crumb",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Deciban",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Erlang",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Symbol",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Slab",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Tuple",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Record",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Row",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Track",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Cylinder",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Segment",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Extent",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Paragraph",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Chunk",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Stripe",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Punched card",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Kilobytes per second",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Hertz",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "IOPS",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "FLOPS",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Bits per pixel",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Bit depth",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Samples per second",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Transfers per second",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Gigatransfer",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Gigabit Ethernet",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Station wagon full of tapes",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Bekenstein bound",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Bits per inch",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "T1 line",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "OC-3",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Syllable",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Slice",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Octlet",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Quadlet",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Doublet",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Decibit",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Hectobyte",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Decabyte",
+      "aliases": [],
+      "prior": 0.0005
+    }
+  ],
+  "pearl": "Nibble",
+  "sources": [
+    "Written from general knowledge; not checked against a source list"
+  ],
+  "funFact": "Four bits is a nibble. Some people spell it nybble, to match byte."
+}

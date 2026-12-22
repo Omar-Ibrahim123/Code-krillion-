@@ -2149,5 +2149,6 @@
     "Wikipedia: Anti-pattern",
     "Bill Karwin: SQL Antipatterns"
   ],
-  "funFact": "The term code smell was coined by Kent Beck and popularised by Martin Fowler's 1999 book Refactoring."
+  "funFact": "The term code smell was coined by Kent Beck and popularised by Martin Fowler's 1999 book Refactoring.",
+  "retired": true
 }

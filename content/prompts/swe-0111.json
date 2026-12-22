@@ -545,5 +545,6 @@
   "sources": [
     "Python documentation: Built-in Exceptions"
   ],
-  "funFact": "KeyboardInterrupt inherits from BaseException so that a plain except Exception does not swallow Ctrl+C."
+  "funFact": "KeyboardInterrupt inherits from BaseException so that a plain except Exception does not swallow Ctrl+C.",
+  "retired": true
 }

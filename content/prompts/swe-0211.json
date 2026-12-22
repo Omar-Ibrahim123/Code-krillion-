@@ -1,0 +1,862 @@
+{
+  "id": "swe-0211",
+  "text": "Name an Apple product",
+  "category": "systems",
+  "difficulty": "easy",
+  "answerKind": "apple-product",
+  "validationRules": "A device, accessory, app, service, operating system or language made by Apple, current or discontinued.",
+  "forbidden": [
+    "apple",
+    "product",
+    "phone",
+    "computer"
+  ],
+  "seedAnswers": [
+    {
+      "canonical": "iPhone",
+      "aliases": [
+        "iphone 17",
+        "iphone 16",
+        "iphone 15",
+        "iphone x",
+        "iphone se",
+        "iphone air"
+      ],
+      "prior": 0.2325
+    },
+    {
+      "canonical": "MacBook",
+      "aliases": [
+        "macbook pro",
+        "macbook air",
+        "mbp"
+      ],
+      "prior": 0.1581
+    },
+    {
+      "canonical": "iPad",
+      "aliases": [
+        "ipad pro",
+        "ipad mini",
+        "ipad air"
+      ],
+      "prior": 0.1116
+    },
+    {
+      "canonical": "AirPods",
+      "aliases": [
+        "airpods pro",
+        "airpods max",
+        "airpod"
+      ],
+      "prior": 0.1023
+    },
+    {
+      "canonical": "Apple Watch",
+      "aliases": [
+        "iwatch",
+        "apple watch ultra",
+        "watch"
+      ],
+      "prior": 0.0744
+    },
+    {
+      "canonical": "iPod",
+      "aliases": [
+        "ipod touch",
+        "ipod nano",
+        "ipod shuffle",
+        "ipod classic",
+        "ipod mini"
+      ],
+      "prior": 0.0279
+    },
+    {
+      "canonical": "iMac",
+      "aliases": [
+        "imac g3"
+      ],
+      "prior": 0.0232
+    },
+    {
+      "canonical": "Mac",
+      "aliases": [
+        "macintosh",
+        "apple mac",
+        "apple macintosh"
+      ],
+      "prior": 0.0186
+    },
+    {
+      "canonical": "AirTag",
+      "aliases": [
+        "airtags"
+      ],
+      "prior": 0.0139
+    },
+    {
+      "canonical": "Apple TV",
+      "aliases": [],
+      "prior": 0.0112
+    },
+    {
+      "canonical": "Apple Vision Pro",
+      "aliases": [
+        "vision pro",
+        "apple vision"
+      ],
+      "prior": 0.0139
+    },
+    {
+      "canonical": "Apple Pencil",
+      "aliases": [
+        "pencil"
+      ],
+      "prior": 0.0112
+    },
+    {
+      "canonical": "Mac mini",
+      "aliases": [],
+      "prior": 0.0093
+    },
+    {
+      "canonical": "HomePod",
+      "aliases": [
+        "homepod mini"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Mac Studio",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Mac Pro",
+      "aliases": [
+        "trash can mac",
+        "power mac"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Siri",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "macOS",
+      "aliases": [
+        "os x",
+        "mac os x"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "iOS",
+      "aliases": [
+        "ios 26",
+        "ios 18"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Safari",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "iTunes",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "iCloud",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Apple Music",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Apple Pay",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "App Store",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "iMessage",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "FaceTime",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Final Cut Pro",
+      "aliases": [
+        "final cut"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Logic Pro",
+      "aliases": [
+        "logic"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "GarageBand",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Xcode",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Swift",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Objective-C",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Magic Mouse",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Magic Keyboard",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Magic Trackpad",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Lightning cable",
+      "aliases": [
+        "lightning",
+        "lightning charger"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "MagSafe",
+      "aliases": [
+        "magsafe charger"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Newton",
+      "aliases": [
+        "apple newton",
+        "messagepad",
+        "newton messagepad"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Lisa",
+      "aliases": [
+        "apple lisa"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Apple I",
+      "aliases": [
+        "apple 1"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Apple II",
+      "aliases": [
+        "apple 2",
+        "apple iie",
+        "apple iic",
+        "apple iigs"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Apple III",
+      "aliases": [
+        "apple 3"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Pippin",
+      "aliases": [
+        "apple pippin",
+        "bandai pippin"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "M1 chip",
+      "aliases": [
+        "m1",
+        "m2",
+        "m3",
+        "m4",
+        "m5",
+        "apple silicon",
+        "m1 max",
+        "m1 ultra"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "AirPort",
+      "aliases": [
+        "airport express",
+        "airport extreme",
+        "time capsule"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Studio Display",
+      "aliases": [
+        "pro display xdr",
+        "cinema display",
+        "thunderbolt display"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Polishing Cloth",
+      "aliases": [
+        "cloth"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "EarPods",
+      "aliases": [
+        "earphones",
+        "wired earphones"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Beats",
+      "aliases": [
+        "beats headphones",
+        "beats by dre"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Apple Card",
+      "aliases": [
+        "apple cash"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "CarPlay",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Apple Intelligence",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Find My",
+      "aliases": [
+        "find my iphone"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "QuickTime",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "PowerBook",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "iBook",
+      "aliases": [
+        "ibook g4"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Face ID",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Touch ID",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Apple Maps",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Apple Arcade",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Apple Fitness+",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Apple News",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Apple Books",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Apple Podcasts",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Apple One",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Apple Wallet",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "iPadOS",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "watchOS",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "tvOS",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "visionOS",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "iMovie",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Keynote",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Pages",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Numbers",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Freeform",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Apple Notes",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Finder",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Spotlight",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Automator",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Shortcuts",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "TestFlight",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "SwiftUI",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Metal",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Core ML",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "WebKit",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "HyperCard",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "AppleTalk",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "LaserWriter",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "ImageWriter",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "QuickTake",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Apple Hi-Fi",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Xserve",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "eMac",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Power Mac G4 Cube",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Twentieth Anniversary Macintosh",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Macintosh Portable",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Performa",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Quadra",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Mighty Mouse",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "iSight",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Smart Keyboard",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Smart Cover",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Siri Remote",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "FireWire",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Aperture",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Shake",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Ping",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "MobileMe",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "eWorld",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "iWork",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "iPhoto",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Photo Booth",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Time Machine",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Terminal",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Disk Utility",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Boot Camp",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Rosetta",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Darwin",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "AirDrop",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "AirPlay",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "HomeKit",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "HealthKit",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Newsstand",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Game Center",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "TextEdit",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Preview",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Activity Monitor",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Launchpad",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Journal",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Apple Invites",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Apple Music Classical",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Shazam",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Motion",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Compressor",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Logic Remote",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "A18 chip",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "FairPlay",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Bonjour",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "AppleScript",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Swift Playgrounds",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "iPod Hi-Fi",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "iPod Socks",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "U2 iPod",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Apple USB Mouse",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Apple Extended Keyboard",
+      "aliases": [],
+      "prior": 0.0005
+    }
+  ],
+  "pearl": "Newton",
+  "sources": [
+    "Written from general knowledge; not checked against a source list"
+  ],
+  "funFact": "The first Apple computer sold for 666.66 dollars."
+}

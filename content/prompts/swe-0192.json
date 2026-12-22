@@ -1140,5 +1140,6 @@
     "Wikipedia: List of software architecture styles and patterns",
     "Fowler, Patterns of Enterprise Application Architecture"
   ],
-  "funFact": "Melvin Conway published the observation now called Conway's law in 1968."
+  "funFact": "Melvin Conway published the observation now called Conway's law in 1968.",
+  "retired": true
 }

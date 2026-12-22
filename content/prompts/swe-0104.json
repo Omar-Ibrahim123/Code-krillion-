@@ -610,5 +610,6 @@
     "ACM: A.M. Turing Award laureates",
     "Wikipedia: Turing Award"
   ],
-  "funFact": "Alan Perlis won the first Turing Award in 1966, cited for compiler construction and advanced programming techniques."
+  "funFact": "Alan Perlis won the first Turing Award in 1966, cited for compiler construction and advanced programming techniques.",
+  "retired": true
 }

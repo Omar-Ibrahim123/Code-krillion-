@@ -2,7 +2,7 @@
   "id": "swe-0094",
   "text": "Name a well-known TCP port (number or service)",
   "category": "networking",
-  "difficulty": "medium",
+  "difficulty": "hard",
   "answerKind": "tcp-port",
   "validationRules": "A TCP port number that is IANA-assigned or the long-standing default of a popular server (3000, 8080, 5432), given as the number, the service, or both. Ports used only over UDP (67 DHCP, 123 NTP, 161 SNMP) and numbers with no well-known service do not count.",
   "forbidden": [

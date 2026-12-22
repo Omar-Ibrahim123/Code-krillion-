@@ -2,7 +2,7 @@
   "id": "swe-0009",
   "text": "Name a package manager",
   "category": "tools",
-  "difficulty": "easy",
+  "difficulty": "medium",
   "answerKind": "package-manager",
   "validationRules": "A tool whose main job is installing and managing software packages or library dependencies: language-level, OS-level or cross-platform. Package registries alone (PyPI, crates.io) and app stores do not count.",
   "forbidden": [

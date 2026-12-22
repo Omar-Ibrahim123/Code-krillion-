@@ -838,5 +838,6 @@
     "Wikipedia: Database index",
     "Oracle and SQL Server documentation"
   ],
-  "funFact": "A PostgreSQL BRIN index stores only a summary for each range of table blocks."
+  "funFact": "A PostgreSQL BRIN index stores only a summary for each range of table blocks.",
+  "retired": true
 }

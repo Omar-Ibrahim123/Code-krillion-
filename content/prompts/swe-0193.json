@@ -1121,5 +1121,6 @@
     "W3C Selectors Level 4",
     "W3C CSS Pseudo-Elements Level 4"
   ],
-  "funFact": "The double colon for pseudo-elements arrived with CSS3; CSS1 and CSS2 used a single colon for both kinds."
+  "funFact": "The double colon for pseudo-elements arrived with CSS3; CSS1 and CSS2 used a single colon for both kinds.",
+  "retired": true
 }

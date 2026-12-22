@@ -2,7 +2,7 @@
   "id": "swe-0013",
   "text": "Name a Linux distribution",
   "category": "systems",
-  "difficulty": "easy",
+  "difficulty": "medium",
   "answerKind": "linux-distro",
   "validationRules": "A Linux distribution that has had a public release, current or discontinued, including derivatives and special-purpose distros. Other Unix-like systems (FreeBSD, macOS) and desktop environments do not count.",
   "forbidden": [

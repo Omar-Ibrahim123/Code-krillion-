@@ -2,7 +2,7 @@
   "id": "swe-0016",
   "text": "Name a cloud provider",
   "category": "cloud-devops",
-  "difficulty": "easy",
+  "difficulty": "medium",
   "answerKind": "cloud-provider",
   "validationRules": "A company or platform that rents compute, storage or hosting as a public cloud, IaaS or PaaS service. Individual products of a provider (EC2, S3) and on-premises software do not count.",
   "forbidden": [

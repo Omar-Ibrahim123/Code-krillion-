@@ -1,0 +1,1525 @@
+{
+  "id": "swe-0217",
+  "text": "Name a spreadsheet function",
+  "category": "databases",
+  "difficulty": "medium",
+  "answerKind": "spreadsheet-function",
+  "validationRules": "A built-in function in Excel or Google Sheets, such as SUM. Menu features (pivot table, chart) do not count.",
+  "forbidden": [
+    "function",
+    "formula",
+    "excel",
+    "google sheets",
+    "pivot table",
+    "chart"
+  ],
+  "seedAnswers": [
+    {
+      "canonical": "SUM",
+      "aliases": [
+        "add",
+        "autosum"
+      ],
+      "prior": 0.2459
+    },
+    {
+      "canonical": "AVERAGE",
+      "aliases": [
+        "avg",
+        "mean"
+      ],
+      "prior": 0.0984
+    },
+    {
+      "canonical": "VLOOKUP",
+      "aliases": [
+        "vertical lookup"
+      ],
+      "prior": 0.1065
+    },
+    {
+      "canonical": "IF",
+      "aliases": [
+        "if statement"
+      ],
+      "prior": 0.0656
+    },
+    {
+      "canonical": "COUNT",
+      "aliases": [],
+      "prior": 0.0409
+    },
+    {
+      "canonical": "MAX",
+      "aliases": [
+        "maximum"
+      ],
+      "prior": 0.0328
+    },
+    {
+      "canonical": "MIN",
+      "aliases": [
+        "minimum"
+      ],
+      "prior": 0.0246
+    },
+    {
+      "canonical": "COUNTIF",
+      "aliases": [],
+      "prior": 0.0246
+    },
+    {
+      "canonical": "XLOOKUP",
+      "aliases": [],
+      "prior": 0.0205
+    },
+    {
+      "canonical": "SUMIF",
+      "aliases": [],
+      "prior": 0.0205
+    },
+    {
+      "canonical": "CONCATENATE",
+      "aliases": [
+        "concat",
+        "textjoin concat"
+      ],
+      "prior": 0.0123
+    },
+    {
+      "canonical": "INDEX",
+      "aliases": [
+        "index match"
+      ],
+      "prior": 0.0123
+    },
+    {
+      "canonical": "HLOOKUP",
+      "aliases": [],
+      "prior": 0.0098
+    },
+    {
+      "canonical": "MATCH",
+      "aliases": [],
+      "prior": 0.0082
+    },
+    {
+      "canonical": "ROUND",
+      "aliases": [],
+      "prior": 0.0082
+    },
+    {
+      "canonical": "MEDIAN",
+      "aliases": [],
+      "prior": 0.0082
+    },
+    {
+      "canonical": "STDEV",
+      "aliases": [
+        "standard deviation",
+        "stdev.s",
+        "stdev.p",
+        "std",
+        "std dev"
+      ],
+      "prior": 0.0082
+    },
+    {
+      "canonical": "TODAY",
+      "aliases": [],
+      "prior": 0.0066
+    },
+    {
+      "canonical": "MODE",
+      "aliases": [
+        "mode.sngl",
+        "mode.mult"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "PRODUCT",
+      "aliases": [
+        "multiply"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "SQRT",
+      "aliases": [
+        "square root"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "POWER",
+      "aliases": [
+        "pow",
+        "exponent"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "ABS",
+      "aliases": [
+        "absolute value",
+        "absolute"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "RAND",
+      "aliases": [
+        "random"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "RANDBETWEEN",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "COUNTIFS",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "SUMIFS",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "AVERAGEIF",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "AVERAGEIFS",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "COUNTA",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "COUNTBLANK",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "SUMPRODUCT",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "IFERROR",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "LEN",
+      "aliases": [
+        "length"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "LEFT",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "RIGHT",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "MID",
+      "aliases": [
+        "middle"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "TRIM",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "UPPER",
+      "aliases": [
+        "uppercase"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "LOWER",
+      "aliases": [
+        "lowercase"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "PROPER",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "FIND",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "SEARCH",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "REPLACE",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "SUBSTITUTE",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "VAR",
+      "aliases": [
+        "variance",
+        "var.s",
+        "var.p"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "CORREL",
+      "aliases": [
+        "correlation"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "SPLIT",
+      "aliases": [
+        "textsplit"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "IMPORTRANGE",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "GOOGLEFINANCE",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "GOOGLETRANSLATE",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "ARRAYFORMULA",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "PI",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "LN",
+      "aliases": [
+        "natural log"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "LOG",
+      "aliases": [
+        "logarithm",
+        "log10"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "MOD",
+      "aliases": [
+        "modulo",
+        "modulus",
+        "remainder"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "SUBTRACT",
+      "aliases": [
+        "minus"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "DIVIDE",
+      "aliases": [
+        "quotient"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "CEILING",
+      "aliases": [
+        "ceiling.math",
+        "ceil"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "FLOOR",
+      "aliases": [
+        "floor.math"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "ROUNDUP",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "ROUNDDOWN",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "PERCENTILE",
+      "aliases": [
+        "percentile.inc",
+        "percentile.exc"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "QUARTILE",
+      "aliases": [
+        "quartile.inc",
+        "quartile.exc"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "RANK",
+      "aliases": [
+        "rank.eq",
+        "rank.avg"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "NORM.DIST",
+      "aliases": [
+        "normsdist"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "T.TEST",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "CHISQ.TEST",
+      "aliases": [
+        "chitest"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "IMAGE",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "AND",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "OR",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "NOT",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "XOR",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "IFS",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "IFNA",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "SWITCH",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "CHOOSE",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "TRUE",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "FALSE",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "NOW",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "DATE",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "DAY",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "MONTH",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "YEAR",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "HOUR",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "MINUTE",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "SECOND",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "TIME",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "WEEKDAY",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "WEEKNUM",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "WORKDAY",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "NETWORKDAYS",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "EDATE",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "EOMONTH",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "DATEDIF",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "DATEVALUE",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "TIMEVALUE",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "TEXT",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "VALUE",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "TEXTJOIN",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "REPT",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "EXACT",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "CHAR",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "CODE",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "UNICODE",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "CLEAN",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "T",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "N",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "FIXED",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "DOLLAR",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "OFFSET",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "INDIRECT",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "ADDRESS",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "ROW",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "ROWS",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "COLUMN",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "COLUMNS",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "LOOKUP",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "XMATCH",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "TRANSPOSE",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "FILTER",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "SORT",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "SORTBY",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "UNIQUE",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "SEQUENCE",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "QUERY",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "LET",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "LAMBDA",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "MAP",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "REDUCE",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "SCAN",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "BYROW",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "BYCOL",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "MAKEARRAY",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "VSTACK",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "HSTACK",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "TAKE",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "DROP",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "TOCOL",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "TOROW",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "WRAPROWS",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "EXPAND",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "HYPERLINK",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "SPARKLINE",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "IMPORTHTML",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "IMPORTXML",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "IMPORTDATA",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "REGEXMATCH",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "REGEXEXTRACT",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "REGEXREPLACE",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "JOIN",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "FLATTEN",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "LARGE",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "SMALL",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "MAXIFS",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "MINIFS",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "SUBTOTAL",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "AGGREGATE",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "GEOMEAN",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "HARMEAN",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "TRIMMEAN",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "SLOPE",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "INTERCEPT",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "FORECAST",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "TREND",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "GROWTH",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "LINEST",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "LOGEST",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "RSQ",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "COVAR",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "FREQUENCY",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "KURT",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "SKEW",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "SIN",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "COS",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "TAN",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "ASIN",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "ACOS",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "ATAN",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "ATAN2",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "SINH",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "COSH",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "TANH",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "EXP",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "FACT",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "COMBIN",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "PERMUT",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "GCD",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "LCM",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "SIGN",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "INT",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "TRUNC",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "EVEN",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "ODD",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "MROUND",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "RADIANS",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "DEGREES",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "SUMSQ",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "SUMXMY2",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "SERIESSUM",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "MMULT",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "MINVERSE",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "MDETERM",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "MUNIT",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "RANDARRAY",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "PMT",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "PV",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "FV",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "NPV",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "XNPV",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "IRR",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "XIRR",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "RATE",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "NPER",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "IPMT",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "PPMT",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "SLN",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "DB",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "DDB",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "SYD",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "EFFECT",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "NOMINAL",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "ISBLANK",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "ISNUMBER",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "ISTEXT",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "ISERROR",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "ISNA",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "ISERR",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "ISLOGICAL",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "ISEVEN",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "ISODD",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "ISFORMULA",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "ISEMAIL",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "TYPE",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "CELL",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "INFO",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "NA",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "FORMULATEXT",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "GETPIVOTDATA",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "DSUM",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "DCOUNT",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "DAVERAGE",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "DGET",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "DMAX",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "DMIN",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "CONVERT",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "BIN2DEC",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "DEC2BIN",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "HEX2DEC",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "DEC2HEX",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "OCT2DEC",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "BASE",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "DECIMAL",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "ROMAN",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "ARABIC",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "BITAND",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "BITOR",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "BITXOR",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "COMPLEX",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "IMABS",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "DELTA",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "GESTEP",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "ERF",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "WEBSERVICE",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "ENCODEURL",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "FILTERXML",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "STOCKHISTORY",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "PHONETIC",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "BAHTTEXT",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "CONFIDENCE",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "BINOM.DIST",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "POISSON.DIST",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "EXPON.DIST",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "GAMMA",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "CUBEVALUE",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "RTD",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "ASC",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "DETECTLANGUAGE",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "COUNTUNIQUE",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "GROUPBY",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "PIVOTBY",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "COPILOT",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "AI",
+      "aliases": [],
+      "prior": 0.0004
+    }
+  ],
+  "pearl": "ROMAN",
+  "sources": [
+    "Written from general knowledge; not checked against a source list"
+  ],
+  "funFact": "Excel has a ROMAN function that turns 499 into CDXCIX, with five levels of simplification."
+}

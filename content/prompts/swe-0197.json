@@ -1207,5 +1207,6 @@
     "IANA SASL Mechanisms",
     "IANA EAP Method Types"
   ],
-  "funFact": "Kerberos is named after the three-headed dog that guards Hades."
+  "funFact": "Kerberos is named after the three-headed dog that guards Hades.",
+  "retired": true
 }

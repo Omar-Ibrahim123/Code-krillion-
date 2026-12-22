@@ -46,6 +46,7 @@ function promptFile(id: string, slotText: string, difficulty: "easy" | "medium" 
     pearl: "Sleep sort",
     sources: [],
     funFact: "",
+    retired: false,
   };
 }
 const PROMPTS = [

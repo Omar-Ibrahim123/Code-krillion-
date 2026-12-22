@@ -438,5 +438,6 @@
     "Wikipedia: Esoteric programming language",
     "esolangs.org"
   ],
-  "funFact": "Malbolge was designed in 1998 to be nearly impossible to program; the first working program took about two years and a search algorithm."
+  "funFact": "Malbolge was designed in 1998 to be nearly impossible to program; the first working program took about two years and a search algorithm.",
+  "retired": true
 }

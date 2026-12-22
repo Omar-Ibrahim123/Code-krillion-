@@ -2,7 +2,7 @@
   "id": "swe-0020",
   "text": "Name a type of cyberattack",
   "category": "security",
-  "difficulty": "easy",
+  "difficulty": "medium",
   "answerKind": "attack",
   "validationRules": "A recognized category or named technique of cyberattack or exploit: web, network, social engineering, cryptographic, hardware or AI-specific. Malware families, security tools and vague words (hack, virus) do not count.",
   "forbidden": [

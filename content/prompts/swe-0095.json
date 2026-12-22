@@ -460,5 +460,6 @@
   "sources": [
     "Docker docs: docker CLI reference"
   ],
-  "funFact": "docker diff lists the files a container added (A), changed (C) or deleted (D) compared with its image."
+  "funFact": "docker diff lists the files a container added (A), changed (C) or deleted (D) compared with its image.",
+  "retired": true
 }

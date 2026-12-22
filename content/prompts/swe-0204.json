@@ -1,0 +1,745 @@
+{
+  "id": "swe-0204",
+  "text": "Name a video game console",
+  "category": "systems",
+  "difficulty": "easy",
+  "answerKind": "game-console",
+  "validationRules": "A home, handheld or hybrid video game console from any era, including specific models and generations. Game titles and companies alone do not count.",
+  "forbidden": [
+    "console",
+    "video game",
+    "game",
+    "gaming"
+  ],
+  "seedAnswers": [
+    {
+      "canonical": "PlayStation 5",
+      "aliases": [
+        "ps5",
+        "playstation 5 pro",
+        "ps5 pro"
+      ],
+      "prior": 0.1545
+    },
+    {
+      "canonical": "Nintendo Switch",
+      "aliases": [
+        "switch",
+        "switch lite",
+        "switch oled"
+      ],
+      "prior": 0.1454
+    },
+    {
+      "canonical": "PlayStation 4",
+      "aliases": [
+        "ps4",
+        "ps4 pro"
+      ],
+      "prior": 0.0727
+    },
+    {
+      "canonical": "Wii",
+      "aliases": [
+        "nintendo wii"
+      ],
+      "prior": 0.0817
+    },
+    {
+      "canonical": "Xbox",
+      "aliases": [
+        "original xbox"
+      ],
+      "prior": 0.0817
+    },
+    {
+      "canonical": "PlayStation",
+      "aliases": [
+        "ps1",
+        "psx",
+        "playstation 1",
+        "ps one",
+        "ps"
+      ],
+      "prior": 0.0545
+    },
+    {
+      "canonical": "Xbox 360",
+      "aliases": [
+        "360"
+      ],
+      "prior": 0.0454
+    },
+    {
+      "canonical": "Xbox One",
+      "aliases": [
+        "xbox one x",
+        "xbox one s"
+      ],
+      "prior": 0.0272
+    },
+    {
+      "canonical": "Xbox Series X",
+      "aliases": [
+        "series x",
+        "xbox series x/s",
+        "xbox series s",
+        "series s",
+        "xbox series"
+      ],
+      "prior": 0.0272
+    },
+    {
+      "canonical": "PlayStation 2",
+      "aliases": [
+        "ps2"
+      ],
+      "prior": 0.0272
+    },
+    {
+      "canonical": "PlayStation 3",
+      "aliases": [
+        "ps3"
+      ],
+      "prior": 0.0182
+    },
+    {
+      "canonical": "Game Boy",
+      "aliases": [
+        "nintendo game boy"
+      ],
+      "prior": 0.0182
+    },
+    {
+      "canonical": "Nintendo 64",
+      "aliases": [
+        "n64"
+      ],
+      "prior": 0.0182
+    },
+    {
+      "canonical": "Nintendo DS",
+      "aliases": [
+        "ds",
+        "ds lite",
+        "dsi",
+        "nintendo dsi"
+      ],
+      "prior": 0.0136
+    },
+    {
+      "canonical": "NES",
+      "aliases": [
+        "nintendo entertainment system",
+        "famicom",
+        "nintendo"
+      ],
+      "prior": 0.0109
+    },
+    {
+      "canonical": "GameCube",
+      "aliases": [
+        "nintendo gamecube",
+        "ngc"
+      ],
+      "prior": 0.0091
+    },
+    {
+      "canonical": "Nintendo Switch 2",
+      "aliases": [
+        "switch 2"
+      ],
+      "prior": 0.0091
+    },
+    {
+      "canonical": "Super Nintendo",
+      "aliases": [
+        "snes",
+        "super nes",
+        "super famicom",
+        "super nintendo entertainment system"
+      ],
+      "prior": 0.0091
+    },
+    {
+      "canonical": "Nintendo 3DS",
+      "aliases": [
+        "3ds",
+        "2ds",
+        "nintendo 2ds",
+        "new 3ds"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Wii U",
+      "aliases": [
+        "nintendo wii u"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Atari 2600",
+      "aliases": [
+        "atari",
+        "atari vcs",
+        "2600"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Steam Deck",
+      "aliases": [
+        "valve steam deck"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Sega Genesis",
+      "aliases": [
+        "genesis",
+        "mega drive",
+        "sega mega drive"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Dreamcast",
+      "aliases": [
+        "sega dreamcast"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Sega Saturn",
+      "aliases": [
+        "saturn"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "PSP",
+      "aliases": [
+        "playstation portable",
+        "psp go"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "PlayStation Vita",
+      "aliases": [
+        "ps vita",
+        "vita"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Game Boy Advance",
+      "aliases": [
+        "gba",
+        "gba sp",
+        "game boy advance sp"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Game Boy Color",
+      "aliases": [
+        "gbc",
+        "gameboy colour"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Game Gear",
+      "aliases": [
+        "sega game gear"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Sega Master System",
+      "aliases": [
+        "master system"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Virtual Boy",
+      "aliases": [
+        "nintendo virtual boy"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Neo Geo",
+      "aliases": [
+        "neo geo aes"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Neo Geo Pocket",
+      "aliases": [
+        "neo geo pocket color"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "TurboGrafx-16",
+      "aliases": [
+        "pc engine",
+        "turbografx"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Philips CD-i",
+      "aliases": [
+        "cdi"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "3DO",
+      "aliases": [
+        "panasonic 3do",
+        "3do interactive multiplayer"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Atari Jaguar",
+      "aliases": [
+        "jaguar"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Atari Lynx",
+      "aliases": [
+        "lynx"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Atari 5200",
+      "aliases": [
+        "5200"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Atari 7800",
+      "aliases": [
+        "7800"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Pong",
+      "aliases": [
+        "home pong",
+        "atari pong"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "ROG Ally",
+      "aliases": [
+        "asus rog ally",
+        "rog xbox ally"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Legion Go",
+      "aliases": [
+        "lenovo legion go"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Sega CD",
+      "aliases": [
+        "mega cd"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Sega 32X",
+      "aliases": [
+        "32x"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Sega SG-1000",
+      "aliases": [
+        "sg 1000"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Apple Bandai Pippin",
+      "aliases": [
+        "pippin",
+        "apple pippin"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "NVIDIA Shield",
+      "aliases": [
+        "shield",
+        "shield portable"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Sega Pico",
+      "aliases": [
+        "pico"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Game & Watch",
+      "aliases": [
+        "game and watch"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Nokia N-Gage",
+      "aliases": [
+        "n gage"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "WonderSwan",
+      "aliases": [
+        "bandai wonderswan",
+        "wonderswan color"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Magnavox Odyssey",
+      "aliases": [
+        "odyssey",
+        "magnavox",
+        "odyssey 2"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Fairchild Channel F",
+      "aliases": [
+        "channel f"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Evercade",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Playdate",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Ouya",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "ColecoVision",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Intellivision",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Vectrex",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Atari Flashback",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "NES Classic",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "SNES Classic",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "PlayStation Classic",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Sega Genesis Mini",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Xbox One S All-Digital",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Gizmondo",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Zeebo",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Tiger Game.com",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Leapster",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "LeapPad",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "V.Smile",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Amiga CD32",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Commodore 64GS",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Amstrad GX4000",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "FM Towns Marty",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "PC-FX",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Casio Loopy",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Sega Nomad",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Tapwave Zodiac",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "GP32",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "GP2X",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Pandora",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Analogue Pocket",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Analogue Duo",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Anbernic RG35XX",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Miyoo Mini",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Steam Machine",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "PlayStation TV",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "PlayStation Portal",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "PSX DVR",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Arcadia 2001",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Bally Astrocade",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "RCA Studio II",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Emerson Arcadia",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Epoch Cassette Vision",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Super Cassette Vision",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Watara Supervision",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Mega Duck",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "HyperScan",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Digiblast",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Atari VCS 2021",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Intellivision Amico",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Polymega",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Meta Quest",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Xbox Series X Digital",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Coleco Telstar",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Nuon",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Pioneer LaserActive",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "MSI Claw",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Ayaneo",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "GPD Win",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Retroid Pocket",
+      "aliases": [],
+      "prior": 0.0005
+    }
+  ],
+  "pearl": "Virtual Boy",
+  "sources": [
+    "Written from general knowledge; not checked against a source list"
+  ],
+  "funFact": "Nintendo's Virtual Boy showed everything in red and lasted less than a year."
+}

@@ -2,7 +2,7 @@
   "id": "swe-0036",
   "text": "Name a Python standard library module",
   "category": "languages",
-  "difficulty": "easy",
+  "difficulty": "hard",
   "answerKind": "python-module",
   "validationRules": "A module or package that ships with CPython, in any version, including ones since removed (cgi, imp, distutils). Third-party packages such as numpy and requests do not count.",
   "forbidden": [

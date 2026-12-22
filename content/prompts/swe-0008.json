@@ -2,7 +2,7 @@
   "id": "swe-0008",
   "text": "Name a CSS property",
   "category": "web",
-  "difficulty": "easy",
+  "difficulty": "medium",
   "answerKind": "css-property",
   "validationRules": "A property defined in a CSS specification or widely supported by browsers (including logical and shorthand properties). Values, selectors, units and at-rules do not count.",
   "forbidden": [

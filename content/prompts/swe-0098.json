@@ -402,5 +402,6 @@
     "signal(7) Linux manual page",
     "POSIX.1-2017 <signal.h>"
   ],
-  "funFact": "SIGWINCH tells a program its terminal window changed size, which is how vim knows to redraw."
+  "funFact": "SIGWINCH tells a program its terminal window changed size, which is how vim knows to redraw.",
+  "retired": true
 }

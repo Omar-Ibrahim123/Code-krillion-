@@ -39,6 +39,8 @@ export const PromptFileSchema = z
     pearl: z.string().min(1),
     sources: z.array(z.string()).default([]),
     funFact: z.string().default(""),
+    /** Never scheduled again, but kept so days that already used it still work. */
+    retired: z.boolean().default(false),
   })
   .superRefine((p, ctx) => {
     const sum = p.seedAnswers.reduce((a, s) => a + s.prior, 0);

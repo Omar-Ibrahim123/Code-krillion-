@@ -1,0 +1,1047 @@
+{
+  "id": "swe-0210",
+  "text": "Name a Google product",
+  "category": "web",
+  "difficulty": "easy",
+  "answerKind": "google-product",
+  "validationRules": "A product, app, service, device, language or open-source project made or owned by Google or Alphabet, current or discontinued.",
+  "forbidden": [
+    "google",
+    "product",
+    "app"
+  ],
+  "seedAnswers": [
+    {
+      "canonical": "Gmail",
+      "aliases": [
+        "google mail"
+      ],
+      "prior": 0.1364
+    },
+    {
+      "canonical": "Google Search",
+      "aliases": [
+        "search",
+        "google.com",
+        "search engine"
+      ],
+      "prior": 0.0909
+    },
+    {
+      "canonical": "YouTube",
+      "aliases": [
+        "yt"
+      ],
+      "prior": 0.1091
+    },
+    {
+      "canonical": "Google Maps",
+      "aliases": [
+        "maps",
+        "gmaps"
+      ],
+      "prior": 0.0909
+    },
+    {
+      "canonical": "Google Chrome",
+      "aliases": [
+        "chrome"
+      ],
+      "prior": 0.0909
+    },
+    {
+      "canonical": "Google Drive",
+      "aliases": [
+        "drive",
+        "gdrive",
+        "google one"
+      ],
+      "prior": 0.0727
+    },
+    {
+      "canonical": "Google Docs",
+      "aliases": [
+        "docs",
+        "gdocs"
+      ],
+      "prior": 0.0455
+    },
+    {
+      "canonical": "Android",
+      "aliases": [],
+      "prior": 0.0364
+    },
+    {
+      "canonical": "Gemini",
+      "aliases": [
+        "google gemini",
+        "bard",
+        "google bard"
+      ],
+      "prior": 0.0364
+    },
+    {
+      "canonical": "Pixel",
+      "aliases": [
+        "google pixel",
+        "pixel phone",
+        "pixel watch",
+        "pixel buds"
+      ],
+      "prior": 0.0273
+    },
+    {
+      "canonical": "Google Translate",
+      "aliases": [
+        "translate"
+      ],
+      "prior": 0.0109
+    },
+    {
+      "canonical": "Google Sheets",
+      "aliases": [
+        "sheets"
+      ],
+      "prior": 0.0109
+    },
+    {
+      "canonical": "Google Photos",
+      "aliases": [
+        "photos"
+      ],
+      "prior": 0.0109
+    },
+    {
+      "canonical": "Google Slides",
+      "aliases": [
+        "slides"
+      ],
+      "prior": 0.0091
+    },
+    {
+      "canonical": "Google Calendar",
+      "aliases": [
+        "calendar",
+        "gcal"
+      ],
+      "prior": 0.0091
+    },
+    {
+      "canonical": "Google Meet",
+      "aliases": [
+        "meet",
+        "gmeet"
+      ],
+      "prior": 0.0055
+    },
+    {
+      "canonical": "Google Classroom",
+      "aliases": [
+        "classroom"
+      ],
+      "prior": 0.0055
+    },
+    {
+      "canonical": "Google Earth",
+      "aliases": [
+        "earth"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Google Cloud",
+      "aliases": [
+        "gcp",
+        "google cloud platform"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Chromebook",
+      "aliases": [
+        "pixelbook",
+        "chromebook pixel"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "ChromeOS",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Google Home",
+      "aliases": [
+        "nest",
+        "google nest",
+        "nest mini",
+        "home mini",
+        "nest hub"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Google Assistant",
+      "aliases": [
+        "assistant",
+        "ok google",
+        "hey google"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Chromecast",
+      "aliases": [
+        "google cast",
+        "google tv"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Google Play",
+      "aliases": [
+        "play store",
+        "google play store"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Google Pay",
+      "aliases": [
+        "google wallet",
+        "gpay",
+        "android pay"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Google Glass",
+      "aliases": [
+        "glass"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Google Plus",
+      "aliases": [
+        "g plus"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Google Forms",
+      "aliases": [
+        "forms"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Google Ads",
+      "aliases": [
+        "adwords",
+        "google adwords"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Google AdSense",
+      "aliases": [
+        "adsense"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Google Analytics",
+      "aliases": [
+        "analytics",
+        "ga4"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Google Scholar",
+      "aliases": [
+        "scholar"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Google Reader",
+      "aliases": [
+        "reader"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Google Stadia",
+      "aliases": [
+        "stadia"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Google Hangouts",
+      "aliases": [
+        "hangouts"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Google Lens",
+      "aliases": [
+        "lens"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Google Keep",
+      "aliases": [
+        "keep",
+        "keep notes"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Google Colab",
+      "aliases": [
+        "colab",
+        "colaboratory"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Google News",
+      "aliases": [
+        "news"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Google Flights",
+      "aliases": [
+        "flights"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Google Fonts",
+      "aliases": [
+        "fonts"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Google Books",
+      "aliases": [
+        "books"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Google Images",
+      "aliases": [
+        "images",
+        "image search"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Google Voice",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Google Fi",
+      "aliases": [
+        "project fi"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Google Fiber",
+      "aliases": [
+        "fiber"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Google Trends",
+      "aliases": [
+        "trends"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Google Alerts",
+      "aliases": [
+        "alerts"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Google Authenticator",
+      "aliases": [
+        "authenticator"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Google Duo",
+      "aliases": [
+        "duo"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Google Allo",
+      "aliases": [
+        "allo"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Google Wave",
+      "aliases": [
+        "wave"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Google Cardboard",
+      "aliases": [
+        "cardboard",
+        "daydream"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Google Workspace",
+      "aliases": [
+        "g suite",
+        "google apps"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Google Shopping",
+      "aliases": [
+        "shopping",
+        "froogle"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Google Finance",
+      "aliases": [
+        "finance"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Google Street View",
+      "aliases": [
+        "street view"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "NotebookLM",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Go",
+      "aliases": [
+        "golang"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "TensorFlow",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Kubernetes",
+      "aliases": [
+        "k8s"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Chrome DevTools",
+      "aliases": [
+        "devtools",
+        "lighthouse"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Google Play Music",
+      "aliases": [
+        "play music"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Google Pinyin",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Android Auto",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Android Studio",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Wear OS",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Android TV",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Waymo",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Waze",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Fitbit",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "YouTube Music",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "YouTube Kids",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "YouTube TV",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "YouTube Shorts",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Firebase",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Flutter",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Dart",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Angular",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Material Design",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "V8",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Chromium",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Fuchsia",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Carbon",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Protocol Buffers",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "gRPC",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Bazel",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Guava",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "JAX",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "TPU",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Gemma",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Imagen",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Veo",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "AlphaFold",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "AlphaGo",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "LaMDA",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "PaLM",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "BigQuery",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Bigtable",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Cloud Spanner",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Cloud Run",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "App Engine",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Compute Engine",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Vertex AI",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Looker",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Google Sites",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Blogger",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Picasa",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Orkut",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Google Buzz",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "iGoogle",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Google Desktop",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Google Talk",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Inbox by Gmail",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Google Now",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Google Goggles",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Knol",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Google Answers",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Google Code",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Google Gears",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Google Web Toolkit",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Google Tag Manager",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Search Console",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "PageSpeed Insights",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "reCAPTCHA",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Google Domains",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Google Groups",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Google Contacts",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Google Tasks",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Google Chat",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Google Messages",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Google Fit",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Google Arts & Culture",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Google Doodles",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Google Podcasts",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Google Play Books",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Google Currents",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Google Jamboard",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Google Vids",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "AppSheet",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Apps Script",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Tilt Brush",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Google Expeditions",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Google Clips",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "OnHub",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Nexus",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Nexus Q",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Jacquard",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Project Ara",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Project Loon",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Wing",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Verily",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Calico",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Zagat",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Songza",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Sidewiki",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Dodgeball",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Jaiku",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Google Lively",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Google Video",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "SketchUp",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Panoramio",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Gboard",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Google Lookout",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Read Along",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Socratic",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Snapseed",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Family Link",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Find My Device",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Quick Share",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Antigravity",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Jules",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "AI Studio",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Gemini CLI",
+      "aliases": [],
+      "prior": 0.0005
+    }
+  ],
+  "pearl": "Google Reader",
+  "sources": [
+    "Written from general knowledge; not checked against a source list"
+  ],
+  "funFact": "Gmail launched on April Fools Day in 2004, and plenty of people assumed it was a joke."
+}

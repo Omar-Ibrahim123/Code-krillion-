@@ -2,7 +2,7 @@
   "id": "swe-0031",
   "text": "Name a job title on a software team",
   "category": "practice",
-  "difficulty": "easy",
+  "difficulty": "medium",
   "answerKind": "job-title",
   "validationRules": "A job title or recognised role found in teams that build, run or sell software, at any seniority. Company names and personal names do not count.",
   "forbidden": [

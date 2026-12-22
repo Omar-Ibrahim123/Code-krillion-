@@ -311,5 +311,6 @@
     "Jamstack.org: Site generators",
     "Wikipedia: Static site generator"
   ],
-  "funFact": "Hakyll sites are Haskell programs, so you compile your blog before it compiles your posts."
+  "funFact": "Hakyll sites are Haskell programs, so you compile your blog before it compiles your posts.",
+  "retired": true
 }

@@ -2,7 +2,7 @@
   "id": "swe-0001",
   "text": "Name a sorting algorithm",
   "category": "algorithms",
-  "difficulty": "easy",
+  "difficulty": "medium",
   "answerKind": "algorithm",
   "validationRules": "A named, recognized sorting algorithm or well-known variant. Joke algorithms with a recognized name (bogosort, sleep sort) count. Data structures and generic words do not.",
   "forbidden": [

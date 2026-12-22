@@ -1115,5 +1115,6 @@
     "Wikipedia: Category: Probabilistic data structures",
     "Wikipedia: Randomized algorithm"
   ],
-  "funFact": "HyperLogLog can estimate cardinalities beyond a billion with about 2 percent error in 1.5 KB of memory."
+  "funFact": "HyperLogLog can estimate cardinalities beyond a billion with about 2 percent error in 1.5 KB of memory.",
+  "retired": true
 }

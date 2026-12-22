@@ -1,0 +1,1254 @@
+{
+  "id": "swe-0220",
+  "text": "Name a classic coding interview problem",
+  "category": "algorithms",
+  "difficulty": "hard",
+  "answerKind": "interview-problem",
+  "validationRules": "A well-known programming exercise or interview question, by its usual name or a clear short description, including LeetCode staples, classic puzzles and system design prompts.",
+  "forbidden": [
+    "leetcode",
+    "interview",
+    "hackerrank",
+    "problem",
+    "algorithm",
+    "hard"
+  ],
+  "seedAnswers": [
+    {
+      "canonical": "Two Sum",
+      "aliases": [
+        "2 sum"
+      ],
+      "prior": 0.2018
+    },
+    {
+      "canonical": "FizzBuzz",
+      "aliases": [],
+      "prior": 0.1468
+    },
+    {
+      "canonical": "Reverse a linked list",
+      "aliases": [
+        "reverse linked list",
+        "linked list reversal",
+        "invert a linked list",
+        "reverse list"
+      ],
+      "prior": 0.0826
+    },
+    {
+      "canonical": "Invert a binary tree",
+      "aliases": [
+        "invert binary tree",
+        "reverse a binary tree",
+        "flip a binary tree",
+        "mirror tree",
+        "inverting a binary tree"
+      ],
+      "prior": 0.0734
+    },
+    {
+      "canonical": "Palindrome check",
+      "aliases": [
+        "palindrome",
+        "valid palindrome",
+        "is palindrome",
+        "check if palindrome",
+        "check palindrome",
+        "palindrome checker",
+        "palindrome number"
+      ],
+      "prior": 0.0459
+    },
+    {
+      "canonical": "Reverse a string",
+      "aliases": [
+        "reverse string",
+        "string reversal",
+        "reversing a string"
+      ],
+      "prior": 0.0459
+    },
+    {
+      "canonical": "Fibonacci",
+      "aliases": [
+        "fibonacci sequence",
+        "fib",
+        "nth fibonacci number",
+        "fibonacci number"
+      ],
+      "prior": 0.0367
+    },
+    {
+      "canonical": "Three Sum",
+      "aliases": [
+        "3 sum"
+      ],
+      "prior": 0.0275
+    },
+    {
+      "canonical": "Travelling salesman",
+      "aliases": [
+        "traveling salesman",
+        "tsp",
+        "travelling salesman problem",
+        "traveling salesman problem"
+      ],
+      "prior": 0.011
+    },
+    {
+      "canonical": "Valid parentheses",
+      "aliases": [
+        "balanced parentheses",
+        "balanced brackets",
+        "matching parentheses",
+        "valid brackets",
+        "matching brackets",
+        "parentheses"
+      ],
+      "prior": 0.0183
+    },
+    {
+      "canonical": "Binary search",
+      "aliases": [
+        "search in rotated sorted array",
+        "rotated array",
+        "search rotated sorted array",
+        "rotated array search"
+      ],
+      "prior": 0.0138
+    },
+    {
+      "canonical": "N-Queens",
+      "aliases": [
+        "eight queens",
+        "8 queens",
+        "queens"
+      ],
+      "prior": 0.011
+    },
+    {
+      "canonical": "Knapsack",
+      "aliases": [
+        "knapsack problem",
+        "0/1 knapsack"
+      ],
+      "prior": 0.011
+    },
+    {
+      "canonical": "Trapping Rain Water",
+      "aliases": [
+        "rain water",
+        "trap rain water",
+        "trapping water"
+      ],
+      "prior": 0.0138
+    },
+    {
+      "canonical": "Tower of Hanoi",
+      "aliases": [
+        "towers of hanoi",
+        "hanoi"
+      ],
+      "prior": 0.0092
+    },
+    {
+      "canonical": "Climbing Stairs",
+      "aliases": [
+        "stairs",
+        "climb stairs",
+        "staircase"
+      ],
+      "prior": 0.0092
+    },
+    {
+      "canonical": "Coin Change",
+      "aliases": [
+        "coins",
+        "making change",
+        "make change",
+        "coin problem"
+      ],
+      "prior": 0.0092
+    },
+    {
+      "canonical": "Number of Islands",
+      "aliases": [
+        "islands",
+        "count islands",
+        "num islands"
+      ],
+      "prior": 0.0092
+    },
+    {
+      "canonical": "LRU Cache",
+      "aliases": [
+        "design lru cache",
+        "implement lru cache",
+        "lru"
+      ],
+      "prior": 0.0092
+    },
+    {
+      "canonical": "Anagram check",
+      "aliases": [
+        "anagram",
+        "valid anagram",
+        "anagrams",
+        "check anagrams",
+        "are anagrams"
+      ],
+      "prior": 0.0092
+    },
+    {
+      "canonical": "Group Anagrams",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Best Time to Buy and Sell Stock",
+      "aliases": [
+        "buy and sell stock",
+        "stock problem",
+        "stocks",
+        "buy and sell stocks",
+        "best time to buy stock"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Merge two sorted lists",
+      "aliases": [
+        "merge sorted lists",
+        "merge two sorted arrays",
+        "merge sorted array",
+        "merge k sorted lists",
+        "merge sorted arrays",
+        "merge sorted linked lists"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Merge Intervals",
+      "aliases": [
+        "overlapping intervals",
+        "intervals",
+        "insert interval",
+        "non overlapping intervals"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Maximum Subarray",
+      "aliases": [
+        "kadanes algorithm",
+        "kadane",
+        "max subarray",
+        "largest sum contiguous subarray",
+        "maximum subarray sum",
+        "largest subarray"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Longest substring without repeating characters",
+      "aliases": [
+        "longest substring",
+        "longest unique substring"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Longest Common Subsequence",
+      "aliases": [
+        "lcs"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Longest Increasing Subsequence",
+      "aliases": [
+        "lis"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Longest Palindromic Substring",
+      "aliases": [
+        "longest palindrome"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Edit Distance",
+      "aliases": [
+        "levenshtein distance",
+        "levenshtein"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Container With Most Water",
+      "aliases": [
+        "most water",
+        "container with the most water"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Contains Duplicate",
+      "aliases": [
+        "find duplicates",
+        "find the duplicate",
+        "duplicates",
+        "duplicate number",
+        "find duplicate number",
+        "remove duplicates",
+        "remove duplicates from sorted array",
+        "find duplicate"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Detect a cycle in a linked list",
+      "aliases": [
+        "linked list cycle",
+        "cycle detection",
+        "detect cycle",
+        "floyds cycle",
+        "has cycle",
+        "linked list loop",
+        "detect a loop"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Word Ladder",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Word Search",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Word Break",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Median of Two Sorted Arrays",
+      "aliases": [
+        "median of 2 sorted arrays",
+        "median of sorted arrays"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Product of Array Except Self",
+      "aliases": [
+        "product except self",
+        "product of array"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "House Robber",
+      "aliases": [
+        "robber"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Course Schedule",
+      "aliases": [
+        "course schedule 2"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Rotate Image",
+      "aliases": [
+        "rotate matrix",
+        "rotate a matrix",
+        "rotate array",
+        "rotate an array"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Spiral Matrix",
+      "aliases": [
+        "spiral",
+        "print matrix in spiral order",
+        "spiral order"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Sudoku Solver",
+      "aliases": [
+        "sudoku",
+        "valid sudoku",
+        "solve sudoku"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Prime check",
+      "aliases": [
+        "is prime",
+        "prime numbers",
+        "find primes",
+        "count primes",
+        "prime number",
+        "sieve of eratosthenes",
+        "check prime"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Factorial",
+      "aliases": [
+        "recursive factorial",
+        "compute factorial"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Missing Number",
+      "aliases": [
+        "find the missing number",
+        "find missing number"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Single Number",
+      "aliases": [
+        "find the unique number"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Kth Largest Element",
+      "aliases": [
+        "kth largest",
+        "k largest",
+        "kth smallest",
+        "top k",
+        "find kth largest"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Top K Frequent Elements",
+      "aliases": [
+        "top k frequent",
+        "top k frequent words"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Add Two Numbers",
+      "aliases": [
+        "add two linked lists",
+        "add numbers linked list"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Roman to Integer",
+      "aliases": [
+        "roman numerals",
+        "integer to roman",
+        "roman numeral"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Implement a queue with stacks",
+      "aliases": [
+        "queue using stacks",
+        "queue from two stacks",
+        "stack using queues",
+        "queue with two stacks",
+        "implement queue using stacks"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Min Stack",
+      "aliases": [
+        "implement a stack"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Sort an array",
+      "aliases": [
+        "sort",
+        "sorting",
+        "bubble sort",
+        "implement quicksort",
+        "merge sort",
+        "quicksort",
+        "sort a list"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Shortest path",
+      "aliases": [
+        "dijkstra",
+        "maze",
+        "find shortest path",
+        "maze solver",
+        "solve a maze",
+        "shortest path in a maze"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Tree traversal",
+      "aliases": [
+        "binary tree traversal",
+        "inorder traversal",
+        "level order traversal",
+        "bfs",
+        "dfs",
+        "binary tree inorder traversal",
+        "breadth first search",
+        "depth first search"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Lowest Common Ancestor",
+      "aliases": [
+        "lca",
+        "lowest common ancestor of a binary tree"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Validate Binary Search Tree",
+      "aliases": [
+        "valid bst",
+        "validate bst",
+        "is bst",
+        "valid binary search tree"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Maximum Depth of Binary Tree",
+      "aliases": [
+        "height of a tree",
+        "max depth",
+        "tree height",
+        "depth of binary tree",
+        "max depth of binary tree"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "String compression",
+      "aliases": [
+        "run length encoding",
+        "compress a string"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Find the middle of a linked list",
+      "aliases": [
+        "middle of linked list",
+        "middle of the linked list",
+        "linked list middle"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Design a URL shortener",
+      "aliases": [
+        "url shortener",
+        "tinyurl",
+        "bitly",
+        "design tinyurl",
+        "design bitly"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Design Twitter",
+      "aliases": [
+        "design a social network",
+        "design instagram",
+        "design facebook",
+        "news feed",
+        "design a chat app",
+        "design youtube",
+        "design netflix",
+        "design uber"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Design a parking lot",
+      "aliases": [
+        "parking lot",
+        "design parking lot"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Design an elevator",
+      "aliases": [
+        "elevator",
+        "elevator system",
+        "design elevator"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Swap two numbers",
+      "aliases": [
+        "swap without temp",
+        "swap two variables",
+        "swap variables without a third",
+        "swap variables"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Dutch National Flag",
+      "aliases": [
+        "sort colors",
+        "sort colours",
+        "dutch flag"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Josephus problem",
+      "aliases": [
+        "josephus"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Egg drop",
+      "aliases": [
+        "egg dropping",
+        "egg drop problem",
+        "two eggs"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Why are manhole covers round",
+      "aliases": [
+        "manhole covers",
+        "manhole"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Hash map implementation",
+      "aliases": [
+        "implement a hash map",
+        "implement a hash table",
+        "design hashmap",
+        "design a hashmap",
+        "hash map"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Trie implementation",
+      "aliases": [
+        "implement trie",
+        "implement a trie",
+        "trie",
+        "prefix tree"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Rate limiter",
+      "aliases": [
+        "design a rate limiter"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Game of Life",
+      "aliases": [
+        "conways game of life"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Flood Fill",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Jump Game",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Unique Paths",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Minimum Path Sum",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Subsets",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Permutations",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Combination Sum",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Letter Combinations of a Phone Number",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Generate Parentheses",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Pascal's Triangle",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Largest Rectangle in Histogram",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Sliding Window Maximum",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Minimum Window Substring",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Longest Consecutive Sequence",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Decode Ways",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Partition Equal Subset Sum",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Target Sum",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Burst Balloons",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Regular Expression Matching",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Wildcard Matching",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Rotting Oranges",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Pacific Atlantic Water Flow",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Clone Graph",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Alien Dictionary",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Network Delay Time",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Serialize and Deserialize Binary Tree",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Symmetric Tree",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Same Tree",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Path Sum",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Binary Tree Right Side View",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Balanced Binary Tree",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Diameter of Binary Tree",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Copy List with Random Pointer",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Reorder List",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Reverse Nodes in k-Group",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Remove Nth Node From End of List",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Intersection of Two Linked Lists",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Majority Element",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Move Zeroes",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Gas Station",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Candy",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Meeting Rooms",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Task Scheduler",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Koko Eating Bananas",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Daily Temperatures",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Asteroid Collision",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Evaluate Reverse Polish Notation",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Basic Calculator",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Simplify Path",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Longest Common Prefix",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "First Unique Character",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Ransom Note",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Isomorphic Strings",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Happy Number",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Plus One",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Sqrt(x)",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Pow(x, n)",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Counting Bits",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Number of 1 Bits",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Reverse Integer",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "String to Integer",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Zigzag Conversion",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Next Permutation",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "First Missing Positive",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Set Matrix Zeroes",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Search a 2D Matrix",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Collatz conjecture",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Knight's tour",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Tic-tac-toe",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Subset sum",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Matrix chain multiplication",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Rod cutting",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Activity selection",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Dining philosophers",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Producer-consumer",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Print in order",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "100 doors",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "100 prisoners",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "25 horses",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Water jug problem",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Wolf, goat and cabbage",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Bridge and torch",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Monty Hall",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Birthday paradox",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Shuffle a deck of cards",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Reservoir sampling",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Random number from biased coin",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Rand7 from Rand5",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Find the celebrity",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Skyline Problem",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Text Justification",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Four Sum",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Bulls and Cows",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Guess the number",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Caesar cipher",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Print a diamond",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Print a pyramid",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Count vowels",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Leap year",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Range Sum Query",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Subarray Sum Equals K",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Accounts Merge",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Hand of Straights",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Time Based Key-Value Store",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Minimum Spanning Tree",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Bipartite graph check",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Topological sort",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Swim in Rising Water",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Cheapest Flights Within K Stops",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Interleaving String",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Bitwise AND of Numbers Range",
+      "aliases": [],
+      "prior": 0.0005
+    }
+  ],
+  "pearl": "Trapping Rain Water",
+  "sources": [
+    "Written from general knowledge; not checked against a source list"
+  ],
+  "funFact": "Homebrew's author tweeted that Google turned him down because he couldn't invert a binary tree on a whiteboard."
+}

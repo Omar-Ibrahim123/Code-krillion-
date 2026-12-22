@@ -397,5 +397,6 @@
     "Wikipedia: List of object-relational mapping software",
     "Project documentation for each library"
   ],
-  "funFact": "Dapper was written at Stack Overflow after LINQ to SQL proved too slow for its busiest pages."
+  "funFact": "Dapper was written at Stack Overflow after LINQ to SQL proved too slow for its busiest pages.",
+  "retired": true
 }

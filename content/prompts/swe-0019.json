@@ -535,5 +535,6 @@
     "Gamma, Helm, Johnson, Vlissides: Design Patterns (1994)",
     "Fowler: Patterns of Enterprise Application Architecture"
   ],
-  "funFact": "Flyweight is how a text editor can show a million letters with only one object per glyph."
+  "funFact": "Flyweight is how a text editor can show a million letters with only one object per glyph.",
+  "retired": true
 }

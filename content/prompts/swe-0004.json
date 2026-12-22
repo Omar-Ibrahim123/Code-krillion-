@@ -2,7 +2,7 @@
   "id": "swe-0004",
   "text": "Name a data structure",
   "category": "cs-basics",
-  "difficulty": "easy",
+  "difficulty": "medium",
   "answerKind": "data-structure",
   "validationRules": "A recognized data structure or abstract data type, including named tree, heap, list and probabilistic variants. Algorithms, primitive types and generic words do not count.",
   "forbidden": [

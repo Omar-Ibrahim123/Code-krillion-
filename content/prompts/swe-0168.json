@@ -1226,5 +1226,6 @@
     "Wikipedia: List of NP-complete problems",
     "Karp's 21 NP-complete problems"
   ],
-  "funFact": "Minesweeper consistency was proved NP-complete by Richard Kaye in 2000."
+  "funFact": "Minesweeper consistency was proved NP-complete by Richard Kaye in 2000.",
+  "retired": true
 }

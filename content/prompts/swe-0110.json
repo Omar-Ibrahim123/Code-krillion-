@@ -288,5 +288,6 @@
     "Shazeer 2020: GLU Variants Improve Transformer",
     "PyTorch docs: Non-linear activations"
   ],
-  "funFact": "The paper behind SwiGLU attributes its success, 'as all else, to divine benevolence'."
+  "funFact": "The paper behind SwiGLU attributes its success, 'as all else, to divine benevolence'.",
+  "retired": true
 }

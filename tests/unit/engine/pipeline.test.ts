@@ -38,7 +38,7 @@ const TABLE: [keyof typeof IDX, string, Expect][] = [
   ["sort", "Sleep Sort", { valid: "Sleep sort" }],
   ["sort", "insertoin sort", { valid: "Insertion sort", correction: "autocorrect" }],
   ["sort", "radx sort", { valid: "Radix sort", correction: "autocorrect" }],
-  ["sort", "stalin sort", { invalid: REASONS.notOnList }],
+  ["sort", "stalin sort", { choose: true }],
   ["sort", "", { invalid: REASONS.empty }],
   ["sort", "   ", { invalid: REASONS.empty }],
   ["sort", "!!!", { invalid: REASONS.empty }],
@@ -58,18 +58,25 @@ const TABLE: [keyof typeof IDX, string, Expect][] = [
   ["lang", "javscript", { valid: "JavaScript", correction: "autocorrect" }],
   ["lang", "java", { valid: "Java", correction: "none" }],
   ["lang", "pythn", { valid: "Python", correction: "autocorrect" }],
-  ["lang", "javas", { invalid: REASONS.notOnList }],
+  ["lang", "javas", { choose: true }],
   ["lang", "js", { valid: "JavaScript", correction: "alias" }],
   ["lang", "ts", { valid: "TypeScript", correction: "alias" }],
   ["lang", "py", { valid: "Python", correction: "alias" }],
   ["lang", "pyhton", { valid: "Python", correction: "autocorrect" }],
   ["lang", "rust", { valid: "Rust" }],
-  ["lang", "rsut", { invalid: REASONS.notOnList }],
+  ["lang", "rsut", { choose: true }],
   ["lang", "objective-c", { valid: "Objective-C" }],
   ["lang", "Objective C", { valid: "Objective-C" }],
   ["lang", "typescirpt", { valid: "TypeScript", correction: "autocorrect" }],
   ["lang", "ruby", { valid: "Ruby" }],
   ["lang", "haskel", { valid: "Haskell", correction: "autocorrect" }],
+  ["lang", "jaca", { choose: true }],
+  ["lang", "pytohm", { choose: true }],
+  ["lang", "javascrpitt", { valid: "JavaScript", correction: "autocorrect" }],
+  ["lang", "hasklel", { valid: "Haskell", correction: "autocorrect" }],
+  ["lang", "xqzwvk", { invalid: REASONS.notOnList }],
+  ["lang", "banana", { invalid: REASONS.notOnList }],
+  ["sort", "insrtoin srot", { choose: true }],
   ["http", "404", { valid: "404 Not Found", correction: "alias" }],
   ["http", "not found", { valid: "404 Not Found", correction: "alias" }],
   ["http", "404 not found", { valid: "404 Not Found", correction: "none" }],
@@ -104,6 +111,26 @@ describe("processDive table (no LLM key)", () => {
   });
 
   it("has at least 60 rows", () => expect(TABLE.length).toBeGreaterThanOrEqual(60));
+});
+
+describe("did you mean", () => {
+  it("offers a bigger typo and locks it only once picked", async () => {
+    const { ctx } = memoryCtx(LANGS);
+    const r = await processDive({ text: "pytohm" }, ctx);
+    if (r.kind !== "choose") throw new Error(r.kind);
+    expect(r.options.map((o) => o.display)).toEqual(["Python"]);
+    const pick = await processDive({ text: "pytohm", choice: r.options[0].id }, ctx);
+    expect(pick).toMatchObject({ kind: "valid", display: "Python", correction: "autocorrect" });
+    const bogus = await processDive({ text: "banana", choice: r.options[0].id }, ctx);
+    expect(bogus.kind).toBe("invalid");
+  });
+
+  it("lets the LLM accept a real answer before offering a lookalike", async () => {
+    const llm = new FakeLlm(() => ({ verdict: "valid", canonical_display: "Jana", matches_existing: null, aliases: [], confidence: 0.95, reason: "" }) as never);
+    const { ctx } = memoryCtx(LANGS, llm);
+    const r = await processDive({ text: "jana" }, ctx);
+    expect(r).toMatchObject({ kind: "valid", display: "Jana" });
+  });
 });
 
 describe("autocorrect guards", () => {

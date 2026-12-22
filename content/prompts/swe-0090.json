@@ -372,5 +372,6 @@
     "MDN: HTTP headers",
     "RFC 9110: HTTP Semantics"
   ],
-  "funFact": "The Referer header is misspelled in the original HTTP specification, and the misspelling stuck."
+  "funFact": "The Referer header is misspelled in the original HTTP specification, and the misspelling stuck.",
+  "retired": true
 }

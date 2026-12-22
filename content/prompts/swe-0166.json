@@ -470,5 +470,6 @@
   "sources": [
     "Wikipedia: List of algorithms (graph algorithms)"
   ],
-  "funFact": "PageRank is named after Larry Page, not after web pages."
+  "funFact": "PageRank is named after Larry Page, not after web pages.",
+  "retired": true
 }

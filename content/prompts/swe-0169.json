@@ -693,5 +693,6 @@
     "Wikipedia: Page replacement algorithm",
     "Redis documentation: Key eviction"
   ],
-  "funFact": "With FIFO replacement, adding page frames can increase the number of page faults."
+  "funFact": "With FIFO replacement, adding page frames can increase the number of page faults.",
+  "retired": true
 }

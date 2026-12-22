@@ -394,5 +394,6 @@
     "Wikipedia: String-searching algorithm",
     "Gusfield: Algorithms on Strings, Trees and Sequences"
   ],
-  "funFact": "Aho–Corasick was built for a bibliographic search at Bell Labs and became the engine behind Unix fgrep."
+  "funFact": "Aho–Corasick was built for a bibliographic search at Bell Labs and became the engine behind Unix fgrep.",
+  "retired": true
 }

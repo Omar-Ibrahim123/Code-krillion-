@@ -1547,5 +1547,6 @@
     "Wikipedia: List of build automation software",
     "Project documentation"
   ],
-  "funFact": "Make was written by Stuart Feldman at Bell Labs in 1976 and still expects tab characters by default."
+  "funFact": "Make was written by Stuart Feldman at Bell Labs in 1976 and still expects tab characters by default.",
+  "retired": true
 }

@@ -177,12 +177,13 @@ export function PlayStage(p: StageProps) {
                 </p>
               ) : p.options?.length ? (
                 <div className="flex flex-wrap items-center gap-1" data-testid="choices">
-                  <span className="mr-1">Which one?</span>
+                  <span className="mr-1">{p.options.length === 1 ? "Did you mean" : "Which one?"}</span>
                   {p.options.map((o) => (
                     <button key={o.id} type="button" disabled={p.busy} onClick={() => p.onChoose(o.id)} className="btn btn-sm">
                       {o.display}
                     </button>
                   ))}
+                  {p.options.length === 1 ? <kbd className="hidden sm:inline-block">Enter</kbd> : null}
                 </div>
               ) : p.message ? (
                 <p data-testid="dive-message" className={p.message.kind === "info" ? "" : "text-red"} role={p.message.kind === "invalid" ? "alert" : undefined}>

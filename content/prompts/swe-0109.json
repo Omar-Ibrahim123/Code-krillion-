@@ -291,5 +291,6 @@
     "Wikipedia: List of hash functions",
     "OWASP Password Storage Cheat Sheet"
   ],
-  "funFact": "SHA-0 was withdrawn soon after its 1993 release; SHA-1 fixed it by adding a single one-bit rotation."
+  "funFact": "SHA-0 was withdrawn soon after its 1993 release; SHA-1 fixed it by adding a single one-bit rotation.",
+  "retired": true
 }

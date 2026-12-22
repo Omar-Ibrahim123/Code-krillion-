@@ -1,0 +1,1486 @@
+{
+  "id": "swe-0223",
+  "text": "Name a font",
+  "category": "design",
+  "difficulty": "easy",
+  "answerKind": "font",
+  "validationRules": "The name of a typeface or font family. Generic classes (serif, sans-serif) and styles (bold, italic) do not count.",
+  "forbidden": [
+    "font",
+    "bold",
+    "italic",
+    "serif",
+    "sans serif",
+    "sans",
+    "cursive",
+    "monospace"
+  ],
+  "seedAnswers": [
+    {
+      "canonical": "Times New Roman",
+      "aliases": [
+        "times",
+        "times roman"
+      ],
+      "prior": 0.1717
+    },
+    {
+      "canonical": "Arial",
+      "aliases": [
+        "ariel"
+      ],
+      "prior": 0.1635
+    },
+    {
+      "canonical": "Comic Sans",
+      "aliases": [
+        "comic sans ms"
+      ],
+      "prior": 0.1389
+    },
+    {
+      "canonical": "Calibri",
+      "aliases": [
+        "calabri",
+        "calibri light"
+      ],
+      "prior": 0.0736
+    },
+    {
+      "canonical": "Helvetica",
+      "aliases": [
+        "helvetica neue",
+        "helvetica now"
+      ],
+      "prior": 0.0572
+    },
+    {
+      "canonical": "Roboto",
+      "aliases": [
+        "roboto mono",
+        "roboto slab"
+      ],
+      "prior": 0.0327
+    },
+    {
+      "canonical": "Courier",
+      "aliases": [
+        "courier new"
+      ],
+      "prior": 0.0163
+    },
+    {
+      "canonical": "Papyrus",
+      "aliases": [],
+      "prior": 0.0163
+    },
+    {
+      "canonical": "Georgia",
+      "aliases": [],
+      "prior": 0.0082
+    },
+    {
+      "canonical": "Verdana",
+      "aliases": [],
+      "prior": 0.0098
+    },
+    {
+      "canonical": "Wingdings",
+      "aliases": [
+        "webdings"
+      ],
+      "prior": 0.0163
+    },
+    {
+      "canonical": "Impact",
+      "aliases": [],
+      "prior": 0.0098
+    },
+    {
+      "canonical": "Inter",
+      "aliases": [],
+      "prior": 0.0098
+    },
+    {
+      "canonical": "Cambria",
+      "aliases": [],
+      "prior": 0.0065
+    },
+    {
+      "canonical": "Garamond",
+      "aliases": [
+        "eb garamond",
+        "adobe garamond"
+      ],
+      "prior": 0.0082
+    },
+    {
+      "canonical": "Open Sans",
+      "aliases": [],
+      "prior": 0.0065
+    },
+    {
+      "canonical": "Montserrat",
+      "aliases": [
+        "monserrat"
+      ],
+      "prior": 0.0065
+    },
+    {
+      "canonical": "Futura",
+      "aliases": [],
+      "prior": 0.0065
+    },
+    {
+      "canonical": "Lato",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Poppins",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Tahoma",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Trebuchet MS",
+      "aliases": [
+        "trebuchet"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Century Gothic",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Lucida",
+      "aliases": [
+        "lucida console",
+        "lucida sans",
+        "lucida grande",
+        "lucida handwriting",
+        "lucida sans unicode"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Consolas",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "San Francisco",
+      "aliases": [
+        "sf pro",
+        "sf",
+        "sf mono"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Segoe UI",
+      "aliases": [
+        "segoe",
+        "segoe script",
+        "segoe print"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Baskerville",
+      "aliases": [
+        "libre baskerville"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Bodoni",
+      "aliases": [
+        "bodoni moda"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Didot",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Palatino",
+      "aliases": [
+        "palatino linotype",
+        "book antiqua"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Rockwell",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Gill Sans",
+      "aliases": [
+        "gill sans mt"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Franklin Gothic",
+      "aliases": [
+        "franklin gothic medium"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Brush Script",
+      "aliases": [
+        "brush script mt"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Copperplate",
+      "aliases": [
+        "copperplate gothic"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Algerian",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Aptos",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Noto Sans",
+      "aliases": [
+        "noto",
+        "noto serif",
+        "noto sans mono"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Fira Code",
+      "aliases": [
+        "fira",
+        "fira sans",
+        "fira mono"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "JetBrains Mono",
+      "aliases": [
+        "jetbrains"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Source Code Pro",
+      "aliases": [
+        "source code",
+        "source sans pro",
+        "source sans",
+        "source serif"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Ubuntu",
+      "aliases": [
+        "ubuntu mono"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Oswald",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Raleway",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Playfair Display",
+      "aliases": [
+        "playfair"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Merriweather",
+      "aliases": [
+        "merriweather sans"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Bebas Neue",
+      "aliases": [
+        "bebas"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Nunito",
+      "aliases": [
+        "nunito sans"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Pacifico",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Lobster",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Proxima Nova",
+      "aliases": [
+        "proxima"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Avenir",
+      "aliases": [
+        "avenir next"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Univers",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Frutiger",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "DIN",
+      "aliases": [
+        "din 1451",
+        "din next"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Akzidenz-Grotesk",
+      "aliases": [
+        "akzidenz"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Caslon",
+      "aliases": [
+        "adobe caslon",
+        "big caslon"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Menlo",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Monaco",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Cascadia Code",
+      "aliases": [
+        "cascadia",
+        "cascadia mono"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Geist",
+      "aliases": [
+        "geist mono",
+        "geist sans"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Symbol",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "OpenDyslexic",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Arial Black",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Arial Narrow",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Bookman Old Style",
+      "aliases": [
+        "bookman"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Century Schoolbook",
+      "aliases": [
+        "century",
+        "new century schoolbook"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Bradley Hand",
+      "aliases": [
+        "bradley hand itc"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Mistral",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Chalkboard",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Chalkduster",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Marker Felt",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Jokerman",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Curlz MT",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Kristen ITC",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Snap ITC",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Ravie",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Stencil",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Old English Text",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Blackletter",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Fraktur",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Zapfino",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Zapf Dingbats",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Vivaldi",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "French Script",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Edwardian Script",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Harrington",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Showcard Gothic",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Broadway",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Cooper Black",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Bauhaus 93",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Berlin Sans",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Bell MT",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Bernard MT",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Britannic",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Castellar",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Centaur",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Colonna",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Constantia",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Corbel",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Candara",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Ebrima",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Gabriola",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Goudy Old Style",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Haettenschweiler",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "High Tower Text",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Informal Roman",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Juice ITC",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Magneto",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Matura",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Modern No. 20",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Monotype Corsiva",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Niagara",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Onyx",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Parchment",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Perpetua",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Playbill",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Poor Richard",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Pristina",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Sylfaen",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Tempus Sans",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Tw Cen MT",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Viner Hand",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Wide Latin",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "American Typewriter",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Apple Chancery",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Chicago",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Geneva",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "New York",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Charcoal",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Hoefler Text",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Optima",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Phosphate",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Skia",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Superclarendon",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Clarendon",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Trattatello",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Charter",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Minion",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Myriad",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Trajan",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Gotham",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Interstate",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Highway Gothic",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Clearview",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Johnston",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Transport",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Rail Alphabet",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Eurostile",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Bank Gothic",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Microgramma",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "OCR-A",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "OCR-B",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Trade Gothic",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "News Gothic",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Neutraface",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Brandon Grotesque",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Circular",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Sabon",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Bembo",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Jenson",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Janson",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Electra",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Fournier",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Plantin",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Souvenir",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Windsor",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Mrs Eaves",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Archer",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Museo",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Meta",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Officina",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Gotham Rounded",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "DM Sans",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Work Sans",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Rubik",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Karla",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Manrope",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Outfit",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Sora",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Lexend",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Figtree",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Plus Jakarta Sans",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Space Grotesk",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Space Mono",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "IBM Plex",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Barlow",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Quicksand",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Comfortaa",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Josefin Sans",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Cabin",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Mulish",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Heebo",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Oxygen",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "PT Sans",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "PT Serif",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Crimson Text",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Cormorant",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Lora",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Bitter",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Arvo",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Spectral",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Abril Fatface",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Dancing Script",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Great Vibes",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Satisfy",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Caveat",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Indie Flower",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Permanent Marker",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Amatic SC",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Shadows Into Light",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Press Start 2P",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "VT323",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Orbitron",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Audiowide",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Righteous",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Anton",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Archivo",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Exo",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Titillium Web",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Teko",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Kanit",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Prompt",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Sarabun",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Hind",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Asap",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Inconsolata",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Hack",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Anonymous Pro",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "DejaVu Sans",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Liberation Sans",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Bitstream Vera",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Terminus",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Iosevka",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Victor Mono",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "MonoLisa",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Operator Mono",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Dank Mono",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Comic Mono",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Comic Neue",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Computer Modern",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Latin Modern",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Cambria Math",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "STIX",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Linux Libertine",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "MS Gothic",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "MS Mincho",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "SimSun",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Microsoft YaHei",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Meiryo",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Batang",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Malgun Gothic",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Arial Unicode",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Jersey 15",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Departure Mono",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Atkinson Hyperlegible",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Dyslexie",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Sans Forgetica",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Minecraft",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Impact Label",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Bleeding Cowboys",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Lobster Two",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Satoshi",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "General Sans",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Clash Display",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Product Sans",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Google Sans",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Amazon Ember",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Netflix Sans",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Spotify Mix",
+      "aliases": [],
+      "prior": 0.0004
+    }
+  ],
+  "pearl": "Wingdings",
+  "sources": [
+    "Written from general knowledge; not checked against a source list"
+  ],
+  "funFact": "Comic Sans was drawn for a cartoon dog who gave help in Microsoft Bob."
+}

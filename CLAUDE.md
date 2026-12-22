@@ -48,6 +48,7 @@ Order: guard → normalize to key → exact/alias lookup → verdict cache → a
 - Replace protected tokens (`c++`, `c#`, `f#`, `.net`, `node.js`, `a*` …) before stripping punctuation. C, C++, C# and F# must stay distinct.
 - Keys: NFKC, lowercase, drop leading articles, remove spaces, hyphens, underscores, dots, slashes, quotes.
 - Autocorrect distance (Damerau-Levenshtein): 0 for keys ≤ 4 chars, 1 for 5–8, 2 for 9+. Ties → Jaro-Winkler → Double Metaphone. Several equal matches → ask the player to choose.
+- Bigger typos (1 for 4 chars, 2 for 5–8, 3 for 9+, and similar enough) are never fixed silently: instead of rejecting, offer "Did you mean…?" and lock only when the player takes it.
 - Invalid, ambiguous and LLM-down results never lock a prompt. One locked answer (or a skip, 0) per player per slot; no going back.
 - The LLM sees the answer only inside `<answer>` tags and treats it as data. Validate its JSON with Zod. Cache every verdict in `verdict_cache`; never call the LLM twice for the same prompt + key. Don't cache errors.
 - Confidence < 0.75 or `review` → reject for now and queue for admin.
@@ -80,6 +81,8 @@ Check the Anthropic docs before changing SDK usage or model IDs.
 - Don't deploy to production or push to `main` without the owner's go-ahead.
 
 ## Adding a prompt
+
+The bar: anyone with computer knowledge can give an answer, but a rare one takes real knowledge. If only a specialist could name one, don't add it. To drop a prompt, set `"retired": true`; never delete the file, because past days still use it.
 
 1. Create `content/prompts/swe-XXXX.json` with a `difficulty` (easy, medium, hard), since each day needs 2 of each (see `src/contracts/prompt.ts`).
 2. Run `scripts/generate-priors.ts swe-XXXX`, then hand-check answers, aliases and priors.

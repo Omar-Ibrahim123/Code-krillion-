@@ -1,6 +1,6 @@
 {
   "id": "swe-0183",
-  "text": "Name a compression algorithm or format",
+  "text": "Name a compressed file format or compression algorithm",
   "category": "algorithms",
   "difficulty": "hard",
   "answerKind": "compression",

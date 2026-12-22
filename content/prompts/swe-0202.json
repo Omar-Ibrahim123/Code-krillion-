@@ -1,0 +1,725 @@
+{
+  "id": "swe-0202",
+  "text": "Name a streaming service",
+  "category": "web",
+  "difficulty": "easy",
+  "answerKind": "streaming-service",
+  "validationRules": "A service that streams video, music, live broadcasts or games over the internet, current or shut down.",
+  "forbidden": [
+    "streaming",
+    "tv",
+    "music",
+    "streaming service"
+  ],
+  "seedAnswers": [
+    {
+      "canonical": "Netflix",
+      "aliases": [],
+      "prior": 0.252
+    },
+    {
+      "canonical": "Spotify",
+      "aliases": [],
+      "prior": 0.1027
+    },
+    {
+      "canonical": "Disney+",
+      "aliases": [
+        "disney plus"
+      ],
+      "prior": 0.1027
+    },
+    {
+      "canonical": "YouTube",
+      "aliases": [
+        "yt",
+        "youtube premium",
+        "youtube tv",
+        "youtube music",
+        "yt music"
+      ],
+      "prior": 0.0653
+    },
+    {
+      "canonical": "Amazon Prime Video",
+      "aliases": [
+        "prime video",
+        "amazon prime",
+        "prime",
+        "amazon video"
+      ],
+      "prior": 0.084
+    },
+    {
+      "canonical": "Hulu",
+      "aliases": [],
+      "prior": 0.056
+    },
+    {
+      "canonical": "Max",
+      "aliases": [
+        "hbo max",
+        "hbo",
+        "hbo go",
+        "hbo now"
+      ],
+      "prior": 0.0467
+    },
+    {
+      "canonical": "Twitch",
+      "aliases": [],
+      "prior": 0.028
+    },
+    {
+      "canonical": "Apple TV+",
+      "aliases": [
+        "apple tv plus"
+      ],
+      "prior": 0.0233
+    },
+    {
+      "canonical": "Apple Music",
+      "aliases": [],
+      "prior": 0.014
+    },
+    {
+      "canonical": "Crave",
+      "aliases": [
+        "crave tv"
+      ],
+      "prior": 0.0112
+    },
+    {
+      "canonical": "Paramount+",
+      "aliases": [
+        "paramount plus",
+        "cbs all access"
+      ],
+      "prior": 0.0112
+    },
+    {
+      "canonical": "Peacock",
+      "aliases": [
+        "peacock tv"
+      ],
+      "prior": 0.0112
+    },
+    {
+      "canonical": "Crunchyroll",
+      "aliases": [],
+      "prior": 0.0093
+    },
+    {
+      "canonical": "SoundCloud",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Tidal",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Pandora",
+      "aliases": [
+        "pandora radio"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Deezer",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Amazon Music",
+      "aliases": [
+        "amazon music unlimited"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Discovery+",
+      "aliases": [
+        "discovery plus"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "ESPN+",
+      "aliases": [
+        "espn plus"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Pluto TV",
+      "aliases": [
+        "pluto"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Tubi",
+      "aliases": [
+        "tubi tv"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "The Criterion Channel",
+      "aliases": [
+        "criterion"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "BBC iPlayer",
+      "aliases": [
+        "iplayer",
+        "bbc"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "ITVX",
+      "aliases": [
+        "itv hub",
+        "itv"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Channel 4",
+      "aliases": [
+        "all 4",
+        "4od"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Now TV",
+      "aliases": [
+        "now"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "CBC Gem",
+      "aliases": [
+        "gem"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Google Play Music",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Google Stadia",
+      "aliases": [
+        "stadia"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "GeForce Now",
+      "aliases": [
+        "nvidia geforce now"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Xbox Cloud Gaming",
+      "aliases": [
+        "xcloud",
+        "xbox game pass",
+        "game pass"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "PlayStation Now",
+      "aliases": [
+        "ps now"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Amazon Luna",
+      "aliases": [
+        "luna"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "JioHotstar",
+      "aliases": [
+        "hotstar",
+        "jiocinema",
+        "disney hotstar"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Sling TV",
+      "aliases": [
+        "sling"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "FuboTV",
+      "aliases": [
+        "fubo"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Quibi",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Napster",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Rdio",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Grooveshark",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Last.fm",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Bandcamp",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Qobuz",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Anghami",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "JioSaavn",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Gaana",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Joox",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Audiomack",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Mixcloud",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "iHeartRadio",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "TuneIn",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "SiriusXM",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Audible",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Shudder",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Mubi",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "BritBox",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Acorn TV",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Curiosity Stream",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Nebula",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Dropout",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Floatplane",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Funimation",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Hidive",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "VRV",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Kanopy",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Hoopla",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Plex",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Crackle",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Vudu",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Fandango at Home",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Freevee",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "The Roku Channel",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Philo",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "DirecTV Stream",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "DAZN",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Viki",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Viu",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "iQIYI",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Youku",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Tencent Video",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Bilibili",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "WeTV",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Zee5",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "SonyLIV",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Voot",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Eros Now",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Stan",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Binge",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Foxtel",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Kayo",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "10 Play",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Kick",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Rumble",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Mixer",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Vimeo",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Dailymotion",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "MasterClass",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Starz",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Showtime",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "AMC+",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "BET+",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Hallmark+",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Shahid",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "OSN+",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Globoplay",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Vix",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "RTVE Play",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Canal+",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Molotov",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Joyn",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "RTL+",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Videoland",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Viaplay",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Showmax",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "OnLive",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Club Illico",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Knowledge Network",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "F1 TV",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Sportsnet+",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "MLB.TV",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "NBA League Pass",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Stremio",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Popcorn Time",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Nintendo Music",
+      "aliases": [],
+      "prior": 0.0005
+    }
+  ],
+  "pearl": "Quibi",
+  "sources": [
+    "Written from general knowledge; not checked against a source list"
+  ],
+  "funFact": "Quibi raised 1.75 billion dollars and shut down about six months after launch."
+}

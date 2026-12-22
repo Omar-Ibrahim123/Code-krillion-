@@ -338,5 +338,6 @@
     "Wikipedia: List of ECMAScript engines",
     "MDN: JavaScript technologies overview"
   ],
-  "funFact": "Rhino is named after the animal on the cover of O'Reilly's JavaScript: The Definitive Guide."
+  "funFact": "Rhino is named after the animal on the cover of O'Reilly's JavaScript: The Definitive Guide.",
+  "retired": true
 }

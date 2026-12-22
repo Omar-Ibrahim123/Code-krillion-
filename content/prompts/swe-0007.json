@@ -2,7 +2,7 @@
   "id": "swe-0007",
   "text": "Name a frontend JavaScript framework or UI library",
   "category": "web",
-  "difficulty": "easy",
+  "difficulty": "medium",
   "answerKind": "frontend-framework",
   "validationRules": "A framework, meta-framework or UI component library used to build browser frontends with JavaScript or code compiled for the browser. Plain languages, bundlers and backend-only frameworks do not count.",
   "forbidden": [

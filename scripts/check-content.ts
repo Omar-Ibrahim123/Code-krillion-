@@ -48,6 +48,7 @@ for (const f of readdirSync(dir).filter((x) => x.endsWith(".json")).sort()) {
 const byDiff = { easy: 0, medium: 0, hard: 0 };
 const cats = new Map<string, number>();
 for (const p of bank) {
+  if (p.retired) continue;
   byDiff[p.difficulty]++;
   cats.set(p.category, (cats.get(p.category) ?? 0) + 1);
 }
@@ -66,7 +67,7 @@ if (bank.length >= 6) {
   }
 }
 
-console.log(`prompts: ${bank.length} (easy ${byDiff.easy}, medium ${byDiff.medium}, hard ${byDiff.hard})`);
+console.log(`prompts: ${bank.length}, ${bank.filter((p) => p.retired).length} retired (easy ${byDiff.easy}, medium ${byDiff.medium}, hard ${byDiff.hard})`);
 console.log(`categories: ${[...cats.entries()].map(([c, n]) => `${c} ${n}`).join(", ")}`);
 const sizes = bank.map((p) => p.seedAnswers.length).sort((a, b) => a - b);
 if (sizes.length) console.log(`seed answers: min ${sizes[0]}, median ${sizes[Math.floor(sizes.length / 2)]}, max ${sizes[sizes.length - 1]}`);

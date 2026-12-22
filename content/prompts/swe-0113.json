@@ -2,7 +2,7 @@
   "id": "swe-0113",
   "text": "Name a code editor colour theme",
   "category": "tools",
-  "difficulty": "medium",
+  "difficulty": "hard",
   "answerKind": "editor-theme",
   "validationRules": "A named colour scheme available for a code editor, IDE or terminal, including built-in defaults and named variants of a theme family. Icon themes and fonts do not count, nor do the plain words dark and light.",
   "forbidden": [

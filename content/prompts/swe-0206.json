@@ -1,0 +1,1179 @@
+{
+  "id": "swe-0206",
+  "text": "Name a tech company",
+  "category": "history",
+  "difficulty": "easy",
+  "answerKind": "tech-company",
+  "validationRules": "A company, past or present, best known for software, hardware, internet services, chips, games or electronics.",
+  "forbidden": [
+    "company",
+    "tech",
+    "startup",
+    "big tech"
+  ],
+  "seedAnswers": [
+    {
+      "canonical": "Google",
+      "aliases": [
+        "alphabet",
+        "google inc"
+      ],
+      "prior": 0.152
+    },
+    {
+      "canonical": "Apple",
+      "aliases": [
+        "apple inc",
+        "apple computer"
+      ],
+      "prior": 0.1425
+    },
+    {
+      "canonical": "Microsoft",
+      "aliases": [
+        "msft",
+        "ms"
+      ],
+      "prior": 0.1235
+    },
+    {
+      "canonical": "Amazon",
+      "aliases": [
+        "amazon web services",
+        "aws"
+      ],
+      "prior": 0.0665
+    },
+    {
+      "canonical": "Meta",
+      "aliases": [
+        "facebook",
+        "meta platforms",
+        "fb"
+      ],
+      "prior": 0.0665
+    },
+    {
+      "canonical": "NVIDIA",
+      "aliases": [
+        "nvidea"
+      ],
+      "prior": 0.057
+    },
+    {
+      "canonical": "Netflix",
+      "aliases": [],
+      "prior": 0.019
+    },
+    {
+      "canonical": "Tesla",
+      "aliases": [],
+      "prior": 0.0237
+    },
+    {
+      "canonical": "IBM",
+      "aliases": [
+        "international business machines",
+        "big blue"
+      ],
+      "prior": 0.019
+    },
+    {
+      "canonical": "Intel",
+      "aliases": [],
+      "prior": 0.019
+    },
+    {
+      "canonical": "OpenAI",
+      "aliases": [],
+      "prior": 0.0285
+    },
+    {
+      "canonical": "Samsung",
+      "aliases": [
+        "samsung electronics"
+      ],
+      "prior": 0.0142
+    },
+    {
+      "canonical": "AMD",
+      "aliases": [
+        "advanced micro devices"
+      ],
+      "prior": 0.0114
+    },
+    {
+      "canonical": "Oracle",
+      "aliases": [],
+      "prior": 0.0095
+    },
+    {
+      "canonical": "Shopify",
+      "aliases": [],
+      "prior": 0.0114
+    },
+    {
+      "canonical": "Anthropic",
+      "aliases": [],
+      "prior": 0.0095
+    },
+    {
+      "canonical": "Adobe",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Uber",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Spotify",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Sony",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Dell",
+      "aliases": [
+        "dell technologies"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "HP",
+      "aliases": [
+        "hewlett packard",
+        "hpe"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "X Corp",
+      "aliases": [
+        "twitter",
+        "x"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Salesforce",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "SpaceX",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "ByteDance",
+      "aliases": [
+        "tiktok"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "BlackBerry",
+      "aliases": [
+        "rim",
+        "research in motion"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Arm",
+      "aliases": [
+        "arm holdings"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "TSMC",
+      "aliases": [
+        "taiwan semiconductor"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Block",
+      "aliases": [
+        "square"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Hugging Face",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Red Hat",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Sun Microsystems",
+      "aliases": [
+        "sun"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "SAP",
+      "aliases": [
+        "sap se"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "JetBrains",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Snap",
+      "aliases": [
+        "snapchat",
+        "snap inc"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Broadcom",
+      "aliases": [
+        "vmware"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Y Combinator",
+      "aliases": [
+        "yc"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Digital Equipment Corporation",
+      "aliases": [
+        "dec",
+        "digital"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Airbnb",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Stripe",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "PayPal",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "eBay",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Yahoo",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Cisco",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Qualcomm",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Lenovo",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Asus",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Acer",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "LG",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Huawei",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Xiaomi",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Tencent",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Alibaba",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Baidu",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "LinkedIn",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "GitHub",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "GitLab",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Atlassian",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Slack",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Zoom",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Dropbox",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Pinterest",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Reddit",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Discord",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Twitch",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Valve",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Epic Games",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Nintendo",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Electronic Arts",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Ubisoft",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Roblox",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Unity Technologies",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Palantir",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Snowflake",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Databricks",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Datadog",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Cloudflare",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Twilio",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Okta",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "CrowdStrike",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Palo Alto Networks",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Fortinet",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "MongoDB",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Elastic",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Confluent",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "HashiCorp",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Vercel",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Netlify",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Figma",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Canva",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Notion",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Intuit",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "ServiceNow",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Workday",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "DoorDash",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Lyft",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Instacart",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Robinhood",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Coinbase",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Plaid",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Ramp",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Scale AI",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Perplexity",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Mistral AI",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Cohere",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "DeepMind",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "DeepSeek",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "xAI",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Midjourney",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Nokia",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Ericsson",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Motorola",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Sega",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Atari",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Commodore",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Compaq",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Gateway",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Netscape",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "AOL",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Palm",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Xerox",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Kodak",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Texas Instruments",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Micron",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Western Digital",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Seagate",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "SanDisk",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Logitech",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Razer",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Corsair",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Garmin",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Fitbit",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "GoPro",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "DJI",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Bosch",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Siemens",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Philips",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Panasonic",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Toshiba",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Fujitsu",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Hitachi",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "NEC",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "SK Hynix",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "ASML",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Applied Materials",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Infosys",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Tata Consultancy Services",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Wipro",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Accenture",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Capgemini",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Cognizant",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Akamai",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "DigitalOcean",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Heroku",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Docker",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Mozilla",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Canonical",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "SUSE",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Novell",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Borland",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "WordPerfect",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Lotus Software",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Silicon Graphics",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Cray",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Fairchild Semiconductor",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Bell Labs",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Rockstar Games",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Mojang",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Activision Blizzard",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Wealthsimple",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "OpenText",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Nortel",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Corel",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "ATI Technologies",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Waymo",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Rivian",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Anduril",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Cerebras",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Groq",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Replit",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Cursor",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Supabase",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Zapier",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "HubSpot",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Mailchimp",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Squarespace",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Wix",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "GoDaddy",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Automattic",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Yelp",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Expedia",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Booking.com",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Grab",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Gojek",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Rakuten",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "MercadoLibre",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Klarna",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Revolut",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Wise",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Nubank",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Duolingo",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Coursera",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Asana",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Box",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "DocuSign",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Unisys",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Wang Laboratories",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Theranos",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Pebble",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Foxconn",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Naver",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Kakao",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Yandex",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Opera",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Bungie",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "id Software",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Framework",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "System76",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Raspberry Pi",
+      "aliases": [],
+      "prior": 0.0005
+    }
+  ],
+  "pearl": "Sun Microsystems",
+  "sources": [
+    "Written from general knowledge; not checked against a source list"
+  ],
+  "funFact": "Facebook moved into Sun's old campus and left Sun's sign on the back of its own."
+}

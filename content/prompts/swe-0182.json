@@ -1947,5 +1947,6 @@
     "Wikipedia: List of debuggers",
     "Project documentation"
   ],
-  "funFact": "The Mozilla debugger rr records a run once and can then replay it backwards."
+  "funFact": "The Mozilla debugger rr records a run once and can then replay it backwards.",
+  "retired": true
 }

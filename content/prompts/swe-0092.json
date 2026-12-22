@@ -505,5 +505,6 @@
     "Kubernetes API reference",
     "kubectl api-resources"
   ],
-  "funFact": "Each kubelet renews a Lease object in kube-node-lease about every 10 seconds to prove its node is alive."
+  "funFact": "Each kubelet renews a Lease object in kube-node-lease about every 10 seconds to prove its node is alive.",
+  "retired": true
 }

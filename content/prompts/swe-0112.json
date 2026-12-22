@@ -1311,5 +1311,6 @@
     "Wikipedia: Message-oriented middleware",
     "Vendor documentation"
   ],
-  "funFact": "Apache Kafka was built at LinkedIn and named after the author Franz Kafka."
+  "funFact": "Apache Kafka was built at LinkedIn and named after the author Franz Kafka.",
+  "retired": true
 }

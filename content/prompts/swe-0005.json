@@ -2,7 +2,7 @@
   "id": "swe-0005",
   "text": "Name a Linux shell command",
   "category": "tools",
-  "difficulty": "easy",
+  "difficulty": "medium",
   "answerKind": "shell-command",
   "validationRules": "A command or shell builtin commonly available on Linux systems (coreutils, util-linux, procps, common networking and package tools, shell builtins). Command names only; flags and full pipelines do not count.",
   "forbidden": [

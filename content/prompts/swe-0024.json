@@ -2,7 +2,7 @@
   "id": "swe-0024",
   "text": "Name a computer virus, worm or other malware",
   "category": "security",
-  "difficulty": "easy",
+  "difficulty": "hard",
   "answerKind": "malware",
   "validationRules": "A named piece or family of malicious software: virus, worm, trojan, ransomware, spyware, rootkit, wiper, botnet or backdoor. Generic types (trojan, worm) and hacking groups do not count.",
   "forbidden": [

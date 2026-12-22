@@ -1311,5 +1311,6 @@
     "Haskell Typeclassopedia",
     "Meijer et al., Functional Programming with Bananas, Lenses, Envelopes and Barbed Wire"
   ],
-  "funFact": "Currying is named after Haskell Curry, although Moses Schönfinkel described the idea earlier."
+  "funFact": "Currying is named after Haskell Curry, although Moses Schönfinkel described the idea earlier.",
+  "retired": true
 }
