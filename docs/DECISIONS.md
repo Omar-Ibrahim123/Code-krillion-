@@ -35,3 +35,5 @@ One line per decision, newest last.
 - 2026-12-22 · Owner picked a new look, **Core Dump**, over Bare Metal: the screen itself is the computer, and each zone is a rawer view of it (desktop, editor, terminal, memory, raw bits). Same moth, rules and zone depths. Depth is counted in bytes. This replaces the Bare Metal look, fonts and beige plastic UI.
 - 2026-12-22 · Zone ids renamed to `desktop, editor, terminal, memory, raw`. `dive_results.zone_final` is written but never read, so old rows need no migration.
 - 2026-12-22 · Kept from Bare Metal on purpose: the `bm_pid` cookie, its secret salt and the schedule seed, so players keep their streaks and days keep their questions.
+- 2026-12-22 · Owner asked for questions on AI, data structures and algorithms, and trendy tech that a first-year student could answer. 34 written, 38 kept, the rest retired: 72 active, 8 for each track and difficulty.
+- 2026-12-22 · The schedule now balances tracks instead of categories: 2 per track a day, and a question comes back after 10 to 14 days. Days already opened keep their stored questions; unopened days change.

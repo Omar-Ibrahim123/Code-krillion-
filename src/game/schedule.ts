@@ -12,7 +12,7 @@ export interface SchedulablePrompt {
 
 const SCHEDULE_EPOCH = "2026-01-01";
 /** Picked with scripts/check-content.ts so that lookalike questions (LOOKALIKES there) never share a day. */
-const DECK_SALT = "deck-30";
+const DECK_SALT = "deck-128";
 const DIFFICULTIES: readonly Difficulty[] = ["easy", "medium", "hard"];
 
 /**

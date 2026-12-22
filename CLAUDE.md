@@ -1,6 +1,6 @@
 # CLAUDE.md — Core Dump
 
-Core Dump is a desktop-first daily rarest-answer web game for programmers, drawn as pixel art. Everyone gets the same 6 coding questions a day (2 easy, 2 medium, 2 hard), 20 seconds and one answer each. A valid answer scores 1 to 100 by how rare it is, and points become depth (1 point = 18 bytes), so a bug (a moth) falls further down through a computer. The whole screen is the computer, and each zone is a rawer way of looking at it: Desktop, Editor, Terminal, Memory (a hex dump), Raw bits. Each question has one hand-picked easter egg that always scores 100.
+Core Dump is a desktop-first daily rarest-answer web game for programmers, drawn as pixel art. Everyone gets the same 6 coding questions a day (2 easy, 2 medium, 2 hard; 2 on AI, 2 on data structures and algorithms, 2 on trendy tech), 20 seconds and one answer each. A valid answer scores 1 to 100 by how rare it is, and points become depth (1 point = 18 bytes), so a bug (a moth) falls further down through a computer. The whole screen is the computer, and each zone is a rawer way of looking at it: Desktop, Editor, Terminal, Memory (a hex dump), Raw bits. Each question has one hand-picked easter egg that always scores 100.
 
 In code the first draft's names survive: run = `dive`, easter egg = `pearl`, skip = `surfaced`, depth = `depthM`.
 
@@ -86,8 +86,11 @@ Check the Anthropic docs before changing SDK usage or model IDs.
 
 ## Adding a prompt
 
-The bar: anyone with computer knowledge can give an answer, but a rare one takes real knowledge. If only a specialist could name one, don't add it. To drop a prompt, set `"retired": true`; never delete the file, because past days still use it.
+The bar: anyone with computer knowledge can give an answer, but a rare one takes real knowledge. Aim at a first-year computing student. If only a specialist could name one, don't add it. To drop a prompt, set `"retired": true`; never delete the file, because past days still use it.
 
-1. Create `content/prompts/swe-XXXX.json` with a `difficulty` (easy, medium, hard), since each day needs 2 of each (see `src/contracts/prompt.ts`).
+The `canonical` name is what the player sees after answering, so different things need their own entries: don't file MySQL as an alias of PostgreSQL. Look up current names for anything trendy.
+
+1. Create `content/prompts/swe-XXXX.json` with a `difficulty` (easy, medium, hard) and a `track` (ai, dsa, tech). Each day needs 2 of each, so keep the nine pairs the same size (see `src/contracts/prompt.ts`, `src/game/schedule.ts`).
 2. Run `scripts/generate-priors.ts swe-XXXX`, then hand-check answers, aliases and priors.
-3. Run `scripts/seed-prompts.ts`, then `scripts/simulate-day.ts` for a date that uses it.
+3. Add everyday phrasings to `tests/unit/engine/bank-answers.test.ts`. Run `scripts/check-content.ts`; if two lookalike questions share a day, change `DECK_SALT`.
+4. Run `scripts/seed-prompts.ts`, then `scripts/simulate-day.ts` for a date that uses it.
