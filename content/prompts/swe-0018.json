@@ -1,0 +1,856 @@
+{
+  "id": "swe-0018",
+  "text": "Name a network protocol",
+  "category": "networking",
+  "difficulty": "medium",
+  "answerKind": "network-protocol",
+  "validationRules": "A named communication protocol at any layer of the network stack: link, internet, transport, routing, application, security, messaging or IoT. Products, ports, port numbers and file formats do not count.",
+  "forbidden": [
+    "protocol",
+    "network",
+    "network protocol",
+    "internet"
+  ],
+  "seedAnswers": [
+    {
+      "canonical": "HTTP",
+      "aliases": [
+        "hypertext transfer protocol",
+        "http/1.1"
+      ],
+      "prior": 0.1634
+    },
+    {
+      "canonical": "HTTPS",
+      "aliases": [
+        "http secure",
+        "http over tls"
+      ],
+      "prior": 0.0653
+    },
+    {
+      "canonical": "TCP",
+      "aliases": [
+        "transmission control protocol"
+      ],
+      "prior": 0.1225
+    },
+    {
+      "canonical": "UDP",
+      "aliases": [
+        "user datagram protocol"
+      ],
+      "prior": 0.0653
+    },
+    {
+      "canonical": "IP",
+      "aliases": [
+        "internet protocol"
+      ],
+      "prior": 0.0408
+    },
+    {
+      "canonical": "IPv4",
+      "aliases": [],
+      "prior": 0.0049
+    },
+    {
+      "canonical": "IPv6",
+      "aliases": [],
+      "prior": 0.0065
+    },
+    {
+      "canonical": "DNS",
+      "aliases": [
+        "domain name system"
+      ],
+      "prior": 0.0408
+    },
+    {
+      "canonical": "FTP",
+      "aliases": [
+        "file transfer protocol"
+      ],
+      "prior": 0.0245
+    },
+    {
+      "canonical": "SFTP",
+      "aliases": [
+        "ssh file transfer protocol"
+      ],
+      "prior": 0.0049
+    },
+    {
+      "canonical": "FTPS",
+      "aliases": [],
+      "prior": 0.001
+    },
+    {
+      "canonical": "SSH",
+      "aliases": [
+        "secure shell"
+      ],
+      "prior": 0.0327
+    },
+    {
+      "canonical": "Telnet",
+      "aliases": [],
+      "prior": 0.0082
+    },
+    {
+      "canonical": "SMTP",
+      "aliases": [
+        "simple mail transfer protocol"
+      ],
+      "prior": 0.0245
+    },
+    {
+      "canonical": "POP3",
+      "aliases": [
+        "pop",
+        "post office protocol"
+      ],
+      "prior": 0.0123
+    },
+    {
+      "canonical": "IMAP",
+      "aliases": [
+        "internet message access protocol"
+      ],
+      "prior": 0.0123
+    },
+    {
+      "canonical": "DHCP",
+      "aliases": [
+        "dynamic host configuration protocol"
+      ],
+      "prior": 0.0163
+    },
+    {
+      "canonical": "ARP",
+      "aliases": [
+        "address resolution protocol"
+      ],
+      "prior": 0.0082
+    },
+    {
+      "canonical": "RARP",
+      "aliases": [
+        "reverse arp"
+      ],
+      "prior": 0.001
+    },
+    {
+      "canonical": "ICMP",
+      "aliases": [
+        "internet control message protocol"
+      ],
+      "prior": 0.0123
+    },
+    {
+      "canonical": "ICMPv6",
+      "aliases": [],
+      "prior": 0.001
+    },
+    {
+      "canonical": "IGMP",
+      "aliases": [],
+      "prior": 0.001
+    },
+    {
+      "canonical": "TLS",
+      "aliases": [
+        "transport layer security"
+      ],
+      "prior": 0.0163
+    },
+    {
+      "canonical": "SSL",
+      "aliases": [
+        "secure sockets layer"
+      ],
+      "prior": 0.0082
+    },
+    {
+      "canonical": "QUIC",
+      "aliases": [],
+      "prior": 0.0065
+    },
+    {
+      "canonical": "HTTP/2",
+      "aliases": [],
+      "prior": 0.0025
+    },
+    {
+      "canonical": "HTTP/3",
+      "aliases": [],
+      "prior": 0.0016
+    },
+    {
+      "canonical": "WebSocket",
+      "aliases": [
+        "websockets",
+        "ws"
+      ],
+      "prior": 0.0082
+    },
+    {
+      "canonical": "WebRTC",
+      "aliases": [],
+      "prior": 0.0025
+    },
+    {
+      "canonical": "gRPC",
+      "aliases": [],
+      "prior": 0.0033
+    },
+    {
+      "canonical": "SNMP",
+      "aliases": [
+        "simple network management protocol"
+      ],
+      "prior": 0.0041
+    },
+    {
+      "canonical": "NTP",
+      "aliases": [
+        "network time protocol"
+      ],
+      "prior": 0.0049
+    },
+    {
+      "canonical": "PTP",
+      "aliases": [
+        "precision time protocol"
+      ],
+      "prior": 0.001
+    },
+    {
+      "canonical": "LDAP",
+      "aliases": [
+        "lightweight directory access protocol"
+      ],
+      "prior": 0.0033
+    },
+    {
+      "canonical": "Kerberos",
+      "aliases": [],
+      "prior": 0.0016
+    },
+    {
+      "canonical": "RADIUS",
+      "aliases": [],
+      "prior": 0.001
+    },
+    {
+      "canonical": "TACACS+",
+      "aliases": [],
+      "prior": 0.001
+    },
+    {
+      "canonical": "BGP",
+      "aliases": [
+        "border gateway protocol"
+      ],
+      "prior": 0.0082
+    },
+    {
+      "canonical": "OSPF",
+      "aliases": [
+        "open shortest path first"
+      ],
+      "prior": 0.0049
+    },
+    {
+      "canonical": "RIP",
+      "aliases": [
+        "routing information protocol"
+      ],
+      "prior": 0.0025
+    },
+    {
+      "canonical": "EIGRP",
+      "aliases": [],
+      "prior": 0.0016
+    },
+    {
+      "canonical": "IS-IS",
+      "aliases": [],
+      "prior": 0.001
+    },
+    {
+      "canonical": "IGRP",
+      "aliases": [],
+      "prior": 0.001
+    },
+    {
+      "canonical": "MPLS",
+      "aliases": [],
+      "prior": 0.001
+    },
+    {
+      "canonical": "Spanning Tree Protocol",
+      "aliases": [
+        "stp"
+      ],
+      "prior": 0.0016
+    },
+    {
+      "canonical": "RSTP",
+      "aliases": [],
+      "prior": 0.001
+    },
+    {
+      "canonical": "VRRP",
+      "aliases": [],
+      "prior": 0.001
+    },
+    {
+      "canonical": "HSRP",
+      "aliases": [],
+      "prior": 0.001
+    },
+    {
+      "canonical": "LACP",
+      "aliases": [],
+      "prior": 0.001
+    },
+    {
+      "canonical": "LLDP",
+      "aliases": [],
+      "prior": 0.001
+    },
+    {
+      "canonical": "CDP",
+      "aliases": [
+        "cisco discovery protocol"
+      ],
+      "prior": 0.001
+    },
+    {
+      "canonical": "PPP",
+      "aliases": [
+        "point-to-point protocol"
+      ],
+      "prior": 0.0016
+    },
+    {
+      "canonical": "PPPoE",
+      "aliases": [],
+      "prior": 0.001
+    },
+    {
+      "canonical": "L2TP",
+      "aliases": [],
+      "prior": 0.001
+    },
+    {
+      "canonical": "PPTP",
+      "aliases": [],
+      "prior": 0.001
+    },
+    {
+      "canonical": "IPsec",
+      "aliases": [],
+      "prior": 0.0025
+    },
+    {
+      "canonical": "GRE",
+      "aliases": [
+        "generic routing encapsulation"
+      ],
+      "prior": 0.001
+    },
+    {
+      "canonical": "VXLAN",
+      "aliases": [],
+      "prior": 0.001
+    },
+    {
+      "canonical": "Ethernet",
+      "aliases": [
+        "ieee 802.3"
+      ],
+      "prior": 0.0041
+    },
+    {
+      "canonical": "Wi-Fi",
+      "aliases": [
+        "ieee 802.11",
+        "802.11"
+      ],
+      "prior": 0.0025
+    },
+    {
+      "canonical": "Bluetooth",
+      "aliases": [],
+      "prior": 0.0025
+    },
+    {
+      "canonical": "Zigbee",
+      "aliases": [],
+      "prior": 0.001
+    },
+    {
+      "canonical": "Z-Wave",
+      "aliases": [],
+      "prior": 0.001
+    },
+    {
+      "canonical": "LoRaWAN",
+      "aliases": [],
+      "prior": 0.001
+    },
+    {
+      "canonical": "NFC",
+      "aliases": [
+        "near-field communication"
+      ],
+      "prior": 0.001
+    },
+    {
+      "canonical": "MQTT",
+      "aliases": [],
+      "prior": 0.0041
+    },
+    {
+      "canonical": "AMQP",
+      "aliases": [
+        "advanced message queuing protocol"
+      ],
+      "prior": 0.0016
+    },
+    {
+      "canonical": "CoAP",
+      "aliases": [],
+      "prior": 0.001
+    },
+    {
+      "canonical": "XMPP",
+      "aliases": [
+        "jabber"
+      ],
+      "prior": 0.0016
+    },
+    {
+      "canonical": "IRC",
+      "aliases": [
+        "internet relay chat"
+      ],
+      "prior": 0.0025
+    },
+    {
+      "canonical": "SIP",
+      "aliases": [
+        "session initiation protocol"
+      ],
+      "prior": 0.0025
+    },
+    {
+      "canonical": "RTP",
+      "aliases": [
+        "real-time transport protocol"
+      ],
+      "prior": 0.0016
+    },
+    {
+      "canonical": "RTCP",
+      "aliases": [],
+      "prior": 0.001
+    },
+    {
+      "canonical": "RTSP",
+      "aliases": [],
+      "prior": 0.001
+    },
+    {
+      "canonical": "RTMP",
+      "aliases": [],
+      "prior": 0.001
+    },
+    {
+      "canonical": "HLS",
+      "aliases": [
+        "http live streaming"
+      ],
+      "prior": 0.001
+    },
+    {
+      "canonical": "SCTP",
+      "aliases": [],
+      "prior": 0.001
+    },
+    {
+      "canonical": "DCCP",
+      "aliases": [],
+      "prior": 0.001
+    },
+    {
+      "canonical": "SMB",
+      "aliases": [
+        "server message block"
+      ],
+      "prior": 0.0041
+    },
+    {
+      "canonical": "CIFS",
+      "aliases": [],
+      "prior": 0.001
+    },
+    {
+      "canonical": "NFS",
+      "aliases": [
+        "network file system"
+      ],
+      "prior": 0.0025
+    },
+    {
+      "canonical": "AFP",
+      "aliases": [
+        "apple filing protocol"
+      ],
+      "prior": 0.001
+    },
+    {
+      "canonical": "iSCSI",
+      "aliases": [],
+      "prior": 0.001
+    },
+    {
+      "canonical": "Fibre Channel",
+      "aliases": [],
+      "prior": 0.001
+    },
+    {
+      "canonical": "RDP",
+      "aliases": [
+        "remote desktop protocol"
+      ],
+      "prior": 0.0033
+    },
+    {
+      "canonical": "RFB",
+      "aliases": [
+        "vnc"
+      ],
+      "prior": 0.001
+    },
+    {
+      "canonical": "SOCKS",
+      "aliases": [
+        "socks5"
+      ],
+      "prior": 0.001
+    },
+    {
+      "canonical": "TFTP",
+      "aliases": [
+        "trivial file transfer protocol"
+      ],
+      "prior": 0.0016
+    },
+    {
+      "canonical": "NNTP",
+      "aliases": [],
+      "prior": 0.001
+    },
+    {
+      "canonical": "Gopher",
+      "aliases": [],
+      "prior": 0.001
+    },
+    {
+      "canonical": "Gemini",
+      "aliases": [],
+      "prior": 0.001
+    },
+    {
+      "canonical": "Finger",
+      "aliases": [],
+      "prior": 0.001
+    },
+    {
+      "canonical": "WHOIS",
+      "aliases": [],
+      "prior": 0.001
+    },
+    {
+      "canonical": "IPX",
+      "aliases": [],
+      "prior": 0.001
+    },
+    {
+      "canonical": "SPX",
+      "aliases": [],
+      "prior": 0.001
+    },
+    {
+      "canonical": "NetBIOS",
+      "aliases": [],
+      "prior": 0.001
+    },
+    {
+      "canonical": "AppleTalk",
+      "aliases": [],
+      "prior": 0.001
+    },
+    {
+      "canonical": "X.25",
+      "aliases": [],
+      "prior": 0.001
+    },
+    {
+      "canonical": "Frame Relay",
+      "aliases": [],
+      "prior": 0.001
+    },
+    {
+      "canonical": "ATM",
+      "aliases": [
+        "asynchronous transfer mode"
+      ],
+      "prior": 0.001
+    },
+    {
+      "canonical": "Token Ring",
+      "aliases": [],
+      "prior": 0.001
+    },
+    {
+      "canonical": "DECnet",
+      "aliases": [],
+      "prior": 0.001
+    },
+    {
+      "canonical": "UUCP",
+      "aliases": [],
+      "prior": 0.001
+    },
+    {
+      "canonical": "mDNS",
+      "aliases": [
+        "multicast dns"
+      ],
+      "prior": 0.001
+    },
+    {
+      "canonical": "DNS over HTTPS",
+      "aliases": [
+        "doh"
+      ],
+      "prior": 0.001
+    },
+    {
+      "canonical": "DNS over TLS",
+      "aliases": [
+        "dot"
+      ],
+      "prior": 0.001
+    },
+    {
+      "canonical": "Modbus",
+      "aliases": [],
+      "prior": 0.001
+    },
+    {
+      "canonical": "CAN bus",
+      "aliases": [
+        "can"
+      ],
+      "prior": 0.001
+    },
+    {
+      "canonical": "OPC UA",
+      "aliases": [],
+      "prior": 0.001
+    },
+    {
+      "canonical": "BACnet",
+      "aliases": [],
+      "prior": 0.001
+    },
+    {
+      "canonical": "STOMP",
+      "aliases": [],
+      "prior": 0.001
+    },
+    {
+      "canonical": "WebDAV",
+      "aliases": [],
+      "prior": 0.001
+    },
+    {
+      "canonical": "CalDAV",
+      "aliases": [],
+      "prior": 0.001
+    },
+    {
+      "canonical": "CardDAV",
+      "aliases": [],
+      "prior": 0.001
+    },
+    {
+      "canonical": "ActivityPub",
+      "aliases": [],
+      "prior": 0.001
+    },
+    {
+      "canonical": "Matrix",
+      "aliases": [],
+      "prior": 0.001
+    },
+    {
+      "canonical": "OpenFlow",
+      "aliases": [],
+      "prior": 0.001
+    },
+    {
+      "canonical": "NDP",
+      "aliases": [
+        "neighbor discovery protocol"
+      ],
+      "prior": 0.001
+    },
+    {
+      "canonical": "Syslog",
+      "aliases": [],
+      "prior": 0.001
+    },
+    {
+      "canonical": "NetFlow",
+      "aliases": [],
+      "prior": 0.001
+    },
+    {
+      "canonical": "SSDP",
+      "aliases": [],
+      "prior": 0.001
+    },
+    {
+      "canonical": "UPnP",
+      "aliases": [],
+      "prior": 0.001
+    },
+    {
+      "canonical": "BitTorrent",
+      "aliases": [],
+      "prior": 0.0016
+    },
+    {
+      "canonical": "WireGuard",
+      "aliases": [],
+      "prior": 0.0016
+    },
+    {
+      "canonical": "OpenVPN",
+      "aliases": [],
+      "prior": 0.001
+    },
+    {
+      "canonical": "SSTP",
+      "aliases": [],
+      "prior": 0.001
+    },
+    {
+      "canonical": "IKEv2",
+      "aliases": [
+        "ike"
+      ],
+      "prior": 0.001
+    },
+    {
+      "canonical": "Diameter",
+      "aliases": [],
+      "prior": 0.001
+    },
+    {
+      "canonical": "SPDY",
+      "aliases": [],
+      "prior": 0.001
+    },
+    {
+      "canonical": "DNSSEC",
+      "aliases": [],
+      "prior": 0.001
+    },
+    {
+      "canonical": "Kademlia",
+      "aliases": [],
+      "prior": 0.001
+    },
+    {
+      "canonical": "ZMTP",
+      "aliases": [
+        "zeromq"
+      ],
+      "prior": 0.001
+    },
+    {
+      "canonical": "LDAPS",
+      "aliases": [],
+      "prior": 0.001
+    },
+    {
+      "canonical": "SNTP",
+      "aliases": [],
+      "prior": 0.001
+    },
+    {
+      "canonical": "SLIP",
+      "aliases": [],
+      "prior": 0.001
+    },
+    {
+      "canonical": "HDLC",
+      "aliases": [],
+      "prior": 0.001
+    },
+    {
+      "canonical": "VLAN",
+      "aliases": [
+        "802.1q"
+      ],
+      "prior": 0.001
+    },
+    {
+      "canonical": "EAP",
+      "aliases": [],
+      "prior": 0.001
+    },
+    {
+      "canonical": "WPA2",
+      "aliases": [
+        "wpa",
+        "wpa3"
+      ],
+      "prior": 0.001
+    },
+    {
+      "canonical": "DTLS",
+      "aliases": [],
+      "prior": 0.001
+    },
+    {
+      "canonical": "SRTP",
+      "aliases": [],
+      "prior": 0.001
+    },
+    {
+      "canonical": "OAuth",
+      "aliases": [],
+      "prior": 0.001
+    },
+    {
+      "canonical": "SAML",
+      "aliases": [],
+      "prior": 0.001
+    }
+  ],
+  "pearl": "Gopher",
+  "sources": [
+    "Wikipedia: List of network protocols (OSI model)",
+    "IETF RFC index"
+  ],
+  "funFact": "Gopher briefly rivalled the web until the University of Minnesota floated licence fees in 1993.",
+  "retired": true
+}

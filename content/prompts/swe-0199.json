@@ -1,0 +1,920 @@
+{
+  "id": "swe-0199",
+  "text": "Name a SQL aggregate or window function",
+  "category": "databases",
+  "difficulty": "hard",
+  "answerKind": "sql-function",
+  "validationRules": "An aggregate, statistical, ordered-set, grouping or window function in standard SQL or a widely used database (PostgreSQL, MySQL, SQL Server, Oracle, SQLite, BigQuery, Snowflake, Redshift, DuckDB, ClickHouse). Clauses such as GROUP BY and plain scalar functions do not count.",
+  "forbidden": [
+    "sql",
+    "aggregate",
+    "window",
+    "function",
+    "group by",
+    "over",
+    "partition by",
+    "order by",
+    "select"
+  ],
+  "seedAnswers": [
+    {
+      "canonical": "SUM",
+      "aliases": [],
+      "prior": 0.1411
+    },
+    {
+      "canonical": "COUNT",
+      "aliases": [],
+      "prior": 0.1599
+    },
+    {
+      "canonical": "AVG",
+      "aliases": [
+        "average",
+        "mean"
+      ],
+      "prior": 0.1129
+    },
+    {
+      "canonical": "MAX",
+      "aliases": [
+        "maximum"
+      ],
+      "prior": 0.0846
+    },
+    {
+      "canonical": "MIN",
+      "aliases": [
+        "minimum"
+      ],
+      "prior": 0.0564
+    },
+    {
+      "canonical": "ROW_NUMBER",
+      "aliases": [
+        "row num",
+        "row_number over"
+      ],
+      "prior": 0.0752
+    },
+    {
+      "canonical": "RANK",
+      "aliases": [],
+      "prior": 0.047
+    },
+    {
+      "canonical": "DENSE_RANK",
+      "aliases": [],
+      "prior": 0.0282
+    },
+    {
+      "canonical": "LAG",
+      "aliases": [],
+      "prior": 0.0235
+    },
+    {
+      "canonical": "LEAD",
+      "aliases": [],
+      "prior": 0.0188
+    },
+    {
+      "canonical": "NTILE",
+      "aliases": [
+        "ntile(4)"
+      ],
+      "prior": 0.0113
+    },
+    {
+      "canonical": "FIRST_VALUE",
+      "aliases": [],
+      "prior": 0.0066
+    },
+    {
+      "canonical": "LAST_VALUE",
+      "aliases": [],
+      "prior": 0.0047
+    },
+    {
+      "canonical": "NTH_VALUE",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "PERCENT_RANK",
+      "aliases": [],
+      "prior": 0.0038
+    },
+    {
+      "canonical": "CUME_DIST",
+      "aliases": [
+        "cumulative distribution",
+        "cumdist"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "STRING_AGG",
+      "aliases": [
+        "string aggregate"
+      ],
+      "prior": 0.0066
+    },
+    {
+      "canonical": "GROUP_CONCAT",
+      "aliases": [],
+      "prior": 0.0075
+    },
+    {
+      "canonical": "LISTAGG",
+      "aliases": [],
+      "prior": 0.0038
+    },
+    {
+      "canonical": "ARRAY_AGG",
+      "aliases": [
+        "array aggregate"
+      ],
+      "prior": 0.0038
+    },
+    {
+      "canonical": "JSON_AGG",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "JSONB_AGG",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "JSON_OBJECT_AGG",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "JSONB_OBJECT_AGG",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "JSON_ARRAYAGG",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "JSON_GROUP_ARRAY",
+      "aliases": [
+        "jsonb_group_array"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "JSON_GROUP_OBJECT",
+      "aliases": [
+        "jsonb_group_object"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "XMLAGG",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "STDDEV",
+      "aliases": [
+        "standard deviation",
+        "stdev",
+        "std"
+      ],
+      "prior": 0.0056
+    },
+    {
+      "canonical": "STDDEV_POP",
+      "aliases": [
+        "stdevp",
+        "population standard deviation"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "STDDEV_SAMP",
+      "aliases": [
+        "sample standard deviation"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "VARIANCE",
+      "aliases": [
+        "var"
+      ],
+      "prior": 0.0038
+    },
+    {
+      "canonical": "VAR_POP",
+      "aliases": [
+        "varp",
+        "population variance"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "VAR_SAMP",
+      "aliases": [
+        "sample variance"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "MEDIAN",
+      "aliases": [],
+      "prior": 0.0066
+    },
+    {
+      "canonical": "MODE",
+      "aliases": [],
+      "prior": 0.0038
+    },
+    {
+      "canonical": "PERCENTILE_CONT",
+      "aliases": [
+        "percentile",
+        "continuous percentile"
+      ],
+      "prior": 0.0038
+    },
+    {
+      "canonical": "PERCENTILE_DISC",
+      "aliases": [
+        "discrete percentile"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "QUANTILE",
+      "aliases": [
+        "quantiles",
+        "quantile_cont",
+        "quantile_disc"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "QUANTILE_EXACT",
+      "aliases": [
+        "quantiletdigest",
+        "quantiletiming"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "APPROX_PERCENTILE",
+      "aliases": [
+        "percentile_approx",
+        "approx_percentile_cont",
+        "approx_percentile_disc"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "APPROX_QUANTILES",
+      "aliases": [
+        "approx_quantile"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "APPROX_MEDIAN",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "APPROX_COUNT_DISTINCT",
+      "aliases": [
+        "approx_distinct",
+        "ndv"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "APPROX_COUNT",
+      "aliases": [
+        "approximate_count"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "APPROX_TOP_K",
+      "aliases": [
+        "approx_top_count",
+        "approx_top_sum",
+        "approx_most_frequent",
+        "approx_rank",
+        "approx_sum"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "HLL",
+      "aliases": [
+        "hyperloglog",
+        "hll_count",
+        "hll_count.merge",
+        "hll_accumulate",
+        "hll_combine",
+        "hll_estimate",
+        "hll_create_agg"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "COUNT DISTINCT",
+      "aliases": [
+        "distinct count"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "COUNT_BIG",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "COUNT_IF",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "REGR_SLOPE",
+      "aliases": [
+        "regression slope"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "REGR_INTERCEPT",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "REGR_R2",
+      "aliases": [
+        "r squared"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "REGR_COUNT",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "REGR_AVGX",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "REGR_AVGY",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "REGR_SXX",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "REGR_SYY",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "REGR_SXY",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "CORR",
+      "aliases": [
+        "correlation"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "CORR_K",
+      "aliases": [
+        "corr_s",
+        "kendall",
+        "spearman"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "COVAR_POP",
+      "aliases": [
+        "covariance",
+        "covar",
+        "population covariance"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "COVAR_SAMP",
+      "aliases": [
+        "sample covariance"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "SKEWNESS",
+      "aliases": [
+        "skew",
+        "skew_pop",
+        "skew_samp"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "KURTOSIS",
+      "aliases": [
+        "kurt",
+        "kurtosis_pop",
+        "kurtosis_samp"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "MAD",
+      "aliases": [
+        "median absolute deviation"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "ENTROPY",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "BIT_AND",
+      "aliases": [
+        "bitand_agg",
+        "bitwise and"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "BIT_OR",
+      "aliases": [
+        "bitor_agg",
+        "bitwise or"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "BIT_XOR",
+      "aliases": [
+        "bitxor_agg",
+        "bitwise xor"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "BOOL_AND",
+      "aliases": [
+        "booland_agg",
+        "logical_and"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "BOOL_OR",
+      "aliases": [
+        "boolor_agg",
+        "logical_or"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "BOOL_XOR",
+      "aliases": [
+        "boolxor_agg"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "EVERY",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "ANY_VALUE",
+      "aliases": [
+        "any"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "SOME",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "TOTAL",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "CHECKSUM_AGG",
+      "aliases": [
+        "checksum"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "HASH_AGG",
+      "aliases": [
+        "ora_hash agg"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "GROUPING",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "GROUPING_ID",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "GROUP_ID",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "RATIO_TO_REPORT",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "WIDTH_BUCKET",
+      "aliases": [
+        "histogram",
+        "histogram_numeric"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "FIRST",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "LAST",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "KEEP DENSE_RANK",
+      "aliases": [
+        "keep dense rank first",
+        "keep dense rank last"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "ARG_MAX",
+      "aliases": [
+        "max_by"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "ARG_MIN",
+      "aliases": [
+        "min_by"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "PRODUCT",
+      "aliases": [
+        "mul",
+        "product aggregate"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "GEOMETRIC_MEAN",
+      "aliases": [
+        "geomean"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "KAHAN_SUM",
+      "aliases": [
+        "fsum",
+        "sumkahan",
+        "favg"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "AVG_WEIGHTED",
+      "aliases": [
+        "weighted average",
+        "weighted_avg"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "SUM_IF",
+      "aliases": [
+        "avgif"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "SUMMAP",
+      "aliases": [
+        "minmap",
+        "maxmap"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "COLLECT",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "COLLECT_LIST",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "COLLECT_SET",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "LIST",
+      "aliases": [
+        "list aggregate"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "ARRAY_CONCAT_AGG",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "ARRAY_UNION_AGG",
+      "aliases": [
+        "array_unique_agg"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "OBJECT_AGG",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "MAP_AGG",
+      "aliases": [
+        "multimap_agg",
+        "map_union"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "WM_CONCAT",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "SYS_XMLAGG",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "UNIQ",
+      "aliases": [
+        "uniqexact",
+        "uniqcombined",
+        "uniqhll12"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "GROUPARRAY",
+      "aliases": [
+        "groupuniqarray"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "TOPK",
+      "aliases": [
+        "topkweighted"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "RANGE_AGG",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "RANGE_INTERSECT_AGG",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "ST_UNION",
+      "aliases": [
+        "st_collect",
+        "st_extent",
+        "st_makeline",
+        "unionaggregate",
+        "envelopeaggregate",
+        "geometry union"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "STATS_MODE",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "STATS_T_TEST_ONE",
+      "aliases": [
+        "stats_t_test_paired",
+        "stats_t_test_indep",
+        "t test"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "STATS_BINOMIAL_TEST",
+      "aliases": [
+        "stats_crosstab",
+        "stats_f_test",
+        "stats_ks_test",
+        "stats_mw_test",
+        "stats_one_way_anova",
+        "stats_wsr_test"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "CLUSTER_ID",
+      "aliases": [
+        "cluster_probability",
+        "cluster_set",
+        "cluster_details",
+        "cluster_distance"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "PREDICTION",
+      "aliases": [
+        "feature_id",
+        "feature_set",
+        "feature_value"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "CONDITIONAL_CHANGE_EVENT",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "CONDITIONAL_TRUE_EVENT",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "SESSION_WINDOW",
+      "aliases": [
+        "tumble",
+        "hop",
+        "tumbling window"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "MATCH_NUMBER",
+      "aliases": [
+        "classifier"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "LEADINFRAME",
+      "aliases": [
+        "laginframe"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "EXPONENTIAL_MOVING_AVERAGE",
+      "aliases": [
+        "moving average",
+        "exponentialtimedecayedavg"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "RUNNING TOTAL",
+      "aliases": [
+        "running sum",
+        "cumulative sum",
+        "sum over",
+        "cumsum"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "NONNEGATIVEDERIVATIVE",
+      "aliases": [
+        "delta",
+        "deltasum",
+        "rate"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "SEQUENCEMATCH",
+      "aliases": [
+        "windowfunnel",
+        "retention",
+        "sequencecount"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "AVG OVER",
+      "aliases": [
+        "average over"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "BITMAP_CONSTRUCT_AGG",
+      "aliases": [
+        "bitmap_or_agg",
+        "groupbitmap"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "MINHASH",
+      "aliases": [
+        "approximate_similarity",
+        "approximate_jaccard_index"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "VECTOR_SUM",
+      "aliases": [
+        "vector_avg",
+        "vector_agg"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "TIME_BUCKET",
+      "aliases": [
+        "time_bucket_gapfill",
+        "locf"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "COUNT_MIN_SKETCH",
+      "aliases": [],
+      "prior": 0.0005
+    }
+  ],
+  "pearl": "NTILE",
+  "sources": [
+    "PostgreSQL documentation: Aggregate Functions, Window Functions",
+    "MySQL Reference Manual",
+    "Microsoft Learn: Transact-SQL functions",
+    "Oracle SQL Language Reference",
+    "Snowflake and BigQuery function references"
+  ],
+  "funFact": "COUNT(column) skips NULLs, while COUNT(*) counts every row.",
+  "retired": true
+}

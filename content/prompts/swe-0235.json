@@ -1,0 +1,954 @@
+{
+  "id": "swe-0235",
+  "text": "Name some hardware that runs AI",
+  "category": "data-ai",
+  "difficulty": "hard",
+  "answerKind": "ai-hardware",
+  "validationRules": "A chip, processor, accelerator, device type or specific model of hardware used to train or run AI, including components essential to it.",
+  "forbidden": [
+    "ai",
+    "hardware",
+    "chip"
+  ],
+  "seedAnswers": [
+    {
+      "canonical": "GPU",
+      "aliases": [
+        "graphics card",
+        "gpus",
+        "graphics cards",
+        "nvidia gpu",
+        "graphics processing unit",
+        "video card",
+        "graphics processor"
+      ],
+      "prior": 0.36
+    },
+    {
+      "canonical": "CPU",
+      "aliases": [
+        "processor",
+        "intel",
+        "cpus",
+        "central processing unit",
+        "intel core"
+      ],
+      "prior": 0.1
+    },
+    {
+      "canonical": "TPU",
+      "aliases": [
+        "tensor processing unit",
+        "google tpu",
+        "tpus",
+        "ironwood",
+        "trillium"
+      ],
+      "prior": 0.08
+    },
+    {
+      "canonical": "NVIDIA H100",
+      "aliases": [
+        "h100",
+        "hopper"
+      ],
+      "prior": 0.03
+    },
+    {
+      "canonical": "NVIDIA A100",
+      "aliases": [
+        "a100"
+      ],
+      "prior": 0.008
+    },
+    {
+      "canonical": "NVIDIA H200",
+      "aliases": [
+        "h200"
+      ],
+      "prior": 0.0006
+    },
+    {
+      "canonical": "NPU",
+      "aliases": [
+        "neural processing unit",
+        "neural engine",
+        "apple neural engine",
+        "npus"
+      ],
+      "prior": 0.03
+    },
+    {
+      "canonical": "RAM",
+      "aliases": [
+        "memory",
+        "vram",
+        "hbm",
+        "high bandwidth memory",
+        "dram",
+        "video memory"
+      ],
+      "prior": 0.03
+    },
+    {
+      "canonical": "NVIDIA RTX card",
+      "aliases": [
+        "rtx 4090",
+        "4090",
+        "rtx",
+        "rtx card",
+        "nvidia rtx",
+        "nvidia graphics card",
+        "rtx 5090",
+        "5090",
+        "geforce",
+        "geforce rtx",
+        "rtx 3090",
+        "3090",
+        "rtx 4080",
+        "rtx 5080",
+        "rtx 3060",
+        "rtx 4070",
+        "rtx 5070",
+        "rtx 2060"
+      ],
+      "prior": 0.04
+    },
+    {
+      "canonical": "NVIDIA Blackwell",
+      "aliases": [
+        "blackwell",
+        "b200",
+        "gb200",
+        "b300",
+        "gb300",
+        "nvl72",
+        "nvidia b200",
+        "gb200 nvl72"
+      ],
+      "prior": 0.02
+    },
+    {
+      "canonical": "Servers",
+      "aliases": [
+        "server",
+        "data centre",
+        "data center",
+        "server rack",
+        "servers rack",
+        "data centers",
+        "gpu cluster",
+        "server farm"
+      ],
+      "prior": 0.04
+    },
+    {
+      "canonical": "Supercomputer",
+      "aliases": [
+        "colossus",
+        "stargate",
+        "el capitan"
+      ],
+      "prior": 0.02
+    },
+    {
+      "canonical": "Phone",
+      "aliases": [
+        "iphone",
+        "smartphone",
+        "mobile phone",
+        "cell phone",
+        "android phone"
+      ],
+      "prior": 0.015
+    },
+    {
+      "canonical": "Laptop",
+      "aliases": [
+        "macbook",
+        "copilot pc",
+        "ai pc",
+        "macbook pro"
+      ],
+      "prior": 0.015
+    },
+    {
+      "canonical": "Computer",
+      "aliases": [
+        "pc",
+        "desktop",
+        "gaming pc",
+        "computers"
+      ],
+      "prior": 0.02
+    },
+    {
+      "canonical": "Apple silicon",
+      "aliases": [
+        "m4",
+        "m3",
+        "m1",
+        "m2",
+        "m5",
+        "mac mini",
+        "mac studio",
+        "apple m4",
+        "m4 max",
+        "m3 ultra",
+        "apple m1",
+        "apple m5"
+      ],
+      "prior": 0.012
+    },
+    {
+      "canonical": "Raspberry Pi",
+      "aliases": [
+        "raspi",
+        "pi"
+      ],
+      "prior": 0.0006
+    },
+    {
+      "canonical": "FPGA",
+      "aliases": [
+        "field programmable gate array",
+        "fpgas"
+      ],
+      "prior": 0.0006
+    },
+    {
+      "canonical": "ASIC",
+      "aliases": [
+        "asics",
+        "custom chip",
+        "application specific integrated circuit"
+      ],
+      "prior": 0.0006
+    },
+    {
+      "canonical": "Robot",
+      "aliases": [
+        "robots",
+        "humanoid robot",
+        "tesla optimus",
+        "optimus",
+        "boston dynamics spot",
+        "unitree g1"
+      ],
+      "prior": 0.0006
+    },
+    {
+      "canonical": "Car",
+      "aliases": [
+        "tesla",
+        "self driving car",
+        "tesla fsd computer",
+        "self driving cars",
+        "hw4",
+        "tesla car",
+        "waymo"
+      ],
+      "prior": 0.0006
+    },
+    {
+      "canonical": "NVIDIA Jetson",
+      "aliases": [
+        "jetson",
+        "jetson nano",
+        "jetson orin",
+        "jetson agx"
+      ],
+      "prior": 0.0006
+    },
+    {
+      "canonical": "NVIDIA DGX Spark",
+      "aliases": [
+        "dgx spark",
+        "dgx",
+        "dgx station",
+        "project digits",
+        "nvidia dgx",
+        "dgx h100"
+      ],
+      "prior": 0.0006
+    },
+    {
+      "canonical": "NVIDIA Rubin",
+      "aliases": [
+        "rubin",
+        "vera rubin",
+        "r100",
+        "nvidia vera rubin"
+      ],
+      "prior": 0.0006
+    },
+    {
+      "canonical": "NVIDIA Grace Hopper",
+      "aliases": [
+        "grace hopper",
+        "grace",
+        "gh200",
+        "nvidia grace",
+        "vera cpu"
+      ],
+      "prior": 0.0006
+    },
+    {
+      "canonical": "NVIDIA V100",
+      "aliases": [
+        "v100",
+        "tesla v100",
+        "p100",
+        "volta",
+        "k80",
+        "nvidia tesla"
+      ],
+      "prior": 0.0006
+    },
+    {
+      "canonical": "AMD Instinct",
+      "aliases": [
+        "mi300x",
+        "mi300",
+        "amd instinct mi300x",
+        "mi350",
+        "mi400",
+        "mi325x",
+        "amd gpu",
+        "amd mi300x",
+        "amd"
+      ],
+      "prior": 0.0006
+    },
+    {
+      "canonical": "AMD Radeon",
+      "aliases": [
+        "radeon",
+        "rx 7900 xtx",
+        "radeon rx",
+        "7900 xtx",
+        "rx 9070",
+        "rx 9070 xt"
+      ],
+      "prior": 0.0006
+    },
+    {
+      "canonical": "AMD Ryzen AI",
+      "aliases": [
+        "ryzen",
+        "ryzen ai max",
+        "strix halo",
+        "framework desktop",
+        "ryzen ai"
+      ],
+      "prior": 0.0006
+    },
+    {
+      "canonical": "AMD EPYC",
+      "aliases": [
+        "epyc"
+      ],
+      "prior": 0.0006
+    },
+    {
+      "canonical": "AWS Trainium",
+      "aliases": [
+        "trainium",
+        "trainium 2",
+        "trainium 3",
+        "amazon trainium"
+      ],
+      "prior": 0.0006
+    },
+    {
+      "canonical": "AWS Inferentia",
+      "aliases": [
+        "inferentia"
+      ],
+      "prior": 0.0006
+    },
+    {
+      "canonical": "Microsoft Maia",
+      "aliases": [
+        "maia",
+        "azure maia",
+        "maia 100",
+        "maia 200"
+      ],
+      "prior": 0.0006
+    },
+    {
+      "canonical": "Meta MTIA",
+      "aliases": [
+        "mtia"
+      ],
+      "prior": 0.0006
+    },
+    {
+      "canonical": "Intel Gaudi",
+      "aliases": [
+        "gaudi",
+        "gaudi 3",
+        "habana",
+        "habana gaudi"
+      ],
+      "prior": 0.0006
+    },
+    {
+      "canonical": "Intel Xeon",
+      "aliases": [
+        "xeon"
+      ],
+      "prior": 0.0006
+    },
+    {
+      "canonical": "Intel Arc",
+      "aliases": [
+        "arc",
+        "intel arc b580"
+      ],
+      "prior": 0.0006
+    },
+    {
+      "canonical": "Groq LPU",
+      "aliases": [
+        "groq",
+        "lpu",
+        "language processing unit"
+      ],
+      "prior": 0.0006
+    },
+    {
+      "canonical": "Cerebras Wafer Scale Engine",
+      "aliases": [
+        "cerebras",
+        "wse 3",
+        "wse",
+        "wafer scale engine",
+        "wafer scale",
+        "cerebras wse-3"
+      ],
+      "prior": 0.0006
+    },
+    {
+      "canonical": "Huawei Ascend",
+      "aliases": [
+        "ascend",
+        "ascend 910",
+        "ascend 910c",
+        "ascend 910b",
+        "huawei"
+      ],
+      "prior": 0.0006
+    },
+    {
+      "canonical": "Graphcore IPU",
+      "aliases": [
+        "graphcore",
+        "ipu",
+        "intelligence processing unit"
+      ],
+      "prior": 0.0006
+    },
+    {
+      "canonical": "SambaNova RDU",
+      "aliases": [
+        "sambanova",
+        "sn40l",
+        "rdu"
+      ],
+      "prior": 0.0006
+    },
+    {
+      "canonical": "Etched Sohu",
+      "aliases": [
+        "etched",
+        "sohu"
+      ],
+      "prior": 0.0006
+    },
+    {
+      "canonical": "d-Matrix Corsair",
+      "aliases": [
+        "d matrix",
+        "corsair"
+      ],
+      "prior": 0.0006
+    },
+    {
+      "canonical": "Tenstorrent Wormhole",
+      "aliases": [
+        "tenstorrent",
+        "grayskull",
+        "blackhole",
+        "wormhole"
+      ],
+      "prior": 0.0006
+    },
+    {
+      "canonical": "Qualcomm Hexagon",
+      "aliases": [
+        "hexagon",
+        "snapdragon",
+        "qualcomm snapdragon",
+        "snapdragon x elite",
+        "qualcomm ai200",
+        "snapdragon x",
+        "qualcomm",
+        "hexagon dsp"
+      ],
+      "prior": 0.0006
+    },
+    {
+      "canonical": "Google Coral",
+      "aliases": [
+        "coral",
+        "edge tpu",
+        "coral edge tpu"
+      ],
+      "prior": 0.0006
+    },
+    {
+      "canonical": "Google Tensor",
+      "aliases": [
+        "tensor g5",
+        "tensor chip",
+        "pixel phone",
+        "google pixel",
+        "tensor g4"
+      ],
+      "prior": 0.0006
+    },
+    {
+      "canonical": "Smart speaker",
+      "aliases": [
+        "alexa",
+        "echo",
+        "google home",
+        "amazon echo",
+        "homepod"
+      ],
+      "prior": 0.0006
+    },
+    {
+      "canonical": "Smart glasses",
+      "aliases": [
+        "meta glasses",
+        "ray ban meta",
+        "meta ray bans",
+        "glasses",
+        "meta ray-ban"
+      ],
+      "prior": 0.0006
+    },
+    {
+      "canonical": "Smart watch",
+      "aliases": [
+        "apple watch",
+        "watch"
+      ],
+      "prior": 0.0006
+    },
+    {
+      "canonical": "Drone",
+      "aliases": [
+        "drones"
+      ],
+      "prior": 0.0006
+    },
+    {
+      "canonical": "Camera",
+      "aliases": [
+        "security camera",
+        "smart camera",
+        "webcam"
+      ],
+      "prior": 0.0006
+    },
+    {
+      "canonical": "SSD",
+      "aliases": [
+        "storage",
+        "hard drive",
+        "hard drives",
+        "solid state drive"
+      ],
+      "prior": 0.0006
+    },
+    {
+      "canonical": "Networking",
+      "aliases": [
+        "infiniband",
+        "nvlink",
+        "nvswitch",
+        "ethernet",
+        "network switch",
+        "mellanox",
+        "nvidia nvlink"
+      ],
+      "prior": 0.0006
+    },
+    {
+      "canonical": "Cooling",
+      "aliases": [
+        "fans",
+        "liquid cooling",
+        "water cooling",
+        "heatsink",
+        "cooling system"
+      ],
+      "prior": 0.0006
+    },
+    {
+      "canonical": "Power supply",
+      "aliases": [
+        "psu",
+        "nuclear reactor",
+        "generator",
+        "power plant",
+        "transformer"
+      ],
+      "prior": 0.0006
+    },
+    {
+      "canonical": "Motherboard",
+      "aliases": [],
+      "prior": 0.0006
+    },
+    {
+      "canonical": "Microcontroller",
+      "aliases": [
+        "arduino",
+        "esp32",
+        "arduino nano",
+        "tinyml",
+        "stm32"
+      ],
+      "prior": 0.0006
+    },
+    {
+      "canonical": "Neuromorphic chip",
+      "aliases": [
+        "loihi",
+        "intel loihi",
+        "truenorth",
+        "ibm truenorth",
+        "spinnaker",
+        "brainchip akida",
+        "akida",
+        "neuromorphic"
+      ],
+      "prior": 0.0006
+    },
+    {
+      "canonical": "Quantum computer",
+      "aliases": [
+        "quantum computers",
+        "quantum chip"
+      ],
+      "prior": 0.0006
+    },
+    {
+      "canonical": "Tablet",
+      "aliases": [
+        "ipad"
+      ],
+      "prior": 0.0006
+    },
+    {
+      "canonical": "Game console",
+      "aliases": [
+        "ps5",
+        "xbox",
+        "playstation",
+        "nintendo switch",
+        "playstation 5",
+        "switch",
+        "steam deck",
+        "xbox series x"
+      ],
+      "prior": 0.0006
+    },
+    {
+      "canonical": "Mainframe",
+      "aliases": [
+        "ibm mainframe",
+        "ibm telum",
+        "telum",
+        "ibm z"
+      ],
+      "prior": 0.0006
+    },
+    {
+      "canonical": "Hailo-8",
+      "aliases": [
+        "hailo",
+        "ai hat"
+      ],
+      "prior": 0.0006
+    },
+    {
+      "canonical": "Intel Movidius",
+      "aliases": [
+        "movidius",
+        "neural compute stick"
+      ],
+      "prior": 0.0006
+    },
+    {
+      "canonical": "Tesla Dojo",
+      "aliases": [
+        "dojo"
+      ],
+      "prior": 0.0006
+    },
+    {
+      "canonical": "Rabbit R1",
+      "aliases": [
+        "humane ai pin",
+        "ai pin",
+        "friend pendant",
+        "rabbit"
+      ],
+      "prior": 0.0006
+    },
+    {
+      "canonical": "Transistor",
+      "aliases": [
+        "transistors",
+        "semiconductor",
+        "silicon",
+        "wafer",
+        "microchip",
+        "microchips",
+        "computer chip",
+        "chips",
+        "computer chips",
+        "semiconductors"
+      ],
+      "prior": 0.0006
+    },
+    {
+      "canonical": "Tesla P40",
+      "aliases": [],
+      "prior": 0.0006
+    },
+    {
+      "canonical": "Tesla T4",
+      "aliases": [],
+      "prior": 0.0006
+    },
+    {
+      "canonical": "L40S",
+      "aliases": [],
+      "prior": 0.0006
+    },
+    {
+      "canonical": "GTX 1080",
+      "aliases": [],
+      "prior": 0.0006
+    },
+    {
+      "canonical": "Titan X",
+      "aliases": [],
+      "prior": 0.0006
+    },
+    {
+      "canonical": "A6000",
+      "aliases": [],
+      "prior": 0.0006
+    },
+    {
+      "canonical": "Tensor Core",
+      "aliases": [],
+      "prior": 0.0006
+    },
+    {
+      "canonical": "Matrix multiplication unit",
+      "aliases": [],
+      "prior": 0.0006
+    },
+    {
+      "canonical": "Vector processor",
+      "aliases": [],
+      "prior": 0.0006
+    },
+    {
+      "canonical": "DSP",
+      "aliases": [],
+      "prior": 0.0006
+    },
+    {
+      "canonical": "VPU",
+      "aliases": [],
+      "prior": 0.0006
+    },
+    {
+      "canonical": "DPU",
+      "aliases": [],
+      "prior": 0.0006
+    },
+    {
+      "canonical": "Interposer",
+      "aliases": [],
+      "prior": 0.0006
+    },
+    {
+      "canonical": "CoWoS",
+      "aliases": [],
+      "prior": 0.0006
+    },
+    {
+      "canonical": "Photonic chip",
+      "aliases": [],
+      "prior": 0.0006
+    },
+    {
+      "canonical": "Analog AI chip",
+      "aliases": [],
+      "prior": 0.0006
+    },
+    {
+      "canonical": "Memristor",
+      "aliases": [],
+      "prior": 0.0006
+    },
+    {
+      "canonical": "Mark I Perceptron",
+      "aliases": [],
+      "prior": 0.0006
+    },
+    {
+      "canonical": "Deep Blue",
+      "aliases": [],
+      "prior": 0.0006
+    },
+    {
+      "canonical": "Lisp machine",
+      "aliases": [],
+      "prior": 0.0006
+    },
+    {
+      "canonical": "Fugaku",
+      "aliases": [],
+      "prior": 0.0006
+    },
+    {
+      "canonical": "Frontier",
+      "aliases": [],
+      "prior": 0.0006
+    },
+    {
+      "canonical": "Cambricon MLU",
+      "aliases": [],
+      "prior": 0.0006
+    },
+    {
+      "canonical": "Kunlun",
+      "aliases": [],
+      "prior": 0.0006
+    },
+    {
+      "canonical": "Hygon",
+      "aliases": [],
+      "prior": 0.0006
+    },
+    {
+      "canonical": "Moore Threads",
+      "aliases": [],
+      "prior": 0.0006
+    },
+    {
+      "canonical": "Rebellions",
+      "aliases": [],
+      "prior": 0.0006
+    },
+    {
+      "canonical": "FuriosaAI",
+      "aliases": [],
+      "prior": 0.0006
+    },
+    {
+      "canonical": "Axelera",
+      "aliases": [],
+      "prior": 0.0006
+    },
+    {
+      "canonical": "Mythic",
+      "aliases": [],
+      "prior": 0.0006
+    },
+    {
+      "canonical": "Lightmatter",
+      "aliases": [],
+      "prior": 0.0006
+    },
+    {
+      "canonical": "Tomahawk switch",
+      "aliases": [],
+      "prior": 0.0006
+    },
+    {
+      "canonical": "BlueField",
+      "aliases": [],
+      "prior": 0.0006
+    },
+    {
+      "canonical": "Drive AGX",
+      "aliases": [],
+      "prior": 0.0006
+    },
+    {
+      "canonical": "Mobileye EyeQ",
+      "aliases": [],
+      "prior": 0.0006
+    },
+    {
+      "canonical": "Smart TV",
+      "aliases": [],
+      "prior": 0.0006
+    },
+    {
+      "canonical": "Smart fridge",
+      "aliases": [],
+      "prior": 0.0006
+    },
+    {
+      "canonical": "Beowulf cluster",
+      "aliases": [],
+      "prior": 0.0006
+    },
+    {
+      "canonical": "Virtual machine",
+      "aliases": [],
+      "prior": 0.0006
+    },
+    {
+      "canonical": "Calculator",
+      "aliases": [],
+      "prior": 0.0006
+    },
+    {
+      "canonical": "Vacuum robot",
+      "aliases": [],
+      "prior": 0.0006
+    },
+    {
+      "canonical": "Satellite",
+      "aliases": [],
+      "prior": 0.0006
+    },
+    {
+      "canonical": "Pacemaker",
+      "aliases": [],
+      "prior": 0.0006
+    }
+  ],
+  "pearl": "Raspberry Pi",
+  "sources": [
+    "https://daily.dev/agentic-ai-hub/ai-hardware-accelerators/",
+    "https://aimultiple.com/ai-chip-makers"
+  ],
+  "funFact": "People have squeezed small language models onto a Raspberry Pi. It answers eventually.",
+  "track": "ai"
+}

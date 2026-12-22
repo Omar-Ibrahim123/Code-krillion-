@@ -1,0 +1,889 @@
+{
+  "id": "swe-0228",
+  "text": "Name an AI tool that makes images, video, music or voices",
+  "category": "data-ai",
+  "difficulty": "easy",
+  "answerKind": "ai-media-tool",
+  "validationRules": "An AI model, app or site that generates images, video, music, sound or speech, current or shut down. Chatbots that can make images count.",
+  "forbidden": [
+    "ai",
+    "image generator",
+    "ai art",
+    "photoshop"
+  ],
+  "seedAnswers": [
+    {
+      "canonical": "ChatGPT",
+      "aliases": [
+        "gpt",
+        "openai",
+        "gpt image",
+        "gpt image 2",
+        "chatgpt images",
+        "gpt 4o",
+        "gpt 5"
+      ],
+      "prior": 0.1355
+    },
+    {
+      "canonical": "Midjourney",
+      "aliases": [
+        "mj"
+      ],
+      "prior": 0.1536
+    },
+    {
+      "canonical": "DALL-E",
+      "aliases": [
+        "dall e 3",
+        "dall-e 2",
+        "dall e mini"
+      ],
+      "prior": 0.1174
+    },
+    {
+      "canonical": "Sora",
+      "aliases": [
+        "sora 2",
+        "openai sora"
+      ],
+      "prior": 0.1265
+    },
+    {
+      "canonical": "Gemini",
+      "aliases": [
+        "google gemini",
+        "gemini omni",
+        "bard"
+      ],
+      "prior": 0.0543
+    },
+    {
+      "canonical": "Nano Banana",
+      "aliases": [
+        "nano banana pro",
+        "nano banana 2",
+        "gemini image",
+        "nano banana 3"
+      ],
+      "prior": 0.0451
+    },
+    {
+      "canonical": "Suno",
+      "aliases": [
+        "suno ai"
+      ],
+      "prior": 0.0451
+    },
+    {
+      "canonical": "Veo",
+      "aliases": [
+        "veo 3",
+        "google veo",
+        "veo 3.1"
+      ],
+      "prior": 0.0271
+    },
+    {
+      "canonical": "Stable Diffusion",
+      "aliases": [
+        "sdxl",
+        "stability ai",
+        "stable diffusion xl",
+        "dreamstudio"
+      ],
+      "prior": 0.0271
+    },
+    {
+      "canonical": "ElevenLabs",
+      "aliases": [
+        "11 labs",
+        "eleven music"
+      ],
+      "prior": 0.0271
+    },
+    {
+      "canonical": "Grok",
+      "aliases": [
+        "grok imagine",
+        "grok image",
+        "aurora"
+      ],
+      "prior": 0.0135
+    },
+    {
+      "canonical": "Kling",
+      "aliases": [
+        "kling ai"
+      ],
+      "prior": 0.009
+    },
+    {
+      "canonical": "Runway",
+      "aliases": [
+        "runwayml",
+        "gen 4",
+        "gen 3",
+        "runway gen-4"
+      ],
+      "prior": 0.009
+    },
+    {
+      "canonical": "Adobe Firefly",
+      "aliases": [
+        "firefly",
+        "adobe",
+        "photoshop generative fill",
+        "generative fill"
+      ],
+      "prior": 0.009
+    },
+    {
+      "canonical": "Canva",
+      "aliases": [
+        "canva ai",
+        "magic media",
+        "canva magic studio"
+      ],
+      "prior": 0.009
+    },
+    {
+      "canonical": "Udio",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Pika",
+      "aliases": [
+        "pika labs"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Flux",
+      "aliases": [
+        "black forest labs",
+        "flux pro"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Leonardo AI",
+      "aliases": [
+        "leonardo"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Craiyon",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Imagen",
+      "aliases": [
+        "google imagen",
+        "imagen 4"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Bing Image Creator",
+      "aliases": [
+        "bing",
+        "copilot",
+        "microsoft copilot",
+        "image creator",
+        "microsoft designer"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Luma Dream Machine",
+      "aliases": [
+        "luma",
+        "dream machine",
+        "luma ai",
+        "ray"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Hailuo",
+      "aliases": [
+        "minimax",
+        "hailuo ai"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Seedance",
+      "aliases": [
+        "bytedance seedance",
+        "seed dance"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Seedream",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Wan",
+      "aliases": [
+        "wan 2",
+        "tongyi wanxiang",
+        "wanx",
+        "happywan"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Google Flow",
+      "aliases": [
+        "flow"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Meta AI",
+      "aliases": [
+        "imagine",
+        "vibes",
+        "meta imagine",
+        "meta vibes",
+        "emu",
+        "muse image",
+        "muse video"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Ideogram",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Playground AI",
+      "aliases": [
+        "playground"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "NightCafe",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Artbreeder",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "DeepDream",
+      "aliases": [
+        "google deepdream"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "StyleGAN",
+      "aliases": [
+        "this person does not exist",
+        "gan"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Synthesia",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "HeyGen",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "D-ID",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "CapCut",
+      "aliases": [
+        "dreamina"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Lyria",
+      "aliases": [
+        "google lyria",
+        "musicfx",
+        "musiclm"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Stable Video Diffusion",
+      "aliases": [
+        "stable video",
+        "animatediff"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Krea",
+      "aliases": [
+        "krea ai"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Recraft",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Photoroom",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Lensa",
+      "aliases": [
+        "lensa ai",
+        "magic avatars"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Remini",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "FaceApp",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Reface",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Voicemod",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Descript",
+      "aliases": [
+        "overdub",
+        "descript overdub"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Speechify",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Murf",
+      "aliases": [
+        "murf ai"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Play.ht",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "NotebookLM",
+      "aliases": [
+        "audio overviews"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Apple Image Playground",
+      "aliases": [
+        "image playground",
+        "genmoji",
+        "apple intelligence"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "ComfyUI",
+      "aliases": [
+        "automatic1111"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Civitai",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "PixVerse",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Vidu",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Higgsfield",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Haiper",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Genmo",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Viggle",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "LTX Studio",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "InVideo",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Pictory",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "OpusClip",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Fliki",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Colossyan",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Topaz Video AI",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Freepik",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Reve",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Kolors",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Qwen Image",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "HunyuanVideo",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "HunyuanImage",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "GauGAN",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Artistly",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Dream by Wombo",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "StarryAI",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Fotor",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Picsart",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Pixlr",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Clipdrop",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Magnific",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Kaiber",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Deforum",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Disco Diffusion",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "VQGAN+CLIP",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "DeepFaceLab",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Avatarify",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "First Order Motion Model",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Make-A-Video",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Phenaki",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Genie",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Google Whisk",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "ImageFX",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Google Vids",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Shutterstock AI",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Getty Generative AI",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Boomy",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "AIVA",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Soundraw",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Mubert",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Beatoven",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Riffusion",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Jukebox",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "MusicGen",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "AudioCraft",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Stable Audio",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Bark",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Tortoise TTS",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Coqui",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Resemble AI",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Hume",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Cartesia",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Fish Audio",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "WellSaid Labs",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Uberduck",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "FakeYou",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Respeecher",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Amazon Polly",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "WaveNet",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Tacotron",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "VALL-E",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Voicebox",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "GPT-SoVITS",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "RVC",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Vocaloid",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Synthesizer V",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Mureka",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "ACE Studio",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Hedra",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Captions",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Wonder Dynamics",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Meshy",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Tripo",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Spline AI",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "AARON",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Dreamlike",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "BlueWillow",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Tensor.Art",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Lexica",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Lovo",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Gamma",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Kits AI",
+      "aliases": [],
+      "prior": 0.0005
+    }
+  ],
+  "pearl": "DeepDream",
+  "sources": [
+    "https://github.com/jayeshmepani/Media-AI",
+    "https://www.unite.ai/ai-art-generators/"
+  ],
+  "funFact": "Google DeepDream filled the internet with dog faces in 2015, because its training set had so many dog breeds.",
+  "track": "ai"
+}

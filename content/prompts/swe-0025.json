@@ -1,0 +1,3823 @@
+{
+  "id": "swe-0025",
+  "text": "Name the founder of a tech company",
+  "category": "history",
+  "difficulty": "easy",
+  "answerKind": "person",
+  "validationRules": "A person who founded or co-founded a technology company: software, internet, hardware, chips, games, telecoms or electronics. Surname alone is fine. Hired chief executives who founded nothing do not count.",
+  "forbidden": [
+    "founder",
+    "ceo",
+    "tim cook",
+    "satya nadella",
+    "sundar pichai"
+  ],
+  "seedAnswers": [
+    {
+      "canonical": "Bill Gates",
+      "aliases": [
+        "william gates",
+        "gates"
+      ],
+      "prior": 0.1373
+    },
+    {
+      "canonical": "Steve Jobs",
+      "aliases": [
+        "steven jobs",
+        "jobs"
+      ],
+      "prior": 0.1373
+    },
+    {
+      "canonical": "Mark Zuckerberg",
+      "aliases": [
+        "zuckerberg",
+        "zuck"
+      ],
+      "prior": 0.0969
+    },
+    {
+      "canonical": "Jeff Bezos",
+      "aliases": [
+        "bezos"
+      ],
+      "prior": 0.0727
+    },
+    {
+      "canonical": "Elon Musk",
+      "aliases": [
+        "musk",
+        "elon"
+      ],
+      "prior": 0.0727
+    },
+    {
+      "canonical": "Larry Page",
+      "aliases": [
+        "Page"
+      ],
+      "prior": 0.0283
+    },
+    {
+      "canonical": "Sergey Brin",
+      "aliases": [
+        "sergei brin",
+        "Brin"
+      ],
+      "prior": 0.0161
+    },
+    {
+      "canonical": "Steve Wozniak",
+      "aliases": [
+        "woz",
+        "wozniak"
+      ],
+      "prior": 0.0242
+    },
+    {
+      "canonical": "Sam Altman",
+      "aliases": [
+        "altman"
+      ],
+      "prior": 0.0161
+    },
+    {
+      "canonical": "Jensen Huang",
+      "aliases": [
+        "jen hsun huang",
+        "huang"
+      ],
+      "prior": 0.0097
+    },
+    {
+      "canonical": "Larry Ellison",
+      "aliases": [
+        "Ellison"
+      ],
+      "prior": 0.0097
+    },
+    {
+      "canonical": "Jack Dorsey",
+      "aliases": [
+        "Dorsey"
+      ],
+      "prior": 0.0097
+    },
+    {
+      "canonical": "Linus Torvalds",
+      "aliases": [
+        "torvalds"
+      ],
+      "prior": 0.004
+    },
+    {
+      "canonical": "Jack Ma",
+      "aliases": [
+        "ma yun",
+        "Ma"
+      ],
+      "prior": 0.0065
+    },
+    {
+      "canonical": "Paul Allen",
+      "aliases": [
+        "Allen"
+      ],
+      "prior": 0.0048
+    },
+    {
+      "canonical": "Reed Hastings",
+      "aliases": [
+        "Hastings"
+      ],
+      "prior": 0.0032
+    },
+    {
+      "canonical": "Gabe Newell",
+      "aliases": [
+        "gaben",
+        "Newell"
+      ],
+      "prior": 0.0048
+    },
+    {
+      "canonical": "Michael Dell",
+      "aliases": [
+        "Dell"
+      ],
+      "prior": 0.004
+    },
+    {
+      "canonical": "Travis Kalanick",
+      "aliases": [
+        "Kalanick"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Garrett Camp",
+      "aliases": [
+        "Camp"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Brian Chesky",
+      "aliases": [
+        "Chesky"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Joe Gebbia",
+      "aliases": [
+        "Gebbia"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Nathan Blecharczyk",
+      "aliases": [
+        "Blecharczyk"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Daniel Ek",
+      "aliases": [
+        "Ek"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Martin Lorentzon",
+      "aliases": [
+        "Lorentzon"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Evan Spiegel",
+      "aliases": [
+        "Spiegel"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Bobby Murphy",
+      "aliases": [
+        "Murphy"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Kevin Systrom",
+      "aliases": [
+        "Systrom"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Mike Krieger",
+      "aliases": [
+        "Krieger"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Eduardo Saverin",
+      "aliases": [
+        "Saverin"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Dustin Moskovitz",
+      "aliases": [
+        "Moskovitz"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Chris Hughes",
+      "aliases": [
+        "Hughes"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Andrew McCollum",
+      "aliases": [
+        "McCollum"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Peter Thiel",
+      "aliases": [
+        "Thiel"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Max Levchin",
+      "aliases": [
+        "Levchin"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Luke Nosek",
+      "aliases": [
+        "Nosek"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Reid Hoffman",
+      "aliases": [
+        "Hoffman"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Marc Randolph",
+      "aliases": [
+        "Randolph"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Marc Andreessen",
+      "aliases": [
+        "Andreessen"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Jim Clark",
+      "aliases": [
+        "james clark",
+        "Clark"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Ben Horowitz",
+      "aliases": [
+        "Horowitz"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Ronald Wayne",
+      "aliases": [
+        "ron wayne",
+        "Wayne"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Bob Noyce",
+      "aliases": [
+        "robert noyce",
+        "Noyce"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Gordon Moore",
+      "aliases": [
+        "Moore"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Andy Grove",
+      "aliases": [
+        "andrew grove",
+        "Grove"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "William Hewlett",
+      "aliases": [
+        "bill hewlett",
+        "Hewlett"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "David Packard",
+      "aliases": [
+        "dave packard",
+        "Packard"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Thomas Watson",
+      "aliases": [
+        "thomas j watson",
+        "tom watson",
+        "Watson"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Charles Ranlett Flint",
+      "aliases": [
+        "charles flint",
+        "Flint"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Herman Hollerith",
+      "aliases": [
+        "Hollerith"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Jerry Sanders",
+      "aliases": [
+        "Sanders"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Chris Malachowsky",
+      "aliases": [
+        "Malachowsky"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Curtis Priem",
+      "aliases": [
+        "Priem"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Morris Chang",
+      "aliases": [
+        "Chang"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Irwin Jacobs",
+      "aliases": [
+        "Jacobs"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Andrew Viterbi",
+      "aliases": [
+        "Viterbi"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Henry Samueli",
+      "aliases": [
+        "Samueli"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Henry Nicholas",
+      "aliases": [
+        "Nicholas"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Hermann Hauser",
+      "aliases": [
+        "Hauser"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Chris Curry",
+      "aliases": [
+        "Curry"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Clive Sinclair",
+      "aliases": [
+        "Sinclair"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Jack Tramiel",
+      "aliases": [
+        "Tramiel"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Nolan Bushnell",
+      "aliases": [
+        "Bushnell"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Ted Dabney",
+      "aliases": [
+        "Dabney"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Alan Sugar",
+      "aliases": [
+        "Sugar"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Adam Osborne",
+      "aliases": [
+        "Osborne"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Ken Olsen",
+      "aliases": [
+        "Olsen"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Harlan Anderson",
+      "aliases": [
+        "Anderson"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Gene Amdahl",
+      "aliases": [
+        "Amdahl"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Seymour Cray",
+      "aliases": [
+        "Cray"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "William Norris",
+      "aliases": [
+        "Norris"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "An Wang",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Ross Perot",
+      "aliases": [
+        "Perot"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Andy Bechtolsheim",
+      "aliases": [
+        "andreas von bechtolsheim",
+        "von bechtolsheim",
+        "Bechtolsheim"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Bill Joy",
+      "aliases": [
+        "Joy"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Scott McNealy",
+      "aliases": [
+        "McNealy"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Vinod Khosla",
+      "aliases": [
+        "Khosla"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Bob Miner",
+      "aliases": [
+        "Miner"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Ed Oates",
+      "aliases": [
+        "Oates"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "John Warnock",
+      "aliases": [
+        "Warnock"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Charles Geschke",
+      "aliases": [
+        "chuck geschke",
+        "Geschke"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "John Walker",
+      "aliases": [
+        "Walker"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Mitch Kapor",
+      "aliases": [
+        "Kapor"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Dan Bricklin",
+      "aliases": [
+        "Bricklin"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Bob Frankston",
+      "aliases": [
+        "Frankston"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Ray Noorda",
+      "aliases": [
+        "Noorda"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Philippe Kahn",
+      "aliases": [
+        "Kahn"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Gary Kildall",
+      "aliases": [
+        "Kildall"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Mark Russinovich",
+      "aliases": [
+        "Russinovich"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Ray Ozzie",
+      "aliases": [
+        "Ozzie"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Bob Metcalfe",
+      "aliases": [
+        "robert metcalfe",
+        "Metcalfe"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Len Bosack",
+      "aliases": [
+        "leonard bosack",
+        "Bosack"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Sandy Lerner",
+      "aliases": [
+        "Lerner"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Pradeep Sindhu",
+      "aliases": [
+        "Sindhu"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Jerry Yang",
+      "aliases": [
+        "Yang"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "David Filo",
+      "aliases": [
+        "Filo"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Pierre Omidyar",
+      "aliases": [
+        "Omidyar"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Jeff Skoll",
+      "aliases": [
+        "Skoll"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Craig Newmark",
+      "aliases": [
+        "Newmark"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Rob Glaser",
+      "aliases": [
+        "Glaser"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Shawn Fanning",
+      "aliases": [
+        "Fanning"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Sean Parker",
+      "aliases": [
+        "Parker"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Tom Anderson",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Chris DeWolfe",
+      "aliases": [
+        "DeWolfe"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Jonathan Abrams",
+      "aliases": [
+        "Abrams"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Biz Stone",
+      "aliases": [
+        "Stone"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Ev Williams",
+      "aliases": [
+        "evan williams",
+        "Williams"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Noah Glass",
+      "aliases": [
+        "Glass"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Steve Chen",
+      "aliases": [
+        "Chen"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Chad Hurley",
+      "aliases": [
+        "Hurley"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Jawed Karim",
+      "aliases": [
+        "Karim"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Alexis Ohanian",
+      "aliases": [
+        "Ohanian"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Steve Huffman",
+      "aliases": [
+        "Huffman"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Aaron Swartz",
+      "aliases": [
+        "Swartz"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Paul Graham",
+      "aliases": [
+        "Graham"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Jessica Livingston",
+      "aliases": [
+        "Livingston"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Trevor Blackwell",
+      "aliases": [
+        "Blackwell"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Robert Morris",
+      "aliases": [
+        "robert tappan morris",
+        "rtm",
+        "Morris"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Drew Houston",
+      "aliases": [
+        "Houston"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Arash Ferdowsi",
+      "aliases": [
+        "Ferdowsi"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Aaron Levie",
+      "aliases": [
+        "Levie"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Dylan Smith",
+      "aliases": [
+        "Smith"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Patrick Collison",
+      "aliases": [
+        "Collison"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "John Collison",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Tobi Lütke",
+      "aliases": [
+        "tobi lutke",
+        "tobias lutke",
+        "lutke",
+        "tobias lütke",
+        "Lütke"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Marc Benioff",
+      "aliases": [
+        "Benioff"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Parker Harris",
+      "aliases": [
+        "Harris"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Aneel Bhusri",
+      "aliases": [
+        "Bhusri"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Dave Duffield",
+      "aliases": [
+        "Duffield"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Mike Cannon-Brookes",
+      "aliases": [
+        "cannon brookes"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Scott Farquhar",
+      "aliases": [
+        "Farquhar"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Stewart Butterfield",
+      "aliases": [
+        "Butterfield"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Caterina Fake",
+      "aliases": [
+        "Fake"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Cal Henderson",
+      "aliases": [
+        "Henderson"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Tom Preston-Werner",
+      "aliases": [
+        "preston werner"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Chris Wanstrath",
+      "aliases": [
+        "Wanstrath"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "PJ Hyett",
+      "aliases": [
+        "Hyett"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Scott Chacon",
+      "aliases": [
+        "Chacon"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Sid Sijbrandij",
+      "aliases": [
+        "sytse sijbrandij",
+        "Sijbrandij"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Dmitriy Zaporozhets",
+      "aliases": [
+        "Zaporozhets"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Joel Spolsky",
+      "aliases": [
+        "Spolsky"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Jeff Atwood",
+      "aliases": [
+        "Atwood"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Solomon Hykes",
+      "aliases": [
+        "Hykes"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Mitchell Hashimoto",
+      "aliases": [
+        "Hashimoto"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Armon Dadgar",
+      "aliases": [
+        "Dadgar"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Guillermo Rauch",
+      "aliases": [
+        "Rauch"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Matthew Prince",
+      "aliases": [
+        "Prince"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Michelle Zatlyn",
+      "aliases": [
+        "Zatlyn"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Lee Holloway",
+      "aliases": [
+        "Holloway"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Jeff Lawson",
+      "aliases": [
+        "Lawson"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Olivier Pomel",
+      "aliases": [
+        "Pomel"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Alexis Lê-Quôc",
+      "aliases": [
+        "alexis le quoc",
+        "Lê-Quôc"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Ali Ghodsi",
+      "aliases": [
+        "Ghodsi"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Matei Zaharia",
+      "aliases": [
+        "Zaharia"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Benoit Dageville",
+      "aliases": [
+        "Dageville"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Thierry Cruanes",
+      "aliases": [
+        "Cruanes"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Marcin Zukowski",
+      "aliases": [
+        "Zukowski"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Jay Kreps",
+      "aliases": [
+        "Kreps"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Neha Narkhede",
+      "aliases": [
+        "Narkhede"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Jun Rao",
+      "aliases": [
+        "Rao"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Shay Banon",
+      "aliases": [
+        "Banon"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Dwight Merriman",
+      "aliases": [
+        "Merriman"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Eliot Horowitz",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Kevin Ryan",
+      "aliases": [
+        "Ryan"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Ben Uretsky",
+      "aliases": [
+        "Uretsky"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Moisey Uretsky",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Mark Shuttleworth",
+      "aliases": [
+        "Shuttleworth"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Marc Ewing",
+      "aliases": [
+        "Ewing"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Bob Young",
+      "aliases": [
+        "Young"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Matt Mullenweg",
+      "aliases": [
+        "Mullenweg"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "David Heinemeier Hansson",
+      "aliases": [
+        "dhh",
+        "heinemeier hansson",
+        "Hansson"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Jason Fried",
+      "aliases": [
+        "Fried"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "David Karp",
+      "aliases": [
+        "Karp"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Ben Silbermann",
+      "aliases": [
+        "Silbermann"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Evan Sharp",
+      "aliases": [
+        "Sharp"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Paul Sciarra",
+      "aliases": [
+        "Sciarra"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Jan Koum",
+      "aliases": [
+        "Koum"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Brian Acton",
+      "aliases": [
+        "Acton"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Pavel Durov",
+      "aliases": [
+        "Durov"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Nikolai Durov",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Moxie Marlinspike",
+      "aliases": [
+        "Marlinspike"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Jason Citron",
+      "aliases": [
+        "Citron"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Stanislav Vishnevskiy",
+      "aliases": [
+        "stan vishnevskiy",
+        "Vishnevskiy"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Eric Yuan",
+      "aliases": [
+        "Yuan"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Niklas Zennström",
+      "aliases": [
+        "niklas zennstrom",
+        "Zennström"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Janus Friis",
+      "aliases": [
+        "Friis"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Zhang Yiming",
+      "aliases": [
+        "yiming zhang",
+        "yiming"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Liang Rubo",
+      "aliases": [
+        "Rubo"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Alex Zhu",
+      "aliases": [
+        "Zhu"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Pony Ma",
+      "aliases": [
+        "ma huateng"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Robin Li",
+      "aliases": [
+        "li yanhong",
+        "Li"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Lei Jun",
+      "aliases": [
+        "Jun"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Ren Zhengfei",
+      "aliases": [
+        "Zhengfei"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Liu Chuanzhi",
+      "aliases": [
+        "Chuanzhi"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Richard Liu",
+      "aliases": [
+        "liu qiangdong",
+        "Liu"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Colin Huang",
+      "aliases": [
+        "huang zheng"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Wang Xing",
+      "aliases": [
+        "Xing"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Frank Wang",
+      "aliases": [
+        "wang tao"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Su Hua",
+      "aliases": [
+        "Hua"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Masayoshi Son",
+      "aliases": [
+        "Son"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Hiroshi Mikitani",
+      "aliases": [
+        "Mikitani"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Masaru Ibuka",
+      "aliases": [
+        "Ibuka"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Akio Morita",
+      "aliases": [
+        "Morita"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Fusajiro Yamauchi",
+      "aliases": [
+        "Yamauchi"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Lee Byung-chul",
+      "aliases": [
+        "Byung-chul"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Terry Gou",
+      "aliases": [
+        "Gou"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Stan Shih",
+      "aliases": [
+        "Shih"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Cher Wang",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Jonney Shih",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "N. R. Narayana Murthy",
+      "aliases": [
+        "narayana murthy",
+        "murthy"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Nandan Nilekani",
+      "aliases": [
+        "Nilekani"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Shiv Nadar",
+      "aliases": [
+        "Nadar"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Sachin Bansal",
+      "aliases": [
+        "Bansal"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Binny Bansal",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Vijay Shekhar Sharma",
+      "aliases": [
+        "Sharma"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Sridhar Vembu",
+      "aliases": [
+        "Vembu"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Marcos Galperin",
+      "aliases": [
+        "Galperin"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "David Vélez",
+      "aliases": [
+        "david velez",
+        "Vélez"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Anthony Tan",
+      "aliases": [
+        "Tan"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Forrest Li",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Demis Hassabis",
+      "aliases": [
+        "Hassabis"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Shane Legg",
+      "aliases": [
+        "Legg"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Mustafa Suleyman",
+      "aliases": [
+        "Suleyman"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Dario Amodei",
+      "aliases": [
+        "Amodei"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Daniela Amodei",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Jared Kaplan",
+      "aliases": [
+        "Kaplan"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Jack Clark",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Tom Brown",
+      "aliases": [
+        "Brown"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Chris Olah",
+      "aliases": [
+        "Olah"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Sam McCandlish",
+      "aliases": [
+        "McCandlish"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Greg Brockman",
+      "aliases": [
+        "Brockman"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Ilya Sutskever",
+      "aliases": [
+        "Sutskever"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Wojciech Zaremba",
+      "aliases": [
+        "Zaremba"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "John Schulman",
+      "aliases": [
+        "Schulman"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Andrej Karpathy",
+      "aliases": [
+        "Karpathy"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Mira Murati",
+      "aliases": [
+        "Murati"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Aravind Srinivas",
+      "aliases": [
+        "Srinivas"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Arthur Mensch",
+      "aliases": [
+        "Mensch"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Guillaume Lample",
+      "aliases": [
+        "Lample"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Timothée Lacroix",
+      "aliases": [
+        "timothee lacroix",
+        "Lacroix"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Aidan Gomez",
+      "aliases": [
+        "Gomez"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Clément Delangue",
+      "aliases": [
+        "clement delangue",
+        "clem delangue",
+        "Delangue"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Julien Chaumond",
+      "aliases": [
+        "Chaumond"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Thomas Wolf",
+      "aliases": [
+        "Wolf"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Alexandr Wang",
+      "aliases": [
+        "alexander wang"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Lucy Guo",
+      "aliases": [
+        "Guo"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Emad Mostaque",
+      "aliases": [
+        "Mostaque"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "David Holz",
+      "aliases": [
+        "Holz"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Liang Wenfeng",
+      "aliases": [
+        "Wenfeng"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Noam Shazeer",
+      "aliases": [
+        "Shazeer"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Fei-Fei Li",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Michael Truell",
+      "aliases": [
+        "Truell"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Palmer Luckey",
+      "aliases": [
+        "Luckey"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Brendan Iribe",
+      "aliases": [
+        "Iribe"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Alex Karp",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Joe Lonsdale",
+      "aliases": [
+        "Lonsdale"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Stephen Cohen",
+      "aliases": [
+        "Cohen"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Tim Sweeney",
+      "aliases": [
+        "Sweeney"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "John Carmack",
+      "aliases": [
+        "Carmack"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "John Romero",
+      "aliases": [
+        "Romero"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Tom Hall",
+      "aliases": [
+        "Hall"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Adrian Carmack",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Mike Morhaime",
+      "aliases": [
+        "Morhaime"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Allen Adham",
+      "aliases": [
+        "Adham"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Frank Pearce",
+      "aliases": [
+        "Pearce"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Trip Hawkins",
+      "aliases": [
+        "Hawkins"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "David Crane",
+      "aliases": [
+        "Crane"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Sid Meier",
+      "aliases": [
+        "Meier"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Bill Stealey",
+      "aliases": [
+        "Stealey"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Will Wright",
+      "aliases": [
+        "Wright"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Jeff Braun",
+      "aliases": [
+        "Braun"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Peter Molyneux",
+      "aliases": [
+        "Molyneux"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Ken Williams",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Roberta Williams",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Mike Harrington",
+      "aliases": [
+        "Harrington"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "David Baszucki",
+      "aliases": [
+        "Baszucki"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Erik Cassel",
+      "aliases": [
+        "Cassel"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Markus Persson",
+      "aliases": [
+        "notch",
+        "Persson"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Carl Manneh",
+      "aliases": [
+        "Manneh"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Jakob Porser",
+      "aliases": [
+        "Porser"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Mark Pincus",
+      "aliases": [
+        "Pincus"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "David Helgason",
+      "aliases": [
+        "Helgason"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Nicholas Francis",
+      "aliases": [
+        "Francis"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Joachim Ante",
+      "aliases": [
+        "Ante"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Yves Guillemot",
+      "aliases": [
+        "Guillemot"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Sam Houser",
+      "aliases": [
+        "Houser"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Dan Houser",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Ilkka Paananen",
+      "aliases": [
+        "Paananen"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Min-Liang Tan",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Melanie Perkins",
+      "aliases": [
+        "Perkins"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Cliff Obrecht",
+      "aliases": [
+        "Obrecht"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Cameron Adams",
+      "aliases": [
+        "Adams"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Dylan Field",
+      "aliases": [
+        "Field"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Evan Wallace",
+      "aliases": [
+        "Wallace"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Ivan Zhao",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Vlad Tenev",
+      "aliases": [
+        "vladimir tenev",
+        "Tenev"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Baiju Bhatt",
+      "aliases": [
+        "Bhatt"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Brian Armstrong",
+      "aliases": [
+        "Armstrong"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Fred Ehrsam",
+      "aliases": [
+        "Ehrsam"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Changpeng Zhao",
+      "aliases": [
+        "cz",
+        "zhao"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Sam Bankman-Fried",
+      "aliases": [
+        "sbf",
+        "bankman fried"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Gary Wang",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Vitalik Buterin",
+      "aliases": [
+        "Buterin"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Charles Hoskinson",
+      "aliases": [
+        "Hoskinson"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Joseph Lubin",
+      "aliases": [
+        "Lubin"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Jed McCaleb",
+      "aliases": [
+        "McCaleb"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Tony Fadell",
+      "aliases": [
+        "Fadell"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Matt Rogers",
+      "aliases": [
+        "Rogers"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Andy Rubin",
+      "aliases": [
+        "Rubin"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Rich Miner",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Jeff Hawkins",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Donna Dubinsky",
+      "aliases": [
+        "Dubinsky"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Mike Lazaridis",
+      "aliases": [
+        "Lazaridis"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Jim Balsillie",
+      "aliases": [
+        "Balsillie"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Carl Pei",
+      "aliases": [
+        "Pei"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Pete Lau",
+      "aliases": [
+        "Lau"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "James Dyson",
+      "aliases": [
+        "Dyson"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Whitney Wolfe Herd",
+      "aliases": [
+        "whitney wolfe",
+        "Herd"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Sean Rad",
+      "aliases": [
+        "Rad"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Justin Mateen",
+      "aliases": [
+        "Mateen"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Logan Green",
+      "aliases": [
+        "Green"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "John Zimmer",
+      "aliases": [
+        "Zimmer"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Tony Xu",
+      "aliases": [
+        "Xu"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Stanley Tang",
+      "aliases": [
+        "Tang"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Andy Fang",
+      "aliases": [
+        "Fang"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Apoorva Mehta",
+      "aliases": [
+        "Mehta"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Max Mullen",
+      "aliases": [
+        "Mullen"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Justin Kan",
+      "aliases": [
+        "Kan"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Emmett Shear",
+      "aliases": [
+        "Shear"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Michael Seibel",
+      "aliases": [
+        "Seibel"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Kyle Vogt",
+      "aliases": [
+        "Vogt"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Elizabeth Holmes",
+      "aliases": [
+        "Holmes"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Adam Neumann",
+      "aliases": [
+        "Neumann"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Anne Wojcicki",
+      "aliases": [
+        "Wojcicki"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Jeremy Stoppelman",
+      "aliases": [
+        "Stoppelman"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Dennis Crowley",
+      "aliases": [
+        "Crowley"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Luis von Ahn",
+      "aliases": [
+        "Ahn"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Severin Hacker",
+      "aliases": [
+        "Hacker"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Sal Khan",
+      "aliases": [
+        "salman khan",
+        "Khan"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Andrew Ng",
+      "aliases": [
+        "Ng"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Daphne Koller",
+      "aliases": [
+        "Koller"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Sebastian Thrun",
+      "aliases": [
+        "Thrun"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Eugene Kaspersky",
+      "aliases": [
+        "yevgeny kaspersky",
+        "Kaspersky"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Natalya Kaspersky",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "John McAfee",
+      "aliases": [
+        "McAfee"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Gary Hendrix",
+      "aliases": [
+        "Hendrix"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Peter Norton",
+      "aliases": [
+        "Norton"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "George Kurtz",
+      "aliases": [
+        "Kurtz"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Dmitri Alperovitch",
+      "aliases": [
+        "Alperovitch"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Nir Zuk",
+      "aliases": [
+        "Zuk"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Gil Shwed",
+      "aliases": [
+        "Shwed"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Marius Nacht",
+      "aliases": [
+        "Nacht"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Assaf Rappaport",
+      "aliases": [
+        "Rappaport"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Kevin Mandia",
+      "aliases": [
+        "Mandia"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Phil Zimmermann",
+      "aliases": [
+        "Zimmermann"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Ladar Levison",
+      "aliases": [
+        "Levison"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Andy Yen",
+      "aliases": [
+        "Yen"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Gabriel Weinberg",
+      "aliases": [
+        "Weinberg"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Brendan Eich",
+      "aliases": [
+        "Eich"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Mitchell Baker",
+      "aliases": [
+        "Baker"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Arkady Volozh",
+      "aliases": [
+        "Volozh"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Ilya Segalovich",
+      "aliases": [
+        "Segalovich"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Stephen Wolfram",
+      "aliases": [
+        "Wolfram"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Cleve Moler",
+      "aliases": [
+        "Moler"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Jack Little",
+      "aliases": [
+        "Little"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Jim Goodnight",
+      "aliases": [
+        "Goodnight"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Hasso Plattner",
+      "aliases": [
+        "Plattner"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Dietmar Hopp",
+      "aliases": [
+        "Hopp"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Klaus Tschira",
+      "aliases": [
+        "Tschira"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Hans-Werner Hector",
+      "aliases": [
+        "Hector"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Claus Wellenreuther",
+      "aliases": [
+        "Wellenreuther"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Xavier Niel",
+      "aliases": [
+        "Niel"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Octave Klaba",
+      "aliases": [
+        "Klaba"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Oliver Samwer",
+      "aliases": [
+        "Samwer"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Tim Berners-Lee",
+      "aliases": [
+        "berners lee"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Jimmy Wales",
+      "aliases": [
+        "Wales"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Larry Sanger",
+      "aliases": [
+        "Sanger"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Brewster Kahle",
+      "aliases": [
+        "Kahle"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Bre Pettis",
+      "aliases": [
+        "Pettis"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Eben Upton",
+      "aliases": [
+        "Upton"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Limor Fried",
+      "aliases": [
+        "ladyada"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Nathan Seidle",
+      "aliases": [
+        "Seidle"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Massimo Banzi",
+      "aliases": [
+        "Banzi"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Rony Abovitz",
+      "aliases": [
+        "Abovitz"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Trip Adler",
+      "aliases": [
+        "Adler"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Hosain Rahman",
+      "aliases": [
+        "Rahman"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "James Park",
+      "aliases": [
+        "Park"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Eric Friedman",
+      "aliases": [
+        "Friedman"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Nick Woodman",
+      "aliases": [
+        "Woodman"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Eric Migicovsky",
+      "aliases": [
+        "Migicovsky"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Jyoti Bansal",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Bipul Sinha",
+      "aliases": [
+        "Sinha"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Todd McKinnon",
+      "aliases": [
+        "McKinnon"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Frederic Kerrest",
+      "aliases": [
+        "Kerrest"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Evan You",
+      "aliases": [
+        "You"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Ryan Dahl",
+      "aliases": [
+        "Dahl"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Isaac Schlueter",
+      "aliases": [
+        "isaac z schlueter",
+        "Schlueter"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Laurie Voss",
+      "aliases": [
+        "Voss"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Jarred Sumner",
+      "aliases": [
+        "Sumner"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Charlie Marsh",
+      "aliases": [
+        "Marsh"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Paul Copplestone",
+      "aliases": [
+        "Copplestone"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Ant Wilson",
+      "aliases": [
+        "Wilson"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "James Tamplin",
+      "aliases": [
+        "Tamplin"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Andrew Lee",
+      "aliases": [
+        "Lee"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Amjad Masad",
+      "aliases": [
+        "Masad"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Anton Osika",
+      "aliases": [
+        "Osika"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Zach Lloyd",
+      "aliases": [
+        "Lloyd"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Nat Friedman",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Miguel de Icaza",
+      "aliases": [
+        "Icaza"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Sergey Dmitriev",
+      "aliases": [
+        "Dmitriev"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Howie Liu",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Eoghan McCabe",
+      "aliases": [
+        "McCabe"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Des Traynor",
+      "aliases": [
+        "Traynor"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Mathilde Collin",
+      "aliases": [
+        "Collin"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Christina Cacioppo",
+      "aliases": [
+        "Cacioppo"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Peter Reinhardt",
+      "aliases": [
+        "Reinhardt"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Ilya Volodarsky",
+      "aliases": [
+        "Volodarsky"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Suhail Doshi",
+      "aliases": [
+        "Doshi"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Dharmesh Shah",
+      "aliases": [
+        "Shah"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Brian Halligan",
+      "aliases": [
+        "Halligan"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Ben Chestnut",
+      "aliases": [
+        "Chestnut"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Rand Fishkin",
+      "aliases": [
+        "Fishkin"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Anthony Casalena",
+      "aliases": [
+        "Casalena"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Avishai Abrahami",
+      "aliases": [
+        "Abrahami"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Kevin Rose",
+      "aliases": [
+        "Rose"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Jay Adelson",
+      "aliases": [
+        "Adelson"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Om Malik",
+      "aliases": [
+        "Malik"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Michael Arrington",
+      "aliases": [
+        "Arrington"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Jim Kimsey",
+      "aliases": [
+        "Kimsey"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Steve Case",
+      "aliases": [
+        "Case"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Marc Seriff",
+      "aliases": [
+        "Seriff"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Mark Cuban",
+      "aliases": [
+        "Cuban"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Todd Wagner",
+      "aliases": [
+        "Wagner"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Jay Walker",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Rich Barton",
+      "aliases": [
+        "Barton"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Lloyd Frink",
+      "aliases": [
+        "Frink"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Tony Hsieh",
+      "aliases": [
+        "Hsieh"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Nick Swinmurn",
+      "aliases": [
+        "Swinmurn"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Niraj Shah",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Philip Rosedale",
+      "aliases": [
+        "Rosedale"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Mark Spencer",
+      "aliases": [
+        "Spencer"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "William Shockley",
+      "aliases": [
+        "Shockley"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Arnold Beckman",
+      "aliases": [
+        "Beckman"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Eugene Kleiner",
+      "aliases": [
+        "Kleiner"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Jay Last",
+      "aliases": [
+        "Last"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Jean Hoerni",
+      "aliases": [
+        "Hoerni"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Sheldon Roberts",
+      "aliases": [
+        "Roberts"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Victor Grinich",
+      "aliases": [
+        "Grinich"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Julius Blank",
+      "aliases": [
+        "Blank"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Alexander Graham Bell",
+      "aliases": [
+        "graham bell",
+        "Bell"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Thomas Edison",
+      "aliases": [
+        "Edison"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Guglielmo Marconi",
+      "aliases": [
+        "Marconi"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Gerard Philips",
+      "aliases": [
+        "Philips"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Werner von Siemens",
+      "aliases": [
+        "von siemens",
+        "siemens"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Konosuke Matsushita",
+      "aliases": [
+        "matsushita"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Ross Freeman",
+      "aliases": [
+        "Freeman"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Bernard Vonderschmitt",
+      "aliases": [
+        "Vonderschmitt"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Rodrigo Liang",
+      "aliases": [
+        "Liang"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Andrew Feldman",
+      "aliases": [
+        "Feldman"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Jonathan Ross",
+      "aliases": [
+        "Ross"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Nigel Toon",
+      "aliases": [
+        "Toon"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Simon Knowles",
+      "aliases": [
+        "Knowles"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Ljubisa Bajic",
+      "aliases": [
+        "Bajic"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "T. J. Rodgers",
+      "aliases": [
+        "Rodgers"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Wilfred Corrigan",
+      "aliases": [
+        "Corrigan"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Finis Conner",
+      "aliases": [
+        "Conner"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Alan Shugart",
+      "aliases": [
+        "al shugart",
+        "Shugart"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Kwok-Yuen Ho",
+      "aliases": [
+        "ky ho",
+        "Ho"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Joe Liemandt",
+      "aliases": [
+        "Liemandt"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Travis VanderZanden",
+      "aliases": [
+        "VanderZanden"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Bastian Lehmann",
+      "aliases": [
+        "Lehmann"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Sebastian Siemiatkowski",
+      "aliases": [
+        "Siemiatkowski"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Nikolay Storonsky",
+      "aliases": [
+        "nik storonsky",
+        "Storonsky"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Vlad Yatsenko",
+      "aliases": [
+        "Yatsenko"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Taavet Hinrikus",
+      "aliases": [
+        "Hinrikus"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Kristo Käärmann",
+      "aliases": [
+        "kristo kaarmann",
+        "Käärmann"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Tom Blomfield",
+      "aliases": [
+        "Blomfield"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Pieter van der Does",
+      "aliases": [
+        "Does"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Markus Villig",
+      "aliases": [
+        "Villig"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Jack Conte",
+      "aliases": [
+        "Conte"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Sam Yam",
+      "aliases": [
+        "Yam"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Perry Chen",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Danae Ringelmann",
+      "aliases": [
+        "Ringelmann"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Bob Parsons",
+      "aliases": [
+        "Parsons"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Trevor Milton",
+      "aliases": [
+        "Milton"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "JB Straubel",
+      "aliases": [
+        "jeffrey straubel",
+        "Straubel"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Martin Eberhard",
+      "aliases": [
+        "Eberhard"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Marc Tarpenning",
+      "aliases": [
+        "Tarpenning"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "RJ Scaringe",
+      "aliases": [
+        "Scaringe"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Peter Beck",
+      "aliases": [
+        "Beck"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Tom Mueller",
+      "aliases": [
+        "Mueller"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Brett Adcock",
+      "aliases": [
+        "Adcock"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Marc Raibert",
+      "aliases": [
+        "Raibert"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Colin Angle",
+      "aliases": [
+        "Angle"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Rodney Brooks",
+      "aliases": [
+        "Brooks"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Helen Greiner",
+      "aliases": [
+        "Greiner"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Tan Hooi Ling",
+      "aliases": [
+        "hooi ling tan",
+        "Ling"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Nadiem Makarim",
+      "aliases": [
+        "Makarim"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "William Tanuwijaya",
+      "aliases": [
+        "Tanuwijaya"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Judith Faulkner",
+      "aliases": [
+        "judy faulkner",
+        "Faulkner"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Diane Greene",
+      "aliases": [
+        "Greene"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Mendel Rosenblum",
+      "aliases": [
+        "Rosenblum"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Scott Devine",
+      "aliases": [
+        "Devine"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Edward Wang",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Edouard Bugnion",
+      "aliases": [
+        "Bugnion"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Dave Hitz",
+      "aliases": [
+        "Hitz"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "James Lau",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Michael Malcolm",
+      "aliases": [
+        "Malcolm"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Dheeraj Pandey",
+      "aliases": [
+        "Pandey"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "John Colgrove",
+      "aliases": [
+        "Colgrove"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Dick Egan",
+      "aliases": [
+        "richard egan",
+        "Egan"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Roger Marino",
+      "aliases": [
+        "Marino"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Rod Canion",
+      "aliases": [
+        "Canion"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Jim Harris",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Bill Murto",
+      "aliases": [
+        "Murto"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Ted Waitt",
+      "aliases": [
+        "Waitt"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Mike Hammond",
+      "aliases": [
+        "Hammond"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Ed Roberts",
+      "aliases": [
+        "h edward roberts"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Forrest Mims",
+      "aliases": [
+        "Mims"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "George Morrow",
+      "aliases": [
+        "Morrow"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Steve Shirley",
+      "aliases": [
+        "stephanie shirley",
+        "dame stephanie shirley",
+        "Shirley"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Charles Simonyi",
+      "aliases": [
+        "Simonyi"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Federico Faggin",
+      "aliases": [
+        "Faggin"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Ralph Ungermann",
+      "aliases": [
+        "Ungermann"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Hideo Kojima",
+      "aliases": [
+        "Kojima"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Masafumi Miyamoto",
+      "aliases": [
+        "Miyamoto"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Kenzo Tsujimoto",
+      "aliases": [
+        "Tsujimoto"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Kagemasa Kozuki",
+      "aliases": [
+        "Kozuki"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Michael Kogan",
+      "aliases": [
+        "Kogan"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Masaya Nakamura",
+      "aliases": [
+        "Nakamura"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Satoshi Tajiri",
+      "aliases": [
+        "Tajiri"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Ray Muzyka",
+      "aliases": [
+        "Muzyka"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Greg Zeschuk",
+      "aliases": [
+        "Zeschuk"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Augustine Yip",
+      "aliases": [
+        "Yip"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Christopher Weaver",
+      "aliases": [
+        "Weaver"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Feargus Urquhart",
+      "aliases": [
+        "Urquhart"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Brian Fargo",
+      "aliases": [
+        "Fargo"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Marcin Iwiński",
+      "aliases": [
+        "marcin iwinski",
+        "Iwiński"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Michał Kiciński",
+      "aliases": [
+        "michal kicinski",
+        "Kiciński"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Swen Vincke",
+      "aliases": [
+        "Vincke"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Cevat Yerli",
+      "aliases": [
+        "Yerli"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Brandon Beck",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Marc Merrill",
+      "aliases": [
+        "Merrill"
+      ],
+      "prior": 0.0004
+    }
+  ],
+  "pearl": "Ronald Wayne",
+  "sources": [
+    "Wikipedia: List of company founders",
+    "Company histories"
+  ],
+  "funFact": "Ronald Wayne sold his 10 percent share of Apple for 800 dollars in 1976.",
+  "track": "tech"
+}

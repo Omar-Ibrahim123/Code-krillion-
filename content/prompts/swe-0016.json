@@ -1,0 +1,379 @@
+{
+  "id": "swe-0016",
+  "text": "Name a cloud provider",
+  "category": "cloud-devops",
+  "difficulty": "medium",
+  "answerKind": "cloud-provider",
+  "validationRules": "A company or platform that rents compute, storage or hosting as a public cloud, IaaS or PaaS service. Individual products of a provider (EC2, S3) and on-premises software do not count.",
+  "forbidden": [
+    "cloud",
+    "provider",
+    "cloud provider",
+    "server"
+  ],
+  "seedAnswers": [
+    {
+      "canonical": "AWS",
+      "aliases": [
+        "amazon web services",
+        "amazon"
+      ],
+      "prior": 0.304
+    },
+    {
+      "canonical": "Microsoft Azure",
+      "aliases": [
+        "azure",
+        "msft azure"
+      ],
+      "prior": 0.1824
+    },
+    {
+      "canonical": "Google Cloud",
+      "aliases": [
+        "gcp",
+        "google cloud platform",
+        "google"
+      ],
+      "prior": 0.152
+    },
+    {
+      "canonical": "IBM Cloud",
+      "aliases": [
+        "ibm",
+        "bluemix",
+        "softlayer"
+      ],
+      "prior": 0.0203
+    },
+    {
+      "canonical": "Oracle Cloud",
+      "aliases": [
+        "oci",
+        "oracle cloud infrastructure",
+        "oracle"
+      ],
+      "prior": 0.0203
+    },
+    {
+      "canonical": "Alibaba Cloud",
+      "aliases": [
+        "aliyun",
+        "alibaba"
+      ],
+      "prior": 0.0152
+    },
+    {
+      "canonical": "DigitalOcean",
+      "aliases": [
+        "do"
+      ],
+      "prior": 0.0405
+    },
+    {
+      "canonical": "Linode",
+      "aliases": [
+        "akamai",
+        "akamai cloud",
+        "akamai connected cloud"
+      ],
+      "prior": 0.0152
+    },
+    {
+      "canonical": "Vultr",
+      "aliases": [],
+      "prior": 0.0061
+    },
+    {
+      "canonical": "Hetzner",
+      "aliases": [],
+      "prior": 0.0101
+    },
+    {
+      "canonical": "OVHcloud",
+      "aliases": [
+        "ovh"
+      ],
+      "prior": 0.0061
+    },
+    {
+      "canonical": "Heroku",
+      "aliases": [],
+      "prior": 0.0203
+    },
+    {
+      "canonical": "Cloudflare",
+      "aliases": [],
+      "prior": 0.0152
+    },
+    {
+      "canonical": "Vercel",
+      "aliases": [],
+      "prior": 0.0101
+    },
+    {
+      "canonical": "Netlify",
+      "aliases": [],
+      "prior": 0.0061
+    },
+    {
+      "canonical": "Fly.io",
+      "aliases": [
+        "fly"
+      ],
+      "prior": 0.003
+    },
+    {
+      "canonical": "Render",
+      "aliases": [],
+      "prior": 0.002
+    },
+    {
+      "canonical": "Railway",
+      "aliases": [],
+      "prior": 0.002
+    },
+    {
+      "canonical": "Scaleway",
+      "aliases": [],
+      "prior": 0.001
+    },
+    {
+      "canonical": "Tencent Cloud",
+      "aliases": [],
+      "prior": 0.002
+    },
+    {
+      "canonical": "Huawei Cloud",
+      "aliases": [],
+      "prior": 0.001
+    },
+    {
+      "canonical": "Baidu AI Cloud",
+      "aliases": [
+        "baidu cloud"
+      ],
+      "prior": 0.001
+    },
+    {
+      "canonical": "Rackspace",
+      "aliases": [],
+      "prior": 0.002
+    },
+    {
+      "canonical": "SAP Business Technology Platform",
+      "aliases": [
+        "sap btp"
+      ],
+      "prior": 0.001
+    },
+    {
+      "canonical": "Backblaze",
+      "aliases": [
+        "backblaze b2"
+      ],
+      "prior": 0.001
+    },
+    {
+      "canonical": "Wasabi",
+      "aliases": [],
+      "prior": 0.001
+    },
+    {
+      "canonical": "UpCloud",
+      "aliases": [],
+      "prior": 0.001
+    },
+    {
+      "canonical": "Kamatera",
+      "aliases": [],
+      "prior": 0.001
+    },
+    {
+      "canonical": "Contabo",
+      "aliases": [],
+      "prior": 0.001
+    },
+    {
+      "canonical": "Exoscale",
+      "aliases": [],
+      "prior": 0.001
+    },
+    {
+      "canonical": "CoreWeave",
+      "aliases": [],
+      "prior": 0.001
+    },
+    {
+      "canonical": "Lambda",
+      "aliases": [
+        "lambda labs"
+      ],
+      "prior": 0.001
+    },
+    {
+      "canonical": "Paperspace",
+      "aliases": [],
+      "prior": 0.001
+    },
+    {
+      "canonical": "Equinix Metal",
+      "aliases": [],
+      "prior": 0.001
+    },
+    {
+      "canonical": "Firebase",
+      "aliases": [],
+      "prior": 0.003
+    },
+    {
+      "canonical": "Supabase",
+      "aliases": [],
+      "prior": 0.001
+    },
+    {
+      "canonical": "Fastly",
+      "aliases": [],
+      "prior": 0.001
+    },
+    {
+      "canonical": "Yandex Cloud",
+      "aliases": [],
+      "prior": 0.001
+    },
+    {
+      "canonical": "Naver Cloud",
+      "aliases": [],
+      "prior": 0.001
+    },
+    {
+      "canonical": "Joyent",
+      "aliases": [],
+      "prior": 0.001
+    },
+    {
+      "canonical": "Engine Yard",
+      "aliases": [],
+      "prior": 0.001
+    },
+    {
+      "canonical": "PythonAnywhere",
+      "aliases": [],
+      "prior": 0.001
+    },
+    {
+      "canonical": "Deno Deploy",
+      "aliases": [],
+      "prior": 0.001
+    },
+    {
+      "canonical": "Civo",
+      "aliases": [],
+      "prior": 0.001
+    },
+    {
+      "canonical": "Northflank",
+      "aliases": [],
+      "prior": 0.001
+    },
+    {
+      "canonical": "Koyeb",
+      "aliases": [],
+      "prior": 0.001
+    },
+    {
+      "canonical": "Salesforce",
+      "aliases": [
+        "salesforce platform"
+      ],
+      "prior": 0.001
+    },
+    {
+      "canonical": "Hostinger",
+      "aliases": [],
+      "prior": 0.001
+    },
+    {
+      "canonical": "IONOS",
+      "aliases": [],
+      "prior": 0.001
+    },
+    {
+      "canonical": "Kinsta",
+      "aliases": [],
+      "prior": 0.001
+    },
+    {
+      "canonical": "Leaseweb",
+      "aliases": [],
+      "prior": 0.001
+    },
+    {
+      "canonical": "Packet",
+      "aliases": [],
+      "prior": 0.001
+    },
+    {
+      "canonical": "Atlantic.Net",
+      "aliases": [],
+      "prior": 0.001
+    },
+    {
+      "canonical": "Hivelocity",
+      "aliases": [],
+      "prior": 0.001
+    },
+    {
+      "canonical": "Clever Cloud",
+      "aliases": [],
+      "prior": 0.001
+    },
+    {
+      "canonical": "Platform.sh",
+      "aliases": [],
+      "prior": 0.001
+    },
+    {
+      "canonical": "Cloudways",
+      "aliases": [],
+      "prior": 0.001
+    },
+    {
+      "canonical": "Modal",
+      "aliases": [],
+      "prior": 0.001
+    },
+    {
+      "canonical": "RunPod",
+      "aliases": [],
+      "prior": 0.001
+    },
+    {
+      "canonical": "Replicate",
+      "aliases": [],
+      "prior": 0.001
+    },
+    {
+      "canonical": "Together AI",
+      "aliases": [],
+      "prior": 0.001
+    },
+    {
+      "canonical": "Nebius",
+      "aliases": [],
+      "prior": 0.001
+    },
+    {
+      "canonical": "Crusoe",
+      "aliases": [],
+      "prior": 0.001
+    }
+  ],
+  "pearl": "Rackspace",
+  "sources": [
+    "Gartner Magic Quadrant for Cloud Infrastructure",
+    "Wikipedia: Cloud computing"
+  ],
+  "funFact": "OpenStack began in 2010 as a joint project between Rackspace and NASA.",
+  "retired": true
+}

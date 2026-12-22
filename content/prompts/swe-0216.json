@@ -1,0 +1,905 @@
+{
+  "id": "swe-0216",
+  "text": "Name somewhere to store files online",
+  "category": "cloud-devops",
+  "difficulty": "easy",
+  "answerKind": "file-storage",
+  "validationRules": "A service, product or tool used to store, sync, back up, host or share files over the internet, for consumers or developers, current or shut down.",
+  "forbidden": [
+    "cloud",
+    "the cloud",
+    "online",
+    "internet",
+    "storage"
+  ],
+  "seedAnswers": [
+    {
+      "canonical": "Google Drive",
+      "aliases": [
+        "gdrive",
+        "drive",
+        "google",
+        "google one"
+      ],
+      "prior": 0.2703
+    },
+    {
+      "canonical": "iCloud",
+      "aliases": [
+        "icloud drive",
+        "apple icloud"
+      ],
+      "prior": 0.1262
+    },
+    {
+      "canonical": "Dropbox",
+      "aliases": [],
+      "prior": 0.1262
+    },
+    {
+      "canonical": "OneDrive",
+      "aliases": [
+        "microsoft onedrive",
+        "skydrive"
+      ],
+      "prior": 0.1081
+    },
+    {
+      "canonical": "GitHub",
+      "aliases": [
+        "github releases",
+        "git lfs",
+        "gist"
+      ],
+      "prior": 0.054
+    },
+    {
+      "canonical": "Amazon S3",
+      "aliases": [
+        "s3",
+        "aws",
+        "aws s3",
+        "s3 bucket",
+        "amazon web services"
+      ],
+      "prior": 0.045
+    },
+    {
+      "canonical": "Mega",
+      "aliases": [
+        "mega.nz"
+      ],
+      "prior": 0.018
+    },
+    {
+      "canonical": "Google Photos",
+      "aliases": [],
+      "prior": 0.0135
+    },
+    {
+      "canonical": "Box",
+      "aliases": [
+        "box.com"
+      ],
+      "prior": 0.0135
+    },
+    {
+      "canonical": "SharePoint",
+      "aliases": [],
+      "prior": 0.0072
+    },
+    {
+      "canonical": "Google Docs",
+      "aliases": [],
+      "prior": 0.0072
+    },
+    {
+      "canonical": "WeTransfer",
+      "aliases": [],
+      "prior": 0.0072
+    },
+    {
+      "canonical": "MediaFire",
+      "aliases": [],
+      "prior": 0.0072
+    },
+    {
+      "canonical": "Azure Blob Storage",
+      "aliases": [
+        "azure",
+        "blob storage",
+        "azure storage",
+        "microsoft azure"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Google Cloud Storage",
+      "aliases": [
+        "gcs",
+        "google cloud"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Cloudflare R2",
+      "aliases": [
+        "r2",
+        "cloudflare"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Backblaze",
+      "aliases": [
+        "backblaze b2",
+        "b2"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Internet Archive",
+      "aliases": [
+        "archive.org",
+        "wayback machine"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Nextcloud",
+      "aliases": [
+        "owncloud"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Proton Drive",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "pCloud",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Sync.com",
+      "aliases": [
+        "sync"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Email",
+      "aliases": [
+        "gmail",
+        "email attachment",
+        "email yourself",
+        "email to yourself",
+        "outlook",
+        "hotmail"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Discord",
+      "aliases": [
+        "discord server"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Amazon Photos",
+      "aliases": [
+        "amazon drive",
+        "amazon cloud drive"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "FTP server",
+      "aliases": [
+        "ftp",
+        "sftp"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "NAS",
+      "aliases": [
+        "network attached storage",
+        "synology",
+        "home server",
+        "own server",
+        "personal server",
+        "server",
+        "qnap",
+        "self hosted server"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Megaupload",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "RapidShare",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "BitTorrent",
+      "aliases": [
+        "torrent",
+        "torrents",
+        "the pirate bay",
+        "utorrent"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Google Colab",
+      "aliases": [
+        "colab"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Google Classroom",
+      "aliases": [
+        "canvas",
+        "moodle",
+        "brightspace",
+        "learn"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Supabase",
+      "aliases": [
+        "supabase storage"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Firebase",
+      "aliases": [
+        "firebase storage",
+        "firebase cloud storage"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "DigitalOcean Spaces",
+      "aliases": [
+        "digital ocean",
+        "spaces"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Slack",
+      "aliases": [
+        "slack files",
+        "teams",
+        "microsoft teams"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Hugging Face",
+      "aliases": [
+        "hugging face hub"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Amazon Glacier",
+      "aliases": [
+        "glacier",
+        "s3 glacier"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Database",
+      "aliases": [
+        "mongodb",
+        "sql database"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Website",
+      "aliases": [
+        "web server",
+        "web hosting",
+        "own website",
+        "blog"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Notion",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "GitLab",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Bitbucket",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "SourceForge",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "IPFS",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Filecoin",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Storj",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Sia",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Arweave",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Wasabi",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "MinIO",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Tresorit",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "SpiderOak",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "IDrive",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Carbonite",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "CrashPlan",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Mozy",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "iDisk",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Syncthing",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Resilio Sync",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Seafile",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Filen",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Internxt",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Icedrive",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Koofr",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Jottacloud",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Degoo",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "TeraBox",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Baidu Netdisk",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Yandex Disk",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Mail.ru Cloud",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Zoho WorkDocs",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Egnyte",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Citrix ShareFile",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Amazon WorkDocs",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Amazon EFS",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Linode Object Storage",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Vultr Object Storage",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Hetzner Storage Box",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "OVHcloud",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Oracle Cloud Storage",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "IBM Cloud Object Storage",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Cloudinary",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "UploadThing",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Vercel Blob",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Netlify",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Heroku",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Imgur",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Flickr",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Photobucket",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Imgbb",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Pastebin",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Scribd",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "SlideShare",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Issuu",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Docsend",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Evernote",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Google Keep",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "YouTube",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Vimeo",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "SoundCloud",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Telegram",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "WhatsApp",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Send Anywhere",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Smash",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Gofile",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "File.io",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Firefox Send",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Zippyshare",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Hotfile",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "FileFactory",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Uploaded.net",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Rapidgator",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "4shared",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Megashares",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "YouSendIt",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Hightail",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Droplr",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "CloudApp",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Usenet",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Gopher",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Wormhole",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Transfer.sh",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Samsung Cloud",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Adobe Creative Cloud",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Figma",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Steam Cloud",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Kaggle",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Zenodo",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Dataverse",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Figshare",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "OSF",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Dryad",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Perforce",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "JFrog Artifactory",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Docker Hub",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "npm",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "PyPI",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "GeoCities",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Angelfire",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Tahoe-LAFS",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Ceph",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Snowflake",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Neocities",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Facebook",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Rsync.net",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Tarsnap",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "MEGAsync",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Quip",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Photobucket Pro",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "SmugMug",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Shutterfly",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Bluehost",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "GoDaddy",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Pinata",
+      "aliases": [],
+      "prior": 0.0005
+    }
+  ],
+  "pearl": "Megaupload",
+  "sources": [
+    "Written from general knowledge; not checked against a source list"
+  ],
+  "funFact": "Dropbox got its early signups from a screencast posted to Digg, full of in-jokes for Digg readers.",
+  "retired": true
+}

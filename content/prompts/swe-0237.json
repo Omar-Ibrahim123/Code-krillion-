@@ -1,0 +1,801 @@
+{
+  "id": "swe-0237",
+  "text": "Name a type of neural network, layer or AI architecture",
+  "category": "data-ai",
+  "difficulty": "hard",
+  "answerKind": "nn-type",
+  "validationRules": "A kind of neural network, a layer or block inside one, or a named architecture. Product names of chatbots do not count.",
+  "forbidden": [
+    "ai",
+    "neural network",
+    "chatgpt",
+    "network",
+    "layer",
+    "claude"
+  ],
+  "seedAnswers": [
+    {
+      "canonical": "CNN",
+      "aliases": [
+        "convolutional neural network",
+        "convolutional",
+        "convolution",
+        "convnet",
+        "convolutional network",
+        "convolutional layer",
+        "conv layer",
+        "conv",
+        "conv2d",
+        "convolutional neural networks"
+      ],
+      "prior": 0.2477
+    },
+    {
+      "canonical": "Transformer",
+      "aliases": [
+        "transformers",
+        "transformer architecture",
+        "gpt",
+        "llm",
+        "large language model",
+        "decoder only transformer"
+      ],
+      "prior": 0.1835
+    },
+    {
+      "canonical": "RNN",
+      "aliases": [
+        "recurrent neural network",
+        "recurrent",
+        "recurrent network",
+        "recurrent neural networks"
+      ],
+      "prior": 0.1101
+    },
+    {
+      "canonical": "Hidden layer",
+      "aliases": [
+        "hidden",
+        "hidden layers",
+        "middle layer"
+      ],
+      "prior": 0.0458
+    },
+    {
+      "canonical": "Input layer",
+      "aliases": [
+        "input"
+      ],
+      "prior": 0.0275
+    },
+    {
+      "canonical": "Output layer",
+      "aliases": [
+        "output"
+      ],
+      "prior": 0.0183
+    },
+    {
+      "canonical": "Feedforward neural network",
+      "aliases": [
+        "feed forward",
+        "ffn",
+        "feedforward network",
+        "ffnn",
+        "fnn"
+      ],
+      "prior": 0.0275
+    },
+    {
+      "canonical": "Perceptron",
+      "aliases": [
+        "single layer perceptron",
+        "perceptrons"
+      ],
+      "prior": 0.0275
+    },
+    {
+      "canonical": "GAN",
+      "aliases": [
+        "generative adversarial network",
+        "generative adversarial networks",
+        "gans"
+      ],
+      "prior": 0.0275
+    },
+    {
+      "canonical": "Deep neural network",
+      "aliases": [
+        "dnn",
+        "deep learning",
+        "deep network",
+        "deep neural networks"
+      ],
+      "prior": 0.0183
+    },
+    {
+      "canonical": "Multilayer perceptron",
+      "aliases": [
+        "mlp"
+      ],
+      "prior": 0.0183
+    },
+    {
+      "canonical": "LSTM",
+      "aliases": [
+        "long short term memory"
+      ],
+      "prior": 0.0183
+    },
+    {
+      "canonical": "Attention",
+      "aliases": [
+        "self attention",
+        "attention layer",
+        "attention head",
+        "multi head attention",
+        "attention mechanism",
+        "cross attention"
+      ],
+      "prior": 0.0183
+    },
+    {
+      "canonical": "Fully connected layer",
+      "aliases": [
+        "dense",
+        "dense layer",
+        "fully connected",
+        "linear layer",
+        "linear"
+      ],
+      "prior": 0.0137
+    },
+    {
+      "canonical": "Autoencoder",
+      "aliases": [
+        "encoder",
+        "decoder",
+        "encoder decoder"
+      ],
+      "prior": 0.0092
+    },
+    {
+      "canonical": "Diffusion model",
+      "aliases": [
+        "diffusion",
+        "stable diffusion",
+        "latent diffusion"
+      ],
+      "prior": 0.0092
+    },
+    {
+      "canonical": "ResNet",
+      "aliases": [
+        "residual network",
+        "residual connection",
+        "skip connection",
+        "residual",
+        "residual neural network"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "GRU",
+      "aliases": [
+        "gated recurrent unit"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Variational autoencoder",
+      "aliases": [
+        "vae"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Graph neural network",
+      "aliases": [
+        "gnn",
+        "graph convolutional network",
+        "gcn",
+        "graph attention network"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Pooling layer",
+      "aliases": [
+        "pooling",
+        "max pooling",
+        "average pooling",
+        "maxpool",
+        "global average pooling"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Softmax layer",
+      "aliases": [
+        "softmax"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Dropout layer",
+      "aliases": [
+        "dropout"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Embedding layer",
+      "aliases": [
+        "embedding",
+        "embeddings",
+        "word embedding"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Batch normalization",
+      "aliases": [
+        "batchnorm",
+        "layer norm",
+        "layer normalization",
+        "normalization layer",
+        "normalization"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Activation layer",
+      "aliases": [
+        "relu",
+        "activation function",
+        "activation",
+        "sigmoid",
+        "relu layer"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Flatten layer",
+      "aliases": [
+        "flatten"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Artificial neural network",
+      "aliases": [
+        "ann"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Mixture of experts",
+      "aliases": [
+        "moe"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Boltzmann machine",
+      "aliases": [
+        "restricted boltzmann machine",
+        "rbm",
+        "restricted boltzmann machines"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Hopfield network",
+      "aliases": [
+        "hopfield"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Kohonen map",
+      "aliases": [
+        "self organizing map",
+        "som",
+        "self-organising map"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Radial basis function network",
+      "aliases": [
+        "rbf",
+        "rbf network",
+        "radial basis function"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Spiking neural network",
+      "aliases": [
+        "snn",
+        "spiking"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Bidirectional RNN",
+      "aliases": [
+        "bidirectional lstm",
+        "bilstm",
+        "brnn"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Deep belief network",
+      "aliases": [
+        "dbn"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Siamese network",
+      "aliases": [
+        "siamese",
+        "siamese neural network"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Capsule network",
+      "aliases": [
+        "capsnet",
+        "capsule"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "U-Net",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "YOLO",
+      "aliases": [
+        "you only look once"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "AlexNet",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "VGG",
+      "aliases": [
+        "vgg16",
+        "vgg19",
+        "vggnet"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "LeNet",
+      "aliases": [
+        "lenet-5"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Inception",
+      "aliases": [
+        "googlenet",
+        "inceptionv3"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "BERT",
+      "aliases": [
+        "roberta",
+        "distilbert"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Vision Transformer",
+      "aliases": [
+        "vit"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Mamba",
+      "aliases": [
+        "state space model",
+        "ssm"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Neural Turing machine",
+      "aliases": [
+        "ntm",
+        "differentiable neural computer",
+        "dnc"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Kolmogorov-Arnold network",
+      "aliases": [
+        "kan"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Seq2seq",
+      "aliases": [
+        "sequence to sequence",
+        "seq to seq"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Physics-informed neural network",
+      "aliases": [
+        "pinn"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Deep Q-network",
+      "aliases": [
+        "dqn"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "T5",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "CLIP",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "MobileNet",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "EfficientNet",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "DenseNet",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "SqueezeNet",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Xception",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "R-CNN",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Faster R-CNN",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Mask R-CNN",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Swin Transformer",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Diffusion transformer",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Perceiver",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Reformer",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Longformer",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "RetNet",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "RWKV",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Hyena",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Jamba",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Liquid neural network",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Hypernetwork",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Echo state network",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Extreme learning machine",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Neocognitron",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "ADALINE",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Bayesian neural network",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Pointer network",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Memory network",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Highway network",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Ladder network",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Quantum neural network",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Binarized neural network",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Modular neural network",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Cerebellar model articulation controller",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "WaveNet",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Tacotron",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "StyleGAN",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "CycleGAN",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Pix2Pix",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "DCGAN",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "NeRF",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Neural ODE",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Normalizing flow",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Energy-based model",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "JEPA",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "World model",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Sparse autoencoder",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Masked autoencoder",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Denoising autoencoder",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Two-tower model",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Wide & Deep",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "DeepSets",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Temporal convolutional network",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Deconvolutional network",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Dilated convolution",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Depthwise separable convolution",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Squeeze-and-excitation block",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Positional encoding",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Unembedding layer",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Recursive neural network",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Spatial transformer",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Mixture density network",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Time delay neural network",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Elman network",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Jordan network",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Learning vector quantization",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Adapter layer",
+      "aliases": [],
+      "prior": 0.0005
+    }
+  ],
+  "pearl": "Boltzmann machine",
+  "sources": [
+    "Written from general knowledge; not checked against a source list"
+  ],
+  "funFact": "The 2017 paper that introduced transformers was called Attention Is All You Need, after the Beatles song.",
+  "track": "ai"
+}

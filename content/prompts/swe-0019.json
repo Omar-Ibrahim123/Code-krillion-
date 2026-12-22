@@ -1,0 +1,540 @@
+{
+  "id": "swe-0019",
+  "text": "Name a software design pattern",
+  "category": "design",
+  "difficulty": "easy",
+  "answerKind": "design-pattern",
+  "validationRules": "A recognized software design pattern: Gang of Four creational, structural and behavioral patterns, plus well-known architectural, enterprise, concurrency and distributed-systems patterns. Principles (SOLID, DRY) and anti-patterns do not count.",
+  "forbidden": [
+    "pattern",
+    "design pattern",
+    "design",
+    "gof"
+  ],
+  "seedAnswers": [
+    {
+      "canonical": "Singleton",
+      "aliases": [],
+      "prior": 0.2334
+    },
+    {
+      "canonical": "Factory Method",
+      "aliases": [
+        "factory",
+        "factory pattern"
+      ],
+      "prior": 0.112
+    },
+    {
+      "canonical": "Abstract Factory",
+      "aliases": [],
+      "prior": 0.028
+    },
+    {
+      "canonical": "Builder",
+      "aliases": [],
+      "prior": 0.0467
+    },
+    {
+      "canonical": "Prototype",
+      "aliases": [],
+      "prior": 0.014
+    },
+    {
+      "canonical": "Adapter",
+      "aliases": [
+        "wrapper"
+      ],
+      "prior": 0.028
+    },
+    {
+      "canonical": "Bridge",
+      "aliases": [],
+      "prior": 0.0047
+    },
+    {
+      "canonical": "Composite",
+      "aliases": [],
+      "prior": 0.0093
+    },
+    {
+      "canonical": "Decorator",
+      "aliases": [],
+      "prior": 0.0373
+    },
+    {
+      "canonical": "Facade",
+      "aliases": [
+        "façade"
+      ],
+      "prior": 0.0187
+    },
+    {
+      "canonical": "Flyweight",
+      "aliases": [],
+      "prior": 0.0056
+    },
+    {
+      "canonical": "Proxy",
+      "aliases": [],
+      "prior": 0.014
+    },
+    {
+      "canonical": "Chain of Responsibility",
+      "aliases": [],
+      "prior": 0.0056
+    },
+    {
+      "canonical": "Command",
+      "aliases": [],
+      "prior": 0.0093
+    },
+    {
+      "canonical": "Interpreter",
+      "aliases": [],
+      "prior": 0.0019
+    },
+    {
+      "canonical": "Iterator",
+      "aliases": [],
+      "prior": 0.014
+    },
+    {
+      "canonical": "Mediator",
+      "aliases": [],
+      "prior": 0.0056
+    },
+    {
+      "canonical": "Memento",
+      "aliases": [],
+      "prior": 0.0037
+    },
+    {
+      "canonical": "Observer",
+      "aliases": [
+        "listener"
+      ],
+      "prior": 0.0747
+    },
+    {
+      "canonical": "State",
+      "aliases": [],
+      "prior": 0.0075
+    },
+    {
+      "canonical": "Strategy",
+      "aliases": [
+        "policy"
+      ],
+      "prior": 0.0373
+    },
+    {
+      "canonical": "Template Method",
+      "aliases": [],
+      "prior": 0.0056
+    },
+    {
+      "canonical": "Visitor",
+      "aliases": [],
+      "prior": 0.0093
+    },
+    {
+      "canonical": "Dependency Injection",
+      "aliases": [
+        "di",
+        "inversion of control container"
+      ],
+      "prior": 0.0187
+    },
+    {
+      "canonical": "Model-View-Controller",
+      "aliases": [
+        "mvc"
+      ],
+      "prior": 0.028
+    },
+    {
+      "canonical": "Model-View-ViewModel",
+      "aliases": [
+        "mvvm"
+      ],
+      "prior": 0.0056
+    },
+    {
+      "canonical": "Model-View-Presenter",
+      "aliases": [
+        "mvp"
+      ],
+      "prior": 0.0019
+    },
+    {
+      "canonical": "Repository",
+      "aliases": [],
+      "prior": 0.0093
+    },
+    {
+      "canonical": "Unit of Work",
+      "aliases": [],
+      "prior": 0.0019
+    },
+    {
+      "canonical": "Service Locator",
+      "aliases": [],
+      "prior": 0.0019
+    },
+    {
+      "canonical": "Null Object",
+      "aliases": [],
+      "prior": 0.0019
+    },
+    {
+      "canonical": "Object Pool",
+      "aliases": [],
+      "prior": 0.0028
+    },
+    {
+      "canonical": "Lazy Initialization",
+      "aliases": [
+        "lazy loading",
+        "lazy load"
+      ],
+      "prior": 0.0019
+    },
+    {
+      "canonical": "Multiton",
+      "aliases": [],
+      "prior": 0.001
+    },
+    {
+      "canonical": "Publish-Subscribe",
+      "aliases": [
+        "pub/sub"
+      ],
+      "prior": 0.0093
+    },
+    {
+      "canonical": "Event Sourcing",
+      "aliases": [],
+      "prior": 0.0028
+    },
+    {
+      "canonical": "CQRS",
+      "aliases": [
+        "command query responsibility segregation"
+      ],
+      "prior": 0.0037
+    },
+    {
+      "canonical": "Saga",
+      "aliases": [],
+      "prior": 0.001
+    },
+    {
+      "canonical": "Circuit Breaker",
+      "aliases": [],
+      "prior": 0.0028
+    },
+    {
+      "canonical": "Active Record",
+      "aliases": [],
+      "prior": 0.0019
+    },
+    {
+      "canonical": "Data Mapper",
+      "aliases": [],
+      "prior": 0.001
+    },
+    {
+      "canonical": "Data Transfer Object",
+      "aliases": [
+        "dto"
+      ],
+      "prior": 0.0019
+    },
+    {
+      "canonical": "Specification",
+      "aliases": [],
+      "prior": 0.001
+    },
+    {
+      "canonical": "Module",
+      "aliases": [],
+      "prior": 0.0019
+    },
+    {
+      "canonical": "Mixin",
+      "aliases": [],
+      "prior": 0.0019
+    },
+    {
+      "canonical": "Fluent Interface",
+      "aliases": [],
+      "prior": 0.001
+    },
+    {
+      "canonical": "RAII",
+      "aliases": [
+        "resource acquisition is initialization"
+      ],
+      "prior": 0.001
+    },
+    {
+      "canonical": "Double-Checked Locking",
+      "aliases": [],
+      "prior": 0.001
+    },
+    {
+      "canonical": "Thread Pool",
+      "aliases": [],
+      "prior": 0.001
+    },
+    {
+      "canonical": "Producer-Consumer",
+      "aliases": [],
+      "prior": 0.0019
+    },
+    {
+      "canonical": "Reactor",
+      "aliases": [],
+      "prior": 0.001
+    },
+    {
+      "canonical": "Proactor",
+      "aliases": [],
+      "prior": 0.001
+    },
+    {
+      "canonical": "Monitor Object",
+      "aliases": [
+        "monitor"
+      ],
+      "prior": 0.001
+    },
+    {
+      "canonical": "Read-Write Lock",
+      "aliases": [],
+      "prior": 0.001
+    },
+    {
+      "canonical": "Active Object",
+      "aliases": [],
+      "prior": 0.001
+    },
+    {
+      "canonical": "Balking",
+      "aliases": [],
+      "prior": 0.001
+    },
+    {
+      "canonical": "Guarded Suspension",
+      "aliases": [],
+      "prior": 0.001
+    },
+    {
+      "canonical": "Front Controller",
+      "aliases": [],
+      "prior": 0.001
+    },
+    {
+      "canonical": "Table Data Gateway",
+      "aliases": [],
+      "prior": 0.001
+    },
+    {
+      "canonical": "Identity Map",
+      "aliases": [],
+      "prior": 0.001
+    },
+    {
+      "canonical": "Interceptor",
+      "aliases": [],
+      "prior": 0.001
+    },
+    {
+      "canonical": "Sidecar",
+      "aliases": [],
+      "prior": 0.001
+    },
+    {
+      "canonical": "Strangler Fig",
+      "aliases": [],
+      "prior": 0.001
+    },
+    {
+      "canonical": "Ambassador",
+      "aliases": [],
+      "prior": 0.001
+    },
+    {
+      "canonical": "Bulkhead",
+      "aliases": [],
+      "prior": 0.001
+    },
+    {
+      "canonical": "Backends for Frontends",
+      "aliases": [
+        "bff"
+      ],
+      "prior": 0.001
+    },
+    {
+      "canonical": "API Gateway",
+      "aliases": [],
+      "prior": 0.001
+    },
+    {
+      "canonical": "Transactional Outbox",
+      "aliases": [
+        "outbox"
+      ],
+      "prior": 0.001
+    },
+    {
+      "canonical": "Retry",
+      "aliases": [],
+      "prior": 0.001
+    },
+    {
+      "canonical": "Delegation",
+      "aliases": [],
+      "prior": 0.001
+    },
+    {
+      "canonical": "Marker Interface",
+      "aliases": [],
+      "prior": 0.001
+    },
+    {
+      "canonical": "Blackboard",
+      "aliases": [],
+      "prior": 0.001
+    },
+    {
+      "canonical": "Event Aggregator",
+      "aliases": [],
+      "prior": 0.001
+    },
+    {
+      "canonical": "Future",
+      "aliases": [
+        "promise"
+      ],
+      "prior": 0.001
+    },
+    {
+      "canonical": "Pipes and Filters",
+      "aliases": [
+        "pipeline"
+      ],
+      "prior": 0.001
+    },
+    {
+      "canonical": "Type Object",
+      "aliases": [],
+      "prior": 0.001
+    },
+    {
+      "canonical": "Servant",
+      "aliases": [],
+      "prior": 0.001
+    },
+    {
+      "canonical": "Extension Object",
+      "aliases": [],
+      "prior": 0.001
+    },
+    {
+      "canonical": "Twin",
+      "aliases": [],
+      "prior": 0.001
+    },
+    {
+      "canonical": "Value Object",
+      "aliases": [],
+      "prior": 0.001
+    },
+    {
+      "canonical": "Aggregate",
+      "aliases": [],
+      "prior": 0.001
+    },
+    {
+      "canonical": "Anti-Corruption Layer",
+      "aliases": [],
+      "prior": 0.001
+    },
+    {
+      "canonical": "Gateway",
+      "aliases": [],
+      "prior": 0.001
+    },
+    {
+      "canonical": "Registry",
+      "aliases": [],
+      "prior": 0.001
+    },
+    {
+      "canonical": "Plugin",
+      "aliases": [],
+      "prior": 0.001
+    },
+    {
+      "canonical": "Event Loop",
+      "aliases": [],
+      "prior": 0.001
+    },
+    {
+      "canonical": "Hexagonal Architecture",
+      "aliases": [
+        "ports and adapters"
+      ],
+      "prior": 0.001
+    },
+    {
+      "canonical": "Layered Architecture",
+      "aliases": [
+        "n-tier"
+      ],
+      "prior": 0.001
+    },
+    {
+      "canonical": "Microkernel",
+      "aliases": [],
+      "prior": 0.001
+    },
+    {
+      "canonical": "Rate Limiter",
+      "aliases": [
+        "throttling"
+      ],
+      "prior": 0.001
+    },
+    {
+      "canonical": "Cache-Aside",
+      "aliases": [],
+      "prior": 0.001
+    },
+    {
+      "canonical": "Scheduler",
+      "aliases": [],
+      "prior": 0.001
+    },
+    {
+      "canonical": "Leader Election",
+      "aliases": [],
+      "prior": 0.001
+    },
+    {
+      "canonical": "Sharding",
+      "aliases": [],
+      "prior": 0.001
+    }
+  ],
+  "pearl": "Flyweight",
+  "sources": [
+    "Gamma, Helm, Johnson, Vlissides: Design Patterns (1994)",
+    "Fowler: Patterns of Enterprise Application Architecture"
+  ],
+  "funFact": "Flyweight is how a text editor can show a million letters with only one object per glyph.",
+  "retired": true
+}

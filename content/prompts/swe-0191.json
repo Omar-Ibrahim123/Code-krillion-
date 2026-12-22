@@ -1,0 +1,2307 @@
+{
+  "id": "swe-0191",
+  "text": "Name a dataset or test used to train or score AI",
+  "category": "data-ai",
+  "difficulty": "hard",
+  "answerKind": "dataset",
+  "validationRules": "A named dataset, corpus, benchmark, exam or leaderboard used to train or evaluate AI models, including informal tests people run on chatbots and well-known sources of training data. Metrics (accuracy, F1) and models do not count.",
+  "forbidden": [
+    "dataset",
+    "benchmark",
+    "machine learning",
+    "data",
+    "ai",
+    "kaggle",
+    "hugging face"
+  ],
+  "seedAnswers": [
+    {
+      "canonical": "MNIST",
+      "aliases": [
+        "mnist digits",
+        "handwritten digits",
+        "modified NIST"
+      ],
+      "prior": 0.2072
+    },
+    {
+      "canonical": "ImageNet",
+      "aliases": [
+        "ILSVRC",
+        "imagenet-1k",
+        "imagenet-21k"
+      ],
+      "prior": 0.1382
+    },
+    {
+      "canonical": "CIFAR-10",
+      "aliases": [
+        "cifar"
+      ],
+      "prior": 0.0691
+    },
+    {
+      "canonical": "COCO",
+      "aliases": [
+        "MS COCO",
+        "microsoft coco",
+        "common objects in context"
+      ],
+      "prior": 0.0432
+    },
+    {
+      "canonical": "Iris",
+      "aliases": [
+        "iris flower",
+        "fisher's iris",
+        "iris flower dataset",
+        "iris dataset"
+      ],
+      "prior": 0.0432
+    },
+    {
+      "canonical": "MMLU",
+      "aliases": [
+        "massive multitask language understanding"
+      ],
+      "prior": 0.0345
+    },
+    {
+      "canonical": "SWE-bench",
+      "aliases": [
+        "software engineering bench",
+        "SWE-bench verified",
+        "SWE-bench lite"
+      ],
+      "prior": 0.0345
+    },
+    {
+      "canonical": "Titanic",
+      "aliases": [
+        "titanic dataset",
+        "titanic survivors"
+      ],
+      "prior": 0.0259
+    },
+    {
+      "canonical": "CIFAR-100",
+      "aliases": [],
+      "prior": 0.013
+    },
+    {
+      "canonical": "Fashion-MNIST",
+      "aliases": [
+        "FMNIST"
+      ],
+      "prior": 0.0104
+    },
+    {
+      "canonical": "HumanEval",
+      "aliases": [
+        "openai humaneval"
+      ],
+      "prior": 0.0104
+    },
+    {
+      "canonical": "SQuAD",
+      "aliases": [
+        "stanford question answering dataset",
+        "SQuAD 2.0",
+        "SQuAD 1.1"
+      ],
+      "prior": 0.0104
+    },
+    {
+      "canonical": "GLUE",
+      "aliases": [
+        "general language understanding evaluation"
+      ],
+      "prior": 0.0086
+    },
+    {
+      "canonical": "ARC-AGI",
+      "aliases": [
+        "ARC AGI 2",
+        "ARC-AGI-1",
+        "abstraction and reasoning corpus",
+        "ARC-AGI-3",
+        "ARC prize"
+      ],
+      "prior": 0.0104
+    },
+    {
+      "canonical": "Boston Housing",
+      "aliases": [
+        "boston house prices",
+        "boston housing prices"
+      ],
+      "prior": 0.0086
+    },
+    {
+      "canonical": "Common Crawl",
+      "aliases": [
+        "CC"
+      ],
+      "prior": 0.0086
+    },
+    {
+      "canonical": "SuperGLUE",
+      "aliases": [],
+      "prior": 0.0043
+    },
+    {
+      "canonical": "MMLU-Pro",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "MMMU",
+      "aliases": [
+        "MMMU-Pro"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "GSM8K",
+      "aliases": [
+        "grade school math",
+        "GSM"
+      ],
+      "prior": 0.006
+    },
+    {
+      "canonical": "MATH",
+      "aliases": [
+        "hendrycks math",
+        "MATH-500",
+        "competition math"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "AIME",
+      "aliases": [
+        "AIME 2024",
+        "AIME 2025"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "FrontierMath",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Humanity's Last Exam",
+      "aliases": [
+        "HLE",
+        "humanities last exam"
+      ],
+      "prior": 0.0052
+    },
+    {
+      "canonical": "GPQA",
+      "aliases": [
+        "GPQA diamond",
+        "graduate-level google-proof q&a"
+      ],
+      "prior": 0.0052
+    },
+    {
+      "canonical": "HellaSwag",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "SWAG",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "WinoGrande",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Winograd Schema Challenge",
+      "aliases": [
+        "WSC",
+        "winograd",
+        "winograd schema"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "ARC",
+      "aliases": [
+        "AI2 reasoning challenge",
+        "ARC-challenge",
+        "ARC-easy"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "BIG-bench",
+      "aliases": [
+        "beyond the imitation game",
+        "big bench hard",
+        "BBH"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "HELM",
+      "aliases": [
+        "holistic evaluation of language models"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "TruthfulQA",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "TriviaQA",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Natural Questions",
+      "aliases": [
+        "NQ",
+        "google natural questions"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "HotpotQA",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "PIQA",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "SIQA",
+      "aliases": [
+        "social iqa"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "CommonsenseQA",
+      "aliases": [
+        "csqa"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "OpenBookQA",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "BoolQ",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "DROP",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "QuAC",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "CoQA",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "RACE",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "NarrativeQA",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "MS MARCO",
+      "aliases": [
+        "marco"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "BEIR",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "MTEB",
+      "aliases": [
+        "massive text embedding benchmark"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "LAMBADA",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "MBPP",
+      "aliases": [
+        "mostly basic python problems"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "APPS",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "CodeContests",
+      "aliases": [
+        "alphacode"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "LiveCodeBench",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "BigCodeBench",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "MultiPL-E",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "EvalPlus",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Aider polyglot",
+      "aliases": [
+        "aider",
+        "aider benchmark",
+        "polyglot benchmark"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Terminal-Bench",
+      "aliases": [
+        "tbench",
+        "terminal bench 2"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "SWE-bench Pro",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "SWE-Lancer",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "SWE-bench Multimodal",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Multi-SWE-bench",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "RepoBench",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "CodeXGLUE",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "CodeSearchNet",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "The Stack",
+      "aliases": [
+        "the stack v2",
+        "bigcode the stack"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "MLE-bench",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "RE-Bench",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "PaperBench",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "tau-bench",
+      "aliases": [
+        "tau2-bench"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "GAIA",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "WebArena",
+      "aliases": [
+        "visualwebarena"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "OSWorld",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "BrowseComp",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "AgentBench",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Berkeley Function Calling Leaderboard",
+      "aliases": [
+        "BFCL",
+        "berkeley function calling"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "LMArena",
+      "aliases": [
+        "chatbot arena",
+        "lmsys",
+        "lmsys arena",
+        "chatbot arena leaderboard",
+        "lmsys chatbot arena"
+      ],
+      "prior": 0.0052
+    },
+    {
+      "canonical": "MT-Bench",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "AlpacaEval",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "IFEval",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "SimpleQA",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "SimpleBench",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "LiveBench",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "MGSM",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Global MMLU",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "C-Eval",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "CMMLU",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "MathVista",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "MMBench",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "AGIEval",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Open LLM Leaderboard",
+      "aliases": [
+        "huggingface open llm leaderboard"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Vending-Bench",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "GDPval",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "HealthBench",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "MedQA",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "PubMedQA",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "LongBench",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "RULER",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Needle in a haystack",
+      "aliases": [
+        "needle in haystack",
+        "NIAH"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "BBQ",
+      "aliases": [
+        "bias benchmark for qa"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "RealToxicityPrompts",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "HarmBench",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "StereoSet",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "MLPerf",
+      "aliases": [
+        "mlcommons"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "DAWNBench",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "The Pile",
+      "aliases": [
+        "eleutherai pile"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "C4",
+      "aliases": [
+        "colossal clean crawled corpus"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "RedPajama",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "RefinedWeb",
+      "aliases": [
+        "falcon refinedweb"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "FineWeb",
+      "aliases": [
+        "fineweb-edu"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Dolma",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "SlimPajama",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "ROOTS",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "OSCAR",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "OpenWebText",
+      "aliases": [
+        "webtext"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "BookCorpus",
+      "aliases": [
+        "toronto book corpus",
+        "books3"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "WikiText",
+      "aliases": [
+        "wikitext-103",
+        "wikitext-2"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Wikipedia",
+      "aliases": [
+        "wikipedia dump",
+        "wikipedia corpus"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Enron Email Dataset",
+      "aliases": [
+        "enron",
+        "enron corpus",
+        "enron emails"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Penn Treebank",
+      "aliases": [
+        "PTB"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Brown Corpus",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Universal Dependencies",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Text8",
+      "aliases": [
+        "enwik8",
+        "enwik9",
+        "hutter prize"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "One Billion Word",
+      "aliases": [
+        "1 billion word",
+        "LM1B",
+        "billion word benchmark"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Project Gutenberg",
+      "aliases": [
+        "gutenberg",
+        "PG-19"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Tiny Shakespeare",
+      "aliases": [
+        "shakespeare"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "TinyStories",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "IMDb Reviews",
+      "aliases": [
+        "IMDB",
+        "large movie review dataset",
+        "imdb movie reviews",
+        "imdb sentiment"
+      ],
+      "prior": 0.0104
+    },
+    {
+      "canonical": "SST",
+      "aliases": [
+        "stanford sentiment treebank",
+        "SST-2",
+        "SST-5"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Yelp Reviews",
+      "aliases": [
+        "yelp",
+        "yelp open dataset"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Amazon Reviews",
+      "aliases": [
+        "amazon product reviews"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Sentiment140",
+      "aliases": [
+        "twitter sentiment"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "AG News",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "20 Newsgroups",
+      "aliases": [
+        "twenty newsgroups",
+        "newsgroups"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Reuters-21578",
+      "aliases": [
+        "reuters",
+        "RCV1"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "TREC",
+      "aliases": [
+        "text retrieval conference"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "SNLI",
+      "aliases": [
+        "stanford natural language inference"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "MNLI",
+      "aliases": [
+        "multinli",
+        "multi-genre natural language inference"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "XNLI",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "ANLI",
+      "aliases": [
+        "adversarial nli"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "RTE",
+      "aliases": [
+        "recognizing textual entailment"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "CoLA",
+      "aliases": [
+        "corpus of linguistic acceptability"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "MRPC",
+      "aliases": [
+        "microsoft research paraphrase corpus"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "QQP",
+      "aliases": [
+        "quora question pairs",
+        "quora"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "STS-B",
+      "aliases": [
+        "STS benchmark",
+        "semantic textual similarity"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "PAWS",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "CoNLL-2003",
+      "aliases": [
+        "conll"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "OntoNotes",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "WMT",
+      "aliases": [
+        "WMT14",
+        "workshop on machine translation"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Europarl",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "FLORES",
+      "aliases": [
+        "flores-101",
+        "flores-200"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "XTREME",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "CNN/Daily Mail",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "XSum",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "SAMSum",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Gigaword",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "MultiWOZ",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Anthropic HH-RLHF",
+      "aliases": [
+        "HH-RLHF",
+        "helpful and harmless"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "OpenAssistant Conversations",
+      "aliases": [
+        "OASST1",
+        "oasst",
+        "open assistant"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Alpaca",
+      "aliases": [
+        "stanford alpaca dataset"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Dolly 15k",
+      "aliases": [
+        "databricks dolly",
+        "dolly"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "ShareGPT",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "UltraChat",
+      "aliases": [
+        "ultrafeedback"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "FLAN Collection",
+      "aliases": [
+        "flan"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Natural Instructions",
+      "aliases": [
+        "super-natural instructions"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "EMNIST",
+      "aliases": [
+        "extended mnist"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "KMNIST",
+      "aliases": [
+        "kuzushiji-mnist",
+        "kuzushiji"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "notMNIST",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "QMNIST",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Moving MNIST",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "USPS",
+      "aliases": [
+        "usps digits"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "SVHN",
+      "aliases": [
+        "street view house numbers"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Omniglot",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "STL-10",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Tiny ImageNet",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "ImageNet-C",
+      "aliases": [
+        "imagenet-a",
+        "imagenet-r",
+        "imagenet-v2",
+        "imagenet-sketch"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "ObjectNet",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Caltech-101",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Caltech-256",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "CUB-200",
+      "aliases": [
+        "caltech-ucsd birds",
+        "cub-200-2011",
+        "caltech birds"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Stanford Cars",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Stanford Dogs",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Oxford Flowers 102",
+      "aliases": [
+        "oxford flowers",
+        "flowers102",
+        "102 flowers"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Oxford-IIIT Pet",
+      "aliases": [
+        "oxford pets",
+        "oxford pet"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Food-101",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "FGVC-Aircraft",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "iNaturalist",
+      "aliases": [
+        "inat"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Places365",
+      "aliases": [
+        "places",
+        "places205"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "SUN Database",
+      "aliases": [
+        "sun397"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "DomainNet",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Office-31",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "PACS",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Pascal VOC",
+      "aliases": [
+        "voc",
+        "pascal",
+        "voc 2012",
+        "visual object classes",
+        "VOC 2007"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Open Images",
+      "aliases": [
+        "google open images"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "LVIS",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Objects365",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Visual Genome",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "VQA",
+      "aliases": [
+        "visual question answering",
+        "vqa v2"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "GQA",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "CLEVR",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "TextVQA",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "DocVQA",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "ChartQA",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "ScienceQA",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Flickr30k",
+      "aliases": [
+        "flickr8k",
+        "flickr"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Conceptual Captions",
+      "aliases": [
+        "CC3M",
+        "CC12M"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "LAION-5B",
+      "aliases": [
+        "laion",
+        "laion-400m",
+        "laion aesthetics"
+      ],
+      "prior": 0.0052
+    },
+    {
+      "canonical": "DataComp",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "YFCC100M",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "JFT-300M",
+      "aliases": [
+        "jft"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "SA-1B",
+      "aliases": [
+        "segment anything dataset"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Cityscapes",
+      "aliases": [
+        "cityscape"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "ADE20K",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "CamVid",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "KITTI",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "nuScenes",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Waymo Open Dataset",
+      "aliases": [
+        "waymo"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Argoverse",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "BDD100K",
+      "aliases": [
+        "berkeley deepdrive"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "NYU Depth",
+      "aliases": [
+        "nyu depth v2",
+        "nyuv2"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "ScanNet",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "ShapeNet",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "ModelNet",
+      "aliases": [
+        "modelnet40"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Objaverse",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "CelebA",
+      "aliases": [
+        "celebfaces",
+        "celeba-hq"
+      ],
+      "prior": 0.0052
+    },
+    {
+      "canonical": "FFHQ",
+      "aliases": [
+        "flickr-faces-hq"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "LSUN",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Labeled Faces in the Wild",
+      "aliases": [
+        "LFW"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "MegaFace",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "VGGFace",
+      "aliases": [
+        "vggface2"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "MS-Celeb-1M",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "WIDER FACE",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "FER2013",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "AffectNet",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "UTKFace",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Olivetti Faces",
+      "aliases": [
+        "yale faces"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Market-1501",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "MPII Human Pose",
+      "aliases": [
+        "mpii"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Human3.6M",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Kinetics",
+      "aliases": [
+        "kinetics-400",
+        "kinetics-700"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "UCF101",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "HMDB51",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "ActivityNet",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Something-Something",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "AVA",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Ego4D",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "YouTube-8M",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "HowTo100M",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "MSR-VTT",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "DAVIS",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "LibriSpeech",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Common Voice",
+      "aliases": [
+        "mozilla common voice"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "TIMIT",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "LJ Speech",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "VoxCeleb",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Switchboard",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Google Speech Commands",
+      "aliases": [
+        "speech commands"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "AudioSet",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "UrbanSound8K",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "ESC-50",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "GTZAN",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Million Song Dataset",
+      "aliases": [
+        "million songs"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "MAESTRO",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Lakh MIDI",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "MovieLens",
+      "aliases": [
+        "movielens 1m",
+        "movielens 100k"
+      ],
+      "prior": 0.0069
+    },
+    {
+      "canonical": "Netflix Prize",
+      "aliases": [
+        "netflix"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Criteo",
+      "aliases": [
+        "criteo click logs"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Last.fm",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Wine",
+      "aliases": [
+        "wine quality",
+        "wine dataset",
+        "red wine quality"
+      ],
+      "prior": 0.0069
+    },
+    {
+      "canonical": "Breast Cancer Wisconsin",
+      "aliases": [
+        "breast cancer",
+        "wisconsin breast cancer",
+        "wdbc"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Pima Indians Diabetes",
+      "aliases": [
+        "diabetes",
+        "pima",
+        "pima indians"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Adult",
+      "aliases": [
+        "census income",
+        "adult income"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "California Housing",
+      "aliases": [
+        "california house prices"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Ames Housing",
+      "aliases": [
+        "ames",
+        "house prices"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Palmer Penguins",
+      "aliases": [
+        "penguins"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Auto MPG",
+      "aliases": [
+        "mpg",
+        "mtcars"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Heart Disease",
+      "aliases": [
+        "cleveland heart disease",
+        "heart disease uci"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Mushroom",
+      "aliases": [
+        "mushrooms"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Abalone",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Covertype",
+      "aliases": [
+        "forest cover type"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Bank Marketing",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "German Credit",
+      "aliases": [
+        "statlog"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "KDD Cup 99",
+      "aliases": [
+        "kdd cup",
+        "nsl-kdd",
+        "kdd99"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Credit Card Fraud",
+      "aliases": [
+        "credit card fraud detection"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "NYC Taxi",
+      "aliases": [
+        "new york taxi",
+        "nyc taxi trips"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Diamonds",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Higgs",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Digits",
+      "aliases": [
+        "optdigits",
+        "uci digits"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Swiss roll",
+      "aliases": [
+        "two moons",
+        "make_moons",
+        "moons"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "COMPAS",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "UCI Machine Learning Repository",
+      "aliases": [
+        "uci",
+        "uci repository"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "OpenML",
+      "aliases": [
+        "openml-cc18"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "MIMIC",
+      "aliases": [
+        "mimic-iii",
+        "mimic-iv"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "CheXpert",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "ChestX-ray14",
+      "aliases": [
+        "chestx-ray8",
+        "nih chest x-ray"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "ISIC",
+      "aliases": [
+        "ham10000",
+        "skin lesion"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "BraTS",
+      "aliases": [
+        "brain tumor segmentation"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "LUNA16",
+      "aliases": [
+        "lidc-idri"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "ProteinNet",
+      "aliases": [
+        "CASP",
+        "protein data bank",
+        "PDB"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "MoleculeNet",
+      "aliases": [
+        "QM9",
+        "tox21"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Open Catalyst",
+      "aliases": [
+        "OC20"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Cora",
+      "aliases": [
+        "citeseer",
+        "pubmed graph"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Open Graph Benchmark",
+      "aliases": [
+        "OGB",
+        "ogbn-arxiv"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Karate Club",
+      "aliases": [
+        "zachary's karate club"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Atari 2600",
+      "aliases": [
+        "arcade learning environment",
+        "ALE",
+        "atari",
+        "atari games"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "OpenAI Gym",
+      "aliases": [
+        "gymnasium",
+        "gym",
+        "cartpole"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "MuJoCo",
+      "aliases": [
+        "dm control",
+        "deepmind control suite"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Procgen",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "MineRL",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "D4RL",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Meta-World",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "StarCraft Multi-Agent Challenge",
+      "aliases": [
+        "SMAC"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "BabyAI",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "ALFRED",
+      "aliases": [
+        "alfworld"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Open X-Embodiment",
+      "aliases": [
+        "rt-x",
+        "droid"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "SNAP",
+      "aliases": [
+        "stanford large network dataset collection"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Quick, Draw!",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "ETT",
+      "aliases": [
+        "ettm1",
+        "electricity transformer temperature"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "M4",
+      "aliases": [
+        "M5",
+        "makridakis",
+        "M3",
+        "m competition"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "UCR Time Series Archive",
+      "aliases": [
+        "ucr"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "NAB",
+      "aliases": [
+        "numenta anomaly benchmark"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "VTAB",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "WILDS",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Long Range Arena",
+      "aliases": [
+        "LRA"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "GDELT",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Spider",
+      "aliases": [
+        "spider sql",
+        "yale spider",
+        "BIRD",
+        "bird-sql"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "WikiSQL",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "WikiTableQuestions",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "FEVER",
+      "aliases": [
+        "fact extraction and verification"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Hateful Memes",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "CORD-19",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "S2ORC",
+      "aliases": [
+        "semantic scholar corpus"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "arXiv dataset",
+      "aliases": [
+        "arxiv"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "METR time horizons",
+      "aliases": [
+        "metr",
+        "time horizon",
+        "metr time horizon"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Turing test",
+      "aliases": [
+        "imitation game"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Pokémon Red",
+      "aliases": [
+        "pokemon",
+        "pokemon benchmark",
+        "claude plays pokemon"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Reddit",
+      "aliases": [
+        "reddit data",
+        "reddit comments",
+        "reddit posts"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "GitHub code",
+      "aliases": [
+        "github",
+        "code from github"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "YouTube",
+      "aliases": [
+        "youtube videos",
+        "youtube transcripts"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Books",
+      "aliases": [
+        "library genesis",
+        "libgen",
+        "pirated books",
+        "anna's archive"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Bar exam",
+      "aliases": [
+        "sat",
+        "law exam",
+        "medical exam",
+        "sat exam"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Pelican on a bicycle",
+      "aliases": [
+        "pelican riding a bicycle",
+        "svg pelican"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Will Smith eating spaghetti",
+      "aliases": [
+        "will smith spaghetti",
+        "spaghetti"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Strawberry test",
+      "aliases": [
+        "how many rs in strawberry",
+        "strawberry"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Captcha",
+      "aliases": [
+        "captchas",
+        "recaptcha"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Google Street View",
+      "aliases": [
+        "street view"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "The Internet",
+      "aliases": [
+        "the web",
+        "web pages",
+        "websites"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Chess ratings",
+      "aliases": [
+        "chess",
+        "chess elo"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "IQ test",
+      "aliases": [
+        "iq"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Stack Overflow",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Twitter",
+      "aliases": [
+        "tweets",
+        "x posts"
+      ],
+      "prior": 0.0004
+    }
+  ],
+  "pearl": "Iris",
+  "sources": [
+    "Wikipedia: List of datasets for machine-learning research",
+    "Papers with Code datasets",
+    "UCI Machine Learning Repository",
+    "https://benchmarkingagents.com/benchmarks-list"
+  ],
+  "funFact": "The Iris flower dataset was published by Ronald Fisher in 1936.",
+  "track": "ai"
+}

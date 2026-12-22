@@ -1,0 +1,1646 @@
+{
+  "id": "swe-0161",
+  "text": "Name a software vulnerability with its own name",
+  "category": "security",
+  "difficulty": "hard",
+  "answerKind": "vulnerability",
+  "validationRules": "A specific vulnerability, or tightly related family, known by a nickname (Heartbleed, Log4Shell). Hardware and protocol flaws and named attacks tied to a specific flaw count. Generic classes (SQL injection, XSS), malware (WannaCry, Stuxnet) and CVE numbers without a nickname do not.",
+  "forbidden": [
+    "vulnerability",
+    "exploit",
+    "bug",
+    "cve",
+    "zero day",
+    "sql injection",
+    "xss",
+    "buffer overflow"
+  ],
+  "seedAnswers": [
+    {
+      "canonical": "Heartbleed",
+      "aliases": [
+        "CVE-2014-0160"
+      ],
+      "prior": 0.1925
+    },
+    {
+      "canonical": "Log4Shell",
+      "aliases": [
+        "log4j",
+        "log4j2",
+        "CVE-2021-44228",
+        "log4j vulnerability"
+      ],
+      "prior": 0.1925
+    },
+    {
+      "canonical": "Spectre",
+      "aliases": [
+        "specter",
+        "spectre v1",
+        "spectre v2",
+        "CVE-2017-5753",
+        "CVE-2017-5715"
+      ],
+      "prior": 0.077
+    },
+    {
+      "canonical": "Meltdown",
+      "aliases": [
+        "CVE-2017-5754"
+      ],
+      "prior": 0.0674
+    },
+    {
+      "canonical": "Shellshock",
+      "aliases": [
+        "bashdoor",
+        "bash bug",
+        "CVE-2014-6271"
+      ],
+      "prior": 0.0481
+    },
+    {
+      "canonical": "EternalBlue",
+      "aliases": [
+        "MS17-010",
+        "CVE-2017-0144"
+      ],
+      "prior": 0.0481
+    },
+    {
+      "canonical": "Dirty COW",
+      "aliases": [
+        "dirty copy on write",
+        "CVE-2016-5195"
+      ],
+      "prior": 0.0241
+    },
+    {
+      "canonical": "Rowhammer",
+      "aliases": [],
+      "prior": 0.0144
+    },
+    {
+      "canonical": "POODLE",
+      "aliases": [
+        "poodle attack",
+        "CVE-2014-3566"
+      ],
+      "prior": 0.0144
+    },
+    {
+      "canonical": "KRACK",
+      "aliases": [
+        "key reinstallation attack",
+        "krack attack"
+      ],
+      "prior": 0.0096
+    },
+    {
+      "canonical": "Spring4Shell",
+      "aliases": [
+        "springshell",
+        "CVE-2022-22965"
+      ],
+      "prior": 0.0077
+    },
+    {
+      "canonical": "PrintNightmare",
+      "aliases": [
+        "CVE-2021-34527"
+      ],
+      "prior": 0.0077
+    },
+    {
+      "canonical": "BlueKeep",
+      "aliases": [
+        "CVE-2019-0708"
+      ],
+      "prior": 0.0077
+    },
+    {
+      "canonical": "Dirty Pipe",
+      "aliases": [
+        "CVE-2022-0847"
+      ],
+      "prior": 0.0077
+    },
+    {
+      "canonical": "React2Shell",
+      "aliases": [
+        "CVE-2025-55182"
+      ],
+      "prior": 0.0077
+    },
+    {
+      "canonical": "Zerologon",
+      "aliases": [
+        "CVE-2020-1472"
+      ],
+      "prior": 0.0058
+    },
+    {
+      "canonical": "Stagefright",
+      "aliases": [],
+      "prior": 0.0048
+    },
+    {
+      "canonical": "Text4Shell",
+      "aliases": [
+        "act4shell"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Copy Fail",
+      "aliases": [
+        "CVE-2026-31431"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Copy Fail 2",
+      "aliases": [
+        "CVE-2026-43500"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Dirty Frag",
+      "aliases": [
+        "CVE-2026-43284"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Fragnesia",
+      "aliases": [
+        "CVE-2026-46300"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "MongoBleed",
+      "aliases": [
+        "CVE-2025-14847"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "ToolShell",
+      "aliases": [
+        "CVE-2025-53770"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "CitrixBleed",
+      "aliases": [
+        "CVE-2023-4966"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "CitrixBleed 2",
+      "aliases": [
+        "CVE-2025-5777"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "IngressNightmare",
+      "aliases": [
+        "CVE-2025-1974"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "XZ Utils backdoor",
+      "aliases": [
+        "xz",
+        "xz backdoor",
+        "xz utils",
+        "liblzma backdoor",
+        "CVE-2024-3094"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "regreSSHion",
+      "aliases": [
+        "CVE-2024-6387"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Terrapin",
+      "aliases": [
+        "terrapin attack"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Looney Tunables",
+      "aliases": [
+        "CVE-2023-4911"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "PwnKit",
+      "aliases": [
+        "CVE-2021-4034"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Baron Samedit",
+      "aliases": [
+        "CVE-2021-3156"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Sequoia",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Nimbuspwn",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "StackRot",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Stack Clash",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "GameOver(lay)",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "WallEscape",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "DirtyCred",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Dirty Sock",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Huge Dirty COW",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Mutagen Astronomy",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Bad Binder",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Leaky Vessels",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "cr8escape",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Towelroot",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "GHOST",
+      "aliases": [
+        "glibc ghost"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Ghostcat",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "ProxyLogon",
+      "aliases": [
+        "CVE-2021-26855"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "ProxyShell",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "ProxyNotShell",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "ProxyToken",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "ProxyOracle",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Follina",
+      "aliases": [
+        "CVE-2022-30190"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "SMBGhost",
+      "aliases": [
+        "coronablue"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "SMBleed",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "SMBLoris",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "SIGRed",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "DejaBlue",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "BlueGate",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "CurveBall",
+      "aliases": [
+        "CVE-2020-0601"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "HiveNightmare",
+      "aliases": [
+        "serious sam"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "PetitPotam",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "noPac",
+      "aliases": [
+        "samaccountname spoofing"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Certifried",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "LocalPotato",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "RemotePotato0",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Bronze Bit",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "BadSuccessor",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "PrintDemon",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "SpoolFool",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Bad Neighbor",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "WinShock",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "JASBUG",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Badlock",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Sandworm",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "EternalRomance",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "EternalChampion",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "EternalSynergy",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "EsteemAudit",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "SambaCry",
+      "aliases": [
+        "eternalred"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "BEAST",
+      "aliases": [
+        "beast attack"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "CRIME",
+      "aliases": [
+        "crime attack"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "BREACH",
+      "aliases": [
+        "breach attack"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "FREAK",
+      "aliases": [
+        "freak attack"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Logjam",
+      "aliases": [
+        "logjam attack"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "DROWN",
+      "aliases": [
+        "drown attack"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Sweet32",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "ROBOT",
+      "aliases": [
+        "robot attack"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Lucky Thirteen",
+      "aliases": [
+        "lucky 13"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "SLOTH",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Bar Mitzvah",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Raccoon",
+      "aliases": [
+        "raccoon attack"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "ALPACA",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Marvin",
+      "aliases": [
+        "marvin attack"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Opossum",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "SMACK",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "goto fail",
+      "aliases": [
+        "apple goto fail",
+        "CVE-2014-1266"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Ticketbleed",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Cloudbleed",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "ROCA",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Minerva",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "LadderLeak",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "TPM-FAIL",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "faulTPM",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "EFAIL",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "SigSpoof",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Psychic Signatures",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Triple Handshake",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Foreshadow",
+      "aliases": [
+        "L1TF",
+        "L1 terminal fault"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "ZombieLoad",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "RIDL",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Fallout",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Microarchitectural Data Sampling",
+      "aliases": [
+        "MDS"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Lazy FP",
+      "aliases": [
+        "lazy fpu"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Spectre-NG",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "SpectreRSB",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "ret2spec",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "NetSpectre",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Speculative Store Bypass",
+      "aliases": [
+        "spectre v4"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "SWAPGS",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "PortSmash",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "TLBleed",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "BranchScope",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "CacheBleed",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "SPOILER",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Load Value Injection",
+      "aliases": [
+        "LVI"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "CacheOut",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "SGAxe",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "CrossTalk",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Plundervolt",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "PLATYPUS",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Take A Way",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Retbleed",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Hertzbleed",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Downfall",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Zenbleed",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Inception",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Reptar",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "CacheWarp",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "SLAM",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Branch History Injection",
+      "aliases": [
+        "BHI",
+        "spectre bhb"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Indirector",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Sinkclose",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "EntrySign",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "SQUIP",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "AEPIC Leak",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Collide+Power",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "GPU.zip",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "GhostRace",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "LeftoverLocals",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "GhostWrite",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Augury",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "GoFetch",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "PACMAN",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "iLeakage",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "SLAP",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "FLOP",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "TIKTAG",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Spook.js",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "VMScape",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Training Solo",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Branch Privilege Injection",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "BadRAM",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Battering RAM",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "WireTap",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "TEE.fail",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Ryzenfall",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Drammer",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "RAMpage",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "GLitch",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Throwhammer",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Nethammer",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "RAMBleed",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Half-Double",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "TRRespass",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Blacksmith",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "ZenHammer",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Phoenix",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "BlueBorne",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "BleedingTooth",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "BleedingBit",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "KNOB",
+      "aliases": [
+        "knob attack"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "BIAS",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "BLESA",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "BLURtooth",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "BLUFFS",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "BrakTooth",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "SweynTooth",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "PerfektBlue",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "WhisperPair",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "AirBorne",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "FragAttacks",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Kr00k",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Dragonblood",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Broadpwn",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "SSID Confusion",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "SIMjacker",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "MouseJack",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "TETRA:BURST",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Cable Haunt",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "CDPwn",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "CallStranger",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Faxploit",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "KeyTrap",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "NXNSAttack",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "SAD DNS",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Kaminsky bug",
+      "aliases": [
+        "kaminsky attack",
+        "kaminsky dns",
+        "kaminsky"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "TsuNAME",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "TuDoor",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "MaginotDNS",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "HTTP/2 Rapid Reset",
+      "aliases": [
+        "rapid reset"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "CONTINUATION Flood",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "MadeYouReset",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "SACK Panic",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Blast-RADIUS",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "TunnelVision",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "TunnelCrack",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Slowloris",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Billion Laughs",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Ping of Death",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Teardrop",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "LAND attack",
+      "aliases": [
+        "land"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "WinNuke",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "httpoxy",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Zip Slip",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Trojan Source",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "ImageTragick",
+      "aliases": [
+        "CVE-2016-3714"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Rosetta Flash",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Magellan",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Misfortune Cookie",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Devil's Ivy",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Ripple20",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "AMNESIA:33",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "NUMBER:JACK",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "NAME:WRECK",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "INFRA:HALT",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "URGENT/11",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "NUCLEUS:13",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "BadAlloc",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Access:7",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "TLStorm",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "PwnedPiper",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "VENOM",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "BadUSB",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Thunderclap",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Thunderspy",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "BootHole",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "LogoFAIL",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "PixieFail",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Shitrix",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "checkm8",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "FORCEDENTRY",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "BLASTPASS",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Trident",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Shrootless",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "powerdir",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Achilles",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Migraine",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "HM Surf",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Sploitlight",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Quadrooter",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Cloak & Dagger",
+      "aliases": [
+        "cloak and dagger"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "StrandHogg",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Janus",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Fake ID",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Android Master Key",
+      "aliases": [
+        "master key"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Pixnapping",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "0.0.0.0 Day",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "ChaosDB",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "OMIGOD",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Azurescape",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "ExtraReplica",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "AutoWarp",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "SynLapse",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Superglue",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "BingBang",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Hell's Keychain",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "nOAuth",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "GhostToken",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "ShadowRay",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Probllama",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "NVIDIAScape",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "EchoLeak",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "CurXecute",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "MCPoison",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "ForcedLeak",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "ShadowLeak",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "CamoLeak",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "TicketTrick",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "NachoVPN",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Y2K bug",
+      "aliases": [
+        "y2k",
+        "millennium bug",
+        "year 2000 problem"
+      ],
+      "prior": 0.0005
+    }
+  ],
+  "pearl": "Dirty COW",
+  "sources": [
+    "CVE List",
+    "NVD",
+    "Vendor advisories"
+  ],
+  "funFact": "Heartbleed let an attacker read up to 64 KB of server memory per request.",
+  "retired": true
+}

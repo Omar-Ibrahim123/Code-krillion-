@@ -1,0 +1,635 @@
+{
+  "id": "swe-0203",
+  "text": "Name a messaging or video call app",
+  "category": "tools",
+  "difficulty": "easy",
+  "answerKind": "chat-app",
+  "validationRules": "An app or service for chatting, calling or video meetings, for friends or for work, current or shut down.",
+  "forbidden": [
+    "chat",
+    "messaging",
+    "phone",
+    "text",
+    "app"
+  ],
+  "seedAnswers": [
+    {
+      "canonical": "WhatsApp",
+      "aliases": [
+        "whatsap"
+      ],
+      "prior": 0.1581
+    },
+    {
+      "canonical": "Discord",
+      "aliases": [],
+      "prior": 0.1302
+    },
+    {
+      "canonical": "Zoom",
+      "aliases": [
+        "zoom meetings"
+      ],
+      "prior": 0.1302
+    },
+    {
+      "canonical": "Slack",
+      "aliases": [],
+      "prior": 0.0744
+    },
+    {
+      "canonical": "Microsoft Teams",
+      "aliases": [
+        "teams",
+        "ms teams"
+      ],
+      "prior": 0.0837
+    },
+    {
+      "canonical": "iMessage",
+      "aliases": [
+        "imessages",
+        "apple messages"
+      ],
+      "prior": 0.0465
+    },
+    {
+      "canonical": "FaceTime",
+      "aliases": [],
+      "prior": 0.0465
+    },
+    {
+      "canonical": "Facebook Messenger",
+      "aliases": [
+        "messenger",
+        "fb messenger"
+      ],
+      "prior": 0.0465
+    },
+    {
+      "canonical": "Skype",
+      "aliases": [],
+      "prior": 0.0372
+    },
+    {
+      "canonical": "Telegram",
+      "aliases": [],
+      "prior": 0.0186
+    },
+    {
+      "canonical": "Google Meet",
+      "aliases": [
+        "meet",
+        "gmeet",
+        "google hangouts meet"
+      ],
+      "prior": 0.0186
+    },
+    {
+      "canonical": "Snapchat",
+      "aliases": [
+        "snap"
+      ],
+      "prior": 0.0139
+    },
+    {
+      "canonical": "Signal",
+      "aliases": [],
+      "prior": 0.0111
+    },
+    {
+      "canonical": "Instagram",
+      "aliases": [
+        "instagram dms",
+        "ig"
+      ],
+      "prior": 0.0093
+    },
+    {
+      "canonical": "WeChat",
+      "aliases": [
+        "weixin"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Google Chat",
+      "aliases": [
+        "gchat",
+        "google talk",
+        "gtalk"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Google Hangouts",
+      "aliases": [
+        "hangouts"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Google Duo",
+      "aliases": [
+        "duo"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Google Allo",
+      "aliases": [
+        "allo"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Google Messages",
+      "aliases": [
+        "messages",
+        "android messages",
+        "rcs"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "MSN Messenger",
+      "aliases": [
+        "msn",
+        "windows live messenger",
+        "live messenger"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "AOL Instant Messenger",
+      "aliases": [
+        "aim",
+        "aol",
+        "aol messenger"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Yahoo Messenger",
+      "aliases": [
+        "yahoo",
+        "yahoo chat"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "BlackBerry Messenger",
+      "aliases": [
+        "bbm"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "KakaoTalk",
+      "aliases": [
+        "kakao"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Cisco Webex",
+      "aliases": [
+        "webex"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Skype for Business",
+      "aliases": [
+        "lync",
+        "microsoft lync"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "IRC",
+      "aliases": [
+        "internet relay chat",
+        "mirc",
+        "irssi",
+        "weechat",
+        "hexchat",
+        "libera"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "TeamSpeak",
+      "aliases": [
+        "ts3"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "GoTo Meeting",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "BlueJeans",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Element",
+      "aliases": [
+        "matrix",
+        "riot"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Lark",
+      "aliases": [
+        "feishu"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "ICQ",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Line",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Viber",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Kik",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "QQ",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Threema",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Wire",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Session",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Briar",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Zalo",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Imo",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "GroupMe",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Mumble",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Ventrilo",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Jitsi Meet",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Whereby",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Around",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Gather",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Mattermost",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Rocket.Chat",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Zulip",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "HipChat",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Campfire",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Flock",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Chanty",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Twist",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "DingTalk",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Workplace from Meta",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Yammer",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Google Wave",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Pidgin",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Trillian",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Adium",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "XMPP",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Jabber",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Beeper",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Marco Polo",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Houseparty",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Tango",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "ooVoo",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Omegle",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Chatroulette",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Xfire",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Steam Chat",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Guilded",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Revolt",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "RingCentral",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Zoho Cliq",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "BigBlueButton",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Loom",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Tuple",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Pop",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Wickr",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Dust",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Telegram X",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Nextcloud Talk",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Olvid",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Delta Chat",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "SimpleX Chat",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Bitchat",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Tox",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Ring",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Paltalk",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Hike",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "JioMeet",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "BiP",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "TextNow",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Google Voice",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Amazon Chime",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Butter",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Tinychat",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Vonage",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Bumble",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Talky",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Remind",
+      "aliases": [],
+      "prior": 0.0005
+    }
+  ],
+  "pearl": "ICQ",
+  "sources": [
+    "Written from general knowledge; not checked against a source list"
+  ],
+  "funFact": "ICQ ran from 1996 to 2024, and early users still remember their number.",
+  "retired": true
+}

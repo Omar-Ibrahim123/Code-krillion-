@@ -1,0 +1,499 @@
+{
+  "id": "swe-0009",
+  "text": "Name a package manager",
+  "category": "tools",
+  "difficulty": "medium",
+  "answerKind": "package-manager",
+  "validationRules": "A tool whose main job is installing and managing software packages or library dependencies: language-level, OS-level or cross-platform. Package registries alone (PyPI, crates.io) and app stores do not count.",
+  "forbidden": [
+    "package manager",
+    "package",
+    "manager",
+    "installer"
+  ],
+  "seedAnswers": [
+    {
+      "canonical": "npm",
+      "aliases": [
+        "node package manager"
+      ],
+      "prior": 0.2219
+    },
+    {
+      "canonical": "Yarn",
+      "aliases": [],
+      "prior": 0.0647
+    },
+    {
+      "canonical": "pnpm",
+      "aliases": [],
+      "prior": 0.037
+    },
+    {
+      "canonical": "Bun",
+      "aliases": [
+        "bun install"
+      ],
+      "prior": 0.0092
+    },
+    {
+      "canonical": "pip",
+      "aliases": [
+        "pip3",
+        "pip installs packages"
+      ],
+      "prior": 0.1664
+    },
+    {
+      "canonical": "pipx",
+      "aliases": [],
+      "prior": 0.0018
+    },
+    {
+      "canonical": "Poetry",
+      "aliases": [],
+      "prior": 0.0092
+    },
+    {
+      "canonical": "Conda",
+      "aliases": [
+        "anaconda",
+        "miniconda"
+      ],
+      "prior": 0.0185
+    },
+    {
+      "canonical": "Mamba",
+      "aliases": [
+        "micromamba"
+      ],
+      "prior": 0.001
+    },
+    {
+      "canonical": "uv",
+      "aliases": [],
+      "prior": 0.0074
+    },
+    {
+      "canonical": "PDM",
+      "aliases": [],
+      "prior": 0.001
+    },
+    {
+      "canonical": "Pipenv",
+      "aliases": [],
+      "prior": 0.0028
+    },
+    {
+      "canonical": "easy_install",
+      "aliases": [
+        "setuptools"
+      ],
+      "prior": 0.001
+    },
+    {
+      "canonical": "RubyGems",
+      "aliases": [
+        "gem",
+        "gems"
+      ],
+      "prior": 0.0139
+    },
+    {
+      "canonical": "Bundler",
+      "aliases": [],
+      "prior": 0.0046
+    },
+    {
+      "canonical": "Cargo",
+      "aliases": [],
+      "prior": 0.0462
+    },
+    {
+      "canonical": "Go modules",
+      "aliases": [
+        "go mod",
+        "go get"
+      ],
+      "prior": 0.0055
+    },
+    {
+      "canonical": "Maven",
+      "aliases": [
+        "apache maven",
+        "mvn"
+      ],
+      "prior": 0.0231
+    },
+    {
+      "canonical": "Gradle",
+      "aliases": [],
+      "prior": 0.0074
+    },
+    {
+      "canonical": "Apache Ivy",
+      "aliases": [
+        "ivy"
+      ],
+      "prior": 0.001
+    },
+    {
+      "canonical": "NuGet",
+      "aliases": [],
+      "prior": 0.0185
+    },
+    {
+      "canonical": "Paket",
+      "aliases": [],
+      "prior": 0.001
+    },
+    {
+      "canonical": "Composer",
+      "aliases": [],
+      "prior": 0.0139
+    },
+    {
+      "canonical": "PEAR",
+      "aliases": [],
+      "prior": 0.001
+    },
+    {
+      "canonical": "PECL",
+      "aliases": [],
+      "prior": 0.001
+    },
+    {
+      "canonical": "CPAN",
+      "aliases": [
+        "cpanm",
+        "cpanminus"
+      ],
+      "prior": 0.0028
+    },
+    {
+      "canonical": "CocoaPods",
+      "aliases": [
+        "pod"
+      ],
+      "prior": 0.0037
+    },
+    {
+      "canonical": "Carthage",
+      "aliases": [],
+      "prior": 0.001
+    },
+    {
+      "canonical": "Swift Package Manager",
+      "aliases": [
+        "swiftpm",
+        "spm"
+      ],
+      "prior": 0.0037
+    },
+    {
+      "canonical": "Homebrew",
+      "aliases": [
+        "brew"
+      ],
+      "prior": 0.0462
+    },
+    {
+      "canonical": "MacPorts",
+      "aliases": [
+        "port"
+      ],
+      "prior": 0.001
+    },
+    {
+      "canonical": "Fink",
+      "aliases": [],
+      "prior": 0.001
+    },
+    {
+      "canonical": "APT",
+      "aliases": [
+        "apt-get",
+        "advanced package tool"
+      ],
+      "prior": 0.0555
+    },
+    {
+      "canonical": "Aptitude",
+      "aliases": [],
+      "prior": 0.001
+    },
+    {
+      "canonical": "dpkg",
+      "aliases": [],
+      "prior": 0.0028
+    },
+    {
+      "canonical": "YUM",
+      "aliases": [
+        "yellowdog updater modified"
+      ],
+      "prior": 0.0074
+    },
+    {
+      "canonical": "DNF",
+      "aliases": [
+        "dandified yum"
+      ],
+      "prior": 0.0037
+    },
+    {
+      "canonical": "RPM",
+      "aliases": [
+        "rpm package manager"
+      ],
+      "prior": 0.0028
+    },
+    {
+      "canonical": "Zypper",
+      "aliases": [],
+      "prior": 0.001
+    },
+    {
+      "canonical": "Pacman",
+      "aliases": [],
+      "prior": 0.0074
+    },
+    {
+      "canonical": "yay",
+      "aliases": [],
+      "prior": 0.001
+    },
+    {
+      "canonical": "paru",
+      "aliases": [],
+      "prior": 0.001
+    },
+    {
+      "canonical": "Portage",
+      "aliases": [
+        "emerge"
+      ],
+      "prior": 0.001
+    },
+    {
+      "canonical": "Nix",
+      "aliases": [],
+      "prior": 0.0037
+    },
+    {
+      "canonical": "GNU Guix",
+      "aliases": [
+        "guix"
+      ],
+      "prior": 0.001
+    },
+    {
+      "canonical": "apk",
+      "aliases": [
+        "alpine package keeper"
+      ],
+      "prior": 0.001
+    },
+    {
+      "canonical": "Snap",
+      "aliases": [
+        "snapd"
+      ],
+      "prior": 0.0018
+    },
+    {
+      "canonical": "Flatpak",
+      "aliases": [],
+      "prior": 0.0018
+    },
+    {
+      "canonical": "pkg",
+      "aliases": [
+        "freebsd pkg"
+      ],
+      "prior": 0.001
+    },
+    {
+      "canonical": "pkgsrc",
+      "aliases": [],
+      "prior": 0.001
+    },
+    {
+      "canonical": "pkg_add",
+      "aliases": [],
+      "prior": 0.001
+    },
+    {
+      "canonical": "Chocolatey",
+      "aliases": [
+        "choco"
+      ],
+      "prior": 0.0055
+    },
+    {
+      "canonical": "Scoop",
+      "aliases": [],
+      "prior": 0.0018
+    },
+    {
+      "canonical": "winget",
+      "aliases": [
+        "windows package manager"
+      ],
+      "prior": 0.0046
+    },
+    {
+      "canonical": "vcpkg",
+      "aliases": [],
+      "prior": 0.0018
+    },
+    {
+      "canonical": "Conan",
+      "aliases": [],
+      "prior": 0.001
+    },
+    {
+      "canonical": "Hex",
+      "aliases": [],
+      "prior": 0.001
+    },
+    {
+      "canonical": "Rebar3",
+      "aliases": [
+        "rebar"
+      ],
+      "prior": 0.001
+    },
+    {
+      "canonical": "opam",
+      "aliases": [],
+      "prior": 0.001
+    },
+    {
+      "canonical": "Cabal",
+      "aliases": [],
+      "prior": 0.001
+    },
+    {
+      "canonical": "Stack",
+      "aliases": [
+        "haskell stack"
+      ],
+      "prior": 0.001
+    },
+    {
+      "canonical": "LuaRocks",
+      "aliases": [],
+      "prior": 0.001
+    },
+    {
+      "canonical": "Pub",
+      "aliases": [
+        "dart pub"
+      ],
+      "prior": 0.001
+    },
+    {
+      "canonical": "Bower",
+      "aliases": [],
+      "prior": 0.0018
+    },
+    {
+      "canonical": "JSPM",
+      "aliases": [],
+      "prior": 0.001
+    },
+    {
+      "canonical": "Leiningen",
+      "aliases": [
+        "lein"
+      ],
+      "prior": 0.001
+    },
+    {
+      "canonical": "Quicklisp",
+      "aliases": [],
+      "prior": 0.001
+    },
+    {
+      "canonical": "Nimble",
+      "aliases": [],
+      "prior": 0.001
+    },
+    {
+      "canonical": "Dub",
+      "aliases": [],
+      "prior": 0.001
+    },
+    {
+      "canonical": "Shards",
+      "aliases": [],
+      "prior": 0.001
+    },
+    {
+      "canonical": "Pkg.jl",
+      "aliases": [
+        "julia pkg"
+      ],
+      "prior": 0.001
+    },
+    {
+      "canonical": "Spack",
+      "aliases": [],
+      "prior": 0.001
+    },
+    {
+      "canonical": "Helm",
+      "aliases": [],
+      "prior": 0.0018
+    },
+    {
+      "canonical": "opkg",
+      "aliases": [],
+      "prior": 0.001
+    },
+    {
+      "canonical": "ipkg",
+      "aliases": [],
+      "prior": 0.001
+    },
+    {
+      "canonical": "slackpkg",
+      "aliases": [],
+      "prior": 0.001
+    },
+    {
+      "canonical": "XBPS",
+      "aliases": [],
+      "prior": 0.001
+    },
+    {
+      "canonical": "eopkg",
+      "aliases": [],
+      "prior": 0.001
+    },
+    {
+      "canonical": "swupd",
+      "aliases": [],
+      "prior": 0.001
+    },
+    {
+      "canonical": "0install",
+      "aliases": [
+        "zero install"
+      ],
+      "prior": 0.001
+    },
+    {
+      "canonical": "Mix",
+      "aliases": [],
+      "prior": 0.001
+    }
+  ],
+  "pearl": "Portage",
+  "sources": [
+    "Wikipedia: List of software package management systems"
+  ],
+  "funFact": "Gentoo's Portage builds most packages from source, so installing a browser can take an afternoon.",
+  "retired": true
+}

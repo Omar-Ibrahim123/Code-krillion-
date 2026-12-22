@@ -1,0 +1,2154 @@
+{
+  "id": "swe-0117",
+  "text": "Name a code smell or anti-pattern",
+  "category": "practice",
+  "difficulty": "medium",
+  "answerKind": "anti-pattern",
+  "validationRules": "A named code smell (such as those in Fowler's Refactoring) or a named software anti-pattern in code, design, architecture, databases, testing, operations or project management. Ordinary bugs, language names and good practices do not count.",
+  "forbidden": [
+    "code smell",
+    "anti-pattern",
+    "antipattern",
+    "bad code",
+    "bug",
+    "error",
+    "smell",
+    "code"
+  ],
+  "seedAnswers": [
+    {
+      "canonical": "God object",
+      "aliases": [
+        "god class",
+        "the blob",
+        "god function",
+        "god module",
+        "god component",
+        "monster object"
+      ],
+      "prior": 0.1442
+    },
+    {
+      "canonical": "Spaghetti code",
+      "aliases": [
+        "spaghetti"
+      ],
+      "prior": 0.1262
+    },
+    {
+      "canonical": "Duplicated code",
+      "aliases": [
+        "duplicate code",
+        "code duplication",
+        "duplication",
+        "repeated code",
+        "dry violation",
+        "wet code",
+        "repeating yourself",
+        "repetition",
+        "dont repeat yourself violation",
+        "wet",
+        "not dry"
+      ],
+      "prior": 0.1081
+    },
+    {
+      "canonical": "Magic number",
+      "aliases": [
+        "magic numbers",
+        "magic string",
+        "magic strings",
+        "magic constant",
+        "hardcoded values",
+        "unnamed numerical constant",
+        "magic values"
+      ],
+      "prior": 0.0811
+    },
+    {
+      "canonical": "Long method",
+      "aliases": [
+        "long function",
+        "large function",
+        "long methods",
+        "giant function",
+        "huge function",
+        "big function",
+        "function too long",
+        "function does too much",
+        "large method"
+      ],
+      "prior": 0.0541
+    },
+    {
+      "canonical": "Copy and paste programming",
+      "aliases": [
+        "copy paste",
+        "copy paste programming",
+        "copypasta",
+        "copy and paste",
+        "copy paste code"
+      ],
+      "prior": 0.027
+    },
+    {
+      "canonical": "Large class",
+      "aliases": [
+        "big class",
+        "bloated class",
+        "huge class",
+        "large file",
+        "giant file",
+        "bloater",
+        "bloaters"
+      ],
+      "prior": 0.018
+    },
+    {
+      "canonical": "Singleton",
+      "aliases": [
+        "singletonitis",
+        "singleton abuse",
+        "singleton pattern",
+        "overuse of singletons"
+      ],
+      "prior": 0.0225
+    },
+    {
+      "canonical": "Dead code",
+      "aliases": [
+        "unused code",
+        "unreachable code",
+        "unused variable",
+        "unused variables",
+        "unused import",
+        "unused imports"
+      ],
+      "prior": 0.018
+    },
+    {
+      "canonical": "Feature envy",
+      "aliases": [],
+      "prior": 0.0135
+    },
+    {
+      "canonical": "Shotgun surgery",
+      "aliases": [
+        "shotgun"
+      ],
+      "prior": 0.0135
+    },
+    {
+      "canonical": "Deep nesting",
+      "aliases": [
+        "nested ifs",
+        "nested if statements",
+        "arrow code",
+        "arrow anti-pattern",
+        "nested conditionals",
+        "pyramid of doom",
+        "nested code",
+        "nested if",
+        "nested loops",
+        "nesting",
+        "arrow pattern",
+        "arrowhead"
+      ],
+      "prior": 0.027
+    },
+    {
+      "canonical": "Callback hell",
+      "aliases": [
+        "nested callbacks"
+      ],
+      "prior": 0.0135
+    },
+    {
+      "canonical": "Premature optimization",
+      "aliases": [
+        "premature optimisation"
+      ],
+      "prior": 0.0135
+    },
+    {
+      "canonical": "Long parameter list",
+      "aliases": [
+        "too many parameters",
+        "too many arguments",
+        "long parameters",
+        "long argument list",
+        "many parameters",
+        "too many params",
+        "excessive parameters"
+      ],
+      "prior": 0.018
+    },
+    {
+      "canonical": "Global variables",
+      "aliases": [
+        "global state",
+        "global variable",
+        "globals",
+        "global mutable state",
+        "global data",
+        "mutable global state",
+        "shared mutable state"
+      ],
+      "prior": 0.018
+    },
+    {
+      "canonical": "Primitive obsession",
+      "aliases": [],
+      "prior": 0.009
+    },
+    {
+      "canonical": "Big ball of mud",
+      "aliases": [
+        "ball of mud"
+      ],
+      "prior": 0.009
+    },
+    {
+      "canonical": "Golden hammer",
+      "aliases": [
+        "law of the instrument",
+        "silver bullet",
+        "maslow's hammer"
+      ],
+      "prior": 0.0072
+    },
+    {
+      "canonical": "Tight coupling",
+      "aliases": [
+        "coupling",
+        "high coupling",
+        "tightly coupled code"
+      ],
+      "prior": 0.009
+    },
+    {
+      "canonical": "Cargo cult programming",
+      "aliases": [
+        "cargo cult",
+        "cargo culting",
+        "cargo cult coding"
+      ],
+      "prior": 0.0072
+    },
+    {
+      "canonical": "Commented-out code",
+      "aliases": [
+        "commented code",
+        "commented out blocks"
+      ],
+      "prior": 0.0072
+    },
+    {
+      "canonical": "Comments",
+      "aliases": [
+        "excessive comments",
+        "too many comments",
+        "redundant comments",
+        "comments as deodorant",
+        "obvious comments",
+        "useless comments"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Data clumps",
+      "aliases": [
+        "data clump"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Data class",
+      "aliases": [
+        "anemic class",
+        "dumb class"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Anemic domain model",
+      "aliases": [
+        "anaemic domain model",
+        "anemic model"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Divergent change",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Parallel inheritance hierarchies",
+      "aliases": [
+        "parallel inheritance"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Lazy class",
+      "aliases": [
+        "lazy element",
+        "freeloader"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Speculative generality",
+      "aliases": [
+        "yagni violation",
+        "yagni",
+        "you aren't gonna need it"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Temporary field",
+      "aliases": [
+        "temporary fields"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Message chains",
+      "aliases": [
+        "message chain",
+        "train wreck",
+        "law of demeter violation",
+        "method chaining",
+        "train wrecks"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Middle man",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Inappropriate intimacy",
+      "aliases": [
+        "insider trading",
+        "intimacy",
+        "object orgy"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Alternative classes with different interfaces",
+      "aliases": [
+        "alternative classes"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Incomplete library class",
+      "aliases": [
+        "incomplete library"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Refused bequest",
+      "aliases": [
+        "refused inheritance",
+        "rejected bequest"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Switch statements",
+      "aliases": [
+        "switch statement",
+        "repeated switches",
+        "long switch",
+        "giant switch",
+        "long if else chain",
+        "if else chain",
+        "else if chain",
+        "giant if else",
+        "too many if statements",
+        "if else hell",
+        "big switch statement"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Loops",
+      "aliases": [
+        "loop instead of pipeline"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Mutable data",
+      "aliases": [
+        "mutability",
+        "mutable state"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Mysterious name",
+      "aliases": [
+        "poor naming",
+        "bad names",
+        "bad naming",
+        "unclear names",
+        "bad variable names",
+        "single letter variables",
+        "single letter variable names",
+        "uncommunicative name",
+        "vague names",
+        "misleading names",
+        "meaningless names",
+        "poor variable names"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Inconsistent names",
+      "aliases": [
+        "inconsistent naming"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Type embedded in name",
+      "aliases": [
+        "hungarian notation",
+        "systems hungarian"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Oddball solution",
+      "aliases": [
+        "inconsistent solution"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Combinatorial explosion",
+      "aliases": [
+        "class explosion",
+        "subclass explosion"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Contrived complexity",
+      "aliases": [
+        "overengineering",
+        "over-engineered",
+        "overly complex design",
+        "unnecessary complexity",
+        "needless complexity"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Accidental complexity",
+      "aliases": [
+        "incidental complexity"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Cyclomatic complexity",
+      "aliases": [
+        "high cyclomatic complexity",
+        "cognitive complexity",
+        "high complexity"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Boolean blindness",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Flag argument",
+      "aliases": [
+        "boolean flag",
+        "boolean parameter",
+        "flag arguments",
+        "boolean flags",
+        "boolean trap",
+        "flag parameter",
+        "boolean argument"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Swallowed exception",
+      "aliases": [
+        "empty catch block",
+        "swallowing exceptions",
+        "error hiding",
+        "error swallowing",
+        "empty catch",
+        "ignoring errors",
+        "catch all",
+        "pokemon exception handling",
+        "bare except",
+        "swallowed exceptions",
+        "ignored exceptions",
+        "catch and ignore",
+        "diaper pattern",
+        "pokemon catch",
+        "catching all exceptions",
+        "catching everything"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Exceptions as control flow",
+      "aliases": [
+        "exception for control flow",
+        "expection handling",
+        "coding by exception",
+        "exceptions for flow control",
+        "exception driven development",
+        "control flow by exception"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Lava flow",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Boat anchor",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Poltergeist",
+      "aliases": [
+        "poltergeists",
+        "gypsy wagon",
+        "proliferation of classes",
+        "big dolt controller class"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Yo-yo problem",
+      "aliases": [
+        "yoyo"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Circular dependency",
+      "aliases": [
+        "circular dependencies",
+        "cyclic dependency",
+        "circular import",
+        "circular reference",
+        "cyclic dependencies",
+        "circular imports"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Dependency hell",
+      "aliases": [
+        "dll hell",
+        "jar hell",
+        "version hell"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Left-pad dependency bloat",
+      "aliases": [
+        "dependency bloat",
+        "too many dependencies",
+        "micro dependencies"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Constant interface",
+      "aliases": [
+        "constant interface pattern"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Interface bloat",
+      "aliases": [
+        "fat interface",
+        "interface segregation violation",
+        "fat interfaces",
+        "bloated interface"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Leaky abstraction",
+      "aliases": [
+        "leaky abstractions",
+        "abstraction leak"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Abstraction inversion",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Wrong abstraction",
+      "aliases": [
+        "premature abstraction",
+        "hasty abstraction",
+        "overabstraction",
+        "premature generalization"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Ravioli code",
+      "aliases": [
+        "ravioli"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Lasagna code",
+      "aliases": [
+        "lasagna",
+        "lasagne code",
+        "too many layers"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Baklava code",
+      "aliases": [
+        "baklava"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Inheritance abuse",
+      "aliases": [
+        "deep inheritance",
+        "inheritance hell",
+        "deep inheritance hierarchy",
+        "overuse of inheritance",
+        "base bean",
+        "inheritance over composition",
+        "multiple inheritance"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Diamond problem",
+      "aliases": [
+        "diamond inheritance",
+        "deadly diamond of death"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Fragile base class",
+      "aliases": [
+        "fragile base class problem"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Call super",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Circle-ellipse problem",
+      "aliases": [
+        "square-rectangle problem",
+        "circle ellipse",
+        "square rectangle",
+        "liskov violation",
+        "liskov substitution violation"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Object cesspool",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Sequential coupling",
+      "aliases": [
+        "temporal coupling"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Hidden dependencies",
+      "aliases": [
+        "hidden dependency",
+        "service locator",
+        "hidden side effects",
+        "side effects"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Hard coding",
+      "aliases": [
+        "hard coded",
+        "hard code",
+        "hardcoded config"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Soft coding",
+      "aliases": [
+        "soft code"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Hardcoded secrets",
+      "aliases": [
+        "hard coded credentials",
+        "hardcoded passwords",
+        "secrets in code",
+        "committing secrets",
+        "api keys in code",
+        "hardcoded api keys"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Inner-platform effect",
+      "aliases": [
+        "inner platform",
+        "reinventing the platform"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Reinventing the wheel",
+      "aliases": [
+        "reinvent the wheel",
+        "reinventing the square wheel",
+        "square wheel"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Not invented here",
+      "aliases": [
+        "nih",
+        "not invented here syndrome",
+        "nih syndrome"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Vendor lock-in",
+      "aliases": [
+        "lock in"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Stovepipe system",
+      "aliases": [
+        "stovepipe",
+        "stovepipe enterprise",
+        "silo",
+        "silos"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Swiss army knife",
+      "aliases": [
+        "kitchen sink",
+        "swiss army knife class"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Jumble",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Input kludge",
+      "aliases": [
+        "kludge",
+        "hack",
+        "quick hack",
+        "workaround",
+        "duct tape"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Magic pushbutton",
+      "aliases": [
+        "magic button"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Smart UI",
+      "aliases": [
+        "fat ui",
+        "business logic in ui",
+        "logic in the view",
+        "business logic in the view"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Fat controller",
+      "aliases": [
+        "bloated controller",
+        "massive view controller",
+        "massive controller",
+        "business logic in controller"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Fat model",
+      "aliases": [
+        "bloated model"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Action at a distance",
+      "aliases": [
+        "spooky action at a distance"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Goto",
+      "aliases": [
+        "goto statement",
+        "goto statements",
+        "gotos"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Race condition",
+      "aliases": [
+        "race hazard",
+        "race conditions"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Busy waiting",
+      "aliases": [
+        "busy wait",
+        "spin wait",
+        "spinning",
+        "busy loop",
+        "busy spin"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Double-checked locking",
+      "aliases": [
+        "double checked lock"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Sleep to fix race conditions",
+      "aliases": [
+        "sleep calls",
+        "arbitrary sleep",
+        "sleeps in code",
+        "thread.sleep",
+        "sleep in tests"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Sync over async",
+      "aliases": [
+        "async over sync",
+        "blocking the event loop",
+        "blocking async",
+        "blocking calls in async code"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Async void",
+      "aliases": [
+        "fire and forget",
+        "floating promises",
+        "unhandled promise"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Object pooling abuse",
+      "aliases": [
+        "object pool",
+        "object cesspool pool"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "N+1 query",
+      "aliases": [
+        "n+1",
+        "n plus one",
+        "n+1 queries",
+        "n plus 1",
+        "n+1 problem",
+        "n+1 select",
+        "n plus one query"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Select star",
+      "aliases": [
+        "select *",
+        "select all",
+        "implicit columns"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Entity-attribute-value",
+      "aliases": [
+        "eav"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Jaywalking",
+      "aliases": [
+        "comma separated list in column",
+        "comma separated values in a column"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "God table",
+      "aliases": [
+        "one big table",
+        "wide table",
+        "metadata tribbles"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Database as IPC",
+      "aliases": [
+        "database as queue",
+        "database as a queue",
+        "database as integration point",
+        "database as integration"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "One true lookup table",
+      "aliases": [
+        "otlt",
+        "massively unified code key",
+        "muck"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Polymorphic association",
+      "aliases": [
+        "polymorphic associations"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Keyless entry",
+      "aliases": [
+        "no foreign keys",
+        "missing foreign keys"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Index shotgun",
+      "aliases": [
+        "missing index",
+        "too many indexes"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Poor man's search engine",
+      "aliases": [
+        "leading wildcard search"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Premature denormalization",
+      "aliases": [
+        "denormalization"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Stored procedures everywhere",
+      "aliases": [
+        "business logic in stored procedures",
+        "stored procedure hell"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Missing connection pooling",
+      "aliases": [
+        "connection leak",
+        "no connection pooling"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Chatty API",
+      "aliases": [
+        "chatty i/o",
+        "chatty interface",
+        "chatty service",
+        "extraneous fetching",
+        "over-fetching",
+        "under-fetching"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Retry storm",
+      "aliases": [
+        "retry storms",
+        "thundering herd"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Noisy neighbor",
+      "aliases": [
+        "noisy neighbour"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "No caching",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Busy database",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Improper instantiation",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Synchronous I/O",
+      "aliases": [
+        "blocking io"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Monolithic persistence",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Distributed monolith",
+      "aliases": [
+        "microservices monolith"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Nanoservices",
+      "aliases": [
+        "nanoservice",
+        "microservice envy",
+        "premature microservices"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Shared database",
+      "aliases": [
+        "integration database"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Entity service",
+      "aliases": [
+        "entity services"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Monolith",
+      "aliases": [
+        "monolithic architecture",
+        "monolithic"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Architecture by implication",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Architecture sinkhole",
+      "aliases": [
+        "sinkhole",
+        "sinkhole anti-pattern"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Resume-driven development",
+      "aliases": [
+        "resume driven design",
+        "cv driven development",
+        "rdd",
+        "hype driven development",
+        "shiny object syndrome"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Accidental architecture",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Cover your assets",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Generic architecture",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Frozen caveman",
+      "aliases": [
+        "frozen caveman anti-pattern"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Second-system effect",
+      "aliases": [
+        "second system syndrome",
+        "the big rewrite",
+        "rewrite from scratch"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Gold plating",
+      "aliases": [
+        "feature gold plating"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Feature creep",
+      "aliases": [
+        "scope creep",
+        "creeping featurism",
+        "featuritis",
+        "creeping featuritis"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Bloat",
+      "aliases": [
+        "software bloat",
+        "bloatware"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Design by committee",
+      "aliases": [
+        "bikeshedding"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Analysis paralysis",
+      "aliases": [
+        "paralysis by analysis"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Big design up front",
+      "aliases": [
+        "bduf",
+        "waterfall"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Death march",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Mushroom management",
+      "aliases": [
+        "mushroom",
+        "mushroom principle"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Mythical man-month",
+      "aliases": [
+        "adding people to a late project",
+        "brooks's law"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Corncob",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Walking through a minefield",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Continuous obsolescence",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Functional decomposition",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Cut and paste",
+      "aliases": [
+        "cut-and-paste programming"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Dead end",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Ambiguous viewpoint",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Smoke and mirrors",
+      "aliases": [
+        "vaporware"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Throw it over the wall",
+      "aliases": [
+        "over the wall"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Viewgraph engineering",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Intellectual violence",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Project mismanagement",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Blowhard jamboree",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Bus factor of one",
+      "aliases": [
+        "bus factor",
+        "hero culture",
+        "hero programmer",
+        "key person dependency",
+        "knowledge silo",
+        "lone wolf"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Broken windows",
+      "aliases": [
+        "broken window theory"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Technical debt",
+      "aliases": [
+        "tech debt"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Shotgun debugging",
+      "aliases": [
+        "shotgun programming",
+        "shotgun parsing"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Programming by coincidence",
+      "aliases": [
+        "programming by permutation",
+        "programming by accident",
+        "voodoo programming",
+        "permutation programming"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Voodoo code",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Blind faith",
+      "aliases": [
+        "lack of error checking",
+        "no error handling",
+        "missing error handling",
+        "no input validation"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Tester-driven development",
+      "aliases": [
+        "bug-driven development"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Test-only code in production",
+      "aliases": [
+        "testing in production",
+        "test logic in production"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Flaky test",
+      "aliases": [
+        "flaky tests",
+        "erratic test",
+        "nondeterministic test",
+        "non-deterministic tests"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Ice cream cone",
+      "aliases": [
+        "inverted test pyramid",
+        "ice cream cone testing",
+        "test ice cream cone"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Fragile test",
+      "aliases": [
+        "brittle test",
+        "brittle tests",
+        "fragile tests"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Assertion roulette",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Mystery guest",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Eager test",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Obscure test",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "General fixture",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Slow test",
+      "aliases": [
+        "slow tests"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Mocking everything",
+      "aliases": [
+        "excessive mocking",
+        "over mocking",
+        "mockery",
+        "mock hell"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Liar",
+      "aliases": [
+        "test with no assertions",
+        "assertion free testing",
+        "no assertions",
+        "assertionless test"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Excessive setup",
+      "aliases": [
+        "mother hen"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "The giant",
+      "aliases": [
+        "giant test"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Happy path testing",
+      "aliases": [
+        "happy path",
+        "only testing the happy path"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Snowflake server",
+      "aliases": [
+        "snowflake servers",
+        "configuration drift",
+        "pet servers",
+        "pets not cattle"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Works on my machine",
+      "aliases": [
+        "it works on my machine"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Merge hell",
+      "aliases": [
+        "merge day",
+        "long lived branches",
+        "long lived feature branches",
+        "integration hell",
+        "long-lived branch"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Big bang release",
+      "aliases": [
+        "big bang deployment",
+        "big bang integration"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "ClickOps",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Cowboy coding",
+      "aliases": [
+        "cowboy"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Vibe coding",
+      "aliases": [
+        "ai slop",
+        "vibe coded"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Rubber stamp review",
+      "aliases": [
+        "rubber stamping",
+        "lgtm",
+        "rubber stamp"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Huge pull request",
+      "aliases": [
+        "giant pull request",
+        "large pull request",
+        "giant pr",
+        "huge pr",
+        "large pr"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Barrel files",
+      "aliases": [
+        "barrel file"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Prop drilling",
+      "aliases": [
+        "props drilling"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "useEffect abuse",
+      "aliases": [
+        "useeffect",
+        "derived state in useeffect"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Div soup",
+      "aliases": [
+        "divitis"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Inline styles",
+      "aliases": [
+        "inline css",
+        "inline style"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "!important abuse",
+      "aliases": [
+        "important"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Tag soup",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "jQuery soup",
+      "aliases": [
+        "jquery spaghetti"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Stringly typed",
+      "aliases": [
+        "stringly-typed code",
+        "stringly typing"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Any abuse",
+      "aliases": [
+        "any",
+        "any type",
+        "using any",
+        "typescript any"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Null checks everywhere",
+      "aliases": [
+        "null",
+        "returning null",
+        "null check",
+        "null checks",
+        "null pointer",
+        "nullable everywhere",
+        "null abuse"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Type casting",
+      "aliases": [
+        "type checking",
+        "instanceof",
+        "type sniffing",
+        "instanceof chains",
+        "downcasting",
+        "excessive casting"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Static cling",
+      "aliases": [
+        "static methods",
+        "static abuse",
+        "static everything"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Utility class",
+      "aliases": [
+        "util class",
+        "helper class",
+        "utils",
+        "helpers",
+        "utils file",
+        "utility classes",
+        "manager class",
+        "util",
+        "helper",
+        "helper functions"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Constructor over-injection",
+      "aliases": [
+        "too many dependencies injected",
+        "constructor injection overuse"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Telescoping constructor",
+      "aliases": [
+        "telescoping constructors"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Work in constructor",
+      "aliases": [
+        "constructor does real work",
+        "logic in constructor"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Getters and setters",
+      "aliases": [
+        "getter setter",
+        "getters setters",
+        "needless getters and setters",
+        "getter eradicator",
+        "getter and setter"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Indecent exposure",
+      "aliases": [
+        "public fields",
+        "public everything",
+        "public field",
+        "broken encapsulation",
+        "lack of encapsulation"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Solution sprawl",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Conditional complexity",
+      "aliases": [
+        "complex conditionals",
+        "complicated boolean expression",
+        "complex conditional",
+        "complex boolean expression",
+        "complex if"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Nested ternary",
+      "aliases": [
+        "nested ternaries",
+        "ternary hell",
+        "nested ternary operators"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Negative conditionals",
+      "aliases": [
+        "double negative",
+        "double negation",
+        "negative conditional"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Yoda conditions",
+      "aliases": [
+        "yoda condition",
+        "yoda notation"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Loop-switch sequence",
+      "aliases": [
+        "for-case paradigm",
+        "for case",
+        "loop switch",
+        "for switch"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Fallthrough",
+      "aliases": [
+        "switch fallthrough",
+        "case fallthrough",
+        "missing break"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Variable shadowing",
+      "aliases": [
+        "shadowing",
+        "name shadowing",
+        "shadowed variables"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Variable reuse",
+      "aliases": [
+        "reusing variables",
+        "reassigning parameters",
+        "parameter reassignment"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Output parameter",
+      "aliases": [
+        "out parameter",
+        "out parameters",
+        "output arguments",
+        "output parameters"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Tramp data",
+      "aliases": [
+        "tramp variable",
+        "pass through variables",
+        "pass-through method",
+        "pass-through variable"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Hybrids",
+      "aliases": [
+        "hybrid class"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Artificial coupling",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Vertical separation",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Selector arguments",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Clutter",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Dead function",
+      "aliases": [
+        "unused function",
+        "unused parameter",
+        "unused parameters"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Obscured intent",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Excessive return of data",
+      "aliases": [
+        "overly returned data"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Excessively long identifiers",
+      "aliases": [
+        "long names",
+        "long variable names",
+        "excessively long identifier",
+        "long identifiers"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Excessively short identifiers",
+      "aliases": [
+        "short names",
+        "short variable names",
+        "excessively short identifier",
+        "cryptic names"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Excessively long line of code",
+      "aliases": [
+        "god line",
+        "long lines",
+        "long line",
+        "line too long"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Clever code",
+      "aliases": [
+        "code golf",
+        "one liners",
+        "too clever code",
+        "one liner"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Write-only code",
+      "aliases": [
+        "write only",
+        "unreadable code",
+        "onion",
+        "obfuscated code",
+        "read-only code"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Low cohesion",
+      "aliases": [
+        "lack of cohesion",
+        "poor cohesion",
+        "srp violation",
+        "single responsibility violation",
+        "too many responsibilities",
+        "multiple responsibilities"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Module with no tests",
+      "aliases": [
+        "no tests",
+        "untested code",
+        "missing tests",
+        "lack of tests"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Todo comments",
+      "aliases": [
+        "todo",
+        "todos",
+        "todo comment",
+        "fixme"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Print debugging",
+      "aliases": [
+        "console.log",
+        "printf debugging",
+        "print statements",
+        "leftover debug code",
+        "leftover console logs"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "String concatenation in SQL",
+      "aliases": [
+        "sql string concatenation",
+        "string concatenated sql",
+        "sql string building"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "String concatenation in loops",
+      "aliases": [
+        "string concatenation",
+        "string building in a loop"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Regex for HTML",
+      "aliases": [
+        "parsing html with regex",
+        "regex abuse"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Rolling your own crypto",
+      "aliases": [
+        "roll your own crypto",
+        "homemade crypto",
+        "custom crypto",
+        "own crypto"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Security through obscurity",
+      "aliases": [
+        "security by obscurity"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Memory leak",
+      "aliases": [
+        "memory leaks"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Mutable default argument",
+      "aliases": [
+        "mutable default arguments",
+        "mutable default",
+        "mutable default parameter"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Wildcard import",
+      "aliases": [
+        "import *",
+        "star import",
+        "star imports",
+        "wildcard imports",
+        "from module import star"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Monkey patching",
+      "aliases": [
+        "monkey patch"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Eval",
+      "aliases": [
+        "using eval",
+        "eval abuse"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Polling",
+      "aliases": [
+        "long polling",
+        "excessive polling"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Inconsistent formatting",
+      "aliases": [
+        "bad formatting",
+        "bad indentation",
+        "inconsistent style",
+        "inconsistent indentation",
+        "no formatting"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Feature flag debt",
+      "aliases": [
+        "stale feature flags",
+        "old feature flags",
+        "dead feature flags"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Escalation of commitment",
+      "aliases": [
+        "sunk cost",
+        "sunk cost fallacy"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Groupthink",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Micromanagement",
+      "aliases": [
+        "seagull management"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Moral hazard",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Overengineered config",
+      "aliases": [
+        "config hell",
+        "xml hell",
+        "configuration hell",
+        "yaml hell",
+        "yaml engineering"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Zombie code",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Rube Goldberg machine",
+      "aliases": [
+        "rube goldberg"
+      ],
+      "prior": 0.0005
+    }
+  ],
+  "pearl": "Lava flow",
+  "sources": [
+    "Martin Fowler: Refactoring",
+    "Brown et al.: AntiPatterns (1998)",
+    "Wikipedia: Anti-pattern",
+    "Bill Karwin: SQL Antipatterns"
+  ],
+  "funFact": "The term code smell was coined by Kent Beck and popularised by Martin Fowler's 1999 book Refactoring.",
+  "retired": true
+}

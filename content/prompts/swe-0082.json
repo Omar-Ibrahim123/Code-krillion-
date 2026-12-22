@@ -1,0 +1,1458 @@
+{
+  "id": "swe-0082",
+  "text": "Name a UI component",
+  "category": "design",
+  "difficulty": "medium",
+  "answerKind": "ui-component",
+  "validationRules": "A named, reusable user interface element found in design systems or component libraries (button, modal, accordion), including common layout, navigation, input and mobile components. Specific libraries, CSS properties and whole applications do not count.",
+  "forbidden": [
+    "ui",
+    "component",
+    "ui component",
+    "element",
+    "widget",
+    "interface",
+    "react",
+    "css",
+    "html"
+  ],
+  "seedAnswers": [
+    {
+      "canonical": "Button",
+      "aliases": [
+        "btn",
+        "push button",
+        "submit button",
+        "cta",
+        "call to action",
+        "cta button"
+      ],
+      "prior": 0.206
+    },
+    {
+      "canonical": "Modal",
+      "aliases": [
+        "dialog",
+        "dialog box",
+        "modal dialog",
+        "popup",
+        "pop-up window",
+        "modal window",
+        "lightbox dialog",
+        "alert dialog",
+        "message box",
+        "confirm dialog",
+        "confirmation dialog"
+      ],
+      "prior": 0.0749
+    },
+    {
+      "canonical": "Dropdown",
+      "aliases": [
+        "dropdown menu",
+        "drop down list",
+        "select",
+        "select menu",
+        "select box",
+        "picklist",
+        "listbox dropdown"
+      ],
+      "prior": 0.0749
+    },
+    {
+      "canonical": "Navigation bar",
+      "aliases": [
+        "navbar",
+        "nav",
+        "navigation",
+        "nav menu",
+        "navigation menu",
+        "top nav",
+        "top navigation",
+        "menu bar"
+      ],
+      "prior": 0.0468
+    },
+    {
+      "canonical": "Text field",
+      "aliases": [
+        "text input",
+        "input",
+        "input field",
+        "textbox",
+        "input box",
+        "form field",
+        "entry field"
+      ],
+      "prior": 0.0468
+    },
+    {
+      "canonical": "Card",
+      "aliases": [
+        "cards",
+        "info card",
+        "content card"
+      ],
+      "prior": 0.0375
+    },
+    {
+      "canonical": "Checkbox",
+      "aliases": [
+        "tick box",
+        "checkbox group"
+      ],
+      "prior": 0.0281
+    },
+    {
+      "canonical": "Slider",
+      "aliases": [
+        "range slider",
+        "range",
+        "range input",
+        "seek bar",
+        "track bar"
+      ],
+      "prior": 0.0281
+    },
+    {
+      "canonical": "Carousel",
+      "aliases": [
+        "image slider",
+        "slideshow",
+        "image carousel",
+        "gallery slider"
+      ],
+      "prior": 0.0234
+    },
+    {
+      "canonical": "Accordion",
+      "aliases": [
+        "collapsible panel",
+        "collapse",
+        "collapsible",
+        "expander",
+        "expansion panel",
+        "disclosure",
+        "details"
+      ],
+      "prior": 0.0187
+    },
+    {
+      "canonical": "Tooltip",
+      "aliases": [
+        "hint",
+        "infotip"
+      ],
+      "prior": 0.0187
+    },
+    {
+      "canonical": "Toast",
+      "aliases": [
+        "toast notification",
+        "snackbar",
+        "toaster",
+        "flash message"
+      ],
+      "prior": 0.0187
+    },
+    {
+      "canonical": "Radio button",
+      "aliases": [
+        "radio",
+        "radio group",
+        "option button",
+        "radio input"
+      ],
+      "prior": 0.0187
+    },
+    {
+      "canonical": "Toggle switch",
+      "aliases": [
+        "toggle",
+        "switch",
+        "toggle button",
+        "on off switch"
+      ],
+      "prior": 0.0187
+    },
+    {
+      "canonical": "Sidebar",
+      "aliases": [
+        "side nav",
+        "side navigation",
+        "side menu",
+        "navigation rail",
+        "nav rail"
+      ],
+      "prior": 0.0187
+    },
+    {
+      "canonical": "Tabs",
+      "aliases": [
+        "tab",
+        "tab bar",
+        "tab panel",
+        "tabbed interface",
+        "tab control",
+        "tab strip"
+      ],
+      "prior": 0.0187
+    },
+    {
+      "canonical": "Table",
+      "aliases": [
+        "data table",
+        "data grid",
+        "grid view",
+        "table view"
+      ],
+      "prior": 0.014
+    },
+    {
+      "canonical": "Form",
+      "aliases": [
+        "web form",
+        "login form",
+        "signup form",
+        "contact form"
+      ],
+      "prior": 0.0094
+    },
+    {
+      "canonical": "Menu",
+      "aliases": [
+        "popup menu",
+        "action menu"
+      ],
+      "prior": 0.0094
+    },
+    {
+      "canonical": "Header",
+      "aliases": [
+        "app header",
+        "page header",
+        "site header",
+        "masthead"
+      ],
+      "prior": 0.0094
+    },
+    {
+      "canonical": "Footer",
+      "aliases": [
+        "page footer",
+        "site footer"
+      ],
+      "prior": 0.0066
+    },
+    {
+      "canonical": "Date picker",
+      "aliases": [
+        "calendar picker",
+        "date input",
+        "date range picker",
+        "date selector",
+        "date field"
+      ],
+      "prior": 0.0094
+    },
+    {
+      "canonical": "Spinner",
+      "aliases": [
+        "loading spinner",
+        "loader",
+        "loading indicator",
+        "throbber",
+        "activity indicator",
+        "loading",
+        "circular progress"
+      ],
+      "prior": 0.0066
+    },
+    {
+      "canonical": "Progress bar",
+      "aliases": [
+        "progress",
+        "progress indicator",
+        "loading bar",
+        "linear progress",
+        "meter bar"
+      ],
+      "prior": 0.0094
+    },
+    {
+      "canonical": "Breadcrumbs",
+      "aliases": [
+        "breadcrumb",
+        "breadcrumb trail",
+        "breadcrumb navigation"
+      ],
+      "prior": 0.0066
+    },
+    {
+      "canonical": "Pagination",
+      "aliases": [
+        "paginator",
+        "pager",
+        "page numbers"
+      ],
+      "prior": 0.0056
+    },
+    {
+      "canonical": "Badge",
+      "aliases": [
+        "notification badge",
+        "badges",
+        "status badge",
+        "counter badge"
+      ],
+      "prior": 0.0047
+    },
+    {
+      "canonical": "Avatar",
+      "aliases": [
+        "profile picture",
+        "user avatar",
+        "profile image",
+        "avatar group"
+      ],
+      "prior": 0.0037
+    },
+    {
+      "canonical": "Hamburger menu",
+      "aliases": [
+        "hamburger",
+        "hamburger button",
+        "hamburger icon",
+        "burger menu",
+        "burger",
+        "menu button"
+      ],
+      "prior": 0.0047
+    },
+    {
+      "canonical": "Search bar",
+      "aliases": [
+        "search",
+        "search box",
+        "search field",
+        "search input"
+      ],
+      "prior": 0.0056
+    },
+    {
+      "canonical": "Skeleton screen",
+      "aliases": [
+        "skeleton",
+        "skeleton loader",
+        "shimmer",
+        "placeholder loader",
+        "content placeholder",
+        "ghost loading"
+      ],
+      "prior": 0.0037
+    },
+    {
+      "canonical": "Icon",
+      "aliases": [
+        "icons",
+        "glyph",
+        "svg icon"
+      ],
+      "prior": 0.0037
+    },
+    {
+      "canonical": "Image",
+      "aliases": [
+        "picture",
+        "img",
+        "photo",
+        "thumbnail",
+        "figure"
+      ],
+      "prior": 0.0028
+    },
+    {
+      "canonical": "Link",
+      "aliases": [
+        "hyperlink",
+        "anchor",
+        "text link"
+      ],
+      "prior": 0.0037
+    },
+    {
+      "canonical": "Label",
+      "aliases": [
+        "form label",
+        "field label"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Heading",
+      "aliases": [
+        "title",
+        "headline",
+        "section heading"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Text",
+      "aliases": [
+        "paragraph",
+        "typography",
+        "text block",
+        "body text"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Textarea",
+      "aliases": [
+        "multiline input",
+        "multi-line text field"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Combobox",
+      "aliases": [
+        "autocomplete",
+        "typeahead",
+        "autosuggest",
+        "searchable select",
+        "suggestion box"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Multi-select",
+      "aliases": [
+        "multi select dropdown",
+        "multiple select"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "List box",
+      "aliases": [
+        "selection list"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "List",
+      "aliases": [
+        "list view",
+        "list item",
+        "list group",
+        "unordered list"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Tree view",
+      "aliases": [
+        "tree",
+        "tree list",
+        "file tree",
+        "tree grid"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Chip",
+      "aliases": [
+        "chips",
+        "tag",
+        "tags",
+        "pill",
+        "filter chip",
+        "token",
+        "tag input"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Alert",
+      "aliases": [
+        "alert banner",
+        "inline alert",
+        "notification",
+        "notification banner",
+        "callout",
+        "admonition",
+        "inline message"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Banner",
+      "aliases": [
+        "announcement bar",
+        "cookie banner",
+        "cookie consent",
+        "notice bar"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Popover",
+      "aliases": [
+        "popper",
+        "hover card",
+        "flyout",
+        "bubble",
+        "teaching bubble"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Drawer",
+      "aliases": [
+        "side drawer",
+        "navigation drawer",
+        "nav drawer",
+        "slide out",
+        "slide-over",
+        "slide over panel",
+        "side panel",
+        "off canvas",
+        "side sheet"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Bottom sheet",
+      "aliases": [
+        "sheet",
+        "action sheet",
+        "share sheet"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Stepper",
+      "aliases": [
+        "steps",
+        "step indicator",
+        "progress steps",
+        "progress tracker",
+        "steps indicator"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Wizard",
+      "aliases": [
+        "multi step form",
+        "form wizard",
+        "setup wizard",
+        "assistant dialog"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Number input",
+      "aliases": [
+        "number field",
+        "numeric input",
+        "spin button",
+        "spinbox",
+        "number stepper",
+        "numeric stepper",
+        "quantity selector",
+        "counter"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "File upload",
+      "aliases": [
+        "file input",
+        "file uploader",
+        "upload",
+        "upload button",
+        "file picker",
+        "dropzone",
+        "drag and drop upload"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Color picker",
+      "aliases": [
+        "colour picker",
+        "color selector",
+        "colour selector",
+        "color wheel",
+        "color swatch",
+        "swatch"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Time picker",
+      "aliases": [
+        "time input",
+        "time selector",
+        "clock picker"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Calendar",
+      "aliases": [
+        "calendar view",
+        "month view",
+        "scheduler"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Rating",
+      "aliases": [
+        "star rating",
+        "stars",
+        "rating stars",
+        "review stars"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Divider",
+      "aliases": [
+        "separator",
+        "horizontal rule",
+        "hr",
+        "rule"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Toolbar",
+      "aliases": [
+        "button bar",
+        "action bar",
+        "bottom app bar",
+        "formatting toolbar"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Ribbon",
+      "aliases": [
+        "ribbon menu",
+        "ribbon toolbar"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "App bar",
+      "aliases": [
+        "top app bar",
+        "title bar"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Bottom navigation",
+      "aliases": [
+        "bottom nav",
+        "bottom navigation bar",
+        "bottom tab bar",
+        "bottom bar"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Floating action button",
+      "aliases": [
+        "fab",
+        "speed dial",
+        "floating button"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Icon button",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Split button",
+      "aliases": [
+        "dropdown button",
+        "menu split button"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Button group",
+      "aliases": [
+        "segmented control",
+        "segmented button",
+        "toggle group",
+        "toggle button group",
+        "button bar group"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Context menu",
+      "aliases": [
+        "right click menu",
+        "contextual menu",
+        "shortcut menu"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Mega menu",
+      "aliases": [
+        "mega dropdown"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Submenu",
+      "aliases": [
+        "cascading menu",
+        "nested menu"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Kebab menu",
+      "aliases": [
+        "three dots menu",
+        "three dot menu",
+        "overflow menu",
+        "more menu",
+        "ellipsis menu",
+        "meatball menu",
+        "meatballs menu",
+        "kebab"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Command palette",
+      "aliases": [
+        "command menu",
+        "command bar",
+        "cmdk",
+        "spotlight search"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Hero",
+      "aliases": [
+        "hero section",
+        "hero image",
+        "hero banner",
+        "jumbotron"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Scrollbar",
+      "aliases": [
+        "scroll area",
+        "scroller",
+        "scroll view",
+        "scroll container"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Infinite scroll",
+      "aliases": [
+        "infinite list",
+        "endless scroll",
+        "virtual list",
+        "virtual scroller",
+        "virtualized list"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Splitter",
+      "aliases": [
+        "split pane",
+        "split view",
+        "resizable panel",
+        "resizer",
+        "resizable",
+        "resize handle",
+        "pane splitter"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Panel",
+      "aliases": [
+        "pane",
+        "well",
+        "group box",
+        "fieldset"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Container",
+      "aliases": [
+        "box",
+        "wrapper",
+        "layout",
+        "section",
+        "surface",
+        "paper"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Grid",
+      "aliases": [
+        "grid layout",
+        "grid container",
+        "grid list"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Stack",
+      "aliases": [
+        "flex",
+        "flexbox",
+        "hstack",
+        "vstack"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Masonry",
+      "aliases": [
+        "masonry layout",
+        "masonry grid",
+        "image list"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Window",
+      "aliases": [
+        "frame",
+        "desktop window"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Backdrop",
+      "aliases": [
+        "overlay",
+        "scrim",
+        "mask",
+        "modal overlay"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Lightbox",
+      "aliases": [
+        "image viewer",
+        "image preview",
+        "image modal"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Gallery",
+      "aliases": [
+        "image gallery",
+        "photo gallery"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Video player",
+      "aliases": [
+        "video",
+        "media player",
+        "player",
+        "audio player"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Map",
+      "aliases": [
+        "map view",
+        "embedded map"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Chart",
+      "aliases": [
+        "graph",
+        "data visualization",
+        "bar chart",
+        "line chart",
+        "pie chart",
+        "donut chart"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Gauge",
+      "aliases": [
+        "meter",
+        "radial gauge",
+        "dial"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Sparkline",
+      "aliases": [
+        "mini chart"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Timeline",
+      "aliases": [
+        "activity feed",
+        "feed",
+        "activity log",
+        "event timeline"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Stat card",
+      "aliases": [
+        "statistic",
+        "stat",
+        "kpi card",
+        "metric card",
+        "scorecard",
+        "stat tile"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Empty state",
+      "aliases": [
+        "blank slate",
+        "no results",
+        "blank state",
+        "zero state"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Error message",
+      "aliases": [
+        "validation message",
+        "helper text",
+        "field error",
+        "form validation",
+        "error state",
+        "error summary"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Code block",
+      "aliases": [
+        "code snippet",
+        "code",
+        "syntax highlighter",
+        "snippet"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Code editor",
+      "aliases": [
+        "editor"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Rich text editor",
+      "aliases": [
+        "wysiwyg",
+        "wysiwyg editor",
+        "text editor"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Password input",
+      "aliases": [
+        "password field",
+        "password box",
+        "password strength meter"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "OTP input",
+      "aliases": [
+        "pin input",
+        "one time password input",
+        "verification code input",
+        "one time code input",
+        "pin field",
+        "pin code input"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Phone input",
+      "aliases": [
+        "phone number input",
+        "telephone input"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Currency input",
+      "aliases": [
+        "money input"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Search filter",
+      "aliases": [
+        "filter",
+        "filters",
+        "filter bar",
+        "facets",
+        "faceted search",
+        "filter panel"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Transfer list",
+      "aliases": [
+        "transfer",
+        "dual list box",
+        "shuttle",
+        "list shuttle"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Tag cloud",
+      "aliases": [
+        "word cloud"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Blockquote",
+      "aliases": [
+        "quote",
+        "pull quote",
+        "testimonial"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Pricing table",
+      "aliases": [
+        "pricing card",
+        "price table"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Back to top button",
+      "aliases": [
+        "back to top",
+        "scroll to top"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Skip link",
+      "aliases": [
+        "skip to content",
+        "skip navigation",
+        "skip to main content",
+        "skip nav"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Pull to refresh",
+      "aliases": [
+        "pull down to refresh",
+        "refresh control"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Picker wheel",
+      "aliases": [
+        "wheel picker",
+        "picker",
+        "spinner wheel",
+        "drum picker",
+        "picker view"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Knob",
+      "aliases": [
+        "rotary knob"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Status bar",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Status indicator",
+      "aliases": [
+        "status dot",
+        "presence indicator",
+        "status light",
+        "status"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Dock",
+      "aliases": [
+        "app dock",
+        "taskbar"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Kanban board",
+      "aliases": [
+        "kanban",
+        "board"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Chat bubble",
+      "aliases": [
+        "message bubble",
+        "speech bubble",
+        "chat window",
+        "chat",
+        "chat widget"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Emoji picker",
+      "aliases": [
+        "emoji keyboard",
+        "reaction picker"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Tour",
+      "aliases": [
+        "product tour",
+        "coach mark",
+        "coach marks",
+        "walkthrough",
+        "onboarding tour",
+        "spotlight tour"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Page indicator",
+      "aliases": [
+        "page dots",
+        "carousel dots",
+        "dot indicator",
+        "page control",
+        "pagination dots"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Table of contents",
+      "aliases": [
+        "toc",
+        "scrollspy",
+        "on this page"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Tile",
+      "aliases": [
+        "tiles",
+        "tile grid"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Marquee",
+      "aliases": [
+        "ticker",
+        "news ticker",
+        "scrolling text"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Aspect ratio",
+      "aliases": [
+        "aspect ratio box"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Affix",
+      "aliases": [
+        "sticky header",
+        "sticky",
+        "pinned header"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Watermark",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Kbd",
+      "aliases": [
+        "keyboard key",
+        "keyboard shortcut",
+        "hotkey"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Keyboard",
+      "aliases": [
+        "on screen keyboard",
+        "virtual keyboard",
+        "keypad",
+        "number pad"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "QR code",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Signature pad",
+      "aliases": [
+        "signature field",
+        "signature input"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Theme switcher",
+      "aliases": [
+        "dark mode toggle",
+        "dark mode switch",
+        "theme toggle",
+        "color scheme toggle"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Language selector",
+      "aliases": [
+        "language picker",
+        "language switcher",
+        "locale switcher"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Copy button",
+      "aliases": [
+        "copy to clipboard",
+        "clipboard button",
+        "copy to clipboard button"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Share button",
+      "aliases": [
+        "share buttons",
+        "social share buttons",
+        "social icons"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Like button",
+      "aliases": [
+        "favorite button",
+        "favourite button",
+        "heart button"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Social login button",
+      "aliases": [
+        "sign in with google",
+        "social login",
+        "sign in with google button"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Login screen",
+      "aliases": [
+        "login page",
+        "sign in form"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Close button",
+      "aliases": [
+        "x button",
+        "dismiss button"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Swipe action",
+      "aliases": [
+        "swipe actions",
+        "swipeable list item",
+        "swipe to delete"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Drag handle",
+      "aliases": [
+        "grabber",
+        "drag and drop",
+        "sortable list",
+        "grip"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Countdown timer",
+      "aliases": [
+        "countdown",
+        "timer",
+        "clock"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Comment thread",
+      "aliases": [
+        "comment",
+        "comments",
+        "comment box"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Captcha",
+      "aliases": [
+        "recaptcha"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Description list",
+      "aliases": [
+        "definition list",
+        "descriptions",
+        "key value list",
+        "data list",
+        "property list"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Before and after slider",
+      "aliases": [
+        "image comparison slider",
+        "image compare",
+        "before after slider",
+        "comparison slider"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Org chart",
+      "aliases": [
+        "organization chart",
+        "organisation chart"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Inspector",
+      "aliases": [
+        "property grid",
+        "properties panel",
+        "property inspector"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Caret",
+      "aliases": [
+        "cursor",
+        "pointer",
+        "insertion point"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Canvas",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Iframe",
+      "aliases": [
+        "embed",
+        "web view",
+        "inline frame"
+      ],
+      "prior": 0.0005
+    }
+  ],
+  "pearl": "Hamburger menu",
+  "sources": [
+    "The Component Gallery",
+    "WAI-ARIA Authoring Practices Guide",
+    "Material Design component documentation"
+  ],
+  "funFact": "The hamburger icon was drawn by Norm Cox for the Xerox Star, released in 1981.",
+  "retired": true
+}

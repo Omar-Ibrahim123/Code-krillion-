@@ -1,0 +1,1216 @@
+{
+  "id": "swe-0163",
+  "text": "Name a computer built before 1960",
+  "category": "history",
+  "difficulty": "hard",
+  "answerKind": "computer",
+  "validationRules": "A specific computer or model completed, delivered or shown before 1 January 1960, including one-off laboratory machines, relay computers and analog computers. Machines first completed later (IBM System/360, PDP-8) do not count, nor do the never-finished Babbage designs.",
+  "forbidden": [
+    "computer",
+    "mainframe",
+    "ibm",
+    "difference engine",
+    "analytical engine"
+  ],
+  "seedAnswers": [
+    {
+      "canonical": "ENIAC",
+      "aliases": [
+        "electronic numerical integrator and computer"
+      ],
+      "prior": 0.3
+    },
+    {
+      "canonical": "UNIVAC I",
+      "aliases": [
+        "univac 1",
+        "univac"
+      ],
+      "prior": 0.1
+    },
+    {
+      "canonical": "Colossus",
+      "aliases": [
+        "colossus mark 1",
+        "colossus mark 2",
+        "colossus computer"
+      ],
+      "prior": 0.09
+    },
+    {
+      "canonical": "EDVAC",
+      "aliases": [
+        "electronic discrete variable automatic computer"
+      ],
+      "prior": 0.05
+    },
+    {
+      "canonical": "Zuse Z3",
+      "aliases": [
+        "z3"
+      ],
+      "prior": 0.04
+    },
+    {
+      "canonical": "EDSAC",
+      "aliases": [
+        "electronic delay storage automatic calculator"
+      ],
+      "prior": 0.04
+    },
+    {
+      "canonical": "Harvard Mark I",
+      "aliases": [
+        "mark 1",
+        "mark i",
+        "ASCC",
+        "automatic sequence controlled calculator",
+        "harvard mark 1"
+      ],
+      "prior": 0.04
+    },
+    {
+      "canonical": "Manchester Baby",
+      "aliases": [
+        "baby",
+        "SSEM",
+        "small scale experimental machine"
+      ],
+      "prior": 0.025
+    },
+    {
+      "canonical": "Atanasoff-Berry Computer",
+      "aliases": [
+        "ABC",
+        "atanasoff berry"
+      ],
+      "prior": 0.02
+    },
+    {
+      "canonical": "IBM 701",
+      "aliases": [
+        "701",
+        "defense calculator"
+      ],
+      "prior": 0.01
+    },
+    {
+      "canonical": "IBM 704",
+      "aliases": [
+        "704"
+      ],
+      "prior": 0.012
+    },
+    {
+      "canonical": "IBM 650",
+      "aliases": [
+        "650"
+      ],
+      "prior": 0.012
+    },
+    {
+      "canonical": "IBM 1401",
+      "aliases": [
+        "1401"
+      ],
+      "prior": 0.008
+    },
+    {
+      "canonical": "Whirlwind I",
+      "aliases": [
+        "whirlwind"
+      ],
+      "prior": 0.01
+    },
+    {
+      "canonical": "LEO I",
+      "aliases": [
+        "leo",
+        "lyons electronic office",
+        "leo 1"
+      ],
+      "prior": 0.008
+    },
+    {
+      "canonical": "PDP-1",
+      "aliases": [
+        "dec pdp 1"
+      ],
+      "prior": 0.01
+    },
+    {
+      "canonical": "Zuse Z1",
+      "aliases": [
+        "z1"
+      ],
+      "prior": 0.008
+    },
+    {
+      "canonical": "Ferranti Mark 1",
+      "aliases": [
+        "ferranti mark i",
+        "manchester electronic computer",
+        "ferut"
+      ],
+      "prior": 0.006
+    },
+    {
+      "canonical": "Zuse Z2",
+      "aliases": [
+        "z2"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Zuse Z4",
+      "aliases": [
+        "z4"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Zuse Z5",
+      "aliases": [
+        "z5"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Zuse Z11",
+      "aliases": [
+        "z11"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Zuse Z22",
+      "aliases": [
+        "z22"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Harvard Mark II",
+      "aliases": [
+        "mark 2",
+        "mark ii",
+        "harvard mark 2"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Harvard Mark III",
+      "aliases": [
+        "mark 3",
+        "mark iii",
+        "harvard mark 3"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Harvard Mark IV",
+      "aliases": [
+        "mark 4",
+        "mark iv",
+        "harvard mark 4"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Manchester Mark 1",
+      "aliases": [
+        "manchester mark i",
+        "MADM"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "IBM 702",
+      "aliases": [
+        "702"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "IBM 705",
+      "aliases": [
+        "705"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "IBM 709",
+      "aliases": [
+        "709"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "IBM 7090",
+      "aliases": [
+        "7090"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "IBM 1620",
+      "aliases": [
+        "1620"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "IBM 305 RAMAC",
+      "aliases": [
+        "305",
+        "ramac",
+        "ibm ramac",
+        "ibm 305"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "IBM 603",
+      "aliases": [
+        "603"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "IBM 604",
+      "aliases": [
+        "604"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "IBM 607",
+      "aliases": [
+        "607"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "IBM 608",
+      "aliases": [
+        "608"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "IBM 610",
+      "aliases": [
+        "610"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "IBM CPC",
+      "aliases": [
+        "card programmed calculator",
+        "card programmed electronic calculator"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "IBM SSEC",
+      "aliases": [
+        "SSEC",
+        "selective sequence electronic calculator"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "IBM NORC",
+      "aliases": [
+        "NORC",
+        "naval ordnance research calculator"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "AN/FSQ-7",
+      "aliases": [
+        "SAGE",
+        "fsq7",
+        "ibm sage"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "UNIVAC II",
+      "aliases": [
+        "univac 2"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "UNIVAC 1101",
+      "aliases": [
+        "1101",
+        "era 1101",
+        "era atlas"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "UNIVAC 1102",
+      "aliases": [
+        "1102"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "UNIVAC 1103",
+      "aliases": [
+        "1103",
+        "era 1103"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "UNIVAC 1105",
+      "aliases": [
+        "1105"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "UNIVAC File Computer",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "UNIVAC Solid State",
+      "aliases": [
+        "solid state 80"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "BINAC",
+      "aliases": [
+        "binary automatic computer"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "SEAC",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "SWAC",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "DYSEAC",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "IAS machine",
+      "aliases": [
+        "ias",
+        "ias computer",
+        "von neumann machine",
+        "princeton ias"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "JOHNNIAC",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "MANIAC I",
+      "aliases": [
+        "maniac",
+        "maniac 1"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "MANIAC II",
+      "aliases": [
+        "maniac 2"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "ILLIAC I",
+      "aliases": [
+        "illiac",
+        "illiac 1"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "ORDVAC",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "ORACLE",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "AVIDAC",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "GEORGE",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "SILLIAC",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "WEIZAC",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "CYCLONE",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "MISTIC",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "MIDAC",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "CALDIC",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "FLAC",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "RAYDAC",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "NAREC",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "OARAC",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "ACE",
+      "aliases": [
+        "automatic computing engine"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Pilot ACE",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "DEUCE",
+      "aliases": [
+        "english electric deuce"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "MOSAIC",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "TX-0",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "TX-2",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "TRADIC",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Harwell CADET",
+      "aliases": [
+        "cadet"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Harwell Dekatron",
+      "aliases": [
+        "WITCH",
+        "harwell witch",
+        "harwell computer"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Manchester Transistor Computer",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Metrovick 950",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Ferranti Pegasus",
+      "aliases": [
+        "pegasus"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Ferranti Mercury",
+      "aliases": [
+        "mercury"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Ferranti Perseus",
+      "aliases": [
+        "perseus"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "LEO II",
+      "aliases": [
+        "leo 2"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Elliott 152",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Elliott 401",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Elliott 402",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Elliott 403",
+      "aliases": [
+        "wredac"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Elliott 405",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Elliott 802",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Elliott 803",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Elliott Nicholas",
+      "aliases": [
+        "nicholas"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "EMIDEC 1100",
+      "aliases": [
+        "emidec"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "ZEBRA",
+      "aliases": [
+        "stantec zebra"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Imperial College Computing Engine",
+      "aliases": [
+        "ICCE"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "HEC",
+      "aliases": [
+        "hollerith electronic computer"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "APE(X)C",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Automatic Relay Calculator",
+      "aliases": [
+        "ARC"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Simple Electronic Computer",
+      "aliases": [
+        "SEC"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "TREAC",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "NIMROD",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Bertie the Brain",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "CSIRAC",
+      "aliases": [
+        "csir mark 1",
+        "csir mk 1"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "UTEC",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "DATAR",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "BESK",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "BARK",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "SMIL",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "DASK",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "PERM",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Facit EDB",
+      "aliases": [
+        "facit"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "NUSSE",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "ARRA",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "ARMAC",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "FERTA",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "PTERA",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Electrologica X1",
+      "aliases": [
+        "x1"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "ERMETH",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Mailüfterl",
+      "aliases": [
+        "mailuefterl",
+        "mailufterl"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "MIRACLE",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "OPREMA",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "D1",
+      "aliases": [
+        "dresden d1"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "G1",
+      "aliases": [
+        "gottingen g1",
+        "göttingen g1"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "G2",
+      "aliases": [
+        "gottingen g2",
+        "göttingen g2"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Siemens 2002",
+      "aliases": [
+        "2002"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "SAPO",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "XYZ",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "CIFA-1",
+      "aliases": [
+        "cifa"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "M-3",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "TIFRAC",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Olivetti Elea 9003",
+      "aliases": [
+        "elea",
+        "elea 9003",
+        "olivetti elea"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Bull Gamma 3",
+      "aliases": [
+        "gamma 3"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "MESM",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "BESM",
+      "aliases": [
+        "besm-1"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "BESM-2",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Strela",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "M-1",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "M-2",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "M-20",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Ural-1",
+      "aliases": [
+        "ural"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Minsk-1",
+      "aliases": [
+        "minsk"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Setun",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Kiev",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "DJS-1",
+      "aliases": [
+        "model 103",
+        "103"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "FUJIC",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "TAC",
+      "aliases": [
+        "tokyo automatic computer"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "ETL Mark II",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "ETL Mark III",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "ETL Mark IV",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "MUSASINO-1",
+      "aliases": [
+        "musashino-1"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "PC-1",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "FACOM 100",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "FACOM 128",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "NEAC 1101",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "HIPAC MK-1",
+      "aliases": [
+        "hipac"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Bendix G-15",
+      "aliases": [
+        "g15"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Librascope LGP-30",
+      "aliases": [
+        "lgp30",
+        "royal mcbee lgp-30"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Burroughs 205",
+      "aliases": [
+        "datatron",
+        "electrodata datatron"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Burroughs 220",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Burroughs E101",
+      "aliases": [
+        "e101"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "CDC 1604",
+      "aliases": [
+        "1604",
+        "control data 1604"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Philco TRANSAC S-1000",
+      "aliases": [
+        "s-1000"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Philco TRANSAC S-2000",
+      "aliases": [
+        "transac",
+        "s-2000",
+        "philco 2000",
+        "philco s-2000"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "NCR 304",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "CRC 102",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "RCA BIZMAC",
+      "aliases": [
+        "bizmac"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "RCA 501",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "DATAmatic 1000",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "ERMA",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "GE 210",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "RW-300",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "RECOMP",
+      "aliases": [
+        "recomp ii"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "ALWAC III-E",
+      "aliases": [
+        "alwac"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "MOBIDIC",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Bell Labs Model I",
+      "aliases": [
+        "complex number calculator",
+        "complex number computer"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Model K",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Bell Labs Model V",
+      "aliases": [
+        "model v"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Differential Analyser",
+      "aliases": [
+        "differential analyzer",
+        "bush differential analyzer"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "MONIAC",
+      "aliases": [
+        "phillips machine"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Antikythera mechanism",
+      "aliases": [
+        "antikythera"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Simon",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "GENIAC",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Tide-predicting machine",
+      "aliases": [
+        "tide predictor"
+      ],
+      "prior": 0.0005
+    }
+  ],
+  "pearl": "CSIRAC",
+  "sources": [
+    "Wikipedia: List of vacuum-tube computers",
+    "Wikipedia: List of transistorized computers",
+    "Computer History Museum"
+  ],
+  "funFact": "CSIRAC first ran in Sydney in 1949 and survives, largely intact, in a Melbourne museum.",
+  "retired": true
+}

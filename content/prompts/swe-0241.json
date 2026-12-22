@@ -1,0 +1,827 @@
+{
+  "id": "swe-0241",
+  "text": "Name a setting you can change on an AI model",
+  "category": "data-ai",
+  "difficulty": "hard",
+  "answerKind": "hyperparameter",
+  "validationRules": "A hyperparameter, training choice, generation setting or user-facing option that changes how a model is trained or how it responds.",
+  "forbidden": [
+    "ai",
+    "setting",
+    "settings",
+    "hyperparameter",
+    "hyperparameters",
+    "model"
+  ],
+  "seedAnswers": [
+    {
+      "canonical": "Temperature",
+      "aliases": [
+        "temp",
+        "heat"
+      ],
+      "prior": 0.1772
+    },
+    {
+      "canonical": "Learning rate",
+      "aliases": [
+        "lr",
+        "step size",
+        "learning speed",
+        "alpha"
+      ],
+      "prior": 0.1328
+    },
+    {
+      "canonical": "Epochs",
+      "aliases": [
+        "epoch",
+        "number of epochs",
+        "training time",
+        "iterations",
+        "training steps",
+        "number of iterations",
+        "steps",
+        "max steps"
+      ],
+      "prior": 0.0798
+    },
+    {
+      "canonical": "Batch size",
+      "aliases": [
+        "batch",
+        "batches",
+        "mini batch size",
+        "batch sizes"
+      ],
+      "prior": 0.0708
+    },
+    {
+      "canonical": "Number of layers",
+      "aliases": [
+        "layers",
+        "hidden layers",
+        "depth",
+        "number of hidden layers",
+        "layer count",
+        "network depth"
+      ],
+      "prior": 0.0532
+    },
+    {
+      "canonical": "System prompt",
+      "aliases": [
+        "prompt",
+        "instructions",
+        "custom instructions",
+        "prompts",
+        "system instructions",
+        "custom prompt",
+        "system message"
+      ],
+      "prior": 0.062
+    },
+    {
+      "canonical": "Number of neurons",
+      "aliases": [
+        "neurons",
+        "hidden units",
+        "hidden size",
+        "width",
+        "nodes",
+        "number of nodes",
+        "units",
+        "layer size",
+        "number of parameters",
+        "hidden dimension",
+        "model size",
+        "size",
+        "parameters"
+      ],
+      "prior": 0.0354
+    },
+    {
+      "canonical": "Weights",
+      "aliases": [
+        "weight",
+        "biases",
+        "bias",
+        "weights and biases"
+      ],
+      "prior": 0.0266
+    },
+    {
+      "canonical": "Activation function",
+      "aliases": [
+        "activation",
+        "relu",
+        "activation functions",
+        "sigmoid"
+      ],
+      "prior": 0.0178
+    },
+    {
+      "canonical": "Personality",
+      "aliases": [
+        "tone",
+        "style",
+        "response style",
+        "writing style",
+        "name",
+        "personality type",
+        "mood"
+      ],
+      "prior": 0.0266
+    },
+    {
+      "canonical": "Context window",
+      "aliases": [
+        "context length",
+        "context size",
+        "num ctx",
+        "context"
+      ],
+      "prior": 0.0178
+    },
+    {
+      "canonical": "Max tokens",
+      "aliases": [
+        "token limit",
+        "max output tokens",
+        "output length",
+        "maximum tokens",
+        "response length",
+        "length",
+        "tokens",
+        "maximum length",
+        "max length",
+        "answer length"
+      ],
+      "prior": 0.0266
+    },
+    {
+      "canonical": "Top-p",
+      "aliases": [
+        "nucleus sampling"
+      ],
+      "prior": 0.0178
+    },
+    {
+      "canonical": "Memory",
+      "aliases": [
+        "chat memory",
+        "saved memories",
+        "memory on or off",
+        "chat history",
+        "remember"
+      ],
+      "prior": 0.0133
+    },
+    {
+      "canonical": "Language",
+      "aliases": [
+        "output language",
+        "response language"
+      ],
+      "prior": 0.0178
+    },
+    {
+      "canonical": "Thinking level",
+      "aliases": [
+        "reasoning effort",
+        "effort",
+        "reasoning",
+        "extended thinking",
+        "effort level",
+        "reasoning level",
+        "deep think",
+        "reasoning mode",
+        "thinking",
+        "thinking mode",
+        "thinking budget"
+      ],
+      "prior": 0.0266
+    },
+    {
+      "canonical": "Verbosity",
+      "aliases": [
+        "how verbose it is",
+        "conciseness"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Model version",
+      "aliases": [
+        "model",
+        "version",
+        "which model",
+        "model choice",
+        "fast mode",
+        "model type",
+        "speed",
+        "fast or smart"
+      ],
+      "prior": 0.0133
+    },
+    {
+      "canonical": "Top-k",
+      "aliases": [],
+      "prior": 0.0107
+    },
+    {
+      "canonical": "Optimizer",
+      "aliases": [
+        "optimiser",
+        "adam",
+        "sgd",
+        "optimization algorithm"
+      ],
+      "prior": 0.0088
+    },
+    {
+      "canonical": "Dropout rate",
+      "aliases": [
+        "dropout",
+        "dropout probability"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Loss function",
+      "aliases": [
+        "loss",
+        "cost function",
+        "objective function"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Training data",
+      "aliases": [
+        "dataset",
+        "data",
+        "data split",
+        "train test split",
+        "training set",
+        "test size",
+        "validation split"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Regularization",
+      "aliases": [
+        "regularisation",
+        "l2 regularization",
+        "weight decay",
+        "l1 regularization",
+        "regularization strength",
+        "lambda",
+        "l1",
+        "l2"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Momentum",
+      "aliases": [
+        "beta",
+        "beta1"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Random seed",
+      "aliases": [
+        "seed",
+        "random state"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Number of trees",
+      "aliases": [
+        "n estimators",
+        "trees",
+        "max depth",
+        "tree depth",
+        "number of estimators"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Number of clusters",
+      "aliases": [
+        "k",
+        "k value",
+        "number of neighbors",
+        "n clusters",
+        "clusters",
+        "k in knn",
+        "n neighbors",
+        "number of neighbours"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Web search",
+      "aliases": [
+        "tools",
+        "internet access",
+        "search",
+        "web browsing",
+        "web access",
+        "browsing",
+        "tool use",
+        "connectors",
+        "mcp servers",
+        "plugins",
+        "tool choice"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Privacy",
+      "aliases": [
+        "data sharing",
+        "training on your data",
+        "data collection",
+        "privacy settings",
+        "data retention",
+        "opt out of training",
+        "incognito",
+        "temporary chat",
+        "improve the model for everyone"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Safety filter",
+      "aliases": [
+        "guardrails",
+        "content filter",
+        "safety settings",
+        "filters",
+        "censorship",
+        "parental controls",
+        "safety",
+        "content moderation",
+        "nsfw filter",
+        "restrictions",
+        "moderation"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Frequency penalty",
+      "aliases": [
+        "repetition penalty",
+        "presence penalty",
+        "repeat penalty"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Stop sequence",
+      "aliases": [
+        "stop sequences",
+        "stop token",
+        "stop words"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Quantization",
+      "aliases": [
+        "quantisation",
+        "precision",
+        "bits",
+        "quantization level",
+        "quant",
+        "4 bit",
+        "mixed precision",
+        "bit precision"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Kernel size",
+      "aliases": [
+        "filter size",
+        "kernel",
+        "stride",
+        "number of filters",
+        "padding",
+        "pooling size"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Attention heads",
+      "aliases": [
+        "number of heads",
+        "heads",
+        "number of attention heads",
+        "num heads"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Embedding size",
+      "aliases": [
+        "embedding dimension",
+        "vector size",
+        "embedding dimensions",
+        "dimensions"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Early stopping",
+      "aliases": [
+        "patience",
+        "early stop"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Output format",
+      "aliases": [
+        "json mode",
+        "format",
+        "structured output",
+        "structured outputs",
+        "response format",
+        "json schema",
+        "aspect ratio",
+        "resolution",
+        "image size"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Voice",
+      "aliases": [
+        "voice speed",
+        "accent",
+        "voice type",
+        "speaking speed"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Theme",
+      "aliases": [
+        "dark mode",
+        "color",
+        "colour",
+        "font size",
+        "appearance",
+        "interface theme"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Min-p",
+      "aliases": [
+        "typical p"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Learning rate schedule",
+      "aliases": [
+        "learning rate decay",
+        "warmup",
+        "warmup steps",
+        "scheduler",
+        "learning rate scheduler",
+        "decay rate",
+        "decay"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Streaming",
+      "aliases": [
+        "stream"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Exploration rate",
+      "aliases": [
+        "epsilon",
+        "discount factor",
+        "gamma",
+        "reward function",
+        "epsilon greedy",
+        "reward",
+        "exploration"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Guidance scale",
+      "aliases": [
+        "cfg",
+        "cfg scale",
+        "sampling steps",
+        "sampler",
+        "denoising strength",
+        "inference steps",
+        "negative prompt"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Threshold",
+      "aliases": [
+        "decision threshold",
+        "classification threshold",
+        "confidence threshold",
+        "cutoff"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Fine-tuning",
+      "aliases": [
+        "fine tune",
+        "lora",
+        "lora rank",
+        "adapter"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Permissions",
+      "aliases": [
+        "permission mode",
+        "auto accept",
+        "approval mode",
+        "access",
+        "file access",
+        "yolo mode",
+        "plan mode",
+        "auto mode",
+        "sandbox mode"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Weight initialization",
+      "aliases": [
+        "initialization",
+        "initialisation",
+        "xavier initialization",
+        "he initialization"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Architecture",
+      "aliases": [
+        "model architecture",
+        "network architecture",
+        "neural network type",
+        "type of model",
+        "algorithm"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Number of examples",
+      "aliases": [
+        "few shot examples",
+        "shots",
+        "examples",
+        "number of samples",
+        "n",
+        "best of n",
+        "number of responses",
+        "number of outputs",
+        "number of images"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Usage limit",
+      "aliases": [
+        "rate limit",
+        "budget",
+        "spending limit",
+        "cost",
+        "price",
+        "cost limit"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Location",
+      "aliases": [
+        "region",
+        "time zone",
+        "user location"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Gradient clipping",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Label smoothing",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Logit bias",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Logprobs",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Mirostat",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Beam width",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Vocabulary size",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Tokenizer",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Data augmentation",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "GPU layers",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Number of threads",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "KV cache size",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Flash attention",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Keep alive",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Prompt caching",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Batch processing",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Bootstrap samples",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Min samples split",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Min samples leaf",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Max features",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Kernel type",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "C parameter",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Polynomial degree",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Tolerance",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Class weights",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Feature selection",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Number of experts",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Expansion factor",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Residual scaling",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Normalisation type",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Sequence length",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Pretrained or not",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Knowledge cutoff",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Metadata",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Priority tier",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "User ID",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Knowledge files",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Avatar",
+      "aliases": [],
+      "prior": 0.0005
+    }
+  ],
+  "pearl": "Temperature",
+  "sources": [
+    "Written from general knowledge; not checked against a source list"
+  ],
+  "funFact": "At temperature 0 a chatbot always picks its favourite word. Turn it up and it starts improvising.",
+  "track": "ai"
+}

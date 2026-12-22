@@ -1,0 +1,924 @@
+{
+  "id": "swe-0010",
+  "text": "Name a programming language",
+  "category": "languages",
+  "difficulty": "easy",
+  "answerKind": "programming-language",
+  "validationRules": "A programming language with a recognized name: general-purpose, domain-specific, historic or esoteric, including query, shell, hardware description and shader languages. Markup, data and config formats (HTML, JSON, YAML) do not count.",
+  "forbidden": [
+    "language",
+    "programming language",
+    "code",
+    "programming"
+  ],
+  "seedAnswers": [
+    {
+      "canonical": "Python",
+      "aliases": [
+        "py",
+        "python3"
+      ],
+      "prior": 0.1567
+    },
+    {
+      "canonical": "JavaScript",
+      "aliases": [
+        "js",
+        "ecmascript"
+      ],
+      "prior": 0.094
+    },
+    {
+      "canonical": "Java",
+      "aliases": [],
+      "prior": 0.0627
+    },
+    {
+      "canonical": "C",
+      "aliases": [],
+      "prior": 0.047
+    },
+    {
+      "canonical": "C++",
+      "aliases": [
+        "cpp"
+      ],
+      "prior": 0.0549
+    },
+    {
+      "canonical": "C#",
+      "aliases": [],
+      "prior": 0.0392
+    },
+    {
+      "canonical": "Rust",
+      "aliases": [],
+      "prior": 0.047
+    },
+    {
+      "canonical": "Go",
+      "aliases": [
+        "golang"
+      ],
+      "prior": 0.0392
+    },
+    {
+      "canonical": "TypeScript",
+      "aliases": [
+        "ts"
+      ],
+      "prior": 0.0313
+    },
+    {
+      "canonical": "Ruby",
+      "aliases": [],
+      "prior": 0.0157
+    },
+    {
+      "canonical": "PHP",
+      "aliases": [],
+      "prior": 0.0157
+    },
+    {
+      "canonical": "Swift",
+      "aliases": [],
+      "prior": 0.0118
+    },
+    {
+      "canonical": "Kotlin",
+      "aliases": [],
+      "prior": 0.0118
+    },
+    {
+      "canonical": "Haskell",
+      "aliases": [],
+      "prior": 0.0157
+    },
+    {
+      "canonical": "Scala",
+      "aliases": [],
+      "prior": 0.0063
+    },
+    {
+      "canonical": "Perl",
+      "aliases": [],
+      "prior": 0.0063
+    },
+    {
+      "canonical": "R",
+      "aliases": [],
+      "prior": 0.0039
+    },
+    {
+      "canonical": "Lua",
+      "aliases": [],
+      "prior": 0.0047
+    },
+    {
+      "canonical": "Elixir",
+      "aliases": [],
+      "prior": 0.0047
+    },
+    {
+      "canonical": "Erlang",
+      "aliases": [],
+      "prior": 0.0031
+    },
+    {
+      "canonical": "Clojure",
+      "aliases": [],
+      "prior": 0.0039
+    },
+    {
+      "canonical": "Lisp",
+      "aliases": [],
+      "prior": 0.0047
+    },
+    {
+      "canonical": "Common Lisp",
+      "aliases": [],
+      "prior": 0.0016
+    },
+    {
+      "canonical": "Scheme",
+      "aliases": [],
+      "prior": 0.0024
+    },
+    {
+      "canonical": "Racket",
+      "aliases": [],
+      "prior": 0.0016
+    },
+    {
+      "canonical": "F#",
+      "aliases": [],
+      "prior": 0.0024
+    },
+    {
+      "canonical": "OCaml",
+      "aliases": [],
+      "prior": 0.0031
+    },
+    {
+      "canonical": "Fortran",
+      "aliases": [],
+      "prior": 0.0047
+    },
+    {
+      "canonical": "COBOL",
+      "aliases": [],
+      "prior": 0.0063
+    },
+    {
+      "canonical": "Pascal",
+      "aliases": [],
+      "prior": 0.0031
+    },
+    {
+      "canonical": "Delphi",
+      "aliases": [
+        "object pascal"
+      ],
+      "prior": 0.0016
+    },
+    {
+      "canonical": "Ada",
+      "aliases": [],
+      "prior": 0.0024
+    },
+    {
+      "canonical": "Assembly",
+      "aliases": [
+        "assembly language",
+        "asm",
+        "assembler"
+      ],
+      "prior": 0.0063
+    },
+    {
+      "canonical": "BASIC",
+      "aliases": [],
+      "prior": 0.0031
+    },
+    {
+      "canonical": "Visual Basic",
+      "aliases": [
+        "vb",
+        "vb6"
+      ],
+      "prior": 0.0024
+    },
+    {
+      "canonical": "Visual Basic .NET",
+      "aliases": [
+        "vb.net"
+      ],
+      "prior": 0.001
+    },
+    {
+      "canonical": "VBA",
+      "aliases": [
+        "visual basic for applications"
+      ],
+      "prior": 0.001
+    },
+    {
+      "canonical": "Dart",
+      "aliases": [],
+      "prior": 0.0047
+    },
+    {
+      "canonical": "Julia",
+      "aliases": [],
+      "prior": 0.0031
+    },
+    {
+      "canonical": "MATLAB",
+      "aliases": [],
+      "prior": 0.0031
+    },
+    {
+      "canonical": "Objective-C",
+      "aliases": [
+        "objc"
+      ],
+      "prior": 0.0047
+    },
+    {
+      "canonical": "Zig",
+      "aliases": [],
+      "prior": 0.0047
+    },
+    {
+      "canonical": "Nim",
+      "aliases": [],
+      "prior": 0.001
+    },
+    {
+      "canonical": "Crystal",
+      "aliases": [],
+      "prior": 0.001
+    },
+    {
+      "canonical": "D",
+      "aliases": [
+        "dlang"
+      ],
+      "prior": 0.001
+    },
+    {
+      "canonical": "Smalltalk",
+      "aliases": [],
+      "prior": 0.0016
+    },
+    {
+      "canonical": "Prolog",
+      "aliases": [],
+      "prior": 0.0024
+    },
+    {
+      "canonical": "Elm",
+      "aliases": [],
+      "prior": 0.001
+    },
+    {
+      "canonical": "PureScript",
+      "aliases": [],
+      "prior": 0.001
+    },
+    {
+      "canonical": "Groovy",
+      "aliases": [],
+      "prior": 0.0016
+    },
+    {
+      "canonical": "Bash",
+      "aliases": [
+        "bash script",
+        "shell script",
+        "shell"
+      ],
+      "prior": 0.0031
+    },
+    {
+      "canonical": "PowerShell",
+      "aliases": [
+        "pwsh"
+      ],
+      "prior": 0.0016
+    },
+    {
+      "canonical": "SQL",
+      "aliases": [],
+      "prior": 0.0047
+    },
+    {
+      "canonical": "Brainfuck",
+      "aliases": [
+        "bf"
+      ],
+      "prior": 0.0031
+    },
+    {
+      "canonical": "Whitespace",
+      "aliases": [],
+      "prior": 0.001
+    },
+    {
+      "canonical": "Malbolge",
+      "aliases": [],
+      "prior": 0.001
+    },
+    {
+      "canonical": "LOLCODE",
+      "aliases": [],
+      "prior": 0.001
+    },
+    {
+      "canonical": "Befunge",
+      "aliases": [],
+      "prior": 0.001
+    },
+    {
+      "canonical": "Shakespeare Programming Language",
+      "aliases": [
+        "spl"
+      ],
+      "prior": 0.001
+    },
+    {
+      "canonical": "Piet",
+      "aliases": [],
+      "prior": 0.001
+    },
+    {
+      "canonical": "INTERCAL",
+      "aliases": [],
+      "prior": 0.001
+    },
+    {
+      "canonical": "ALGOL",
+      "aliases": [
+        "algol 60",
+        "algol 68"
+      ],
+      "prior": 0.001
+    },
+    {
+      "canonical": "APL",
+      "aliases": [],
+      "prior": 0.001
+    },
+    {
+      "canonical": "J",
+      "aliases": [],
+      "prior": 0.001
+    },
+    {
+      "canonical": "K",
+      "aliases": [],
+      "prior": 0.001
+    },
+    {
+      "canonical": "Q",
+      "aliases": [],
+      "prior": 0.001
+    },
+    {
+      "canonical": "Forth",
+      "aliases": [],
+      "prior": 0.001
+    },
+    {
+      "canonical": "Logo",
+      "aliases": [],
+      "prior": 0.001
+    },
+    {
+      "canonical": "Simula",
+      "aliases": [],
+      "prior": 0.001
+    },
+    {
+      "canonical": "PL/I",
+      "aliases": [
+        "pl1"
+      ],
+      "prior": 0.001
+    },
+    {
+      "canonical": "RPG",
+      "aliases": [],
+      "prior": 0.001
+    },
+    {
+      "canonical": "ABAP",
+      "aliases": [],
+      "prior": 0.001
+    },
+    {
+      "canonical": "Apex",
+      "aliases": [],
+      "prior": 0.001
+    },
+    {
+      "canonical": "Solidity",
+      "aliases": [],
+      "prior": 0.001
+    },
+    {
+      "canonical": "Vyper",
+      "aliases": [],
+      "prior": 0.001
+    },
+    {
+      "canonical": "Haxe",
+      "aliases": [],
+      "prior": 0.001
+    },
+    {
+      "canonical": "Hack",
+      "aliases": [],
+      "prior": 0.001
+    },
+    {
+      "canonical": "CoffeeScript",
+      "aliases": [],
+      "prior": 0.0016
+    },
+    {
+      "canonical": "ReasonML",
+      "aliases": [
+        "reason"
+      ],
+      "prior": 0.001
+    },
+    {
+      "canonical": "ReScript",
+      "aliases": [],
+      "prior": 0.001
+    },
+    {
+      "canonical": "Gleam",
+      "aliases": [],
+      "prior": 0.001
+    },
+    {
+      "canonical": "Mojo",
+      "aliases": [],
+      "prior": 0.001
+    },
+    {
+      "canonical": "Carbon",
+      "aliases": [],
+      "prior": 0.001
+    },
+    {
+      "canonical": "V",
+      "aliases": [
+        "vlang"
+      ],
+      "prior": 0.001
+    },
+    {
+      "canonical": "Odin",
+      "aliases": [],
+      "prior": 0.001
+    },
+    {
+      "canonical": "Pony",
+      "aliases": [],
+      "prior": 0.001
+    },
+    {
+      "canonical": "Idris",
+      "aliases": [],
+      "prior": 0.001
+    },
+    {
+      "canonical": "Agda",
+      "aliases": [],
+      "prior": 0.001
+    },
+    {
+      "canonical": "Rocq",
+      "aliases": [
+        "coq"
+      ],
+      "prior": 0.001
+    },
+    {
+      "canonical": "Lean",
+      "aliases": [],
+      "prior": 0.001
+    },
+    {
+      "canonical": "Eiffel",
+      "aliases": [],
+      "prior": 0.001
+    },
+    {
+      "canonical": "Modula-2",
+      "aliases": [],
+      "prior": 0.001
+    },
+    {
+      "canonical": "Modula-3",
+      "aliases": [],
+      "prior": 0.001
+    },
+    {
+      "canonical": "Oberon",
+      "aliases": [],
+      "prior": 0.001
+    },
+    {
+      "canonical": "Tcl",
+      "aliases": [],
+      "prior": 0.001
+    },
+    {
+      "canonical": "AWK",
+      "aliases": [],
+      "prior": 0.001
+    },
+    {
+      "canonical": "Raku",
+      "aliases": [
+        "perl 6"
+      ],
+      "prior": 0.001
+    },
+    {
+      "canonical": "Io",
+      "aliases": [],
+      "prior": 0.001
+    },
+    {
+      "canonical": "Self",
+      "aliases": [],
+      "prior": 0.001
+    },
+    {
+      "canonical": "Factor",
+      "aliases": [],
+      "prior": 0.001
+    },
+    {
+      "canonical": "Rebol",
+      "aliases": [],
+      "prior": 0.001
+    },
+    {
+      "canonical": "Red",
+      "aliases": [],
+      "prior": 0.001
+    },
+    {
+      "canonical": "Standard ML",
+      "aliases": [
+        "sml"
+      ],
+      "prior": 0.001
+    },
+    {
+      "canonical": "ML",
+      "aliases": [],
+      "prior": 0.001
+    },
+    {
+      "canonical": "Miranda",
+      "aliases": [],
+      "prior": 0.001
+    },
+    {
+      "canonical": "Clean",
+      "aliases": [],
+      "prior": 0.001
+    },
+    {
+      "canonical": "Mercury",
+      "aliases": [],
+      "prior": 0.001
+    },
+    {
+      "canonical": "Fennel",
+      "aliases": [],
+      "prior": 0.001
+    },
+    {
+      "canonical": "Janet",
+      "aliases": [],
+      "prior": 0.001
+    },
+    {
+      "canonical": "Chapel",
+      "aliases": [],
+      "prior": 0.001
+    },
+    {
+      "canonical": "Ballerina",
+      "aliases": [],
+      "prior": 0.001
+    },
+    {
+      "canonical": "Wolfram Language",
+      "aliases": [
+        "mathematica"
+      ],
+      "prior": 0.001
+    },
+    {
+      "canonical": "Maple",
+      "aliases": [],
+      "prior": 0.001
+    },
+    {
+      "canonical": "SAS",
+      "aliases": [],
+      "prior": 0.001
+    },
+    {
+      "canonical": "Stata",
+      "aliases": [],
+      "prior": 0.001
+    },
+    {
+      "canonical": "Scratch",
+      "aliases": [],
+      "prior": 0.001
+    },
+    {
+      "canonical": "Processing",
+      "aliases": [],
+      "prior": 0.001
+    },
+    {
+      "canonical": "Verilog",
+      "aliases": [],
+      "prior": 0.001
+    },
+    {
+      "canonical": "VHDL",
+      "aliases": [],
+      "prior": 0.001
+    },
+    {
+      "canonical": "SystemVerilog",
+      "aliases": [],
+      "prior": 0.001
+    },
+    {
+      "canonical": "GLSL",
+      "aliases": [],
+      "prior": 0.001
+    },
+    {
+      "canonical": "HLSL",
+      "aliases": [],
+      "prior": 0.001
+    },
+    {
+      "canonical": "CUDA",
+      "aliases": [],
+      "prior": 0.001
+    },
+    {
+      "canonical": "OpenCL",
+      "aliases": [],
+      "prior": 0.001
+    },
+    {
+      "canonical": "WebAssembly",
+      "aliases": [
+        "wasm"
+      ],
+      "prior": 0.001
+    },
+    {
+      "canonical": "Ceylon",
+      "aliases": [],
+      "prior": 0.001
+    },
+    {
+      "canonical": "Boo",
+      "aliases": [],
+      "prior": 0.001
+    },
+    {
+      "canonical": "Vala",
+      "aliases": [],
+      "prior": 0.001
+    },
+    {
+      "canonical": "Pike",
+      "aliases": [],
+      "prior": 0.001
+    },
+    {
+      "canonical": "AutoHotkey",
+      "aliases": [
+        "ahk"
+      ],
+      "prior": 0.001
+    },
+    {
+      "canonical": "AppleScript",
+      "aliases": [],
+      "prior": 0.001
+    },
+    {
+      "canonical": "ActionScript",
+      "aliases": [],
+      "prior": 0.001
+    },
+    {
+      "canonical": "JScript",
+      "aliases": [],
+      "prior": 0.001
+    },
+    {
+      "canonical": "VBScript",
+      "aliases": [],
+      "prior": 0.001
+    },
+    {
+      "canonical": "GDScript",
+      "aliases": [],
+      "prior": 0.001
+    },
+    {
+      "canonical": "UnrealScript",
+      "aliases": [],
+      "prior": 0.001
+    },
+    {
+      "canonical": "HyperTalk",
+      "aliases": [],
+      "prior": 0.001
+    },
+    {
+      "canonical": "Euphoria",
+      "aliases": [],
+      "prior": 0.001
+    },
+    {
+      "canonical": "Icon",
+      "aliases": [],
+      "prior": 0.001
+    },
+    {
+      "canonical": "SNOBOL",
+      "aliases": [],
+      "prior": 0.001
+    },
+    {
+      "canonical": "Emacs Lisp",
+      "aliases": [
+        "elisp"
+      ],
+      "prior": 0.001
+    },
+    {
+      "canonical": "ClojureScript",
+      "aliases": [],
+      "prior": 0.001
+    },
+    {
+      "canonical": "Lisp Flavored Erlang",
+      "aliases": [
+        "lfe"
+      ],
+      "prior": 0.001
+    },
+    {
+      "canonical": "Zsh",
+      "aliases": [],
+      "prior": 0.001
+    },
+    {
+      "canonical": "Fish",
+      "aliases": [],
+      "prior": 0.001
+    },
+    {
+      "canonical": "Hy",
+      "aliases": [],
+      "prior": 0.001
+    },
+    {
+      "canonical": "Nix",
+      "aliases": [],
+      "prior": 0.001
+    },
+    {
+      "canonical": "Dylan",
+      "aliases": [],
+      "prior": 0.001
+    },
+    {
+      "canonical": "Cobra",
+      "aliases": [],
+      "prior": 0.001
+    },
+    {
+      "canonical": "Occam",
+      "aliases": [],
+      "prior": 0.001
+    },
+    {
+      "canonical": "B",
+      "aliases": [],
+      "prior": 0.001
+    },
+    {
+      "canonical": "BCPL",
+      "aliases": [],
+      "prior": 0.001
+    },
+    {
+      "canonical": "CPL",
+      "aliases": [],
+      "prior": 0.001
+    },
+    {
+      "canonical": "Plankalkül",
+      "aliases": [
+        "plankalkul"
+      ],
+      "prior": 0.001
+    },
+    {
+      "canonical": "Ladder logic",
+      "aliases": [],
+      "prior": 0.001
+    },
+    {
+      "canonical": "Cyclone",
+      "aliases": [],
+      "prior": 0.001
+    },
+    {
+      "canonical": "Unison",
+      "aliases": [],
+      "prior": 0.001
+    },
+    {
+      "canonical": "Roc",
+      "aliases": [],
+      "prior": 0.001
+    },
+    {
+      "canonical": "Koka",
+      "aliases": [],
+      "prior": 0.001
+    },
+    {
+      "canonical": "Grain",
+      "aliases": [],
+      "prior": 0.001
+    },
+    {
+      "canonical": "Bosque",
+      "aliases": [],
+      "prior": 0.001
+    },
+    {
+      "canonical": "Objective-J",
+      "aliases": [],
+      "prior": 0.001
+    },
+    {
+      "canonical": "Arc",
+      "aliases": [],
+      "prior": 0.001
+    },
+    {
+      "canonical": "Curry",
+      "aliases": [],
+      "prior": 0.001
+    },
+    {
+      "canonical": "Hope",
+      "aliases": [],
+      "prior": 0.001
+    },
+    {
+      "canonical": "Lustre",
+      "aliases": [],
+      "prior": 0.001
+    },
+    {
+      "canonical": "Esterel",
+      "aliases": [],
+      "prior": 0.001
+    }
+  ],
+  "pearl": "APL",
+  "sources": [
+    "Wikipedia: List of programming languages",
+    "TIOBE index"
+  ],
+  "funFact": "APL needed its own keyboard because half of its operators are symbols no typewriter had.",
+  "track": "tech"
+}

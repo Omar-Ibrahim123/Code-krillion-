@@ -1,0 +1,49 @@
+{
+  "name": "core-dump",
+  "version": "0.1.0",
+  "private": true,
+  "scripts": {
+    "dev": "next dev",
+    "build": "tsx scripts/build-bank.ts && tsx scripts/migrate.ts && next build",
+    "start": "next start",
+    "lint": "eslint",
+    "typecheck": "tsc --noEmit",
+    "test": "vitest run",
+    "test:e2e": "playwright test --trace off",
+    "check:content": "tsx scripts/check-content.ts",
+    "bank": "tsx scripts/build-bank.ts",
+    "db:generate": "drizzle-kit generate",
+    "db:migrate": "tsx scripts/migrate.ts",
+    "db:seed": "tsx scripts/seed-prompts.ts",
+    "simulate": "tsx scripts/simulate-day.ts"
+  },
+  "dependencies": {
+    "@anthropic-ai/sdk": "1.16.0",
+    "@fontsource/departure-mono": "^5.2.2",
+    "@upstash/ratelimit": "2.2.4",
+    "@upstash/redis": "1.41.1",
+    "double-metaphone": "2.0.1",
+    "drizzle-orm": "0.45.4",
+    "next": "16.5.0",
+    "pg": "8.23.1",
+    "react": "19.3.1",
+    "react-dom": "19.3.1",
+    "server-only": "0.0.1",
+    "zod": "4.6.7"
+  },
+  "devDependencies": {
+    "@playwright/test": "1.65.2",
+    "@tailwindcss/turbopack": "4.3.3",
+    "@types/node": "22.20.7",
+    "@types/pg": "8.23.1",
+    "@types/react": "19.3.3",
+    "@types/react-dom": "19.3.0",
+    "drizzle-kit": "0.31.11",
+    "eslint": "10.16.0",
+    "eslint-config-next": "16.5.0",
+    "tailwindcss": "4.3.3",
+    "tsx": "4.23.15",
+    "typescript": "5.9.3",
+    "vitest": "5.1.2"
+  }
+}

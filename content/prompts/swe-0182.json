@@ -1,0 +1,1952 @@
+{
+  "id": "swe-0182",
+  "text": "Name a debugger or profiler",
+  "category": "tools",
+  "difficulty": "hard",
+  "answerKind": "tool",
+  "validationRules": "A tool used to debug programs or measure their performance: debuggers, profilers, tracers, memory checkers, reverse-engineering debuggers and the debugging tools built into browsers and IDEs. Loggers, test frameworks, linters and print statements do not count.",
+  "forbidden": [
+    "debugger",
+    "profiler",
+    "print",
+    "printf",
+    "console.log",
+    "logging",
+    "eslint",
+    "jest"
+  ],
+  "seedAnswers": [
+    {
+      "canonical": "GDB",
+      "aliases": [
+        "gnu debugger",
+        "gnu gdb",
+        "pwndbg",
+        "gef",
+        "peda"
+      ],
+      "prior": 0.2397
+    },
+    {
+      "canonical": "Valgrind",
+      "aliases": [],
+      "prior": 0.0799
+    },
+    {
+      "canonical": "Chrome DevTools",
+      "aliases": [
+        "devtools",
+        "browser devtools",
+        "chrome debugger",
+        "google chrome devtools",
+        "chrome inspector",
+        "inspect element",
+        "chrome profiler"
+      ],
+      "prior": 0.0799
+    },
+    {
+      "canonical": "LLDB",
+      "aliases": [
+        "llvm debugger"
+      ],
+      "prior": 0.0621
+    },
+    {
+      "canonical": "perf",
+      "aliases": [
+        "linux perf",
+        "perf record",
+        "perf top",
+        "perf stat"
+      ],
+      "prior": 0.0533
+    },
+    {
+      "canonical": "Visual Studio Debugger",
+      "aliases": [
+        "visual studio",
+        "visual studio profiler"
+      ],
+      "prior": 0.0311
+    },
+    {
+      "canonical": "pdb",
+      "aliases": [
+        "python debugger"
+      ],
+      "prior": 0.0311
+    },
+    {
+      "canonical": "WinDbg",
+      "aliases": [
+        "windbg preview",
+        "windows debugger",
+        "cdb",
+        "ntsd"
+      ],
+      "prior": 0.0222
+    },
+    {
+      "canonical": "VS Code debugger",
+      "aliases": [
+        "vs code",
+        "visual studio code"
+      ],
+      "prior": 0.0222
+    },
+    {
+      "canonical": "strace",
+      "aliases": [],
+      "prior": 0.0133
+    },
+    {
+      "canonical": "Xdebug",
+      "aliases": [],
+      "prior": 0.0107
+    },
+    {
+      "canonical": "cProfile",
+      "aliases": [
+        "python profile"
+      ],
+      "prior": 0.0107
+    },
+    {
+      "canonical": "gprof",
+      "aliases": [
+        "gnu gprof",
+        "gnu profiler"
+      ],
+      "prior": 0.0107
+    },
+    {
+      "canonical": "IntelliJ debugger",
+      "aliases": [
+        "intellij",
+        "intellij idea",
+        "intellij profiler",
+        "jetbrains debugger",
+        "pycharm",
+        "pycharm debugger"
+      ],
+      "prior": 0.0107
+    },
+    {
+      "canonical": "JProfiler",
+      "aliases": [],
+      "prior": 0.0089
+    },
+    {
+      "canonical": "VisualVM",
+      "aliases": [
+        "jvisualvm"
+      ],
+      "prior": 0.0089
+    },
+    {
+      "canonical": "pprof",
+      "aliases": [
+        "go pprof",
+        "go tool pprof"
+      ],
+      "prior": 0.0089
+    },
+    {
+      "canonical": "Delve",
+      "aliases": [
+        "dlv"
+      ],
+      "prior": 0.0071
+    },
+    {
+      "canonical": "Instruments",
+      "aliases": [
+        "xcode instruments",
+        "apple instruments"
+      ],
+      "prior": 0.0071
+    },
+    {
+      "canonical": "YourKit",
+      "aliases": [],
+      "prior": 0.0053
+    },
+    {
+      "canonical": "Intel VTune",
+      "aliases": [
+        "vtune",
+        "vtune profiler"
+      ],
+      "prior": 0.0053
+    },
+    {
+      "canonical": "DTrace",
+      "aliases": [],
+      "prior": 0.0053
+    },
+    {
+      "canonical": "OllyDbg",
+      "aliases": [
+        "olly"
+      ],
+      "prior": 0.0044
+    },
+    {
+      "canonical": "ltrace",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "ftrace",
+      "aliases": [
+        "trace-cmd",
+        "kernelshark"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "bpftrace",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "BCC",
+      "aliases": [
+        "ebpf",
+        "bcc tools",
+        "bpf"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "SystemTap",
+      "aliases": [
+        "stap"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "LTTng",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "uftrace",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "sysdig",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "KGDB",
+      "aliases": [
+        "kdb"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "crash",
+      "aliases": [
+        "crash utility"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "rr",
+      "aliases": [
+        "mozilla rr",
+        "record and replay"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "UndoDB",
+      "aliases": [
+        "undo",
+        "liverecorder"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Pernosco",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "DDD",
+      "aliases": [
+        "data display debugger"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "cgdb",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "gdbgui",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Insight",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Seer",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "KDbg",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Nemiver",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "TotalView",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Linaro DDT",
+      "aliases": [
+        "ddt",
+        "allinea ddt",
+        "arm ddt",
+        "arm forge"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Linaro MAP",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "adb",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "sdb",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "dbx",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "mdb",
+      "aliases": [
+        "modular debugger"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "xdb",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "SoftICE",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Syser",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Turbo Debugger",
+      "aliases": [
+        "borland turbo debugger"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "CodeView",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "DEBUG.COM",
+      "aliases": [
+        "debug",
+        "dos debug",
+        "debug.exe"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "MacsBug",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "x64dbg",
+      "aliases": [
+        "x32dbg"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Immunity Debugger",
+      "aliases": [
+        "immunity"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "IDA Pro",
+      "aliases": [
+        "ida",
+        "ida debugger"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Ghidra",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "radare2",
+      "aliases": [
+        "r2",
+        "radare"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Rizin",
+      "aliases": [
+        "cutter"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Binary Ninja",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Hopper",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "edb",
+      "aliases": [
+        "evan's debugger",
+        "edb-debugger"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Frida",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Cheat Engine",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "RemedyBG",
+      "aliases": [
+        "remedy"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "RAD Debugger",
+      "aliases": [
+        "raddbg"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "HyperDbg",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Time Travel Debugging",
+      "aliases": [
+        "ttd"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "dnSpy",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Intel Pin",
+      "aliases": [
+        "pin"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "DynamoRIO",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Dr. Memory",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "QEMU",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "OpenOCD",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "JTAG",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "SEGGER Ozone",
+      "aliases": [
+        "ozone",
+        "j-link"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "TRACE32",
+      "aliases": [
+        "lauterbach",
+        "lauterbach trace32"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Black Magic Probe",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Keil uVision",
+      "aliases": [
+        "keil"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "IAR C-SPY",
+      "aliases": [
+        "c-spy"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "probe-rs",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Tracealyzer",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Callgrind",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Cachegrind",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Massif",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Memcheck",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Helgrind",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "DRD",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "DHAT",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "KCachegrind",
+      "aliases": [
+        "qcachegrind"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Heaptrack",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Hotspot",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "OProfile",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "gperftools",
+      "aliases": [
+        "google perftools"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "jeprof",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Coz",
+      "aliases": [
+        "causal profiler"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Sysprof",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "samply",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Superluminal",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Very Sleepy",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Tracy",
+      "aliases": [
+        "tracy profiler"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Optick",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Orbit",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Remotery",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Spall",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "magic-trace",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Perfetto",
+      "aliases": [
+        "systrace"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Speedscope",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "FlameGraph",
+      "aliases": [
+        "flame graphs"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Firefox Profiler",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Firefox Developer Tools",
+      "aliases": [
+        "firefox devtools",
+        "firefox debugger",
+        "firebug"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Safari Web Inspector",
+      "aliases": [
+        "web inspector",
+        "safari devtools"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Edge DevTools",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Lighthouse",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "React DevTools",
+      "aliases": [
+        "react developer tools",
+        "react profiler"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Redux DevTools",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Vue DevTools",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Angular DevTools",
+      "aliases": [
+        "augury"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Eruda",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "vConsole",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Weinre",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Node.js inspector",
+      "aliases": [
+        "node inspector",
+        "node inspect",
+        "node debugger",
+        "ndb"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Clinic.js",
+      "aliases": [
+        "clinic"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "0x",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "V8 profiler",
+      "aliases": [
+        "node --prof"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Replay.io",
+      "aliases": [
+        "replay"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Fiddler",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Charles Proxy",
+      "aliases": [
+        "charles"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Wireshark",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "AddressSanitizer",
+      "aliases": [
+        "asan"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "MemorySanitizer",
+      "aliases": [
+        "msan"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "ThreadSanitizer",
+      "aliases": [
+        "tsan"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "UndefinedBehaviorSanitizer",
+      "aliases": [
+        "ubsan"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "LeakSanitizer",
+      "aliases": [
+        "lsan"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "KASAN",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Electric Fence",
+      "aliases": [
+        "efence",
+        "duma"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Purify",
+      "aliases": [
+        "rational purify",
+        "ibm rational purify"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Quantify",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "BoundsChecker",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Insure++",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Deleaker",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Visual Leak Detector",
+      "aliases": [
+        "vld"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "mtrace",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "dmalloc",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Application Verifier",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Process Monitor",
+      "aliases": [
+        "procmon"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Process Explorer",
+      "aliases": [
+        "procexp"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "PerfView",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Windows Performance Analyzer",
+      "aliases": [
+        "wpa",
+        "windows performance recorder",
+        "xperf",
+        "etw"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "PerfMon",
+      "aliases": [
+        "performance monitor"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "dotTrace",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "dotMemory",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "dotnet-trace",
+      "aliases": [
+        "dotnet-counters"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "ANTS Performance Profiler",
+      "aliases": [
+        "ants",
+        "ants profiler"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "CLR Profiler",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "SOS",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "MiniProfiler",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "BenchmarkDotNet",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "jdb",
+      "aliases": [
+        "java debugger"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Java Flight Recorder",
+      "aliases": [
+        "jfr",
+        "flight recorder"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "JDK Mission Control",
+      "aliases": [
+        "jmc",
+        "java mission control",
+        "mission control"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "async-profiler",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Honest Profiler",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "jstack",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "jmap",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "jcmd",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "jstat",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "jhat",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "JConsole",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "HPROF",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Eclipse Memory Analyzer",
+      "aliases": [
+        "mat",
+        "memory analyzer",
+        "eclipse mat"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Eclipse debugger",
+      "aliases": [
+        "eclipse"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "NetBeans Profiler",
+      "aliases": [
+        "netbeans"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "BTrace",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Byteman",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Arthas",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Glowroot",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "XRebel",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "spark",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Android Studio Profiler",
+      "aliases": [
+        "android studio",
+        "android profiler"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Flipper",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "LeakCanary",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "simpleperf",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Traceview",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Stetho",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Xcode debugger",
+      "aliases": [
+        "xcode"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "leaks",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Shark",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "ipdb",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "PuDB",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "debugpy",
+      "aliases": [
+        "ptvsd"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "pydevd",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "web-pdb",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "birdseye",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "py-spy",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Pyinstrument",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "line_profiler",
+      "aliases": [
+        "kernprof"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "memory_profiler",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Scalene",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Austin",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Memray",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Fil",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "yappi",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "guppy",
+      "aliases": [
+        "heapy"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "objgraph",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "tracemalloc",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Pympler",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "SnakeViz",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "timeit",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "VizTracer",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Pyflame",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "gprof2dot",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "PySnooper",
+      "aliases": [
+        "snoop"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Werkzeug debugger",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Django Debug Toolbar",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Django Silk",
+      "aliases": [
+        "silk"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "byebug",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Pry",
+      "aliases": [
+        "pry-byebug"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "ruby-debug",
+      "aliases": [
+        "debug.rb",
+        "rdbg"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "ruby-prof",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "rbspy",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "stackprof",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "rack-mini-profiler",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Vernier",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Derailed Benchmarks",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "phpdbg",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "XHProf",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Tideways",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Blackfire",
+      "aliases": [
+        "blackfire.io"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Zend Debugger",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Laravel Telescope",
+      "aliases": [
+        "telescope"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Laravel Debugbar",
+      "aliases": [
+        "debugbar"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Clockwork",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "SPX",
+      "aliases": [
+        "php spx"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Perl debugger",
+      "aliases": [
+        "perldb",
+        "perl -d"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Devel::NYTProf",
+      "aliases": [
+        "nytprof"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Devel::DProf",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "recon",
+      "aliases": [
+        "redbug"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Erlang Observer",
+      "aliases": [
+        "observer"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "fprof",
+      "aliases": [
+        "eprof"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "ThreadScope",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "GHCi debugger",
+      "aliases": [
+        "ghci"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Hat",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "ocamldebug",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "SLIME",
+      "aliases": [
+        "sldb",
+        "sly"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "CIDER",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "clj-async-profiler",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Edebug",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Pharo debugger",
+      "aliases": [
+        "smalltalk debugger",
+        "pharo"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "bashdb",
+      "aliases": [
+        "bash debugger"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "remake",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "PowerShell ISE",
+      "aliases": [
+        "powershell debugger"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "RStudio debugger",
+      "aliases": [
+        "rstudio"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "profvis",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Rprof",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "MATLAB Profiler",
+      "aliases": [
+        "matlab"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Julia Debugger",
+      "aliases": [
+        "debugger.jl"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "go tool trace",
+      "aliases": [
+        "go trace"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Parca",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Pyroscope",
+      "aliases": [
+        "grafana pyroscope"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "fgprof",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "rust-gdb",
+      "aliases": [
+        "rust-lldb"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "cargo-instruments",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "tokio-console",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "dhat-rs",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "NVIDIA Nsight",
+      "aliases": [
+        "nsight",
+        "nsight graphics",
+        "nsight systems",
+        "nsight compute"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "CUDA-GDB",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "nvprof",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "RenderDoc",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "PIX",
+      "aliases": [
+        "pix for windows",
+        "microsoft pix"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "apitrace",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Radeon GPU Profiler",
+      "aliases": [
+        "rgp"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Intel GPA",
+      "aliases": [
+        "graphics performance analyzers"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Intel Advisor",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Intel Inspector",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Arm Streamline",
+      "aliases": [
+        "streamline"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Snapdragon Profiler",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "AMD uProf",
+      "aliases": [
+        "uprof",
+        "codexl",
+        "amd codexl"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "rocgdb",
+      "aliases": [
+        "rocprof"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "PyTorch Profiler",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "TensorBoard",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Unity Profiler",
+      "aliases": [
+        "unity"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Unreal Insights",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Godot debugger",
+      "aliases": [
+        "godot"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Spector.js",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "TAU",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "HPCToolkit",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Score-P",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Scalasca",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Vampir",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Paraver",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "CrayPat",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "LIKWID",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "PAPI",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "New Relic",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Datadog Continuous Profiler",
+      "aliases": [
+        "datadog",
+        "datadog profiler"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Dynatrace",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "AppDynamics",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Google Cloud Profiler",
+      "aliases": [
+        "cloud profiler"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Amazon CodeGuru Profiler",
+      "aliases": [
+        "codeguru"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "AWS X-Ray",
+      "aliases": [
+        "x-ray"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Sentry",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Jaeger",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Zipkin",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "SQL Server Profiler",
+      "aliases": [
+        "sql profiler"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "EXPLAIN ANALYZE",
+      "aliases": [
+        "explain",
+        "explain plan"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "time",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "top",
+      "aliases": [
+        "htop"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "truss",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "ktrace",
+      "aliases": [
+        "kdump"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "dtruss",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "LLVM XRay",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Qt Creator",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "nvim-dap",
+      "aliases": [
+        "dap",
+        "vimspector",
+        "termdebug",
+        "debug adapter protocol"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "GUD",
+      "aliases": [
+        "emacs gud",
+        "realgud"
+      ],
+      "prior": 0.0004
+    }
+  ],
+  "pearl": "rr",
+  "sources": [
+    "Wikipedia: List of performance analysis tools",
+    "Wikipedia: List of debuggers",
+    "Project documentation"
+  ],
+  "funFact": "The Mozilla debugger rr records a run once and can then replay it backwards.",
+  "retired": true
+}

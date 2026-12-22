@@ -1,0 +1,843 @@
+{
+  "id": "swe-0170",
+  "text": "Name a type of database index",
+  "category": "databases",
+  "difficulty": "hard",
+  "answerKind": "index-type",
+  "validationRules": "A kind of index a database can build, named by its data structure (B-tree, hash), its role (primary, unique, covering) or its product name (GIN, BRIN, columnstore). Vector and spatial index types count. Other database objects (view, table, trigger) do not.",
+  "forbidden": [
+    "index",
+    "database",
+    "table",
+    "key",
+    "view",
+    "sql"
+  ],
+  "seedAnswers": [
+    {
+      "canonical": "B-tree index",
+      "aliases": [
+        "b-tree",
+        "balanced tree",
+        "b trees"
+      ],
+      "prior": 0.2026
+    },
+    {
+      "canonical": "Hash index",
+      "aliases": [
+        "hash",
+        "hash table",
+        "hashmap",
+        "hashed index",
+        "hashed"
+      ],
+      "prior": 0.1106
+    },
+    {
+      "canonical": "Clustered index",
+      "aliases": [
+        "clustered",
+        "clustering index"
+      ],
+      "prior": 0.0921
+    },
+    {
+      "canonical": "Primary index",
+      "aliases": [
+        "primary",
+        "primary key",
+        "pk",
+        "primary key index"
+      ],
+      "prior": 0.0737
+    },
+    {
+      "canonical": "Unique index",
+      "aliases": [
+        "unique",
+        "unique key",
+        "unique constraint"
+      ],
+      "prior": 0.046
+    },
+    {
+      "canonical": "B-plus tree index",
+      "aliases": [
+        "b plus tree"
+      ],
+      "prior": 0.046
+    },
+    {
+      "canonical": "Non-clustered index",
+      "aliases": [
+        "non clustered",
+        "unclustered"
+      ],
+      "prior": 0.046
+    },
+    {
+      "canonical": "Composite index",
+      "aliases": [
+        "composite",
+        "compound",
+        "multi-column",
+        "compound index",
+        "multicolumn index",
+        "concatenated index",
+        "combined index",
+        "composite key"
+      ],
+      "prior": 0.0369
+    },
+    {
+      "canonical": "Secondary index",
+      "aliases": [
+        "secondary",
+        "secondary key"
+      ],
+      "prior": 0.0277
+    },
+    {
+      "canonical": "Full-text index",
+      "aliases": [
+        "full text",
+        "text index",
+        "text",
+        "text search",
+        "full text search"
+      ],
+      "prior": 0.0277
+    },
+    {
+      "canonical": "Bitmap index",
+      "aliases": [
+        "bitmap"
+      ],
+      "prior": 0.0231
+    },
+    {
+      "canonical": "GIN",
+      "aliases": [
+        "generalized inverted index",
+        "gin index"
+      ],
+      "prior": 0.0138
+    },
+    {
+      "canonical": "GiST",
+      "aliases": [
+        "generalized search tree",
+        "gist index"
+      ],
+      "prior": 0.0074
+    },
+    {
+      "canonical": "Covering index",
+      "aliases": [
+        "covering",
+        "covered index",
+        "index with included columns"
+      ],
+      "prior": 0.0138
+    },
+    {
+      "canonical": "Partial index",
+      "aliases": [
+        "partial",
+        "conditional index"
+      ],
+      "prior": 0.0092
+    },
+    {
+      "canonical": "BRIN",
+      "aliases": [
+        "block range index",
+        "brin index"
+      ],
+      "prior": 0.0056
+    },
+    {
+      "canonical": "Spatial index",
+      "aliases": [
+        "spatial",
+        "geospatial",
+        "geo index",
+        "geospatial index",
+        "2dsphere",
+        "2d index"
+      ],
+      "prior": 0.011
+    },
+    {
+      "canonical": "Inverted index",
+      "aliases": [
+        "inverted",
+        "inverted file"
+      ],
+      "prior": 0.011
+    },
+    {
+      "canonical": "R-tree index",
+      "aliases": [
+        "r-tree"
+      ],
+      "prior": 0.0092
+    },
+    {
+      "canonical": "Sparse index",
+      "aliases": [
+        "sparse"
+      ],
+      "prior": 0.0074
+    },
+    {
+      "canonical": "Dense index",
+      "aliases": [
+        "dense"
+      ],
+      "prior": 0.0056
+    },
+    {
+      "canonical": "SP-GiST",
+      "aliases": [
+        "space partitioned gist",
+        "sp gist index"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Foreign key index",
+      "aliases": [
+        "foreign key"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Filtered index",
+      "aliases": [
+        "filtered"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Expression index",
+      "aliases": [
+        "expression"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Function-based index",
+      "aliases": [
+        "functional index",
+        "function based",
+        "functional",
+        "computed column index"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Columnstore index",
+      "aliases": [
+        "columnstore",
+        "columnar index",
+        "column index"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Rowstore index",
+      "aliases": [
+        "rowstore"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Reverse key index",
+      "aliases": [
+        "reverse key",
+        "reverse index"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Descending index",
+      "aliases": [
+        "descending"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Ascending index",
+      "aliases": [
+        "ascending"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Multilevel index",
+      "aliases": [
+        "multi level"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Single-column index",
+      "aliases": [
+        "single column",
+        "single field",
+        "single field index",
+        "simple index"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Multikey index",
+      "aliases": [
+        "multikey"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Wildcard index",
+      "aliases": [
+        "wildcard"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "TTL index",
+      "aliases": [
+        "ttl"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Hidden index",
+      "aliases": [
+        "hidden"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Invisible index",
+      "aliases": [
+        "invisible"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Virtual index",
+      "aliases": [
+        "hypothetical index"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Prefix index",
+      "aliases": [
+        "prefix"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "JSON index",
+      "aliases": [
+        "json",
+        "jsonb index"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "XML index",
+      "aliases": [
+        "xml"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Bloom filter index",
+      "aliases": [
+        "bloom",
+        "bloom filter",
+        "bloom index"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Trigram index",
+      "aliases": [
+        "trigram",
+        "pg_trgm",
+        "n-gram index",
+        "ngram"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "RUM",
+      "aliases": [
+        "rum index"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Trie index",
+      "aliases": [
+        "trie",
+        "prefix tree",
+        "radix tree"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Adaptive radix tree",
+      "aliases": [
+        "art"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "LSM tree index",
+      "aliases": [
+        "lsm",
+        "lsm tree",
+        "log structured merge tree"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Skip list index",
+      "aliases": [
+        "skip list"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "T-tree index",
+      "aliases": [
+        "t-tree"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Bw-tree",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Fractal tree index",
+      "aliases": [
+        "fractal tree"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "B-star tree index",
+      "aliases": [
+        "b star tree"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "B-link tree",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Quadtree index",
+      "aliases": [
+        "quadtree"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "K-d tree index",
+      "aliases": [
+        "kd tree"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Grid index",
+      "aliases": [
+        "grid",
+        "grid file"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Geohash index",
+      "aliases": [
+        "geohash"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "H3 index",
+      "aliases": [
+        "h3"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "S2 index",
+      "aliases": [
+        "s2"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Z-order index",
+      "aliases": [
+        "z-order",
+        "z-ordering"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Hilbert R-tree",
+      "aliases": [
+        "hilbert"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "M-tree",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "X-tree",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "UB-tree",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "ISAM",
+      "aliases": [
+        "indexed sequential access method"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Suffix array",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Suffix tree",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Join index",
+      "aliases": [
+        "bitmap join index"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Star-tree index",
+      "aliases": [
+        "star tree"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Domain index",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Cluster index",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Partitioned index",
+      "aliases": [
+        "partitioned"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Local index",
+      "aliases": [
+        "local partitioned index"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Global index",
+      "aliases": [
+        "global partitioned index"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Local secondary index",
+      "aliases": [
+        "lsi"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Global secondary index",
+      "aliases": [
+        "gsi"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Index-organized table",
+      "aliases": [
+        "iot"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Memory-optimized index",
+      "aliases": [
+        "memory optimized",
+        "in-memory index"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Zone map",
+      "aliases": [
+        "zone maps",
+        "data skipping index",
+        "skip index",
+        "min-max index",
+        "minmax"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Storage-attached index",
+      "aliases": [
+        "sai"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "SASI",
+      "aliases": [
+        "sstable attached secondary index"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Indexed view",
+      "aliases": [
+        "materialized view index"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Non-unique index",
+      "aliases": [
+        "non unique",
+        "normal index",
+        "regular index"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Sorted index",
+      "aliases": [
+        "sorted",
+        "ordered index",
+        "range index",
+        "range"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Adaptive hash index",
+      "aliases": [
+        "adaptive hash"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Learned index",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Temporal index",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Lookup index",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Token index",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Vector index",
+      "aliases": [
+        "vector",
+        "ann index",
+        "vector search index"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "HNSW",
+      "aliases": [
+        "hierarchical navigable small world"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "IVFFlat",
+      "aliases": [
+        "ivf",
+        "inverted file flat"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "IVFPQ",
+      "aliases": [
+        "product quantization"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "DiskANN",
+      "aliases": [
+        "vamana"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "ScaNN",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Flat index",
+      "aliases": [
+        "flat"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "LSH index",
+      "aliases": [
+        "lsh",
+        "locality sensitive hashing"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Annoy",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Search index",
+      "aliases": [
+        "search",
+        "atlas search"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Point index",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Label index",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Graph index",
+      "aliases": [
+        "graph"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Interleaved index",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Compressed index",
+      "aliases": [
+        "compressed"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Forward index",
+      "aliases": [
+        "forward"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Bit-sliced index",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Projection index",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Extendible hash index",
+      "aliases": [
+        "extendible hashing",
+        "dynamic hashing"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Linear hash index",
+      "aliases": [
+        "linear hashing"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Block index",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Heap index",
+      "aliases": [
+        "heap"
+      ],
+      "prior": 0.0005
+    }
+  ],
+  "pearl": "BRIN",
+  "sources": [
+    "PostgreSQL documentation: Index Types",
+    "Wikipedia: Database index",
+    "Oracle and SQL Server documentation"
+  ],
+  "funFact": "A PostgreSQL BRIN index stores only a summary for each range of table blocks.",
+  "retired": true
+}

@@ -1,0 +1,1226 @@
+{
+  "id": "swe-0084",
+  "text": "Name an AWS service",
+  "category": "cloud-devops",
+  "difficulty": "hard",
+  "answerKind": "cloud-service",
+  "validationRules": "A current or former Amazon Web Services product sold as a named service, with or without its Amazon/AWS prefix, or its standard abbreviation (S3, EC2, SQS). Generic concepts (region, availability zone, instance) and non-AWS products do not count.",
+  "forbidden": [
+    "aws",
+    "amazon",
+    "amazon web services",
+    "cloud",
+    "service"
+  ],
+  "seedAnswers": [
+    {
+      "canonical": "Amazon EC2",
+      "aliases": [
+        "EC2",
+        "Elastic Compute Cloud",
+        "AWS EC2"
+      ],
+      "prior": 0.18
+    },
+    {
+      "canonical": "Amazon S3",
+      "aliases": [
+        "S3",
+        "Simple Storage Service",
+        "AWS S3"
+      ],
+      "prior": 0.2
+    },
+    {
+      "canonical": "AWS Lambda",
+      "aliases": [
+        "Lambda",
+        "Amazon Lambda"
+      ],
+      "prior": 0.12
+    },
+    {
+      "canonical": "Amazon RDS",
+      "aliases": [
+        "RDS",
+        "Relational Database Service",
+        "AWS RDS"
+      ],
+      "prior": 0.04
+    },
+    {
+      "canonical": "Amazon DynamoDB",
+      "aliases": [
+        "DynamoDB",
+        "AWS DynamoDB"
+      ],
+      "prior": 0.04
+    },
+    {
+      "canonical": "Amazon CloudFront",
+      "aliases": [
+        "CloudFront",
+        "AWS CloudFront"
+      ],
+      "prior": 0.02
+    },
+    {
+      "canonical": "Amazon Route 53",
+      "aliases": [
+        "Route 53",
+        "AWS Route 53"
+      ],
+      "prior": 0.02
+    },
+    {
+      "canonical": "Amazon VPC",
+      "aliases": [
+        "VPC",
+        "Virtual Private Cloud",
+        "AWS VPC"
+      ],
+      "prior": 0.01
+    },
+    {
+      "canonical": "AWS IAM",
+      "aliases": [
+        "IAM",
+        "Identity and Access Management",
+        "Amazon IAM"
+      ],
+      "prior": 0.02
+    },
+    {
+      "canonical": "Amazon SQS",
+      "aliases": [
+        "SQS",
+        "Simple Queue Service",
+        "AWS SQS"
+      ],
+      "prior": 0.02
+    },
+    {
+      "canonical": "Amazon SNS",
+      "aliases": [
+        "SNS",
+        "Simple Notification Service",
+        "AWS SNS"
+      ],
+      "prior": 0.015
+    },
+    {
+      "canonical": "Amazon ECS",
+      "aliases": [
+        "ECS",
+        "Elastic Container Service",
+        "AWS ECS"
+      ],
+      "prior": 0.01
+    },
+    {
+      "canonical": "Amazon EKS",
+      "aliases": [
+        "EKS",
+        "Elastic Kubernetes Service",
+        "AWS EKS"
+      ],
+      "prior": 0.01
+    },
+    {
+      "canonical": "AWS Fargate",
+      "aliases": [
+        "Fargate",
+        "Amazon Fargate"
+      ],
+      "prior": 0.006
+    },
+    {
+      "canonical": "Amazon ECR",
+      "aliases": [
+        "ECR",
+        "Elastic Container Registry",
+        "AWS ECR"
+      ],
+      "prior": 0.0009
+    },
+    {
+      "canonical": "Amazon Aurora",
+      "aliases": [
+        "Aurora",
+        "AWS Aurora"
+      ],
+      "prior": 0.006
+    },
+    {
+      "canonical": "Amazon Redshift",
+      "aliases": [
+        "Redshift",
+        "AWS Redshift"
+      ],
+      "prior": 0.008
+    },
+    {
+      "canonical": "Amazon EBS",
+      "aliases": [
+        "EBS",
+        "Elastic Block Store",
+        "AWS EBS"
+      ],
+      "prior": 0.006
+    },
+    {
+      "canonical": "Amazon EFS",
+      "aliases": [
+        "EFS",
+        "Elastic File System",
+        "AWS EFS"
+      ],
+      "prior": 0.0009
+    },
+    {
+      "canonical": "Amazon S3 Glacier",
+      "aliases": [
+        "Glacier",
+        "AWS S3 Glacier",
+        "S3 Glacier"
+      ],
+      "prior": 0.0009
+    },
+    {
+      "canonical": "AWS CloudFormation",
+      "aliases": [
+        "CloudFormation",
+        "Amazon CloudFormation"
+      ],
+      "prior": 0.008
+    },
+    {
+      "canonical": "Amazon CloudWatch",
+      "aliases": [
+        "CloudWatch",
+        "AWS CloudWatch"
+      ],
+      "prior": 0.01
+    },
+    {
+      "canonical": "AWS CloudTrail",
+      "aliases": [
+        "CloudTrail",
+        "Amazon CloudTrail"
+      ],
+      "prior": 0.0009
+    },
+    {
+      "canonical": "Amazon API Gateway",
+      "aliases": [
+        "API Gateway",
+        "AWS API Gateway"
+      ],
+      "prior": 0.006
+    },
+    {
+      "canonical": "AWS Step Functions",
+      "aliases": [
+        "Step Functions",
+        "Amazon Step Functions"
+      ],
+      "prior": 0.0009
+    },
+    {
+      "canonical": "Amazon Kinesis",
+      "aliases": [
+        "Kinesis",
+        "AWS Kinesis"
+      ],
+      "prior": 0.005
+    },
+    {
+      "canonical": "Amazon Kinesis Video Streams",
+      "aliases": [
+        "AWS Kinesis Video Streams",
+        "Kinesis Video Streams"
+      ],
+      "prior": 0.0009
+    },
+    {
+      "canonical": "Amazon EMR",
+      "aliases": [
+        "EMR",
+        "Elastic MapReduce",
+        "AWS EMR"
+      ],
+      "prior": 0.0009
+    },
+    {
+      "canonical": "AWS Glue",
+      "aliases": [
+        "Glue",
+        "Amazon Glue"
+      ],
+      "prior": 0.0009
+    },
+    {
+      "canonical": "Amazon Athena",
+      "aliases": [
+        "Athena",
+        "AWS Athena"
+      ],
+      "prior": 0.0009
+    },
+    {
+      "canonical": "Amazon SageMaker",
+      "aliases": [
+        "SageMaker",
+        "SageMaker AI",
+        "AWS SageMaker"
+      ],
+      "prior": 0.005
+    },
+    {
+      "canonical": "Amazon Bedrock",
+      "aliases": [
+        "Bedrock",
+        "AWS Bedrock"
+      ],
+      "prior": 0.005
+    },
+    {
+      "canonical": "Amazon Rekognition",
+      "aliases": [
+        "Rekognition",
+        "AWS Rekognition"
+      ],
+      "prior": 0.0009
+    },
+    {
+      "canonical": "Amazon Polly",
+      "aliases": [
+        "Polly",
+        "AWS Polly"
+      ],
+      "prior": 0.0009
+    },
+    {
+      "canonical": "Amazon Lex",
+      "aliases": [
+        "Lex",
+        "AWS Lex"
+      ],
+      "prior": 0.0009
+    },
+    {
+      "canonical": "Amazon Transcribe",
+      "aliases": [
+        "Transcribe",
+        "AWS Transcribe"
+      ],
+      "prior": 0.0009
+    },
+    {
+      "canonical": "Amazon Translate",
+      "aliases": [
+        "AWS Translate",
+        "Translate"
+      ],
+      "prior": 0.0009
+    },
+    {
+      "canonical": "Amazon Comprehend",
+      "aliases": [
+        "Comprehend",
+        "AWS Comprehend"
+      ],
+      "prior": 0.0009
+    },
+    {
+      "canonical": "Amazon Textract",
+      "aliases": [
+        "Textract",
+        "AWS Textract"
+      ],
+      "prior": 0.0009
+    },
+    {
+      "canonical": "AWS Elastic Beanstalk",
+      "aliases": [
+        "Elastic Beanstalk",
+        "Beanstalk",
+        "Amazon Elastic Beanstalk"
+      ],
+      "prior": 0.0009
+    },
+    {
+      "canonical": "Amazon Lightsail",
+      "aliases": [
+        "Lightsail",
+        "AWS Lightsail"
+      ],
+      "prior": 0.0009
+    },
+    {
+      "canonical": "AWS Batch",
+      "aliases": [
+        "Amazon Batch",
+        "Batch"
+      ],
+      "prior": 0.0009
+    },
+    {
+      "canonical": "Amazon ElastiCache",
+      "aliases": [
+        "ElastiCache",
+        "AWS ElastiCache"
+      ],
+      "prior": 0.0009
+    },
+    {
+      "canonical": "Amazon MemoryDB",
+      "aliases": [
+        "MemoryDB",
+        "AWS MemoryDB"
+      ],
+      "prior": 0.0009
+    },
+    {
+      "canonical": "Amazon Neptune",
+      "aliases": [
+        "Neptune",
+        "AWS Neptune"
+      ],
+      "prior": 0.0009
+    },
+    {
+      "canonical": "Amazon DocumentDB",
+      "aliases": [
+        "DocumentDB",
+        "AWS DocumentDB"
+      ],
+      "prior": 0.0009
+    },
+    {
+      "canonical": "Amazon Keyspaces",
+      "aliases": [
+        "Keyspaces",
+        "AWS Keyspaces"
+      ],
+      "prior": 0.0009
+    },
+    {
+      "canonical": "Amazon Timestream",
+      "aliases": [
+        "Timestream",
+        "AWS Timestream"
+      ],
+      "prior": 0.0009
+    },
+    {
+      "canonical": "Amazon QLDB",
+      "aliases": [
+        "QLDB",
+        "Quantum Ledger Database",
+        "AWS QLDB"
+      ],
+      "prior": 0.0009
+    },
+    {
+      "canonical": "AWS Secrets Manager",
+      "aliases": [
+        "Secrets Manager",
+        "Amazon Secrets Manager"
+      ],
+      "prior": 0.0009
+    },
+    {
+      "canonical": "AWS KMS",
+      "aliases": [
+        "KMS",
+        "Key Management Service",
+        "Amazon KMS"
+      ],
+      "prior": 0.0009
+    },
+    {
+      "canonical": "AWS Certificate Manager",
+      "aliases": [
+        "ACM",
+        "Amazon Certificate Manager",
+        "Certificate Manager"
+      ],
+      "prior": 0.0009
+    },
+    {
+      "canonical": "AWS WAF",
+      "aliases": [
+        "WAF",
+        "Amazon WAF"
+      ],
+      "prior": 0.0009
+    },
+    {
+      "canonical": "AWS Shield",
+      "aliases": [
+        "Shield",
+        "Amazon Shield"
+      ],
+      "prior": 0.0009
+    },
+    {
+      "canonical": "Amazon GuardDuty",
+      "aliases": [
+        "GuardDuty",
+        "AWS GuardDuty"
+      ],
+      "prior": 0.0009
+    },
+    {
+      "canonical": "Amazon Inspector",
+      "aliases": [
+        "AWS Inspector",
+        "Inspector"
+      ],
+      "prior": 0.0009
+    },
+    {
+      "canonical": "Amazon Macie",
+      "aliases": [
+        "Macie",
+        "AWS Macie"
+      ],
+      "prior": 0.0009
+    },
+    {
+      "canonical": "AWS Security Hub",
+      "aliases": [
+        "Security Hub",
+        "Amazon Security Hub"
+      ],
+      "prior": 0.0009
+    },
+    {
+      "canonical": "Amazon Detective",
+      "aliases": [
+        "AWS Detective",
+        "Detective"
+      ],
+      "prior": 0.0009
+    },
+    {
+      "canonical": "AWS Firewall Manager",
+      "aliases": [
+        "Amazon Firewall Manager",
+        "Firewall Manager"
+      ],
+      "prior": 0.0009
+    },
+    {
+      "canonical": "AWS Network Firewall",
+      "aliases": [
+        "Amazon Network Firewall",
+        "Network Firewall"
+      ],
+      "prior": 0.0009
+    },
+    {
+      "canonical": "Amazon Cognito",
+      "aliases": [
+        "Cognito",
+        "AWS Cognito"
+      ],
+      "prior": 0.0009
+    },
+    {
+      "canonical": "AWS Organizations",
+      "aliases": [
+        "Amazon Organizations",
+        "Organizations"
+      ],
+      "prior": 0.0009
+    },
+    {
+      "canonical": "AWS Config",
+      "aliases": [
+        "Amazon Config",
+        "Config"
+      ],
+      "prior": 0.0009
+    },
+    {
+      "canonical": "AWS Systems Manager",
+      "aliases": [
+        "Systems Manager",
+        "SSM",
+        "Amazon Systems Manager"
+      ],
+      "prior": 0.0009
+    },
+    {
+      "canonical": "AWS Trusted Advisor",
+      "aliases": [
+        "Trusted Advisor",
+        "Amazon Trusted Advisor"
+      ],
+      "prior": 0.0009
+    },
+    {
+      "canonical": "AWS CodeCommit",
+      "aliases": [
+        "CodeCommit",
+        "Amazon CodeCommit"
+      ],
+      "prior": 0.0009
+    },
+    {
+      "canonical": "AWS CodeBuild",
+      "aliases": [
+        "CodeBuild",
+        "Amazon CodeBuild"
+      ],
+      "prior": 0.0009
+    },
+    {
+      "canonical": "AWS CodeDeploy",
+      "aliases": [
+        "CodeDeploy",
+        "Amazon CodeDeploy"
+      ],
+      "prior": 0.0009
+    },
+    {
+      "canonical": "AWS CodePipeline",
+      "aliases": [
+        "CodePipeline",
+        "Amazon CodePipeline"
+      ],
+      "prior": 0.0009
+    },
+    {
+      "canonical": "AWS CodeArtifact",
+      "aliases": [
+        "CodeArtifact",
+        "Amazon CodeArtifact"
+      ],
+      "prior": 0.0009
+    },
+    {
+      "canonical": "Amazon CodeGuru",
+      "aliases": [
+        "CodeGuru",
+        "AWS CodeGuru"
+      ],
+      "prior": 0.0009
+    },
+    {
+      "canonical": "AWS Cloud9",
+      "aliases": [
+        "Cloud9",
+        "Amazon Cloud9"
+      ],
+      "prior": 0.0009
+    },
+    {
+      "canonical": "AWS CDK",
+      "aliases": [
+        "CDK",
+        "Cloud Development Kit",
+        "Amazon CDK"
+      ],
+      "prior": 0.0009
+    },
+    {
+      "canonical": "AWS SAM",
+      "aliases": [
+        "SAM",
+        "Serverless Application Model",
+        "Amazon SAM"
+      ],
+      "prior": 0.0009
+    },
+    {
+      "canonical": "AWS Amplify",
+      "aliases": [
+        "Amplify",
+        "Amazon Amplify"
+      ],
+      "prior": 0.0009
+    },
+    {
+      "canonical": "AWS AppSync",
+      "aliases": [
+        "AppSync",
+        "Amazon AppSync"
+      ],
+      "prior": 0.0009
+    },
+    {
+      "canonical": "Amazon EventBridge",
+      "aliases": [
+        "EventBridge",
+        "CloudWatch Events",
+        "AWS EventBridge"
+      ],
+      "prior": 0.0009
+    },
+    {
+      "canonical": "Amazon MQ",
+      "aliases": [
+        "AWS MQ",
+        "MQ"
+      ],
+      "prior": 0.0009
+    },
+    {
+      "canonical": "Amazon MSK",
+      "aliases": [
+        "MSK",
+        "Managed Streaming for Apache Kafka",
+        "AWS MSK"
+      ],
+      "prior": 0.0009
+    },
+    {
+      "canonical": "AWS Direct Connect",
+      "aliases": [
+        "Direct Connect",
+        "Amazon Direct Connect"
+      ],
+      "prior": 0.0009
+    },
+    {
+      "canonical": "AWS Transit Gateway",
+      "aliases": [
+        "Transit Gateway",
+        "Amazon Transit Gateway"
+      ],
+      "prior": 0.0009
+    },
+    {
+      "canonical": "Elastic Load Balancing",
+      "aliases": [
+        "ELB",
+        "ALB",
+        "NLB",
+        "Application Load Balancer",
+        "Network Load Balancer",
+        "Elastic Load Balancer"
+      ],
+      "prior": 0.0009
+    },
+    {
+      "canonical": "AWS Global Accelerator",
+      "aliases": [
+        "Global Accelerator",
+        "Amazon Global Accelerator"
+      ],
+      "prior": 0.0009
+    },
+    {
+      "canonical": "AWS Snowball",
+      "aliases": [
+        "Snowball",
+        "Snow Family",
+        "Amazon Snowball"
+      ],
+      "prior": 0.0009
+    },
+    {
+      "canonical": "AWS Snowmobile",
+      "aliases": [
+        "Snowmobile",
+        "Amazon Snowmobile"
+      ],
+      "prior": 0.0009
+    },
+    {
+      "canonical": "AWS Storage Gateway",
+      "aliases": [
+        "Storage Gateway",
+        "Amazon Storage Gateway"
+      ],
+      "prior": 0.0009
+    },
+    {
+      "canonical": "AWS DataSync",
+      "aliases": [
+        "DataSync",
+        "Amazon DataSync"
+      ],
+      "prior": 0.0009
+    },
+    {
+      "canonical": "AWS Backup",
+      "aliases": [
+        "Amazon Backup",
+        "Backup"
+      ],
+      "prior": 0.0009
+    },
+    {
+      "canonical": "AWS Transfer Family",
+      "aliases": [
+        "Transfer Family",
+        "Amazon Transfer Family"
+      ],
+      "prior": 0.0009
+    },
+    {
+      "canonical": "AWS DMS",
+      "aliases": [
+        "DMS",
+        "Database Migration Service",
+        "Amazon DMS"
+      ],
+      "prior": 0.0009
+    },
+    {
+      "canonical": "AWS Migration Hub",
+      "aliases": [
+        "Migration Hub",
+        "Amazon Migration Hub"
+      ],
+      "prior": 0.0009
+    },
+    {
+      "canonical": "AWS Outposts",
+      "aliases": [
+        "Outposts",
+        "Amazon Outposts"
+      ],
+      "prior": 0.0009
+    },
+    {
+      "canonical": "AWS Wavelength",
+      "aliases": [
+        "Wavelength",
+        "Amazon Wavelength"
+      ],
+      "prior": 0.0009
+    },
+    {
+      "canonical": "Amazon WorkSpaces",
+      "aliases": [
+        "WorkSpaces",
+        "AWS WorkSpaces"
+      ],
+      "prior": 0.0009
+    },
+    {
+      "canonical": "Amazon AppStream 2.0",
+      "aliases": [
+        "AppStream",
+        "AWS AppStream 2.0",
+        "AppStream 2.0"
+      ],
+      "prior": 0.0009
+    },
+    {
+      "canonical": "Amazon Chime",
+      "aliases": [
+        "Chime",
+        "AWS Chime"
+      ],
+      "prior": 0.0009
+    },
+    {
+      "canonical": "Amazon Connect",
+      "aliases": [
+        "AWS Connect",
+        "Connect"
+      ],
+      "prior": 0.0009
+    },
+    {
+      "canonical": "Amazon SES",
+      "aliases": [
+        "SES",
+        "Simple Email Service",
+        "AWS SES"
+      ],
+      "prior": 0.0009
+    },
+    {
+      "canonical": "Amazon Pinpoint",
+      "aliases": [
+        "Pinpoint",
+        "AWS Pinpoint"
+      ],
+      "prior": 0.0009
+    },
+    {
+      "canonical": "Amazon QuickSight",
+      "aliases": [
+        "QuickSight",
+        "AWS QuickSight"
+      ],
+      "prior": 0.0009
+    },
+    {
+      "canonical": "AWS Lake Formation",
+      "aliases": [
+        "Lake Formation",
+        "Amazon Lake Formation"
+      ],
+      "prior": 0.0009
+    },
+    {
+      "canonical": "Amazon OpenSearch Service",
+      "aliases": [
+        "OpenSearch Service",
+        "Amazon Elasticsearch Service",
+        "AWS OpenSearch Service"
+      ],
+      "prior": 0.0009
+    },
+    {
+      "canonical": "AWS X-Ray",
+      "aliases": [
+        "X-Ray",
+        "Amazon X-Ray"
+      ],
+      "prior": 0.0009
+    },
+    {
+      "canonical": "AWS App Runner",
+      "aliases": [
+        "App Runner",
+        "Amazon App Runner"
+      ],
+      "prior": 0.0009
+    },
+    {
+      "canonical": "AWS Auto Scaling",
+      "aliases": [
+        "Auto Scaling",
+        "Amazon Auto Scaling"
+      ],
+      "prior": 0.0009
+    },
+    {
+      "canonical": "Amazon Managed Grafana",
+      "aliases": [
+        "AWS Managed Grafana",
+        "Managed Grafana"
+      ],
+      "prior": 0.0009
+    },
+    {
+      "canonical": "Amazon Managed Service for Prometheus",
+      "aliases": [
+        "AMP",
+        "AWS Managed Service for Prometheus",
+        "Managed Service for Prometheus"
+      ],
+      "prior": 0.0009
+    },
+    {
+      "canonical": "AWS IoT Core",
+      "aliases": [
+        "IoT Core",
+        "Amazon IoT Core"
+      ],
+      "prior": 0.0009
+    },
+    {
+      "canonical": "AWS IoT Greengrass",
+      "aliases": [
+        "Greengrass",
+        "Amazon IoT Greengrass",
+        "IoT Greengrass"
+      ],
+      "prior": 0.0009
+    },
+    {
+      "canonical": "AWS RoboMaker",
+      "aliases": [
+        "RoboMaker",
+        "Amazon RoboMaker"
+      ],
+      "prior": 0.0009
+    },
+    {
+      "canonical": "Amazon GameLift",
+      "aliases": [
+        "GameLift",
+        "AWS GameLift"
+      ],
+      "prior": 0.0009
+    },
+    {
+      "canonical": "AWS Ground Station",
+      "aliases": [
+        "Ground Station",
+        "Amazon Ground Station"
+      ],
+      "prior": 0.0009
+    },
+    {
+      "canonical": "Amazon Braket",
+      "aliases": [
+        "Braket",
+        "AWS Braket"
+      ],
+      "prior": 0.0009
+    },
+    {
+      "canonical": "Amazon Kendra",
+      "aliases": [
+        "Kendra",
+        "AWS Kendra"
+      ],
+      "prior": 0.0009
+    },
+    {
+      "canonical": "Amazon Personalize",
+      "aliases": [
+        "Personalize",
+        "AWS Personalize"
+      ],
+      "prior": 0.0009
+    },
+    {
+      "canonical": "Amazon Forecast",
+      "aliases": [
+        "AWS Forecast",
+        "Forecast"
+      ],
+      "prior": 0.0009
+    },
+    {
+      "canonical": "Amazon Q",
+      "aliases": [
+        "AWS Q",
+        "Q"
+      ],
+      "prior": 0.0009
+    },
+    {
+      "canonical": "AWS Control Tower",
+      "aliases": [
+        "Control Tower",
+        "Amazon Control Tower"
+      ],
+      "prior": 0.0009
+    },
+    {
+      "canonical": "AWS Cost Explorer",
+      "aliases": [
+        "Cost Explorer",
+        "Amazon Cost Explorer"
+      ],
+      "prior": 0.0009
+    },
+    {
+      "canonical": "AWS Budgets",
+      "aliases": [
+        "Amazon Budgets",
+        "Budgets"
+      ],
+      "prior": 0.0009
+    },
+    {
+      "canonical": "AWS Artifact",
+      "aliases": [
+        "Amazon Artifact",
+        "Artifact"
+      ],
+      "prior": 0.0009
+    },
+    {
+      "canonical": "AWS Directory Service",
+      "aliases": [
+        "Directory Service",
+        "Amazon Directory Service"
+      ],
+      "prior": 0.0009
+    },
+    {
+      "canonical": "AWS IAM Identity Center",
+      "aliases": [
+        "IAM Identity Center",
+        "AWS SSO",
+        "Amazon IAM Identity Center"
+      ],
+      "prior": 0.0009
+    },
+    {
+      "canonical": "AWS PrivateLink",
+      "aliases": [
+        "PrivateLink",
+        "Amazon PrivateLink"
+      ],
+      "prior": 0.0009
+    },
+    {
+      "canonical": "Amazon SWF",
+      "aliases": [
+        "SWF",
+        "Simple Workflow Service",
+        "AWS SWF"
+      ],
+      "prior": 0.0009
+    },
+    {
+      "canonical": "AWS OpsWorks",
+      "aliases": [
+        "OpsWorks",
+        "Amazon OpsWorks"
+      ],
+      "prior": 0.0009
+    },
+    {
+      "canonical": "AWS Service Catalog",
+      "aliases": [
+        "Service Catalog",
+        "Amazon Service Catalog"
+      ],
+      "prior": 0.0009
+    },
+    {
+      "canonical": "AWS Proton",
+      "aliases": [
+        "Proton",
+        "Amazon Proton"
+      ],
+      "prior": 0.0009
+    },
+    {
+      "canonical": "Amazon MWAA",
+      "aliases": [
+        "MWAA",
+        "Managed Workflows for Apache Airflow",
+        "AWS MWAA"
+      ],
+      "prior": 0.0009
+    },
+    {
+      "canonical": "Amazon AppFlow",
+      "aliases": [
+        "AppFlow",
+        "AWS AppFlow"
+      ],
+      "prior": 0.0009
+    },
+    {
+      "canonical": "AWS Data Pipeline",
+      "aliases": [
+        "Data Pipeline",
+        "Amazon Data Pipeline"
+      ],
+      "prior": 0.0009
+    },
+    {
+      "canonical": "Amazon Mechanical Turk",
+      "aliases": [
+        "Mechanical Turk",
+        "MTurk",
+        "AWS Mechanical Turk"
+      ],
+      "prior": 0.0009
+    },
+    {
+      "canonical": "AWS Elemental MediaConvert",
+      "aliases": [
+        "MediaConvert",
+        "Amazon Elemental MediaConvert",
+        "Elemental MediaConvert"
+      ],
+      "prior": 0.0009
+    },
+    {
+      "canonical": "Amazon IVS",
+      "aliases": [
+        "IVS",
+        "Interactive Video Service",
+        "AWS IVS"
+      ],
+      "prior": 0.0009
+    },
+    {
+      "canonical": "Amazon CloudSearch",
+      "aliases": [
+        "CloudSearch",
+        "AWS CloudSearch"
+      ],
+      "prior": 0.0009
+    },
+    {
+      "canonical": "AWS Device Farm",
+      "aliases": [
+        "Device Farm",
+        "Amazon Device Farm"
+      ],
+      "prior": 0.0009
+    },
+    {
+      "canonical": "Amazon Elastic Transcoder",
+      "aliases": [
+        "Elastic Transcoder",
+        "AWS Elastic Transcoder"
+      ],
+      "prior": 0.0009
+    },
+    {
+      "canonical": "AWS App Mesh",
+      "aliases": [
+        "App Mesh",
+        "Amazon App Mesh"
+      ],
+      "prior": 0.0009
+    },
+    {
+      "canonical": "AWS Cloud Map",
+      "aliases": [
+        "Cloud Map",
+        "Amazon Cloud Map"
+      ],
+      "prior": 0.0009
+    },
+    {
+      "canonical": "AWS Nitro Enclaves",
+      "aliases": [
+        "Nitro Enclaves",
+        "Amazon Nitro Enclaves"
+      ],
+      "prior": 0.0009
+    },
+    {
+      "canonical": "Amazon Lookout for Vision",
+      "aliases": [
+        "AWS Lookout for Vision",
+        "Lookout for Vision"
+      ],
+      "prior": 0.0009
+    },
+    {
+      "canonical": "AWS Resource Access Manager",
+      "aliases": [
+        "RAM",
+        "Amazon Resource Access Manager",
+        "Resource Access Manager"
+      ],
+      "prior": 0.0009
+    },
+    {
+      "canonical": "AWS License Manager",
+      "aliases": [
+        "License Manager",
+        "Amazon License Manager"
+      ],
+      "prior": 0.0009
+    },
+    {
+      "canonical": "AWS Compute Optimizer",
+      "aliases": [
+        "Compute Optimizer",
+        "Amazon Compute Optimizer"
+      ],
+      "prior": 0.0009
+    }
+  ],
+  "pearl": "AWS Snowmobile",
+  "sources": [
+    "AWS: Overview of Amazon Web Services",
+    "Wikipedia: Timeline of Amazon Web Services"
+  ],
+  "funFact": "AWS Snowmobile moved up to 100 petabytes per trip in a 45-foot shipping container pulled by a truck.",
+  "retired": true
+}

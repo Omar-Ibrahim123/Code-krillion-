@@ -1,0 +1,457 @@
+{
+  "id": "swe-0086",
+  "text": "Name a type of software testing",
+  "category": "practice",
+  "difficulty": "medium",
+  "answerKind": "testing-type",
+  "validationRules": "A recognized kind, level or technique of software testing (unit, fuzzing, mutation testing). Tools and frameworks (Jest, Selenium) and development methodologies (TDD, BDD) do not count.",
+  "forbidden": [
+    "test",
+    "testing",
+    "qa",
+    "tests"
+  ],
+  "seedAnswers": [
+    {
+      "canonical": "Unit testing",
+      "aliases": [
+        "unit test",
+        "unit tests",
+        "unit"
+      ],
+      "prior": 0.25
+    },
+    {
+      "canonical": "Integration testing",
+      "aliases": [
+        "integration test",
+        "integration tests",
+        "integration"
+      ],
+      "prior": 0.14
+    },
+    {
+      "canonical": "End-to-end testing",
+      "aliases": [
+        "E2E",
+        "end to end test",
+        "e2e tests",
+        "end-to-end"
+      ],
+      "prior": 0.06
+    },
+    {
+      "canonical": "Regression testing",
+      "aliases": [
+        "regression test",
+        "regression"
+      ],
+      "prior": 0.05
+    },
+    {
+      "canonical": "Smoke testing",
+      "aliases": [
+        "smoke test",
+        "build verification testing"
+      ],
+      "prior": 0.03
+    },
+    {
+      "canonical": "Performance testing",
+      "aliases": [
+        "performance test",
+        "perf testing"
+      ],
+      "prior": 0.03
+    },
+    {
+      "canonical": "Load testing",
+      "aliases": [
+        "load test"
+      ],
+      "prior": 0.03
+    },
+    {
+      "canonical": "Stress testing",
+      "aliases": [
+        "stress test"
+      ],
+      "prior": 0.02
+    },
+    {
+      "canonical": "Acceptance testing",
+      "aliases": [
+        "acceptance test",
+        "UAT",
+        "user acceptance testing"
+      ],
+      "prior": 0.03
+    },
+    {
+      "canonical": "System testing",
+      "aliases": [
+        "system test"
+      ],
+      "prior": 0.015
+    },
+    {
+      "canonical": "Functional testing",
+      "aliases": [
+        "functional test"
+      ],
+      "prior": 0.015
+    },
+    {
+      "canonical": "Security testing",
+      "aliases": [
+        "security test"
+      ],
+      "prior": 0.003
+    },
+    {
+      "canonical": "Penetration testing",
+      "aliases": [
+        "pentest",
+        "pen testing"
+      ],
+      "prior": 0.008
+    },
+    {
+      "canonical": "Fuzz testing",
+      "aliases": [
+        "fuzzing",
+        "fuzz"
+      ],
+      "prior": 0.006
+    },
+    {
+      "canonical": "Mutation testing",
+      "aliases": [
+        "mutation test"
+      ],
+      "prior": 0.003
+    },
+    {
+      "canonical": "Property-based testing",
+      "aliases": [
+        "property testing",
+        "property-based test",
+        "PBT"
+      ],
+      "prior": 0.003
+    },
+    {
+      "canonical": "Snapshot testing",
+      "aliases": [
+        "snapshot test"
+      ],
+      "prior": 0.003
+    },
+    {
+      "canonical": "Contract testing",
+      "aliases": [
+        "contract test",
+        "consumer-driven contract testing"
+      ],
+      "prior": 0.003
+    },
+    {
+      "canonical": "A/B testing",
+      "aliases": [
+        "A/B test",
+        "split testing"
+      ],
+      "prior": 0.008
+    },
+    {
+      "canonical": "Usability testing",
+      "aliases": [],
+      "prior": 0.003
+    },
+    {
+      "canonical": "Accessibility testing",
+      "aliases": [
+        "a11y testing"
+      ],
+      "prior": 0.003
+    },
+    {
+      "canonical": "Exploratory testing",
+      "aliases": [],
+      "prior": 0.003
+    },
+    {
+      "canonical": "Sanity testing",
+      "aliases": [
+        "sanity check"
+      ],
+      "prior": 0.003
+    },
+    {
+      "canonical": "Black-box testing",
+      "aliases": [
+        "black box"
+      ],
+      "prior": 0.003
+    },
+    {
+      "canonical": "White-box testing",
+      "aliases": [
+        "white box",
+        "glass-box testing",
+        "clear-box testing"
+      ],
+      "prior": 0.003
+    },
+    {
+      "canonical": "Gray-box testing",
+      "aliases": [
+        "grey-box testing",
+        "gray box"
+      ],
+      "prior": 0.003
+    },
+    {
+      "canonical": "Alpha testing",
+      "aliases": [],
+      "prior": 0.003
+    },
+    {
+      "canonical": "Beta testing",
+      "aliases": [],
+      "prior": 0.003
+    },
+    {
+      "canonical": "Chaos testing",
+      "aliases": [
+        "chaos engineering"
+      ],
+      "prior": 0.003
+    },
+    {
+      "canonical": "Soak testing",
+      "aliases": [
+        "endurance testing"
+      ],
+      "prior": 0.003
+    },
+    {
+      "canonical": "Spike testing",
+      "aliases": [],
+      "prior": 0.003
+    },
+    {
+      "canonical": "Scalability testing",
+      "aliases": [],
+      "prior": 0.003
+    },
+    {
+      "canonical": "Volume testing",
+      "aliases": [],
+      "prior": 0.003
+    },
+    {
+      "canonical": "Compatibility testing",
+      "aliases": [],
+      "prior": 0.003
+    },
+    {
+      "canonical": "Cross-browser testing",
+      "aliases": [],
+      "prior": 0.003
+    },
+    {
+      "canonical": "Localization testing",
+      "aliases": [
+        "l10n testing"
+      ],
+      "prior": 0.003
+    },
+    {
+      "canonical": "Internationalization testing",
+      "aliases": [
+        "i18n testing"
+      ],
+      "prior": 0.003
+    },
+    {
+      "canonical": "Installation testing",
+      "aliases": [],
+      "prior": 0.003
+    },
+    {
+      "canonical": "Recovery testing",
+      "aliases": [],
+      "prior": 0.003
+    },
+    {
+      "canonical": "Failover testing",
+      "aliases": [],
+      "prior": 0.003
+    },
+    {
+      "canonical": "Compliance testing",
+      "aliases": [],
+      "prior": 0.003
+    },
+    {
+      "canonical": "Conformance testing",
+      "aliases": [],
+      "prior": 0.003
+    },
+    {
+      "canonical": "Interoperability testing",
+      "aliases": [],
+      "prior": 0.003
+    },
+    {
+      "canonical": "Static testing",
+      "aliases": [],
+      "prior": 0.003
+    },
+    {
+      "canonical": "Dynamic testing",
+      "aliases": [],
+      "prior": 0.003
+    },
+    {
+      "canonical": "Manual testing",
+      "aliases": [],
+      "prior": 0.003
+    },
+    {
+      "canonical": "Automated testing",
+      "aliases": [
+        "test automation"
+      ],
+      "prior": 0.003
+    },
+    {
+      "canonical": "Visual regression testing",
+      "aliases": [
+        "visual testing"
+      ],
+      "prior": 0.003
+    },
+    {
+      "canonical": "Component testing",
+      "aliases": [
+        "component test"
+      ],
+      "prior": 0.003
+    },
+    {
+      "canonical": "API testing",
+      "aliases": [
+        "API test"
+      ],
+      "prior": 0.003
+    },
+    {
+      "canonical": "Characterization testing",
+      "aliases": [
+        "golden master testing",
+        "approval testing",
+        "golden testing"
+      ],
+      "prior": 0.003
+    },
+    {
+      "canonical": "Metamorphic testing",
+      "aliases": [],
+      "prior": 0.003
+    },
+    {
+      "canonical": "Monkey testing",
+      "aliases": [],
+      "prior": 0.003
+    },
+    {
+      "canonical": "Ad hoc testing",
+      "aliases": [],
+      "prior": 0.003
+    },
+    {
+      "canonical": "Pairwise testing",
+      "aliases": [
+        "all-pairs testing"
+      ],
+      "prior": 0.003
+    },
+    {
+      "canonical": "Model-based testing",
+      "aliases": [],
+      "prior": 0.003
+    },
+    {
+      "canonical": "Data-driven testing",
+      "aliases": [],
+      "prior": 0.003
+    },
+    {
+      "canonical": "Keyword-driven testing",
+      "aliases": [],
+      "prior": 0.003
+    },
+    {
+      "canonical": "Boundary value analysis",
+      "aliases": [
+        "boundary testing"
+      ],
+      "prior": 0.003
+    },
+    {
+      "canonical": "Equivalence partitioning",
+      "aliases": [
+        "equivalence class testing"
+      ],
+      "prior": 0.003
+    },
+    {
+      "canonical": "Differential testing",
+      "aliases": [],
+      "prior": 0.003
+    },
+    {
+      "canonical": "Concolic testing",
+      "aliases": [],
+      "prior": 0.003
+    },
+    {
+      "canonical": "Fault injection",
+      "aliases": [],
+      "prior": 0.003
+    },
+    {
+      "canonical": "Shadow testing",
+      "aliases": [],
+      "prior": 0.003
+    },
+    {
+      "canonical": "Configuration testing",
+      "aliases": [],
+      "prior": 0.003
+    },
+    {
+      "canonical": "Operational acceptance testing",
+      "aliases": [
+        "OAT"
+      ],
+      "prior": 0.003
+    },
+    {
+      "canonical": "Benchmark testing",
+      "aliases": [
+        "benchmarking"
+      ],
+      "prior": 0.003
+    }
+  ],
+  "pearl": "Metamorphic testing",
+  "sources": [
+    "Wikipedia: Software testing",
+    "ISTQB Glossary"
+  ],
+  "funFact": "Metamorphic testing checks relations between outputs, such as sin(x) equalling sin(π − x), when no exact oracle exists.",
+  "retired": true
+}

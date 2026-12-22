@@ -1,0 +1,1460 @@
+{
+  "id": "swe-0188",
+  "text": "Name a file system",
+  "category": "systems",
+  "difficulty": "hard",
+  "answerKind": "file-system",
+  "validationRules": "A named file system: disk, flash, network, distributed, virtual or historical. General terms (journaling, directory), operating systems and partition schemes do not count.",
+  "forbidden": [
+    "file system",
+    "filesystem",
+    "fs",
+    "disk",
+    "file",
+    "folder",
+    "directory"
+  ],
+  "seedAnswers": [
+    {
+      "canonical": "NTFS",
+      "aliases": [
+        "new technology file system",
+        "NT file system",
+        "ntfs3",
+        "ntfs-3g"
+      ],
+      "prior": 0.1864
+    },
+    {
+      "canonical": "ext4",
+      "aliases": [
+        "fourth extended filesystem"
+      ],
+      "prior": 0.1584
+    },
+    {
+      "canonical": "FAT32",
+      "aliases": [],
+      "prior": 0.1118
+    },
+    {
+      "canonical": "ZFS",
+      "aliases": [
+        "OpenZFS",
+        "zettabyte file system"
+      ],
+      "prior": 0.0652
+    },
+    {
+      "canonical": "Btrfs",
+      "aliases": [
+        "butter fs",
+        "better fs",
+        "b-tree file system"
+      ],
+      "prior": 0.0466
+    },
+    {
+      "canonical": "APFS",
+      "aliases": [
+        "Apple File System"
+      ],
+      "prior": 0.0466
+    },
+    {
+      "canonical": "exFAT",
+      "aliases": [
+        "extended FAT",
+        "extensible file allocation table"
+      ],
+      "prior": 0.0373
+    },
+    {
+      "canonical": "XFS",
+      "aliases": [],
+      "prior": 0.028
+    },
+    {
+      "canonical": "FAT",
+      "aliases": [
+        "file allocation table"
+      ],
+      "prior": 0.0233
+    },
+    {
+      "canonical": "ext3",
+      "aliases": [
+        "third extended filesystem"
+      ],
+      "prior": 0.014
+    },
+    {
+      "canonical": "HFS+",
+      "aliases": [
+        "HFS plus",
+        "Mac OS Extended"
+      ],
+      "prior": 0.0112
+    },
+    {
+      "canonical": "NFS",
+      "aliases": [
+        "network file system"
+      ],
+      "prior": 0.014
+    },
+    {
+      "canonical": "ext2",
+      "aliases": [
+        "second extended filesystem"
+      ],
+      "prior": 0.0093
+    },
+    {
+      "canonical": "HDFS",
+      "aliases": [
+        "hadoop distributed file system",
+        "hadoop file system",
+        "hadoop"
+      ],
+      "prior": 0.0093
+    },
+    {
+      "canonical": "FAT16",
+      "aliases": [],
+      "prior": 0.0075
+    },
+    {
+      "canonical": "FAT12",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "ext",
+      "aliases": [
+        "extended file system",
+        "ext1",
+        "ext fs"
+      ],
+      "prior": 0.0047
+    },
+    {
+      "canonical": "VFAT",
+      "aliases": [
+        "virtual FAT"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "FATX",
+      "aliases": [
+        "xbox fat",
+        "xtaf"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "MFS",
+      "aliases": [
+        "macintosh file system"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "ReFS",
+      "aliases": [
+        "resilient file system"
+      ],
+      "prior": 0.0047
+    },
+    {
+      "canonical": "ReiserFS",
+      "aliases": [
+        "reiser",
+        "reiser3"
+      ],
+      "prior": 0.0056
+    },
+    {
+      "canonical": "Reiser4",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Reiser5",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "JFS",
+      "aliases": [
+        "journaled file system",
+        "IBM JFS",
+        "JFS2"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "F2FS",
+      "aliases": [
+        "flash friendly file system"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "UFS",
+      "aliases": [
+        "unix file system",
+        "berkeley fast file system",
+        "FFS",
+        "fast file system",
+        "UFS2",
+        "BSD fast file system"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "S5FS",
+      "aliases": [
+        "system V file system",
+        "sysv",
+        "sysvfs"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "HPFS",
+      "aliases": [
+        "high performance file system"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "tmpfs",
+      "aliases": [
+        "temporary file system",
+        "shmfs",
+        "temp fs"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "ramfs",
+      "aliases": [
+        "ram file system"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "rootfs",
+      "aliases": [
+        "initramfs"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "procfs",
+      "aliases": [
+        "proc",
+        "process file system"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "sysfs",
+      "aliases": [
+        "/sys"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "devfs",
+      "aliases": [
+        "devtmpfs",
+        "/dev"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "devpts",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "debugfs",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "tracefs",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "configfs",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "securityfs",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "bpffs",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "cgroupfs",
+      "aliases": [
+        "cgroup2",
+        "cgroup file system"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "pstore",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "efivarfs",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "hugetlbfs",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "binfmt_misc",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "specfs",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "kernfs",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "SquashFS",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "EROFS",
+      "aliases": [
+        "enhanced read only file system",
+        "extendable read-only file system"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "cramfs",
+      "aliases": [
+        "compressed ROM file system"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "romfs",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "cloop",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "ISO 9660",
+      "aliases": [
+        "CDFS",
+        "compact disc file system",
+        "CD file system",
+        "high sierra",
+        "iso"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Joliet",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Rock Ridge",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "UDF",
+      "aliases": [
+        "universal disk format"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "JFFS2",
+      "aliases": [
+        "JFFS",
+        "journalling flash file system"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "YAFFS",
+      "aliases": [
+        "YAFFS2",
+        "yet another flash file system"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "UBIFS",
+      "aliases": [
+        "UBI file system"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "LogFS",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "LittleFS",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "SPIFFS",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "NILFS",
+      "aliases": [
+        "NILFS2"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "bcachefs",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "OverlayFS",
+      "aliases": [
+        "overlay2",
+        "overlay"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "AuFS",
+      "aliases": [
+        "another union file system",
+        "advanced multi-layered unification filesystem"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "UnionFS",
+      "aliases": [
+        "union mount",
+        "union file system"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "mergerfs",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "mhddfs",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "eCryptfs",
+      "aliases": [
+        "enterprise cryptographic filesystem"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "EncFS",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "gocryptfs",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "CryFS",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "CFS",
+      "aliases": [
+        "cryptographic file system"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "SMB",
+      "aliases": [
+        "CIFS",
+        "Samba",
+        "common internet file system",
+        "smbfs",
+        "server message block"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "AFP",
+      "aliases": [
+        "apple filing protocol",
+        "appleshare"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "AFS",
+      "aliases": [
+        "andrew file system",
+        "OpenAFS",
+        "andrew"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Coda",
+      "aliases": [
+        "coda file system"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "InterMezzo",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "GFS",
+      "aliases": [
+        "google file system"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Colossus",
+      "aliases": [
+        "GFS2 google",
+        "colossus file system"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "GFS2",
+      "aliases": [
+        "global file system",
+        "global file system 2",
+        "red hat gfs"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "OCFS2",
+      "aliases": [
+        "OCFS",
+        "oracle cluster file system"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Lustre",
+      "aliases": [
+        "lustre fs"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "GPFS",
+      "aliases": [
+        "IBM Spectrum Scale",
+        "spectrum scale",
+        "general parallel file system",
+        "IBM storage scale"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "BeeGFS",
+      "aliases": [
+        "FhGFS",
+        "fraunhofer file system"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "CephFS",
+      "aliases": [
+        "ceph",
+        "ceph file system"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "GlusterFS",
+      "aliases": [
+        "gluster"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "MooseFS",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "LizardFS",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "SaunaFS",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "JuiceFS",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "SeaweedFS",
+      "aliases": [
+        "seaweed"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "MinIO",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "OrangeFS",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "PVFS",
+      "aliases": [
+        "parallel virtual file system",
+        "PVFS2"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "MapR FS",
+      "aliases": [
+        "mapr"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "WekaFS",
+      "aliases": [
+        "weka",
+        "WekaIO"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "VAST",
+      "aliases": [
+        "VAST data",
+        "vast file system"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "PanFS",
+      "aliases": [
+        "panasas"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "StorNext",
+      "aliases": [
+        "StorNext file system",
+        "SNFS",
+        "CVFS"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Xsan",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "QFS",
+      "aliases": [
+        "quantcast file system",
+        "sun QFS",
+        "SAM-QFS"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "CXFS",
+      "aliases": [
+        "clustered XFS"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "VMFS",
+      "aliases": [
+        "vmware file system",
+        "virtual machine file system",
+        "vmware vmfs"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "VxFS",
+      "aliases": [
+        "veritas file system",
+        "veritas"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "CSVFS",
+      "aliases": [
+        "cluster shared volumes",
+        "CSV file system"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "DFS",
+      "aliases": [
+        "distributed file system",
+        "microsoft DFS",
+        "DCE distributed file system"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "EFS",
+      "aliases": [
+        "elastic file system",
+        "amazon EFS",
+        "AWS EFS"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "FSx",
+      "aliases": [
+        "amazon FSx"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "s3fs",
+      "aliases": [
+        "s3fs-fuse",
+        "mountpoint for amazon S3",
+        "s3 files"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "gcsfuse",
+      "aliases": [
+        "cloud storage fuse"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Alluxio",
+      "aliases": [
+        "tachyon"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "IPFS",
+      "aliases": [
+        "interplanetary file system"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Perkeep",
+      "aliases": [
+        "camlistore"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Tahoe-LAFS",
+      "aliases": [
+        "tahoe",
+        "tahoe least authority file store"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "XtreemFS",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Farsite",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Sprite LFS",
+      "aliases": [
+        "LFS",
+        "log-structured file system",
+        "sprite"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "WAFL",
+      "aliases": [
+        "write anywhere file layout",
+        "netapp WAFL"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "OneFS",
+      "aliases": [
+        "isilon",
+        "isilon onefs"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "FUSE",
+      "aliases": [
+        "filesystem in userspace"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "SSHFS",
+      "aliases": [
+        "SSH file system",
+        "secure shell file system"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "SFTP file system",
+      "aliases": [
+        "sftpfs"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "WebDAV",
+      "aliases": [
+        "davfs",
+        "davfs2"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "curlftpfs",
+      "aliases": [
+        "ftpfs",
+        "ftp file system"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "GmailFS",
+      "aliases": [
+        "gmail file system"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "WikipediaFS",
+      "aliases": [
+        "wikipedia file system",
+        "wikifs"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "rclone mount",
+      "aliases": [
+        "rclone"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "LTFS",
+      "aliases": [
+        "linear tape file system"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Files-11",
+      "aliases": [
+        "ODS-2",
+        "ODS-5",
+        "on-disk structure",
+        "RMS"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "CP/M file system",
+      "aliases": [
+        "CP/M"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Amiga Fast File System",
+      "aliases": [
+        "amiga FFS",
+        "AFFS",
+        "amigaDOS file system"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Amiga Old File System",
+      "aliases": [
+        "OFS",
+        "amiga OFS",
+        "old file system"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Smart File System",
+      "aliases": [
+        "amiga SFS",
+        "SFS"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Professional File System",
+      "aliases": [
+        "PFS",
+        "PFS3"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "BFS",
+      "aliases": [
+        "be file system",
+        "BeOS file system",
+        "befs",
+        "openBFS"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "SCO BFS",
+      "aliases": [
+        "boot file system",
+        "bfs sco"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Apple DOS file system",
+      "aliases": [
+        "apple DOS",
+        "DOS 3.3"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "ProDOS",
+      "aliases": [
+        "prodos file system"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Apple SOS",
+      "aliases": [
+        "sophisticated operating system"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Commodore DOS",
+      "aliases": [
+        "CBM DOS",
+        "1541"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Disc Filing System",
+      "aliases": [
+        "acorn DFS",
+        "acorn disc filing system"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Advanced Disc Filing System",
+      "aliases": [
+        "ADFS",
+        "acorn ADFS",
+        "filecore"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Minix file system",
+      "aliases": [
+        "minix",
+        "minixfs"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Xiafs",
+      "aliases": [
+        "xia"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Tux3",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Tux2",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "NOVA",
+      "aliases": [
+        "NOVA file system"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "PMFS",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "DAX file system",
+      "aliases": [
+        "DAX",
+        "dax fs"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Octopus",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "WinFS",
+      "aliases": [
+        "windows future storage",
+        "windows file storage"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "QNX4FS",
+      "aliases": [
+        "QNX4",
+        "QNX file system"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "QNX6FS",
+      "aliases": [
+        "power-safe file system",
+        "QNX6"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "SGI EFS",
+      "aliases": [
+        "extent file system",
+        "SGI extent file system",
+        "IRIX EFS"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "AdvFS",
+      "aliases": [
+        "advanced file system",
+        "tru64 advfs",
+        "polycenter"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "HAMMER",
+      "aliases": [
+        "hammer fs",
+        "HAMMER1"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "HAMMER2",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Fossil",
+      "aliases": [
+        "fossil plan 9"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Venti",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "9P",
+      "aliases": [
+        "9pfs",
+        "plan 9 filesystem protocol",
+        "styx",
+        "9p2000",
+        "v9fs"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "kfs",
+      "aliases": [
+        "ken file system"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "WORM file system",
+      "aliases": [
+        "WORMFS"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "NSS",
+      "aliases": [
+        "novell storage services"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "NWFS",
+      "aliases": [
+        "netware file system",
+        "netware"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "NCP",
+      "aliases": [
+        "netware core protocol",
+        "ncpfs"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "zonefs",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "virtiofs",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "vboxsf",
+      "aliases": [
+        "virtualbox shared folders",
+        "vboxfs"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "HGFS",
+      "aliases": [
+        "vmware hgfs",
+        "vmware shared folders"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Soup",
+      "aliases": [
+        "WIM file system",
+        "WIM"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Wii FAT",
+      "aliases": [
+        "WBFS",
+        "wii backup file system"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "GCFS",
+      "aliases": [
+        "gamecube file system"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "PFS PS4",
+      "aliases": [
+        "playstation file system",
+        "playstation PFS"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Global Namespace File System",
+      "aliases": [
+        "GNS"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "CernVM-FS",
+      "aliases": [
+        "CVMFS",
+        "cernvm file system"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "EOS",
+      "aliases": [
+        "CERN EOS",
+        "EOS cern"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "dCache",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "ClearCase MVFS",
+      "aliases": [
+        "MVFS",
+        "multiversion file system"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "RomulusFS",
+      "aliases": [
+        "TFAT",
+        "transaction-safe FAT",
+        "TexFAT"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "ImageFS",
+      "aliases": [
+        "composefs"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "SWAP file system",
+      "aliases": [
+        "swapfs"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "DBFS",
+      "aliases": [
+        "databricks file system",
+        "databricks dbfs"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "ABFS",
+      "aliases": [
+        "azure blob file system",
+        "WASB",
+        "azure data lake storage"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Azure Files",
+      "aliases": [
+        "azure file share"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Filestore",
+      "aliases": [
+        "google cloud filestore"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Nutanix DSF",
+      "aliases": [
+        "NDFS",
+        "nutanix distributed file system"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "GeeseFS",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "ObjectiveFS",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Goofys",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "archivemount",
+      "aliases": [
+        "ratarmount",
+        "fuse-archive"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "lxcfs",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "nsfs",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "pipefs",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "sockfs",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "mqueue",
+      "aliases": [
+        "mqueue fs"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "autofs",
+      "aliases": [
+        "automount"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "bindfs",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "fdescfs",
+      "aliases": [
+        "fdesc"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "nullfs",
+      "aliases": [
+        "loopback file system",
+        "lofs"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "kernel NetFS",
+      "aliases": [
+        "netfs"
+      ],
+      "prior": 0.0005
+    }
+  ],
+  "pearl": "WikipediaFS",
+  "sources": [
+    "Wikipedia: List of file systems",
+    "Linux kernel documentation: Filesystems",
+    "Wikipedia: Comparison of file systems"
+  ],
+  "funFact": "FAT's 8.3 file name limit lasted until Microsoft added long names with VFAT in the mid 1990s.",
+  "retired": true
+}

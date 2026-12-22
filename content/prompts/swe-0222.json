@@ -1,0 +1,1324 @@
+{
+  "id": "swe-0222",
+  "text": "Name an icon you see in apps",
+  "category": "design",
+  "difficulty": "easy",
+  "answerKind": "ui-icon",
+  "validationRules": "A pictogram commonly used in app or website interfaces, named by what it looks like or by what it does.",
+  "forbidden": [
+    "icon",
+    "app",
+    "button",
+    "logo"
+  ],
+  "seedAnswers": [
+    {
+      "canonical": "Gear",
+      "aliases": [
+        "settings",
+        "cog",
+        "settings gear",
+        "cogwheel",
+        "gear icon",
+        "settings icon",
+        "settings cog"
+      ],
+      "prior": 0.1447
+    },
+    {
+      "canonical": "Home",
+      "aliases": [
+        "house",
+        "home button"
+      ],
+      "prior": 0.1021
+    },
+    {
+      "canonical": "Magnifying glass",
+      "aliases": [
+        "search",
+        "magnifier",
+        "search icon",
+        "search bar"
+      ],
+      "prior": 0.1106
+    },
+    {
+      "canonical": "Hamburger menu",
+      "aliases": [
+        "hamburger",
+        "three lines",
+        "menu",
+        "burger menu",
+        "menu icon",
+        "burger",
+        "3 lines"
+      ],
+      "prior": 0.0851
+    },
+    {
+      "canonical": "Heart",
+      "aliases": [
+        "like",
+        "love",
+        "favourite",
+        "favorite",
+        "like button"
+      ],
+      "prior": 0.0596
+    },
+    {
+      "canonical": "Trash can",
+      "aliases": [
+        "trash",
+        "bin",
+        "delete",
+        "garbage can",
+        "recycle bin",
+        "rubbish bin",
+        "garbage",
+        "dustbin"
+      ],
+      "prior": 0.0511
+    },
+    {
+      "canonical": "Bell",
+      "aliases": [
+        "notifications",
+        "notification bell",
+        "notification",
+        "alert bell"
+      ],
+      "prior": 0.0426
+    },
+    {
+      "canonical": "Floppy disk",
+      "aliases": [
+        "save",
+        "save icon",
+        "floppy",
+        "disk",
+        "diskette"
+      ],
+      "prior": 0.0426
+    },
+    {
+      "canonical": "Share",
+      "aliases": [
+        "share arrow",
+        "share button",
+        "share icon"
+      ],
+      "prior": 0.0213
+    },
+    {
+      "canonical": "Profile",
+      "aliases": [
+        "person",
+        "user",
+        "account",
+        "avatar",
+        "profile picture",
+        "user icon",
+        "head and shoulders",
+        "silhouette"
+      ],
+      "prior": 0.0255
+    },
+    {
+      "canonical": "Play",
+      "aliases": [
+        "play button",
+        "triangle",
+        "play triangle"
+      ],
+      "prior": 0.0213
+    },
+    {
+      "canonical": "Shopping cart",
+      "aliases": [
+        "cart",
+        "basket",
+        "shopping basket",
+        "shopping bag",
+        "trolley",
+        "bag"
+      ],
+      "prior": 0.0213
+    },
+    {
+      "canonical": "Plus",
+      "aliases": [
+        "add",
+        "plus sign",
+        "add button",
+        "new",
+        "create"
+      ],
+      "prior": 0.017
+    },
+    {
+      "canonical": "X",
+      "aliases": [
+        "close",
+        "cross",
+        "exit",
+        "close button",
+        "cancel",
+        "x button"
+      ],
+      "prior": 0.017
+    },
+    {
+      "canonical": "Back arrow",
+      "aliases": [
+        "arrow",
+        "left arrow",
+        "back",
+        "back button"
+      ],
+      "prior": 0.0128
+    },
+    {
+      "canonical": "Envelope",
+      "aliases": [
+        "mail",
+        "email",
+        "letter",
+        "message envelope",
+        "inbox"
+      ],
+      "prior": 0.0102
+    },
+    {
+      "canonical": "Camera",
+      "aliases": [
+        "photo camera",
+        "take photo"
+      ],
+      "prior": 0.0102
+    },
+    {
+      "canonical": "Star",
+      "aliases": [
+        "rating",
+        "rate"
+      ],
+      "prior": 0.0085
+    },
+    {
+      "canonical": "Three dots",
+      "aliases": [
+        "ellipsis",
+        "more",
+        "kebab menu",
+        "meatballs menu",
+        "dots",
+        "kebab",
+        "meatball menu",
+        "3 dots",
+        "overflow menu"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Lock",
+      "aliases": [
+        "padlock",
+        "locked",
+        "security"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Thumbs up",
+      "aliases": [
+        "thumb up",
+        "thumb",
+        "thumbs down",
+        "dislike"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Pencil",
+      "aliases": [
+        "edit",
+        "pen",
+        "compose",
+        "write"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Paperclip",
+      "aliases": [
+        "attachment",
+        "attach"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Speech bubble",
+      "aliases": [
+        "chat",
+        "comment",
+        "chat bubble",
+        "message",
+        "messages",
+        "comments",
+        "text bubble",
+        "message bubble"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Wi-Fi",
+      "aliases": [
+        "wifi symbol",
+        "signal",
+        "wifi bars",
+        "wireless"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Battery",
+      "aliases": [
+        "battery level",
+        "charging"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Download",
+      "aliases": [
+        "download arrow",
+        "down arrow",
+        "downloads"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Upload",
+      "aliases": [
+        "upload arrow",
+        "up arrow",
+        "cloud upload"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Pause",
+      "aliases": [
+        "pause button",
+        "two bars"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Microphone",
+      "aliases": [
+        "mic",
+        "voice",
+        "mute mic",
+        "record",
+        "dictation"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Speaker",
+      "aliases": [
+        "volume",
+        "sound",
+        "mute",
+        "audio",
+        "loudspeaker",
+        "volume icon"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Phone",
+      "aliases": [
+        "call",
+        "telephone",
+        "handset",
+        "phone call"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Calendar",
+      "aliases": [
+        "date",
+        "schedule"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Clock",
+      "aliases": [
+        "time",
+        "history",
+        "recent",
+        "watch"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Location pin",
+      "aliases": [
+        "map pin",
+        "location",
+        "map marker",
+        "marker",
+        "gps",
+        "place"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Eye",
+      "aliases": [
+        "show password",
+        "view",
+        "visibility",
+        "hide password",
+        "preview",
+        "eyeball"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Moon",
+      "aliases": [
+        "dark mode",
+        "night mode",
+        "crescent moon",
+        "do not disturb"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Sun",
+      "aliases": [
+        "light mode",
+        "brightness",
+        "sunshine"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Refresh",
+      "aliases": [
+        "reload",
+        "circular arrow",
+        "sync",
+        "refresh arrow",
+        "circular arrows"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Check mark",
+      "aliases": [
+        "tick",
+        "done",
+        "check",
+        "checkbox",
+        "confirm"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Question mark",
+      "aliases": [
+        "help",
+        "question",
+        "faq"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Info",
+      "aliases": [
+        "information",
+        "i",
+        "info circle",
+        "letter i"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Exclamation mark",
+      "aliases": [
+        "warning",
+        "alert",
+        "warning triangle",
+        "caution",
+        "error",
+        "exclamation point"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Folder",
+      "aliases": [
+        "file folder",
+        "folders",
+        "directory"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Cloud",
+      "aliases": [
+        "icloud",
+        "cloud storage",
+        "weather"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Bookmark",
+      "aliases": [
+        "save for later",
+        "ribbon",
+        "bookmark ribbon",
+        "saved"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Link",
+      "aliases": [
+        "chain",
+        "chain link",
+        "hyperlink",
+        "copy link"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Bluetooth",
+      "aliases": [
+        "bluetooth symbol"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Power button",
+      "aliases": [
+        "power",
+        "turn off",
+        "shut down",
+        "on off",
+        "power symbol"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Log out",
+      "aliases": [
+        "sign out",
+        "exit door",
+        "door",
+        "log in"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Filter",
+      "aliases": [
+        "funnel",
+        "sliders",
+        "equalizer",
+        "adjust",
+        "filter funnel"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Copy",
+      "aliases": [
+        "two squares",
+        "clipboard",
+        "paste",
+        "duplicate",
+        "overlapping squares"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Scissors",
+      "aliases": [
+        "cut",
+        "crop"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Globe",
+      "aliases": [
+        "language",
+        "world",
+        "internet",
+        "web",
+        "browser",
+        "earth",
+        "translate"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Undo",
+      "aliases": [
+        "undo arrow",
+        "redo",
+        "curved arrow"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Full screen",
+      "aliases": [
+        "expand",
+        "maximize",
+        "maximise",
+        "enlarge"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Skip forward",
+      "aliases": [
+        "fast forward",
+        "next",
+        "skip",
+        "next track",
+        "rewind",
+        "double arrow",
+        "previous"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Shuffle",
+      "aliases": [
+        "crossed arrows",
+        "random"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Repeat",
+      "aliases": [
+        "loop",
+        "retweet",
+        "repost"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Document",
+      "aliases": [
+        "file",
+        "paper",
+        "page",
+        "notes",
+        "notepad",
+        "note",
+        "doc"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Picture",
+      "aliases": [
+        "image",
+        "gallery",
+        "photo",
+        "photos",
+        "mountains",
+        "mountain",
+        "landscape"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Video camera",
+      "aliases": [
+        "camcorder",
+        "video",
+        "video call",
+        "facetime",
+        "record video"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Bar chart",
+      "aliases": [
+        "chart",
+        "graph",
+        "stats",
+        "analytics",
+        "statistics",
+        "pie chart",
+        "line graph"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Lightbulb",
+      "aliases": [
+        "idea",
+        "tip",
+        "ideas"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Key",
+      "aliases": [
+        "password",
+        "passkey"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Shield",
+      "aliases": [
+        "protection",
+        "antivirus",
+        "security shield",
+        "protected"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Flag",
+      "aliases": [
+        "report",
+        "report flag"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Emoji face",
+      "aliases": [
+        "smiley",
+        "smiley face",
+        "emoji",
+        "smile",
+        "sticker",
+        "happy face"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Paper plane",
+      "aliases": [
+        "send",
+        "send button",
+        "plane",
+        "airplane send",
+        "paper airplane"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Airplane",
+      "aliases": [
+        "airplane mode",
+        "flight mode",
+        "aeroplane"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Credit card",
+      "aliases": [
+        "payment",
+        "pay",
+        "card",
+        "wallet",
+        "dollar sign",
+        "money"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Flashlight",
+      "aliases": [
+        "torch",
+        "flash",
+        "lightning bolt",
+        "lightning",
+        "bolt"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Grid",
+      "aliases": [
+        "apps",
+        "nine dots",
+        "app launcher",
+        "waffle",
+        "waffle menu",
+        "app grid",
+        "squares",
+        "app drawer"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "List",
+      "aliases": [
+        "list view",
+        "bullet list",
+        "bulleted list",
+        "bullets",
+        "sort"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Group of people",
+      "aliases": [
+        "friends",
+        "people",
+        "contacts",
+        "group",
+        "users",
+        "team",
+        "followers"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Spinner",
+      "aliases": [
+        "loading",
+        "loading spinner",
+        "loading circle",
+        "hourglass",
+        "throbber"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Fire",
+      "aliases": [
+        "flame",
+        "streak",
+        "trending",
+        "hot"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Sparkles",
+      "aliases": [
+        "ai",
+        "ai sparkle",
+        "stars",
+        "sparkle",
+        "magic",
+        "magic wand",
+        "wand",
+        "ai stars"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Fingerprint",
+      "aliases": [
+        "touch id",
+        "face id"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "QR code",
+      "aliases": [
+        "scan",
+        "barcode",
+        "qr",
+        "scanner"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Headphones",
+      "aliases": [
+        "music note",
+        "music",
+        "support",
+        "headset"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Paintbrush",
+      "aliases": [
+        "paint",
+        "brush",
+        "palette",
+        "paint palette",
+        "theme",
+        "colour palette",
+        "paint bucket",
+        "fill"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Eyedropper",
+      "aliases": [
+        "color picker",
+        "dropper",
+        "colour picker",
+        "pipette"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Printer",
+      "aliases": [
+        "print"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Trophy",
+      "aliases": [
+        "award",
+        "medal",
+        "achievements",
+        "achievement",
+        "crown",
+        "badge"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Gift",
+      "aliases": [
+        "present",
+        "gift box",
+        "rewards"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Minus",
+      "aliases": [
+        "remove",
+        "subtract",
+        "minimize",
+        "minimise",
+        "dash"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Terminal",
+      "aliases": [
+        "code",
+        "angle brackets",
+        "command line",
+        "code brackets",
+        "bug"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Wrench",
+      "aliases": [
+        "tools",
+        "tool",
+        "spanner",
+        "hammer",
+        "screwdriver",
+        "repair"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Chevron",
+      "aliases": [
+        "dropdown",
+        "dropdown arrow",
+        "caret",
+        "down chevron",
+        "arrow down"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Game controller",
+      "aliases": [
+        "controller",
+        "joystick",
+        "games",
+        "gamepad"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Thermometer",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Umbrella",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Snowflake",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Compass",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Anchor",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Archive box",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Address book",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Alarm clock",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Ambulance",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "At sign",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Bed",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Bicycle",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Bold B",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Briefcase",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Bus",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Car",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Coffee cup",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "CD",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Database cylinder",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Dice",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Drag handle",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Eraser",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "External link arrow",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Forklift",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Fork and knife",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Git branch",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Hand cursor",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Hashtag",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Inbox tray",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Italic I",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Laptop",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Layers",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Leaf",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Loudspeaker megaphone",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Mouse pointer",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Newspaper",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Paw print",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Picture-in-picture",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Puzzle piece",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Quotation marks",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Reply arrow",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "RSS",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Ruler",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Shopping tag",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Sidebar",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Stop square",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Stopwatch",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Ticket",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Toggle switch",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Train",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Truck",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "TV",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "USB",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Vibrate",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Voicemail",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Walkie-talkie",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Wheelchair",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Zoom in",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Zoom out",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Cookie",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Ghost",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Robot",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Rocket",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Record dot",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Eject",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Podcast",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Pin",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Percent",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Infinity",
+      "aliases": [],
+      "prior": 0.0005
+    }
+  ],
+  "pearl": "Floppy disk",
+  "sources": [
+    "Written from general knowledge; not checked against a source list"
+  ],
+  "funFact": "The three-line menu icon was drawn by Norm Cox for the Xerox Star around 1981.",
+  "retired": true
+}

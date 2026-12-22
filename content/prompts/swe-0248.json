@@ -1,0 +1,1080 @@
+{
+  "id": "swe-0248",
+  "text": "Name something you could draw as a graph of nodes and edges",
+  "category": "cs-basics",
+  "difficulty": "medium",
+  "answerKind": "graph-thing",
+  "validationRules": "Any real or digital network where things (nodes) are joined by connections (edges).",
+  "forbidden": [
+    "graph",
+    "nodes",
+    "edges",
+    "network",
+    "a network",
+    "bar chart",
+    "line graph",
+    "pie chart",
+    "triangle"
+  ],
+  "seedAnswers": [
+    {
+      "canonical": "Social network",
+      "aliases": [
+        "friends",
+        "facebook",
+        "social media",
+        "friendships",
+        "friend network",
+        "instagram",
+        "facebook friends",
+        "followers",
+        "linkedin",
+        "people",
+        "mutual friends",
+        "friend groups",
+        "relationships",
+        "twitter",
+        "friend group",
+        "social networks",
+        "instagram followers",
+        "linkedin connections",
+        "twitter followers",
+        "discord servers",
+        "snapchat friends",
+        "facebook network"
+      ],
+      "prior": 0.2312
+    },
+    {
+      "canonical": "Map",
+      "aliases": [
+        "roads",
+        "google maps",
+        "road network",
+        "cities",
+        "road map",
+        "maps",
+        "streets",
+        "city map",
+        "gps",
+        "roads between cities",
+        "cities and roads",
+        "city",
+        "road system",
+        "street map",
+        "towns",
+        "navigation",
+        "countries",
+        "roads and cities",
+        "roads connecting cities",
+        "highways",
+        "intersections"
+      ],
+      "prior": 0.1779
+    },
+    {
+      "canonical": "Neural network",
+      "aliases": [
+        "neural net",
+        "neural networks",
+        "brain",
+        "neurons",
+        "ai",
+        "brain neurons",
+        "nervous system",
+        "machine learning model"
+      ],
+      "prior": 0.0978
+    },
+    {
+      "canonical": "Computer network",
+      "aliases": [
+        "the internet",
+        "routers",
+        "wifi",
+        "wi-fi network",
+        "computers",
+        "network topology",
+        "lan",
+        "routers and switches",
+        "servers",
+        "web",
+        "devices on a network",
+        "internet routers",
+        "networks",
+        "network of computers",
+        "computer networks"
+      ],
+      "prior": 0.1067
+    },
+    {
+      "canonical": "Subway map",
+      "aliases": [
+        "metro",
+        "train network",
+        "trains",
+        "train lines",
+        "public transport",
+        "bus routes",
+        "subway",
+        "subway system",
+        "train map",
+        "metro map",
+        "tube map",
+        "transit map",
+        "railway",
+        "train stations",
+        "transit system",
+        "bus stops",
+        "london underground",
+        "train system",
+        "public transit"
+      ],
+      "prior": 0.0622
+    },
+    {
+      "canonical": "Flight routes",
+      "aliases": [
+        "airports",
+        "airlines",
+        "flights",
+        "airport routes",
+        "airline routes",
+        "flight map",
+        "flight paths",
+        "airplane routes",
+        "planes"
+      ],
+      "prior": 0.0356
+    },
+    {
+      "canonical": "Family tree",
+      "aliases": [
+        "family",
+        "ancestry",
+        "genealogy",
+        "tree",
+        "relatives",
+        "ancestors"
+      ],
+      "prior": 0.0444
+    },
+    {
+      "canonical": "Web pages",
+      "aliases": [
+        "links between websites",
+        "websites",
+        "world wide web",
+        "web links",
+        "wikipedia",
+        "hyperlinks",
+        "wikipedia links",
+        "web page links",
+        "links",
+        "www",
+        "website links",
+        "pagerank"
+      ],
+      "prior": 0.0267
+    },
+    {
+      "canonical": "Course prerequisites",
+      "aliases": [
+        "prerequisites",
+        "university courses",
+        "courses",
+        "course schedule",
+        "prereqs",
+        "degree plan",
+        "class prerequisites",
+        "classes",
+        "course prereqs",
+        "course requirements",
+        "school courses"
+      ],
+      "prior": 0.0089
+    },
+    {
+      "canonical": "Maze",
+      "aliases": [
+        "labyrinth",
+        "grid",
+        "mazes",
+        "dungeon"
+      ],
+      "prior": 0.0106
+    },
+    {
+      "canonical": "Molecule",
+      "aliases": [
+        "molecules",
+        "chemical bonds",
+        "atoms",
+        "chemistry",
+        "chemical structure",
+        "dna",
+        "atoms and bonds",
+        "compounds",
+        "organic chemistry",
+        "methane"
+      ],
+      "prior": 0.0106
+    },
+    {
+      "canonical": "Flowchart",
+      "aliases": [
+        "decision tree",
+        "algorithm",
+        "flow diagram",
+        "process",
+        "decision trees",
+        "workflow"
+      ],
+      "prior": 0.0106
+    },
+    {
+      "canonical": "File system",
+      "aliases": [
+        "folders",
+        "directories",
+        "file directory",
+        "folder structure",
+        "files",
+        "file tree",
+        "files and folders",
+        "directory tree"
+      ],
+      "prior": 0.0089
+    },
+    {
+      "canonical": "State machine",
+      "aliases": [
+        "finite state machine",
+        "states",
+        "dfa",
+        "traffic light",
+        "fsm",
+        "automaton",
+        "finite automata",
+        "automata",
+        "markov chain"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Electric circuit",
+      "aliases": [
+        "circuit",
+        "power grid",
+        "electrical grid",
+        "circuit board",
+        "circuits",
+        "electricity grid",
+        "electronics",
+        "electrical circuit",
+        "power lines"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Food web",
+      "aliases": [
+        "food chain",
+        "ecosystem",
+        "ecosystems",
+        "animals",
+        "predator and prey"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Dependencies",
+      "aliases": [
+        "package dependencies",
+        "npm packages",
+        "module imports",
+        "dependency graph",
+        "software dependencies",
+        "node modules",
+        "npm",
+        "packages",
+        "imports",
+        "library dependencies"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Git history",
+      "aliases": [
+        "git",
+        "git commits",
+        "commits",
+        "git branches",
+        "version control",
+        "commit history",
+        "git tree"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Company org chart",
+      "aliases": [
+        "org chart",
+        "hierarchy",
+        "company hierarchy",
+        "organization chart",
+        "employees",
+        "company structure",
+        "business",
+        "company",
+        "organisation chart",
+        "management hierarchy",
+        "organizational chart",
+        "organisation",
+        "organization"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Database schema",
+      "aliases": [
+        "database",
+        "er diagram",
+        "database tables",
+        "erd",
+        "entity relationship diagram",
+        "relational database",
+        "tables",
+        "schema",
+        "relational databases"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Constellation",
+      "aliases": [
+        "stars",
+        "constellations",
+        "star map",
+        "night sky",
+        "zodiac",
+        "solar system"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Water pipes",
+      "aliases": [
+        "plumbing",
+        "pipes",
+        "pipeline",
+        "oil pipeline",
+        "sewers",
+        "gas pipes",
+        "water network",
+        "water system",
+        "pipelines",
+        "sewer system",
+        "rivers",
+        "river system"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Mind map",
+      "aliases": [
+        "ideas",
+        "brainstorm",
+        "spider diagram",
+        "concept map",
+        "knowledge",
+        "notes",
+        "word web",
+        "knowledge graph",
+        "obsidian",
+        "obsidian notes"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Tournament bracket",
+      "aliases": [
+        "tournament",
+        "sports bracket",
+        "march madness",
+        "bracket",
+        "brackets",
+        "world cup bracket"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Sports league",
+      "aliases": [
+        "sports teams",
+        "football matches",
+        "teams that played each other",
+        "football passes"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Chess moves",
+      "aliases": [
+        "chess",
+        "knight moves",
+        "game tree",
+        "tic tac toe",
+        "games",
+        "board game",
+        "chess board",
+        "game states",
+        "knights tour"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Video game world",
+      "aliases": [
+        "minecraft",
+        "video game map",
+        "skill tree",
+        "hollow knight map",
+        "game levels",
+        "pokemon map",
+        "game map",
+        "tech tree",
+        "fallout skill tree",
+        "quests",
+        "video games",
+        "redstone"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Spread of a disease",
+      "aliases": [
+        "disease",
+        "virus spread",
+        "covid",
+        "epidemic",
+        "contact tracing",
+        "disease spread",
+        "pandemic",
+        "infections",
+        "covid spread",
+        "virus"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Class diagram",
+      "aliases": [
+        "uml",
+        "uml diagram",
+        "inheritance",
+        "class hierarchy",
+        "objects",
+        "class inheritance",
+        "uml class diagram"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Movie actors",
+      "aliases": [
+        "actors",
+        "six degrees of kevin bacon",
+        "kevin bacon",
+        "movies",
+        "actors in movies",
+        "movies and actors",
+        "bacon number",
+        "imdb",
+        "hollywood",
+        "six degrees of separation"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Supply chain",
+      "aliases": [
+        "delivery routes",
+        "delivery",
+        "shipping routes",
+        "shipping",
+        "warehouses",
+        "trade routes",
+        "mail",
+        "logistics",
+        "amazon deliveries",
+        "post",
+        "trade",
+        "postal routes",
+        "shipping lanes",
+        "ups",
+        "mail routes",
+        "deliveries"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Travelling salesman",
+      "aliases": [
+        "traveling salesman",
+        "tsp",
+        "travelling salesman problem",
+        "shortest path",
+        "traveling salesman problem",
+        "dijkstra"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Phone network",
+      "aliases": [
+        "phones",
+        "phone calls",
+        "cell towers",
+        "telephone network",
+        "telephone lines",
+        "phone lines",
+        "contacts",
+        "phone contacts",
+        "emails",
+        "cell network",
+        "phone towers",
+        "group chat",
+        "text messages",
+        "discord",
+        "email"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Linked list",
+      "aliases": [
+        "binary tree",
+        "tree data structure",
+        "trie",
+        "binary search tree",
+        "data structure",
+        "data structures",
+        "tree structure",
+        "heap",
+        "b tree",
+        "stack"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Rubik's Cube",
+      "aliases": [
+        "puzzle",
+        "puzzles",
+        "sudoku",
+        "sliding puzzle",
+        "word ladder",
+        "rubix cube"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Spider web",
+      "aliases": [
+        "net",
+        "cobweb",
+        "spider's web",
+        "fishing net",
+        "fence",
+        "honeycomb"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "House rooms",
+      "aliases": [
+        "rooms in a house",
+        "floor plan",
+        "building",
+        "rooms",
+        "house",
+        "school",
+        "hallways",
+        "school hallways",
+        "building layout",
+        "campus",
+        "university campus",
+        "rooms and doors",
+        "hotel"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Money transfers",
+      "aliases": [
+        "payments",
+        "transactions",
+        "bank transactions",
+        "bitcoin",
+        "blockchain",
+        "money",
+        "bitcoin transactions",
+        "crypto",
+        "bank transfers",
+        "economy",
+        "venmo",
+        "currency exchange",
+        "banks",
+        "stock market",
+        "cryptocurrency"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Crime network",
+      "aliases": [
+        "conspiracy board",
+        "crime",
+        "detective board",
+        "mafia",
+        "conspiracy",
+        "murder board",
+        "criminals",
+        "investigation board",
+        "red string",
+        "suspects",
+        "evidence board",
+        "terrorist network",
+        "crime board",
+        "conspiracy theory",
+        "police investigation",
+        "pepe silvia"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Dating",
+      "aliases": [
+        "love triangle",
+        "relationship drama",
+        "who dated who",
+        "crushes",
+        "exes",
+        "romance",
+        "friend drama",
+        "matchmaking",
+        "tinder",
+        "love",
+        "drama"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Seven Bridges of Königsberg",
+      "aliases": [
+        "konigsberg",
+        "bridges",
+        "seven bridges",
+        "bridges of konigsberg",
+        "königsberg",
+        "konigsberg bridges",
+        "koenigsberg",
+        "bridge"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Function calls",
+      "aliases": [
+        "call graph",
+        "program",
+        "code",
+        "control flow",
+        "program flow",
+        "functions",
+        "codebase",
+        "microservices",
+        "software architecture",
+        "apis",
+        "system design",
+        "system architecture",
+        "architecture diagram",
+        "aws architecture"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Recommendations",
+      "aliases": [
+        "netflix",
+        "youtube recommendations",
+        "spotify",
+        "music",
+        "users and products",
+        "youtube",
+        "songs",
+        "artists",
+        "recommendation system",
+        "amazon",
+        "amazon products",
+        "music artists",
+        "collaborations",
+        "musicians",
+        "playlists"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Recipe",
+      "aliases": [
+        "cooking",
+        "recipes",
+        "ingredients",
+        "crafting recipes",
+        "crafting tree",
+        "instructions",
+        "steps in a recipe"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Project plan",
+      "aliases": [
+        "project tasks",
+        "project management",
+        "pert chart",
+        "gantt chart",
+        "schedule",
+        "tasks",
+        "critical path",
+        "task dependencies",
+        "construction project",
+        "to do list",
+        "timeline",
+        "project schedule"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Languages",
+      "aliases": [
+        "language tree",
+        "language family",
+        "evolution",
+        "evolutionary tree",
+        "phylogenetic tree",
+        "species",
+        "words",
+        "synonyms",
+        "thesaurus",
+        "tree of life",
+        "dictionary",
+        "taxonomy",
+        "etymology",
+        "language families"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "3D model",
+      "aliases": [
+        "mesh",
+        "3d mesh",
+        "polygons",
+        "polygon",
+        "shapes",
+        "cube",
+        "blender",
+        "geometry",
+        "polygon mesh",
+        "shape"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Blood vessels",
+      "aliases": [
+        "circulatory system",
+        "veins",
+        "blood",
+        "arteries",
+        "heart",
+        "body",
+        "human body",
+        "skeleton",
+        "lungs",
+        "organs",
+        "proteins",
+        "nerves",
+        "circulatory"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Citations",
+      "aliases": [
+        "research papers",
+        "academic papers",
+        "citation network",
+        "papers",
+        "references",
+        "citing papers",
+        "paper citations",
+        "bibliography",
+        "coauthors",
+        "erdos number",
+        "research",
+        "scientific papers"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Map colouring",
+      "aliases": [
+        "map coloring",
+        "country borders",
+        "neighbouring countries",
+        "borders",
+        "graph coloring",
+        "bordering countries",
+        "neighboring countries",
+        "provinces",
+        "us states",
+        "exam timetable",
+        "exam scheduling"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Story plot",
+      "aliases": [
+        "characters in a story",
+        "characters",
+        "marvel cinematic universe",
+        "plot",
+        "choose your own adventure",
+        "tv show characters",
+        "character relationships",
+        "dialogue tree",
+        "book characters",
+        "game of thrones",
+        "marvel",
+        "story",
+        "movie characters",
+        "harry potter",
+        "visual novel",
+        "harry potter characters",
+        "marvel characters",
+        "shakespeare"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Shift schedule",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Ant colony",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Fungal mycelium",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Forest trails",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Ski slopes",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Theme park",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Museum",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Mountain climbing routes",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Zelda dungeon",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Telegraph network",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Submarine cables",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Botnet",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Tor",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "BitTorrent",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Kidney exchange",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Dance partners",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Handshakes at a party",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Secret Santa",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Treaties",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Wars",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Sports transfers",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Barter",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Emergency exits",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Tunnels",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Ocean currents",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Bird migration",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Bus on a motherboard",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Bayesian network",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Attack tree",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Semantic web",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Crossword",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Spreadsheet formulas",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Knitting pattern",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Origami",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Traffic",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Bike lanes",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Fibre optic cables",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Water cycle",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Carbon cycle",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Radioactive decay chain",
+      "aliases": [],
+      "prior": 0.0005
+    }
+  ],
+  "pearl": "Seven Bridges of Königsberg",
+  "sources": [
+    "Written from general knowledge; not checked against a source list"
+  ],
+  "funFact": "Graph theory started in 1736, when Euler proved you could not walk across all seven bridges of Königsberg just once.",
+  "track": "dsa"
+}

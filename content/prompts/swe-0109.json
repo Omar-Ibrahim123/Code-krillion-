@@ -1,0 +1,296 @@
+{
+  "id": "swe-0109",
+  "text": "Name a cryptographic or password hash function",
+  "category": "security",
+  "difficulty": "medium",
+  "answerKind": "hash-function",
+  "validationRules": "A cryptographic hash function, extendable-output function or password-hashing/key-derivation function (SHA-256, BLAKE3, bcrypt, Argon2), current or broken. Non-cryptographic hashes (CRC32, MurmurHash, xxHash, FNV), MACs (HMAC) and ciphers (AES) do not count.",
+  "forbidden": [
+    "hash",
+    "hashing",
+    "checksum",
+    "digest",
+    "sha"
+  ],
+  "seedAnswers": [
+    {
+      "canonical": "SHA-256",
+      "aliases": [],
+      "prior": 0.24
+    },
+    {
+      "canonical": "MD5",
+      "aliases": [],
+      "prior": 0.17
+    },
+    {
+      "canonical": "SHA-1",
+      "aliases": [],
+      "prior": 0.12
+    },
+    {
+      "canonical": "bcrypt",
+      "aliases": [],
+      "prior": 0.06
+    },
+    {
+      "canonical": "SHA-512",
+      "aliases": [],
+      "prior": 0.05
+    },
+    {
+      "canonical": "SHA-3",
+      "aliases": [
+        "SHA3-256",
+        "SHA3-512",
+        "SHA3-224",
+        "SHA3-384"
+      ],
+      "prior": 0.03
+    },
+    {
+      "canonical": "Argon2",
+      "aliases": [
+        "Argon2id",
+        "Argon2i",
+        "Argon2d"
+      ],
+      "prior": 0.03
+    },
+    {
+      "canonical": "SHA-2",
+      "aliases": [],
+      "prior": 0.02
+    },
+    {
+      "canonical": "BLAKE2",
+      "aliases": [
+        "BLAKE2b",
+        "BLAKE2s"
+      ],
+      "prior": 0.01
+    },
+    {
+      "canonical": "scrypt",
+      "aliases": [],
+      "prior": 0.01
+    },
+    {
+      "canonical": "PBKDF2",
+      "aliases": [],
+      "prior": 0.01
+    },
+    {
+      "canonical": "BLAKE3",
+      "aliases": [],
+      "prior": 0.008
+    },
+    {
+      "canonical": "RIPEMD-160",
+      "aliases": [
+        "RIPEMD"
+      ],
+      "prior": 0.006
+    },
+    {
+      "canonical": "SHA-384",
+      "aliases": [],
+      "prior": 0.004
+    },
+    {
+      "canonical": "Whirlpool",
+      "aliases": [],
+      "prior": 0.004
+    },
+    {
+      "canonical": "SHA-224",
+      "aliases": [],
+      "prior": 0.003
+    },
+    {
+      "canonical": "SHA-512/256",
+      "aliases": [
+        "SHA-512/224"
+      ],
+      "prior": 0.003
+    },
+    {
+      "canonical": "SHA-0",
+      "aliases": [],
+      "prior": 0.003
+    },
+    {
+      "canonical": "Keccak",
+      "aliases": [
+        "Keccak-256"
+      ],
+      "prior": 0.003
+    },
+    {
+      "canonical": "SHAKE",
+      "aliases": [
+        "SHAKE128",
+        "SHAKE256"
+      ],
+      "prior": 0.003
+    },
+    {
+      "canonical": "cSHAKE",
+      "aliases": [],
+      "prior": 0.003
+    },
+    {
+      "canonical": "KangarooTwelve",
+      "aliases": [
+        "K12"
+      ],
+      "prior": 0.003
+    },
+    {
+      "canonical": "MD4",
+      "aliases": [],
+      "prior": 0.003
+    },
+    {
+      "canonical": "MD2",
+      "aliases": [],
+      "prior": 0.003
+    },
+    {
+      "canonical": "MD6",
+      "aliases": [],
+      "prior": 0.003
+    },
+    {
+      "canonical": "BLAKE",
+      "aliases": [],
+      "prior": 0.003
+    },
+    {
+      "canonical": "Tiger",
+      "aliases": [
+        "Tiger2"
+      ],
+      "prior": 0.003
+    },
+    {
+      "canonical": "Streebog",
+      "aliases": [
+        "GOST R 34.11-2012"
+      ],
+      "prior": 0.003
+    },
+    {
+      "canonical": "GOST R 34.11-94",
+      "aliases": [
+        "GOST hash"
+      ],
+      "prior": 0.003
+    },
+    {
+      "canonical": "SM3",
+      "aliases": [],
+      "prior": 0.003
+    },
+    {
+      "canonical": "Skein",
+      "aliases": [],
+      "prior": 0.003
+    },
+    {
+      "canonical": "Grøstl",
+      "aliases": [
+        "Groestl"
+      ],
+      "prior": 0.003
+    },
+    {
+      "canonical": "JH",
+      "aliases": [],
+      "prior": 0.003
+    },
+    {
+      "canonical": "HAVAL",
+      "aliases": [],
+      "prior": 0.003
+    },
+    {
+      "canonical": "Snefru",
+      "aliases": [],
+      "prior": 0.003
+    },
+    {
+      "canonical": "Kupyna",
+      "aliases": [],
+      "prior": 0.003
+    },
+    {
+      "canonical": "LSH",
+      "aliases": [],
+      "prior": 0.003
+    },
+    {
+      "canonical": "SipHash",
+      "aliases": [],
+      "prior": 0.003
+    },
+    {
+      "canonical": "Poseidon",
+      "aliases": [],
+      "prior": 0.003
+    },
+    {
+      "canonical": "Pedersen hash",
+      "aliases": [],
+      "prior": 0.003
+    },
+    {
+      "canonical": "Ascon-Hash",
+      "aliases": [
+        "Ascon"
+      ],
+      "prior": 0.003
+    },
+    {
+      "canonical": "yescrypt",
+      "aliases": [],
+      "prior": 0.003
+    },
+    {
+      "canonical": "crypt",
+      "aliases": [
+        "DES crypt",
+        "Unix crypt"
+      ],
+      "prior": 0.003
+    },
+    {
+      "canonical": "Balloon hashing",
+      "aliases": [],
+      "prior": 0.003
+    },
+    {
+      "canonical": "Lyra2",
+      "aliases": [],
+      "prior": 0.003
+    },
+    {
+      "canonical": "Catena",
+      "aliases": [],
+      "prior": 0.003
+    },
+    {
+      "canonical": "HKDF",
+      "aliases": [],
+      "prior": 0.003
+    }
+  ],
+  "pearl": "SHA-0",
+  "sources": [
+    "NIST FIPS 180-4 and FIPS 202",
+    "Wikipedia: List of hash functions",
+    "OWASP Password Storage Cheat Sheet"
+  ],
+  "funFact": "SHA-0 was withdrawn soon after its 1993 release; SHA-1 fixed it by adding a single one-bit rotation.",
+  "retired": true
+}

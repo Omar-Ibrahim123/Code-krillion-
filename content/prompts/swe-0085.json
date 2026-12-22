@@ -1,0 +1,455 @@
+{
+  "id": "swe-0085",
+  "text": "Name a Python built-in function",
+  "category": "languages",
+  "difficulty": "medium",
+  "answerKind": "function",
+  "validationRules": "A function or callable type listed in Python's built-in functions (no import needed), in Python 3 or in Python 2. Keywords (if, lambda, del), statements and methods of objects (append, split) do not count.",
+  "forbidden": [
+    "python",
+    "function",
+    "builtin",
+    "built-in"
+  ],
+  "seedAnswers": [
+    {
+      "canonical": "print",
+      "aliases": [],
+      "prior": 0.18
+    },
+    {
+      "canonical": "len",
+      "aliases": [],
+      "prior": 0.13
+    },
+    {
+      "canonical": "range",
+      "aliases": [],
+      "prior": 0.08
+    },
+    {
+      "canonical": "input",
+      "aliases": [],
+      "prior": 0.04
+    },
+    {
+      "canonical": "int",
+      "aliases": [],
+      "prior": 0.03
+    },
+    {
+      "canonical": "str",
+      "aliases": [],
+      "prior": 0.03
+    },
+    {
+      "canonical": "sorted",
+      "aliases": [],
+      "prior": 0.025
+    },
+    {
+      "canonical": "enumerate",
+      "aliases": [],
+      "prior": 0.03
+    },
+    {
+      "canonical": "zip",
+      "aliases": [],
+      "prior": 0.025
+    },
+    {
+      "canonical": "map",
+      "aliases": [],
+      "prior": 0.025
+    },
+    {
+      "canonical": "type",
+      "aliases": [],
+      "prior": 0.02
+    },
+    {
+      "canonical": "max",
+      "aliases": [],
+      "prior": 0.02
+    },
+    {
+      "canonical": "min",
+      "aliases": [],
+      "prior": 0.015
+    },
+    {
+      "canonical": "sum",
+      "aliases": [],
+      "prior": 0.02
+    },
+    {
+      "canonical": "list",
+      "aliases": [],
+      "prior": 0.02
+    },
+    {
+      "canonical": "isinstance",
+      "aliases": [],
+      "prior": 0.015
+    },
+    {
+      "canonical": "open",
+      "aliases": [],
+      "prior": 0.015
+    },
+    {
+      "canonical": "abs",
+      "aliases": [],
+      "prior": 0.01
+    },
+    {
+      "canonical": "filter",
+      "aliases": [],
+      "prior": 0.01
+    },
+    {
+      "canonical": "dict",
+      "aliases": [],
+      "prior": 0.01
+    },
+    {
+      "canonical": "set",
+      "aliases": [],
+      "prior": 0.008
+    },
+    {
+      "canonical": "tuple",
+      "aliases": [],
+      "prior": 0.006
+    },
+    {
+      "canonical": "float",
+      "aliases": [],
+      "prior": 0.008
+    },
+    {
+      "canonical": "bool",
+      "aliases": [],
+      "prior": 0.005
+    },
+    {
+      "canonical": "round",
+      "aliases": [],
+      "prior": 0.005
+    },
+    {
+      "canonical": "reversed",
+      "aliases": [],
+      "prior": 0.005
+    },
+    {
+      "canonical": "any",
+      "aliases": [],
+      "prior": 0.005
+    },
+    {
+      "canonical": "all",
+      "aliases": [],
+      "prior": 0.005
+    },
+    {
+      "canonical": "id",
+      "aliases": [],
+      "prior": 0.0014
+    },
+    {
+      "canonical": "help",
+      "aliases": [],
+      "prior": 0.0014
+    },
+    {
+      "canonical": "dir",
+      "aliases": [],
+      "prior": 0.0014
+    },
+    {
+      "canonical": "hash",
+      "aliases": [],
+      "prior": 0.0014
+    },
+    {
+      "canonical": "iter",
+      "aliases": [],
+      "prior": 0.0014
+    },
+    {
+      "canonical": "next",
+      "aliases": [],
+      "prior": 0.0014
+    },
+    {
+      "canonical": "ord",
+      "aliases": [],
+      "prior": 0.0014
+    },
+    {
+      "canonical": "chr",
+      "aliases": [],
+      "prior": 0.0014
+    },
+    {
+      "canonical": "hex",
+      "aliases": [],
+      "prior": 0.0014
+    },
+    {
+      "canonical": "bin",
+      "aliases": [],
+      "prior": 0.0014
+    },
+    {
+      "canonical": "oct",
+      "aliases": [],
+      "prior": 0.0014
+    },
+    {
+      "canonical": "pow",
+      "aliases": [],
+      "prior": 0.0014
+    },
+    {
+      "canonical": "divmod",
+      "aliases": [],
+      "prior": 0.0014
+    },
+    {
+      "canonical": "repr",
+      "aliases": [],
+      "prior": 0.0014
+    },
+    {
+      "canonical": "format",
+      "aliases": [],
+      "prior": 0.0014
+    },
+    {
+      "canonical": "getattr",
+      "aliases": [],
+      "prior": 0.0014
+    },
+    {
+      "canonical": "setattr",
+      "aliases": [],
+      "prior": 0.0014
+    },
+    {
+      "canonical": "hasattr",
+      "aliases": [],
+      "prior": 0.0014
+    },
+    {
+      "canonical": "delattr",
+      "aliases": [],
+      "prior": 0.0014
+    },
+    {
+      "canonical": "callable",
+      "aliases": [],
+      "prior": 0.0014
+    },
+    {
+      "canonical": "issubclass",
+      "aliases": [],
+      "prior": 0.0014
+    },
+    {
+      "canonical": "super",
+      "aliases": [],
+      "prior": 0.0014
+    },
+    {
+      "canonical": "object",
+      "aliases": [],
+      "prior": 0.0014
+    },
+    {
+      "canonical": "property",
+      "aliases": [],
+      "prior": 0.0014
+    },
+    {
+      "canonical": "staticmethod",
+      "aliases": [],
+      "prior": 0.0014
+    },
+    {
+      "canonical": "classmethod",
+      "aliases": [],
+      "prior": 0.0014
+    },
+    {
+      "canonical": "vars",
+      "aliases": [],
+      "prior": 0.0014
+    },
+    {
+      "canonical": "locals",
+      "aliases": [],
+      "prior": 0.0014
+    },
+    {
+      "canonical": "globals",
+      "aliases": [],
+      "prior": 0.0014
+    },
+    {
+      "canonical": "eval",
+      "aliases": [],
+      "prior": 0.0014
+    },
+    {
+      "canonical": "exec",
+      "aliases": [],
+      "prior": 0.0014
+    },
+    {
+      "canonical": "compile",
+      "aliases": [],
+      "prior": 0.0014
+    },
+    {
+      "canonical": "slice",
+      "aliases": [],
+      "prior": 0.0014
+    },
+    {
+      "canonical": "frozenset",
+      "aliases": [],
+      "prior": 0.0014
+    },
+    {
+      "canonical": "bytes",
+      "aliases": [],
+      "prior": 0.0014
+    },
+    {
+      "canonical": "bytearray",
+      "aliases": [],
+      "prior": 0.0014
+    },
+    {
+      "canonical": "memoryview",
+      "aliases": [],
+      "prior": 0.0014
+    },
+    {
+      "canonical": "complex",
+      "aliases": [],
+      "prior": 0.0014
+    },
+    {
+      "canonical": "ascii",
+      "aliases": [],
+      "prior": 0.0014
+    },
+    {
+      "canonical": "breakpoint",
+      "aliases": [],
+      "prior": 0.0014
+    },
+    {
+      "canonical": "aiter",
+      "aliases": [],
+      "prior": 0.0014
+    },
+    {
+      "canonical": "anext",
+      "aliases": [],
+      "prior": 0.0014
+    },
+    {
+      "canonical": "__import__",
+      "aliases": [
+        "dunder import"
+      ],
+      "prior": 0.0014
+    },
+    {
+      "canonical": "raw_input",
+      "aliases": [],
+      "prior": 0.0014
+    },
+    {
+      "canonical": "xrange",
+      "aliases": [],
+      "prior": 0.0014
+    },
+    {
+      "canonical": "reduce",
+      "aliases": [],
+      "prior": 0.0014
+    },
+    {
+      "canonical": "unicode",
+      "aliases": [],
+      "prior": 0.0014
+    },
+    {
+      "canonical": "long",
+      "aliases": [],
+      "prior": 0.0014
+    },
+    {
+      "canonical": "basestring",
+      "aliases": [],
+      "prior": 0.0014
+    },
+    {
+      "canonical": "execfile",
+      "aliases": [],
+      "prior": 0.0014
+    },
+    {
+      "canonical": "cmp",
+      "aliases": [],
+      "prior": 0.0014
+    },
+    {
+      "canonical": "unichr",
+      "aliases": [],
+      "prior": 0.0014
+    },
+    {
+      "canonical": "reload",
+      "aliases": [],
+      "prior": 0.0014
+    },
+    {
+      "canonical": "apply",
+      "aliases": [],
+      "prior": 0.0014
+    },
+    {
+      "canonical": "intern",
+      "aliases": [],
+      "prior": 0.0014
+    },
+    {
+      "canonical": "coerce",
+      "aliases": [],
+      "prior": 0.0014
+    },
+    {
+      "canonical": "buffer",
+      "aliases": [],
+      "prior": 0.0014
+    },
+    {
+      "canonical": "file",
+      "aliases": [],
+      "prior": 0.0014
+    }
+  ],
+  "pearl": "breakpoint",
+  "sources": [
+    "Python docs: Built-in Functions",
+    "PEP 553"
+  ],
+  "funFact": "breakpoint() arrived in Python 3.7 and simply calls sys.breakpointhook(), which you can replace.",
+  "retired": true
+}

@@ -1,0 +1,950 @@
+{
+  "id": "swe-0236",
+  "text": "Name a virtual assistant or bot with a name",
+  "category": "data-ai",
+  "difficulty": "medium",
+  "answerKind": "assistant",
+  "validationRules": "A named digital assistant, chatbot, voice assistant or bot that people have really been able to use, current or retired. Fictional ones do not count.",
+  "forbidden": [
+    "bot",
+    "chatbot",
+    "assistant",
+    "ai",
+    "virtual assistant"
+  ],
+  "seedAnswers": [
+    {
+      "canonical": "Siri",
+      "aliases": [
+        "apple siri",
+        "siri ai"
+      ],
+      "prior": 0.2553
+    },
+    {
+      "canonical": "Alexa",
+      "aliases": [
+        "amazon alexa",
+        "echo",
+        "alexa plus"
+      ],
+      "prior": 0.2006
+    },
+    {
+      "canonical": "ChatGPT",
+      "aliases": [
+        "gpt",
+        "openai"
+      ],
+      "prior": 0.1094
+    },
+    {
+      "canonical": "Cortana",
+      "aliases": [
+        "microsoft cortana"
+      ],
+      "prior": 0.0638
+    },
+    {
+      "canonical": "Claude",
+      "aliases": [
+        "claude ai"
+      ],
+      "prior": 0.0456
+    },
+    {
+      "canonical": "Google Assistant",
+      "aliases": [
+        "google",
+        "hey google",
+        "ok google",
+        "google home"
+      ],
+      "prior": 0.0456
+    },
+    {
+      "canonical": "Gemini",
+      "aliases": [
+        "google gemini",
+        "gemini live"
+      ],
+      "prior": 0.0274
+    },
+    {
+      "canonical": "Clippy",
+      "aliases": [
+        "clippit",
+        "paperclip",
+        "office assistant"
+      ],
+      "prior": 0.0182
+    },
+    {
+      "canonical": "Bixby",
+      "aliases": [
+        "samsung bixby"
+      ],
+      "prior": 0.0182
+    },
+    {
+      "canonical": "Grok",
+      "aliases": [
+        "grok ai"
+      ],
+      "prior": 0.0091
+    },
+    {
+      "canonical": "Copilot",
+      "aliases": [
+        "microsoft copilot",
+        "bing chat",
+        "github copilot"
+      ],
+      "prior": 0.0091
+    },
+    {
+      "canonical": "Bard",
+      "aliases": [
+        "google bard"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "ELIZA",
+      "aliases": [
+        "eliza chatbot"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Cleverbot",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "SmarterChild",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Tay",
+      "aliases": [
+        "microsoft tay",
+        "tay ai",
+        "zo",
+        "microsoft zo"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Watson",
+      "aliases": [
+        "ibm watson"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Replika",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Character.AI",
+      "aliases": [
+        "c.ai"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Meta AI",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "My AI",
+      "aliases": [
+        "snapchat ai",
+        "snapchat my ai",
+        "snap ai"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Pi",
+      "aliases": [
+        "inflection pi",
+        "heypi"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Lumo",
+      "aliases": [
+        "proton lumo"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Duo",
+      "aliases": [
+        "duolingo max",
+        "lily",
+        "duo owl"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "MEE6",
+      "aliases": [
+        "mee6 bot"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Rythm",
+      "aliases": [
+        "rythm bot",
+        "groovy",
+        "groovy bot"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Dyno",
+      "aliases": [
+        "dyno bot"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Dank Memer",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Clyde",
+      "aliases": [
+        "discord clyde"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Le Chat",
+      "aliases": [
+        "mistral"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "DeepSeek",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Perplexity",
+      "aliases": [
+        "comet"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Ask Jeeves",
+      "aliases": [
+        "jeeves",
+        "ask.com"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Google Now",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Hey Celia",
+      "aliases": [
+        "celia"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Xiao AI",
+      "aliases": [
+        "xiaomi xiao ai"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Xiaoice",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Tmall Genie",
+      "aliases": [
+        "tmall"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "DuerOS",
+      "aliases": [
+        "xiaodu",
+        "duer"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Ernie Bot",
+      "aliases": [
+        "ernie",
+        "wenxin"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Doubao",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Kimi",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Qwen",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Alice",
+      "aliases": [
+        "yandex alice",
+        "yandex alisa",
+        "alisa"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Marusya",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Sofia the robot",
+      "aliases": [
+        "sophia",
+        "sophia the robot",
+        "hanson sophia"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Jabberwacky",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "PARRY",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Dr. Sbaitso",
+      "aliases": [
+        "sbaitso"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Mitsuku",
+      "aliases": [
+        "kuki",
+        "kuki ai"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Eugene Goostman",
+      "aliases": [
+        "goostman",
+        "eugene"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Rose",
+      "aliases": [
+        "elbot",
+        "rose chatbot"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "BonziBuddy",
+      "aliases": [
+        "bonzi"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Rover",
+      "aliases": [
+        "rover the dog",
+        "windows search dog",
+        "microsoft agent"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Akinator",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Einstein",
+      "aliases": [
+        "salesforce einstein"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Erica",
+      "aliases": [
+        "bank of america erica"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Eno",
+      "aliases": [
+        "capital one eno"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Khanmigo",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Rufus",
+      "aliases": [
+        "amazon rufus"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Sparky",
+      "aliases": [
+        "walmart sparky"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Moltbot",
+      "aliases": [
+        "clawdbot",
+        "openclaw"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "AutoModerator",
+      "aliases": [
+        "automod",
+        "reddit automoderator"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Dependabot",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Hubot",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "CoPilot for Xbox",
+      "aliases": [
+        "gaming copilot"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Slackbot",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Louis",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Alfred",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Milo",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Merlin",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Woebot",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Wysa",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Youper",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "DoNotPay",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Poncho",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Jarvis by Facebook",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "M",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Viv",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Hound",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Jibo",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Mycroft",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Rhasspy",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Josh.ai",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Lucida",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "S Voice",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Robin",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Silvia",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Ultra Hal",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Verbot",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Racter",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "SHRDLU",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Megahal",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Fred",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Splotchy",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Billy",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Talk to Transformer",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Meena",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "LaMDA",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Sydney",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "BlenderBot",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Galactica",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Poe",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "HuggingChat",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Jasper",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Socratic",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Ada",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Lex",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Rasa",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Zoom AI Companion",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Leo",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Aria",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Nova",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Talkie",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Nomi",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Kindroid",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Ani",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Carl-Bot",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "ProBot",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Tatsumaki",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Mudae",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Pancake",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Hydra",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Midjourney Bot",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Nightbot",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Streamlabs Cloudbot",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Moobot",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "StreamElements",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "RemindMeBot",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Tidio",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Intercom Fin",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Zendesk Answer Bot",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Drift",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Amelia",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Nina",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Anna",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Jenn",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Ask Frank",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Tobi",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Djingo",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Aloha",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Breno",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Bia",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Lu",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Luzia",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Clova",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Bamboo",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Neuro-sama",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Hatsune Miku",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "AI Dungeon",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Truth Terminal",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Tilly Norwood",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Furby",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "AIBO",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Pepper",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Cozmo",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Vector",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Astro",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Moxie",
+      "aliases": [],
+      "prior": 0.0005
+    }
+  ],
+  "pearl": "ELIZA",
+  "sources": [
+    "Written from general knowledge; not checked against a source list"
+  ],
+  "funFact": "ELIZA's creator said his secretary asked him to leave the room so she could talk to it alone. That was 1966.",
+  "track": "ai"
+}

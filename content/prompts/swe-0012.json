@@ -1,0 +1,569 @@
+{
+  "id": "swe-0012",
+  "text": "Name a code editor or IDE",
+  "category": "tools",
+  "difficulty": "easy",
+  "answerKind": "editor",
+  "validationRules": "A text editor or integrated development environment used to write code, desktop, terminal or browser-based, current or historic. Word processors and plugins do not count.",
+  "forbidden": [
+    "editor",
+    "ide",
+    "code editor",
+    "text editor"
+  ],
+  "seedAnswers": [
+    {
+      "canonical": "Visual Studio Code",
+      "aliases": [
+        "vs code",
+        "code"
+      ],
+      "prior": 0.2905
+    },
+    {
+      "canonical": "Vim",
+      "aliases": [],
+      "prior": 0.093
+    },
+    {
+      "canonical": "Neovim",
+      "aliases": [
+        "nvim"
+      ],
+      "prior": 0.0465
+    },
+    {
+      "canonical": "Emacs",
+      "aliases": [
+        "gnu emacs"
+      ],
+      "prior": 0.0349
+    },
+    {
+      "canonical": "IntelliJ IDEA",
+      "aliases": [
+        "intellij"
+      ],
+      "prior": 0.0581
+    },
+    {
+      "canonical": "Visual Studio",
+      "aliases": [
+        "vs",
+        "visual studio for mac"
+      ],
+      "prior": 0.0465
+    },
+    {
+      "canonical": "Sublime Text",
+      "aliases": [
+        "sublime"
+      ],
+      "prior": 0.0349
+    },
+    {
+      "canonical": "Notepad++",
+      "aliases": [
+        "notepad plus plus"
+      ],
+      "prior": 0.0232
+    },
+    {
+      "canonical": "Atom",
+      "aliases": [],
+      "prior": 0.0174
+    },
+    {
+      "canonical": "Eclipse",
+      "aliases": [],
+      "prior": 0.0232
+    },
+    {
+      "canonical": "PyCharm",
+      "aliases": [],
+      "prior": 0.0232
+    },
+    {
+      "canonical": "WebStorm",
+      "aliases": [],
+      "prior": 0.0093
+    },
+    {
+      "canonical": "Xcode",
+      "aliases": [],
+      "prior": 0.0116
+    },
+    {
+      "canonical": "Android Studio",
+      "aliases": [],
+      "prior": 0.0093
+    },
+    {
+      "canonical": "NetBeans",
+      "aliases": [
+        "apache netbeans"
+      ],
+      "prior": 0.007
+    },
+    {
+      "canonical": "GNU nano",
+      "aliases": [
+        "nano"
+      ],
+      "prior": 0.0116
+    },
+    {
+      "canonical": "Windows Notepad",
+      "aliases": [
+        "microsoft notepad"
+      ],
+      "prior": 0.007
+    },
+    {
+      "canonical": "Cursor",
+      "aliases": [],
+      "prior": 0.0232
+    },
+    {
+      "canonical": "Zed",
+      "aliases": [],
+      "prior": 0.007
+    },
+    {
+      "canonical": "Helix",
+      "aliases": [],
+      "prior": 0.0023
+    },
+    {
+      "canonical": "Kakoune",
+      "aliases": [],
+      "prior": 0.001
+    },
+    {
+      "canonical": "CLion",
+      "aliases": [],
+      "prior": 0.0035
+    },
+    {
+      "canonical": "GoLand",
+      "aliases": [],
+      "prior": 0.0023
+    },
+    {
+      "canonical": "Rider",
+      "aliases": [],
+      "prior": 0.0035
+    },
+    {
+      "canonical": "RubyMine",
+      "aliases": [],
+      "prior": 0.0012
+    },
+    {
+      "canonical": "PhpStorm",
+      "aliases": [],
+      "prior": 0.0023
+    },
+    {
+      "canonical": "DataGrip",
+      "aliases": [],
+      "prior": 0.001
+    },
+    {
+      "canonical": "RustRover",
+      "aliases": [],
+      "prior": 0.001
+    },
+    {
+      "canonical": "Fleet",
+      "aliases": [],
+      "prior": 0.001
+    },
+    {
+      "canonical": "Brackets",
+      "aliases": [],
+      "prior": 0.0023
+    },
+    {
+      "canonical": "TextMate",
+      "aliases": [],
+      "prior": 0.0023
+    },
+    {
+      "canonical": "BBEdit",
+      "aliases": [],
+      "prior": 0.0012
+    },
+    {
+      "canonical": "Komodo",
+      "aliases": [],
+      "prior": 0.001
+    },
+    {
+      "canonical": "Code::Blocks",
+      "aliases": [],
+      "prior": 0.0012
+    },
+    {
+      "canonical": "Dev-C++",
+      "aliases": [
+        "devcpp"
+      ],
+      "prior": 0.0012
+    },
+    {
+      "canonical": "Qt Creator",
+      "aliases": [],
+      "prior": 0.001
+    },
+    {
+      "canonical": "KDevelop",
+      "aliases": [],
+      "prior": 0.001
+    },
+    {
+      "canonical": "Geany",
+      "aliases": [],
+      "prior": 0.001
+    },
+    {
+      "canonical": "Kate",
+      "aliases": [],
+      "prior": 0.001
+    },
+    {
+      "canonical": "gedit",
+      "aliases": [],
+      "prior": 0.0012
+    },
+    {
+      "canonical": "Spyder",
+      "aliases": [],
+      "prior": 0.0012
+    },
+    {
+      "canonical": "Jupyter",
+      "aliases": [
+        "jupyter notebook",
+        "jupyterlab"
+      ],
+      "prior": 0.0035
+    },
+    {
+      "canonical": "RStudio",
+      "aliases": [],
+      "prior": 0.0023
+    },
+    {
+      "canonical": "Thonny",
+      "aliases": [],
+      "prior": 0.001
+    },
+    {
+      "canonical": "IDLE",
+      "aliases": [],
+      "prior": 0.0012
+    },
+    {
+      "canonical": "BlueJ",
+      "aliases": [],
+      "prior": 0.001
+    },
+    {
+      "canonical": "Turbo Pascal",
+      "aliases": [],
+      "prior": 0.001
+    },
+    {
+      "canonical": "Turbo C++",
+      "aliases": [
+        "turbo c"
+      ],
+      "prior": 0.001
+    },
+    {
+      "canonical": "Lazarus",
+      "aliases": [],
+      "prior": 0.001
+    },
+    {
+      "canonical": "Light Table",
+      "aliases": [],
+      "prior": 0.001
+    },
+    {
+      "canonical": "Coda",
+      "aliases": [],
+      "prior": 0.001
+    },
+    {
+      "canonical": "Nova",
+      "aliases": [],
+      "prior": 0.001
+    },
+    {
+      "canonical": "UltraEdit",
+      "aliases": [],
+      "prior": 0.001
+    },
+    {
+      "canonical": "EditPlus",
+      "aliases": [],
+      "prior": 0.001
+    },
+    {
+      "canonical": "TextPad",
+      "aliases": [],
+      "prior": 0.001
+    },
+    {
+      "canonical": "Notepad2",
+      "aliases": [],
+      "prior": 0.001
+    },
+    {
+      "canonical": "micro",
+      "aliases": [],
+      "prior": 0.001
+    },
+    {
+      "canonical": "ed",
+      "aliases": [],
+      "prior": 0.001
+    },
+    {
+      "canonical": "vi",
+      "aliases": [],
+      "prior": 0.0035
+    },
+    {
+      "canonical": "JOE",
+      "aliases": [
+        "joe's own editor"
+      ],
+      "prior": 0.001
+    },
+    {
+      "canonical": "pico",
+      "aliases": [],
+      "prior": 0.001
+    },
+    {
+      "canonical": "Acme",
+      "aliases": [],
+      "prior": 0.001
+    },
+    {
+      "canonical": "sam",
+      "aliases": [],
+      "prior": 0.001
+    },
+    {
+      "canonical": "Windsurf",
+      "aliases": [],
+      "prior": 0.0023
+    },
+    {
+      "canonical": "Replit",
+      "aliases": [],
+      "prior": 0.0012
+    },
+    {
+      "canonical": "CodeSandbox",
+      "aliases": [],
+      "prior": 0.001
+    },
+    {
+      "canonical": "StackBlitz",
+      "aliases": [],
+      "prior": 0.001
+    },
+    {
+      "canonical": "AWS Cloud9",
+      "aliases": [
+        "cloud9"
+      ],
+      "prior": 0.001
+    },
+    {
+      "canonical": "GitHub Codespaces",
+      "aliases": [
+        "codespaces"
+      ],
+      "prior": 0.001
+    },
+    {
+      "canonical": "Gitpod",
+      "aliases": [],
+      "prior": 0.001
+    },
+    {
+      "canonical": "Eclipse Theia",
+      "aliases": [
+        "theia"
+      ],
+      "prior": 0.001
+    },
+    {
+      "canonical": "VSCodium",
+      "aliases": [],
+      "prior": 0.001
+    },
+    {
+      "canonical": "Lapce",
+      "aliases": [],
+      "prior": 0.001
+    },
+    {
+      "canonical": "Pulsar",
+      "aliases": [],
+      "prior": 0.001
+    },
+    {
+      "canonical": "AppCode",
+      "aliases": [],
+      "prior": 0.001
+    },
+    {
+      "canonical": "Adobe Dreamweaver",
+      "aliases": [
+        "dreamweaver"
+      ],
+      "prior": 0.0012
+    },
+    {
+      "canonical": "Microsoft FrontPage",
+      "aliases": [
+        "frontpage"
+      ],
+      "prior": 0.001
+    },
+    {
+      "canonical": "Arduino IDE",
+      "aliases": [],
+      "prior": 0.001
+    },
+    {
+      "canonical": "Spacemacs",
+      "aliases": [],
+      "prior": 0.001
+    },
+    {
+      "canonical": "Doom Emacs",
+      "aliases": [],
+      "prior": 0.001
+    },
+    {
+      "canonical": "Xemacs",
+      "aliases": [],
+      "prior": 0.001
+    },
+    {
+      "canonical": "Leafpad",
+      "aliases": [],
+      "prior": 0.001
+    },
+    {
+      "canonical": "Mousepad",
+      "aliases": [],
+      "prior": 0.001
+    },
+    {
+      "canonical": "Pluma",
+      "aliases": [],
+      "prior": 0.001
+    },
+    {
+      "canonical": "Kwrite",
+      "aliases": [],
+      "prior": 0.001
+    },
+    {
+      "canonical": "JEdit",
+      "aliases": [],
+      "prior": 0.001
+    },
+    {
+      "canonical": "Notepadqq",
+      "aliases": [],
+      "prior": 0.001
+    },
+    {
+      "canonical": "CodeLite",
+      "aliases": [],
+      "prior": 0.001
+    },
+    {
+      "canonical": "MonoDevelop",
+      "aliases": [],
+      "prior": 0.001
+    },
+    {
+      "canonical": "Xamarin Studio",
+      "aliases": [],
+      "prior": 0.001
+    },
+    {
+      "canonical": "SharpDevelop",
+      "aliases": [],
+      "prior": 0.001
+    },
+    {
+      "canonical": "JCreator",
+      "aliases": [],
+      "prior": 0.001
+    },
+    {
+      "canonical": "JDeveloper",
+      "aliases": [],
+      "prior": 0.001
+    },
+    {
+      "canonical": "Positron",
+      "aliases": [],
+      "prior": 0.001
+    },
+    {
+      "canonical": "Kiro",
+      "aliases": [],
+      "prior": 0.001
+    },
+    {
+      "canonical": "mg",
+      "aliases": [],
+      "prior": 0.001
+    },
+    {
+      "canonical": "Elvis",
+      "aliases": [],
+      "prior": 0.001
+    },
+    {
+      "canonical": "nvi",
+      "aliases": [],
+      "prior": 0.001
+    },
+    {
+      "canonical": "Vis",
+      "aliases": [],
+      "prior": 0.001
+    },
+    {
+      "canonical": "Lem",
+      "aliases": [],
+      "prior": 0.001
+    },
+    {
+      "canonical": "Glitch",
+      "aliases": [],
+      "prior": 0.001
+    }
+  ],
+  "pearl": "ed",
+  "sources": [
+    "Stack Overflow Developer Survey",
+    "Wikipedia: Comparison of text editors"
+  ],
+  "funFact": "ed answers almost every mistake with a single question mark, and that is the whole error message.",
+  "track": "tech"
+}

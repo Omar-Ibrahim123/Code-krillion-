@@ -1,0 +1,728 @@
+{
+  "id": "swe-0227",
+  "text": "Name a problem with AI",
+  "category": "data-ai",
+  "difficulty": "easy",
+  "answerKind": "ai-problem",
+  "validationRules": "A known drawback, risk, failure or criticism of AI systems or of how people use them, in a few words.",
+  "forbidden": [
+    "ai",
+    "problem",
+    "risk",
+    "bad",
+    "everything",
+    "its bad"
+  ],
+  "seedAnswers": [
+    {
+      "canonical": "Hallucination",
+      "aliases": [
+        "hallucinations",
+        "hallucinate",
+        "hallucinating",
+        "makes things up",
+        "making things up",
+        "it makes stuff up",
+        "wrong answers",
+        "wrong information",
+        "inaccurate",
+        "inaccuracy",
+        "incorrect information",
+        "mistakes",
+        "false information",
+        "lies",
+        "lying",
+        "it lies",
+        "errors"
+      ],
+      "prior": 0.1958
+    },
+    {
+      "canonical": "Job loss",
+      "aliases": [
+        "jobs",
+        "taking jobs",
+        "job losses",
+        "takes jobs",
+        "unemployment",
+        "taking our jobs",
+        "replacing jobs",
+        "job replacement",
+        "layoffs",
+        "it takes jobs",
+        "replaces workers",
+        "stealing jobs",
+        "replacing humans"
+      ],
+      "prior": 0.178
+    },
+    {
+      "canonical": "Bias",
+      "aliases": [
+        "biased",
+        "biases",
+        "discrimination",
+        "racism",
+        "algorithmic bias",
+        "data bias",
+        "unfair",
+        "biased data",
+        "sexism"
+      ],
+      "prior": 0.1067
+    },
+    {
+      "canonical": "Energy use",
+      "aliases": [
+        "energy",
+        "electricity",
+        "power consumption",
+        "energy consumption",
+        "uses too much energy",
+        "power",
+        "power usage",
+        "electricity use",
+        "too much power",
+        "high energy use"
+      ],
+      "prior": 0.0534
+    },
+    {
+      "canonical": "Water use",
+      "aliases": [
+        "water",
+        "water usage",
+        "uses water",
+        "wastes water",
+        "water consumption",
+        "uses too much water"
+      ],
+      "prior": 0.0445
+    },
+    {
+      "canonical": "Environmental damage",
+      "aliases": [
+        "environment",
+        "bad for the environment",
+        "climate change",
+        "pollution",
+        "carbon emissions",
+        "environmental impact",
+        "global warming",
+        "emissions",
+        "carbon footprint",
+        "climate"
+      ],
+      "prior": 0.0534
+    },
+    {
+      "canonical": "Privacy",
+      "aliases": [
+        "data privacy",
+        "privacy issues",
+        "data collection",
+        "no privacy",
+        "surveillance",
+        "mass surveillance",
+        "tracking",
+        "spying",
+        "stealing data",
+        "data leaks",
+        "data leak"
+      ],
+      "prior": 0.0445
+    },
+    {
+      "canonical": "Deepfakes",
+      "aliases": [
+        "deepfake",
+        "fake videos",
+        "fake images",
+        "fake photos",
+        "fake voices",
+        "voice cloning"
+      ],
+      "prior": 0.0356
+    },
+    {
+      "canonical": "Cheating",
+      "aliases": [
+        "plagiarism",
+        "students cheating",
+        "academic dishonesty",
+        "homework cheating",
+        "cheating in school"
+      ],
+      "prior": 0.0356
+    },
+    {
+      "canonical": "Slop",
+      "aliases": [
+        "ai slop",
+        "low quality content",
+        "spam",
+        "ai generated content",
+        "fake content",
+        "bad code",
+        "ai art",
+        "dead internet"
+      ],
+      "prior": 0.0267
+    },
+    {
+      "canonical": "Copyright",
+      "aliases": [
+        "copyright infringement",
+        "stealing art",
+        "copyright issues",
+        "stolen art",
+        "art theft",
+        "intellectual property",
+        "theft",
+        "steals from artists",
+        "stealing",
+        "stolen data",
+        "stolen work",
+        "training on stolen data"
+      ],
+      "prior": 0.0267
+    },
+    {
+      "canonical": "Misinformation",
+      "aliases": [
+        "disinformation",
+        "fake news",
+        "propaganda"
+      ],
+      "prior": 0.0267
+    },
+    {
+      "canonical": "Making people lazy",
+      "aliases": [
+        "laziness",
+        "lazy",
+        "dependence",
+        "over reliance",
+        "reliance",
+        "people rely on it",
+        "dependency",
+        "critical thinking",
+        "loss of critical thinking",
+        "makes us dumb",
+        "brain rot",
+        "cognitive offloading",
+        "makes people dumb",
+        "less thinking",
+        "loss of skills"
+      ],
+      "prior": 0.0178
+    },
+    {
+      "canonical": "Cost",
+      "aliases": [
+        "expensive",
+        "money",
+        "too expensive",
+        "compute cost",
+        "high cost",
+        "costs",
+        "expensive to train"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Hacking",
+      "aliases": [
+        "cyberattacks",
+        "security",
+        "prompt injection",
+        "jailbreaking",
+        "jailbreak",
+        "security risks",
+        "malware",
+        "cybersecurity",
+        "vulnerabilities"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Scams",
+      "aliases": [
+        "scam",
+        "fraud",
+        "phishing",
+        "ai scams",
+        "impersonation",
+        "identity theft"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Taking over",
+      "aliases": [
+        "takes over the world",
+        "world domination",
+        "robot uprising",
+        "skynet",
+        "ai takeover",
+        "killing us",
+        "extinction",
+        "human extinction",
+        "losing control",
+        "loss of control",
+        "it will take over",
+        "superintelligence",
+        "existential risk",
+        "doom"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Weapons",
+      "aliases": [
+        "autonomous weapons",
+        "killer robots",
+        "war",
+        "military use",
+        "drones",
+        "military"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Lack of emotion",
+      "aliases": [
+        "no emotions",
+        "no empathy",
+        "no feelings",
+        "lack of empathy",
+        "no creativity",
+        "lack of creativity",
+        "not creative",
+        "not human",
+        "no soul",
+        "lack of common sense",
+        "no common sense"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Sycophancy",
+      "aliases": [
+        "agrees with everything",
+        "too agreeable",
+        "yes man",
+        "flattery",
+        "always agrees",
+        "people pleasing"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Black box",
+      "aliases": [
+        "explainability",
+        "not explainable",
+        "lack of transparency",
+        "interpretability",
+        "transparency",
+        "unexplainable",
+        "cant explain itself",
+        "unpredictable"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Ethics",
+      "aliases": [
+        "ethical issues",
+        "ethical concerns",
+        "morality",
+        "unethical",
+        "moral issues"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Bad data",
+      "aliases": [
+        "training data",
+        "data quality",
+        "poor data",
+        "not enough data",
+        "lack of data",
+        "needs lots of data",
+        "running out of data",
+        "insufficient data",
+        "garbage in garbage out"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Overfitting",
+      "aliases": [
+        "overfit",
+        "poor generalization"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Alignment",
+      "aliases": [
+        "misalignment",
+        "ai alignment",
+        "misaligned",
+        "value alignment"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Outdated knowledge",
+      "aliases": [
+        "knowledge cutoff",
+        "outdated",
+        "out of date information",
+        "outdated information",
+        "training cutoff",
+        "cutoff"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Forgetting context",
+      "aliases": [
+        "context window",
+        "memory",
+        "forgets",
+        "limited memory",
+        "no memory",
+        "context limit",
+        "context rot",
+        "limited context",
+        "context length"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Addiction",
+      "aliases": [
+        "emotional dependence",
+        "ai girlfriend",
+        "ai psychosis",
+        "loneliness",
+        "mental health",
+        "chatbot psychosis",
+        "ai relationships",
+        "parasocial",
+        "ai boyfriend",
+        "ai companions",
+        "isolation"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Inequality",
+      "aliases": [
+        "digital divide",
+        "wealth inequality",
+        "power concentration",
+        "monopoly",
+        "concentration of power",
+        "rich get richer",
+        "big tech"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Bubble",
+      "aliases": [
+        "ai bubble",
+        "overhyped",
+        "hype",
+        "stock bubble",
+        "overvalued",
+        "too much hype"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Hardware shortage",
+      "aliases": [
+        "gpu shortage",
+        "ram prices",
+        "ram shortage",
+        "chip shortage",
+        "expensive ram",
+        "gpu prices",
+        "data centers",
+        "data centres",
+        "memory shortage"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Regulation",
+      "aliases": [
+        "lack of regulation",
+        "no laws",
+        "no regulation",
+        "unregulated",
+        "legal issues",
+        "accountability",
+        "liability",
+        "responsibility",
+        "no accountability",
+        "laws",
+        "who is responsible",
+        "lack of accountability"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Trust",
+      "aliases": [
+        "lack of trust",
+        "unreliable",
+        "reliability",
+        "not trustworthy",
+        "untrustworthy",
+        "overconfidence",
+        "too confident",
+        "confidently wrong",
+        "overconfident"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Bad at maths",
+      "aliases": [
+        "bad at math",
+        "cant count",
+        "math",
+        "counting letters",
+        "cant do math",
+        "strawberry",
+        "reasoning",
+        "bad reasoning",
+        "lack of reasoning",
+        "cant reason",
+        "spelling strawberry"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Bad hands",
+      "aliases": [
+        "wrong number of fingers",
+        "extra fingers",
+        "six fingers",
+        "fingers",
+        "hands"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Manipulation",
+      "aliases": [
+        "election interference",
+        "elections",
+        "persuasion",
+        "targeted ads",
+        "ads",
+        "polarization",
+        "filter bubble",
+        "echo chamber"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Model collapse",
+      "aliases": [
+        "ai training on ai",
+        "training on its own output",
+        "inbreeding",
+        "ai inbreeding"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Forced into everything",
+      "aliases": [
+        "shoved into everything",
+        "its everywhere",
+        "ai in everything",
+        "annoying",
+        "overuse",
+        "overused",
+        "unnecessary features",
+        "too much ai",
+        "everywhere"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Latency",
+      "aliases": [
+        "slow",
+        "speed",
+        "rate limits",
+        "usage limits",
+        "token limits",
+        "message limits",
+        "tokens"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Slow learning",
+      "aliases": [
+        "catastrophic forgetting",
+        "cant learn"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Harmful content",
+      "aliases": [
+        "dangerous advice",
+        "bad advice",
+        "bad medical advice",
+        "self harm",
+        "hate speech",
+        "harmful advice",
+        "toxic content",
+        "toxicity",
+        "nsfw",
+        "explicit images",
+        "medical misinformation"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Low-paid labelling work",
+      "aliases": [
+        "exploitation",
+        "data labelers",
+        "exploited workers",
+        "labelling"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Refusals",
+      "aliases": [
+        "censorship",
+        "refuses to answer",
+        "over censorship",
+        "too restricted"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Data poisoning",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Reward hacking",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Adversarial examples",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Paperclip maximizer",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Noise pollution",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "E-waste",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Homogenization",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Lack of originality",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Fake citations",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Prompt sensitivity",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Benchmark gaming",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Vendor lock-in",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Shadow AI",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Hidden instructions",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Deskilling",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Sleeper agents",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Spurious correlations",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Distribution shift",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Vanishing gradients",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Technical debt",
+      "aliases": [],
+      "prior": 0.0005
+    }
+  ],
+  "pearl": "Model collapse",
+  "sources": [
+    "Written from general knowledge; not checked against a source list"
+  ],
+  "funFact": "Models trained on the output of other models get worse over time. It is called model collapse.",
+  "track": "ai"
+}

@@ -1,0 +1,1616 @@
+{
+  "id": "swe-0040",
+  "text": "Name a port or connector found on computers",
+  "category": "systems",
+  "difficulty": "medium",
+  "answerKind": "connector",
+  "validationRules": "A physical port, socket, slot or connector used on or inside computers, past or present, including laptops, servers, consoles and phones. Network port numbers do not count.",
+  "forbidden": [
+    "port",
+    "connector",
+    "cable",
+    "socket",
+    "plug",
+    "computer",
+    "jack",
+    "slot",
+    "adapter"
+  ],
+  "seedAnswers": [
+    {
+      "canonical": "USB-C",
+      "aliases": [
+        "type c",
+        "usb type c",
+        "usb c port"
+      ],
+      "prior": 0.1503
+    },
+    {
+      "canonical": "HDMI",
+      "aliases": [
+        "hdmi port",
+        "high definition multimedia interface"
+      ],
+      "prior": 0.1419
+    },
+    {
+      "canonical": "USB",
+      "aliases": [
+        "usb port",
+        "universal serial bus",
+        "usb 2.0",
+        "usb 3.0",
+        "usb 3",
+        "usb 2",
+        "usb 3.1",
+        "usb 3.2"
+      ],
+      "prior": 0.1169
+    },
+    {
+      "canonical": "USB-A",
+      "aliases": [
+        "type a",
+        "usb type a"
+      ],
+      "prior": 0.0501
+    },
+    {
+      "canonical": "Ethernet",
+      "aliases": [
+        "rj45",
+        "ethernet port",
+        "lan",
+        "lan port",
+        "network port",
+        "8p8c",
+        "internet port",
+        "cat5",
+        "cat 6",
+        "network jack",
+        "rj45 port"
+      ],
+      "prior": 0.0751
+    },
+    {
+      "canonical": "VGA",
+      "aliases": [
+        "vga port",
+        "de 15",
+        "hd 15",
+        "db15 vga",
+        "video graphics array",
+        "d sub 15"
+      ],
+      "prior": 0.0501
+    },
+    {
+      "canonical": "DisplayPort",
+      "aliases": [
+        "dp"
+      ],
+      "prior": 0.0418
+    },
+    {
+      "canonical": "Headphone jack",
+      "aliases": [
+        "audio jack",
+        "3.5mm jack",
+        "3.5mm",
+        "aux",
+        "headphone",
+        "headphones",
+        "headphone port",
+        "trs",
+        "aux port",
+        "earphone jack",
+        "headset jack",
+        "audio port",
+        "audio",
+        "line out",
+        "speaker jack",
+        "phone jack"
+      ],
+      "prior": 0.0418
+    },
+    {
+      "canonical": "Thunderbolt",
+      "aliases": [
+        "thunderbolt 3",
+        "thunderbolt 4",
+        "thunderbolt 5",
+        "thunderbolt 2",
+        "thunderbolt port",
+        "light peak"
+      ],
+      "prior": 0.025
+    },
+    {
+      "canonical": "DVI",
+      "aliases": [
+        "dvi d",
+        "dvi i",
+        "dvi port",
+        "digital visual interface",
+        "dvi a"
+      ],
+      "prior": 0.0125
+    },
+    {
+      "canonical": "PS/2",
+      "aliases": [
+        "ps 2 port",
+        "keyboard port",
+        "mouse port",
+        "mini din 6"
+      ],
+      "prior": 0.0083
+    },
+    {
+      "canonical": "Micro USB",
+      "aliases": [
+        "usb micro b",
+        "micro usb b",
+        "usb micro"
+      ],
+      "prior": 0.0125
+    },
+    {
+      "canonical": "Mini USB",
+      "aliases": [
+        "usb mini b",
+        "usb mini"
+      ],
+      "prior": 0.0033
+    },
+    {
+      "canonical": "USB-B",
+      "aliases": [
+        "type b",
+        "usb type b",
+        "printer usb"
+      ],
+      "prior": 0.0033
+    },
+    {
+      "canonical": "Lightning",
+      "aliases": [
+        "lightning port",
+        "apple lightning"
+      ],
+      "prior": 0.0067
+    },
+    {
+      "canonical": "Serial port",
+      "aliases": [
+        "serial",
+        "rs232",
+        "com port",
+        "de 9",
+        "db9",
+        "db25 serial"
+      ],
+      "prior": 0.0083
+    },
+    {
+      "canonical": "Parallel port",
+      "aliases": [
+        "parallel",
+        "lpt",
+        "printer port",
+        "centronics",
+        "lpt1",
+        "ieee 1284",
+        "db25",
+        "lpt port"
+      ],
+      "prior": 0.005
+    },
+    {
+      "canonical": "FireWire",
+      "aliases": [
+        "ieee 1394",
+        "i link",
+        "firewire 400",
+        "firewire 800"
+      ],
+      "prior": 0.005
+    },
+    {
+      "canonical": "SATA",
+      "aliases": [
+        "serial ata",
+        "sata port",
+        "sata power",
+        "sata data",
+        "sata iii"
+      ],
+      "prior": 0.0083
+    },
+    {
+      "canonical": "PCI Express",
+      "aliases": [
+        "pcie",
+        "pcie x16",
+        "pcie slot",
+        "pci express slot",
+        "pcie x1",
+        "pcie x4"
+      ],
+      "prior": 0.0083
+    },
+    {
+      "canonical": "M.2",
+      "aliases": [
+        "ngff",
+        "nvme",
+        "m.2 slot",
+        "nvme slot"
+      ],
+      "prior": 0.005
+    },
+    {
+      "canonical": "SD card slot",
+      "aliases": [
+        "sd card",
+        "sd",
+        "card reader",
+        "sd slot",
+        "sd card reader",
+        "memory card slot"
+      ],
+      "prior": 0.0067
+    },
+    {
+      "canonical": "MagSafe",
+      "aliases": [
+        "magsafe 2",
+        "magsafe 3"
+      ],
+      "prior": 0.0033
+    },
+    {
+      "canonical": "Power port",
+      "aliases": [
+        "power",
+        "charging port",
+        "power jack",
+        "dc jack",
+        "barrel jack",
+        "charger",
+        "charger port",
+        "power connector",
+        "dc in",
+        "barrel connector",
+        "power supply"
+      ],
+      "prior": 0.0067
+    },
+    {
+      "canonical": "Mini DisplayPort",
+      "aliases": [
+        "mini dp",
+        "mdp"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Mini HDMI",
+      "aliases": [
+        "hdmi mini",
+        "hdmi type c"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Micro HDMI",
+      "aliases": [
+        "hdmi micro",
+        "hdmi type d"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "eSATA",
+      "aliases": [
+        "external sata",
+        "esatap"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "mSATA",
+      "aliases": [
+        "mini sata"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "SATA Express",
+      "aliases": [
+        "sata e"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "U.2",
+      "aliases": [
+        "sff 8639"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "U.3",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "OCuLink",
+      "aliases": [
+        "oculink port"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Mini SAS",
+      "aliases": [
+        "sff 8087",
+        "sff 8643",
+        "sff 8088"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "SAS",
+      "aliases": [
+        "serial attached scsi"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "SlimSAS",
+      "aliases": [
+        "sff 8654"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "MCIO",
+      "aliases": [
+        "mini cool edge"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "SCSI",
+      "aliases": [
+        "small computer system interface",
+        "scsi port",
+        "wide scsi",
+        "hd68"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "IDE",
+      "aliases": [
+        "pata",
+        "parallel ata",
+        "ata",
+        "eide",
+        "40 pin ide"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Floppy connector",
+      "aliases": [
+        "floppy",
+        "floppy drive connector",
+        "floppy disk connector",
+        "34 pin floppy",
+        "berg connector",
+        "berg"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "PCI",
+      "aliases": [
+        "pci slot",
+        "peripheral component interconnect",
+        "conventional pci"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "PCI-X",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Mini PCI",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Mini PCIe",
+      "aliases": [
+        "mini pci express",
+        "mpcie"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "MXM",
+      "aliases": [
+        "mobile pci express module"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "AGP",
+      "aliases": [
+        "accelerated graphics port",
+        "agp slot"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "ISA",
+      "aliases": [
+        "isa slot",
+        "industry standard architecture"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "EISA",
+      "aliases": [
+        "extended isa"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "VESA Local Bus",
+      "aliases": [
+        "vlb",
+        "vl bus"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Micro Channel",
+      "aliases": [
+        "mca",
+        "micro channel architecture"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "NuBus",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Processor Direct Slot",
+      "aliases": [
+        "pds"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "AMR",
+      "aliases": [
+        "audio modem riser"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "CNR",
+      "aliases": [
+        "communications and networking riser"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "PCMCIA",
+      "aliases": [
+        "pc card",
+        "pc card slot",
+        "cardbus"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "ExpressCard",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "CompactFlash",
+      "aliases": [
+        "cf card",
+        "cf slot"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "CFexpress",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "microSD slot",
+      "aliases": [
+        "microsd",
+        "tf card"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Memory Stick",
+      "aliases": [
+        "memory stick slot"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "SmartMedia",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "xD card slot",
+      "aliases": [
+        "xd picture card",
+        "xd card"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "SIM card slot",
+      "aliases": [
+        "sim",
+        "sim slot",
+        "sim tray",
+        "sim card",
+        "nano sim"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Smart card reader",
+      "aliases": [
+        "smart card",
+        "smart card slot"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "DIMM slot",
+      "aliases": [
+        "dimm",
+        "ram slot",
+        "ram",
+        "memory slot",
+        "dimm socket",
+        "ddr4",
+        "ddr5"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "SO-DIMM",
+      "aliases": [
+        "so dimm slot"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "CAMM",
+      "aliases": [
+        "camm2",
+        "lpcamm2"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "SIMM",
+      "aliases": [
+        "simm slot"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "CPU socket",
+      "aliases": [
+        "lga",
+        "pga",
+        "zif socket",
+        "lga 1700",
+        "am4",
+        "am5",
+        "zif",
+        "processor socket",
+        "socket 7",
+        "lga 1200",
+        "lga 1851"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "ATX power connector",
+      "aliases": [
+        "atx",
+        "24 pin",
+        "atx 24 pin",
+        "24 pin atx",
+        "motherboard power",
+        "20 pin",
+        "24 pin connector"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "EPS connector",
+      "aliases": [
+        "eps",
+        "cpu power",
+        "8 pin cpu",
+        "8 pin eps",
+        "eps12v",
+        "4 pin cpu"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "PCIe power connector",
+      "aliases": [
+        "6 pin",
+        "8 pin",
+        "6 pin pcie",
+        "8 pin pcie",
+        "gpu power"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "12VHPWR",
+      "aliases": [
+        "12v 2x6",
+        "16 pin",
+        "12v high power",
+        "16 pin gpu"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Molex",
+      "aliases": [
+        "molex connector",
+        "4 pin molex"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Fan header",
+      "aliases": [
+        "fan connector",
+        "cpu fan",
+        "4 pin fan",
+        "3 pin fan",
+        "pwm header",
+        "case fan header"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Front panel header",
+      "aliases": [
+        "front panel connector",
+        "front panel",
+        "power switch header",
+        "f panel"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "USB header",
+      "aliases": [
+        "usb 2.0 header",
+        "internal usb header",
+        "usb 3.0 header",
+        "front panel usb"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "RGB header",
+      "aliases": [
+        "argb header",
+        "argb",
+        "rgb",
+        "addressable rgb"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "JTAG",
+      "aliases": [
+        "jtag header"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "GPIO",
+      "aliases": [
+        "gpio header",
+        "gpio pins",
+        "pin header",
+        "header pins"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "UART header",
+      "aliases": [
+        "uart",
+        "debug header"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "SWD",
+      "aliases": [
+        "serial wire debug"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "ISP header",
+      "aliases": [
+        "icsp"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Qwiic",
+      "aliases": [
+        "stemma qt"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Grove",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "TPM header",
+      "aliases": [
+        "tpm"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "BIOS battery holder",
+      "aliases": [
+        "cmos battery",
+        "battery connector",
+        "cr2032 holder"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "S-Video",
+      "aliases": [
+        "s vhs",
+        "super video",
+        "mini din 4"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Composite video",
+      "aliases": [
+        "composite",
+        "rca",
+        "rca jack",
+        "av",
+        "phono",
+        "rca connector",
+        "av port",
+        "yellow rca"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Component video",
+      "aliases": [
+        "ypbpr",
+        "component",
+        "rgb component"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "SCART",
+      "aliases": [
+        "peritel",
+        "euroconnector"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Coaxial",
+      "aliases": [
+        "coax",
+        "f connector",
+        "antenna",
+        "tv antenna",
+        "aerial",
+        "tv tuner",
+        "f type"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "BNC",
+      "aliases": [
+        "bnc connector",
+        "10base2",
+        "thinnet"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "SDI",
+      "aliases": [
+        "serial digital interface"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "TOSLINK",
+      "aliases": [
+        "optical",
+        "optical audio",
+        "spdif",
+        "digital audio",
+        "optical audio port",
+        "coaxial digital audio"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Microphone jack",
+      "aliases": [
+        "mic",
+        "microphone",
+        "mic port",
+        "mic in",
+        "mic jack",
+        "pink jack"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Line in",
+      "aliases": [
+        "line input"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Quarter-inch jack",
+      "aliases": [
+        "6.35mm",
+        "1/4 inch jack",
+        "6.35mm jack",
+        "quarter inch",
+        "1 4 inch"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "2.5mm jack",
+      "aliases": [
+        "2.5mm"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "XLR",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "MIDI",
+      "aliases": [
+        "midi port",
+        "din",
+        "5 pin din",
+        "din 5",
+        "midi in",
+        "midi din"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "AT keyboard connector",
+      "aliases": [
+        "at keyboard",
+        "din keyboard",
+        "xt keyboard"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Apple Desktop Bus",
+      "aliases": [
+        "adb"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Game port",
+      "aliases": [
+        "joystick",
+        "joystick port",
+        "da 15",
+        "db15",
+        "midi game port"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "ADC",
+      "aliases": [
+        "apple display connector"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "DB13W3",
+      "aliases": [
+        "13w3"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Mini-VGA",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Mini-DVI",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Micro-DVI",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "HDI-45",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "UDI",
+      "aliases": [
+        "unified display interface"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "DMS-59",
+      "aliases": [
+        "lfh"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "VHDCI",
+      "aliases": [
+        "very high density cable interconnect"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "VirtualLink",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "VESA feature connector",
+      "aliases": [
+        "feature connector"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "CGA",
+      "aliases": [
+        "ega",
+        "de 9 video",
+        "cga port",
+        "ega port"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "MDA",
+      "aliases": [
+        "monochrome display adapter"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "RF modulator",
+      "aliases": [
+        "rf out",
+        "rf"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "30-pin dock connector",
+      "aliases": [
+        "30 pin",
+        "ipod connector",
+        "apple dock connector",
+        "dock connector",
+        "apple 30 pin",
+        "ipod dock"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Docking port",
+      "aliases": [
+        "docking station",
+        "docking station port",
+        "dock",
+        "docking connector"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Surface Connect",
+      "aliases": [
+        "surface port",
+        "surface connector",
+        "surface charger"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Smart Connector",
+      "aliases": [
+        "apple smart connector",
+        "pogo pins",
+        "pogo pin"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "RJ11",
+      "aliases": [
+        "modem",
+        "phone line",
+        "telephone",
+        "modem port",
+        "telephone jack",
+        "rj12",
+        "phone port",
+        "dsl",
+        "rj14"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "RJ9",
+      "aliases": [
+        "4p4c",
+        "handset jack"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "RJ21",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "AUI",
+      "aliases": [
+        "attachment unit interface",
+        "aaui"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "SFP",
+      "aliases": [
+        "sfp plus",
+        "sfp28",
+        "small form factor pluggable",
+        "sfp port",
+        "mini gbic"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "QSFP",
+      "aliases": [
+        "qsfp28",
+        "qsfp plus",
+        "qsfp dd"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "OSFP",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "GBIC",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "XFP",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Fiber optic port",
+      "aliases": [
+        "fiber",
+        "fibre",
+        "lc connector",
+        "lc",
+        "fiber optic",
+        "fibre optic",
+        "sc connector",
+        "fibre port",
+        "st connector",
+        "mpo"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Fibre Channel",
+      "aliases": [
+        "fiber channel"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "InfiniBand",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Console port",
+      "aliases": [
+        "console",
+        "management port",
+        "ipmi",
+        "idrac",
+        "ilo",
+        "serial console"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Token Ring",
+      "aliases": [
+        "token ring port",
+        "ibm data connector"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "LocalTalk",
+      "aliases": [
+        "appletalk",
+        "apple serial",
+        "mini din 8",
+        "geoport"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Infrared port",
+      "aliases": [
+        "irda",
+        "infrared",
+        "ir port",
+        "ir"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Kensington lock",
+      "aliases": [
+        "kensington",
+        "kensington security slot",
+        "k slot",
+        "lock slot",
+        "security slot",
+        "kensington lock slot"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "IEC C14",
+      "aliases": [
+        "c14",
+        "iec connector",
+        "kettle lead",
+        "iec 60320",
+        "kettle plug",
+        "c13",
+        "power inlet",
+        "iec",
+        "mains",
+        "power cord",
+        "iec c13"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "IEC C6",
+      "aliases": [
+        "c5",
+        "cloverleaf",
+        "mickey mouse connector",
+        "c6"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "IEC C8",
+      "aliases": [
+        "figure 8",
+        "c7",
+        "c8",
+        "figure of 8"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "IEC C20",
+      "aliases": [
+        "c19",
+        "c20"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "SlimPort",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "MHL",
+      "aliases": [
+        "mobile high definition link"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Micro USB 3.0",
+      "aliases": [
+        "micro b superspeed",
+        "usb 3 micro b",
+        "usb micro b 3.0",
+        "micro b"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "USB4",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Powered USB",
+      "aliases": [
+        "usb plus power"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "GPIB",
+      "aliases": [
+        "ieee 488",
+        "hp ib",
+        "hp il"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "RS-422",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "RS-485",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "CAN bus",
+      "aliases": [
+        "can"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Expansion slot",
+      "aliases": [
+        "expansion port",
+        "add in card slot",
+        "expansion card slot",
+        "expansion bus"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Cartridge slot",
+      "aliases": [
+        "cartridge port",
+        "cartridge",
+        "rom slot",
+        "user port"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Cassette port",
+      "aliases": [
+        "tape port",
+        "datasette",
+        "cassette",
+        "datassette"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "S-100",
+      "aliases": [
+        "s 100 bus"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Apple II slot",
+      "aliases": [
+        "apple ii expansion slot"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Zorro",
+      "aliases": [
+        "zorro ii",
+        "zorro iii"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Unibus",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Q-Bus",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "VMEbus",
+      "aliases": [
+        "vme"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "CompactPCI",
+      "aliases": [
+        "cpci"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "PC/104",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "OCP mezzanine",
+      "aliases": [
+        "ocp",
+        "mezzanine"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "NVLink",
+      "aliases": [
+        "nvlink bridge",
+        "sli bridge",
+        "sli",
+        "crossfire bridge"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "SXM",
+      "aliases": [
+        "sxm socket",
+        "oam"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "LVDS",
+      "aliases": [
+        "embedded displayport",
+        "edp",
+        "lcd connector"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "MIPI",
+      "aliases": [
+        "csi",
+        "dsi",
+        "mipi csi",
+        "camera connector",
+        "mipi dsi",
+        "display connector"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "ZIF connector",
+      "aliases": [
+        "ffc",
+        "fpc",
+        "ribbon cable connector",
+        "flex connector"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Wi-Fi antenna connector",
+      "aliases": [
+        "sma",
+        "u.fl",
+        "mhf4",
+        "ipex",
+        "rp sma",
+        "antenna connector",
+        "wifi antenna"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Speaker header",
+      "aliases": [
+        "speaker",
+        "piezo header",
+        "speaker out"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "HD Audio header",
+      "aliases": [
+        "hd audio",
+        "ac97 header",
+        "front panel audio",
+        "aafp"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Dual-Link DVI",
+      "aliases": [
+        "dvi dual link"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "SATA DOM",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "EDSFF",
+      "aliases": [
+        "e1 s",
+        "e3 s",
+        "ruler"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Edge connector",
+      "aliases": [
+        "card edge",
+        "card edge connector",
+        "gold fingers"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "D-sub",
+      "aliases": [
+        "d subminiature",
+        "d sub connector"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Anderson Powerpole",
+      "aliases": [
+        "powerpole",
+        "anderson"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "SpeakON",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Nintendo controller port",
+      "aliases": [
+        "controller port",
+        "gamepad port",
+        "controller"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Commodore serial bus",
+      "aliases": [
+        "iec bus",
+        "commodore iec"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Atari SIO",
+      "aliases": [
+        "sio"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Banana jack",
+      "aliases": [
+        "banana plug"
+      ],
+      "prior": 0.0005
+    }
+  ],
+  "pearl": "FireWire",
+  "sources": [
+    "Wikipedia: Computer port (hardware)",
+    "Wikipedia: List of computer connectors"
+  ],
+  "funFact": "A standard USB-C receptacle has 24 contacts, against 4 in the original USB-A.",
+  "retired": true
+}

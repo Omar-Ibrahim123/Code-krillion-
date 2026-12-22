@@ -1,0 +1,1369 @@
+{
+  "id": "swe-0167",
+  "text": "Name a CPU architecture or instruction set",
+  "category": "systems",
+  "difficulty": "hard",
+  "answerKind": "instruction-set",
+  "validationRules": "A named CPU architecture or instruction set, including versions (ARMv8), extensions (AVX, NEON), historical ones (VAX) and named processor families or microarchitectures (Zen, Skylake). Virtual instruction sets such as WebAssembly are accepted. Companies on their own and generic words (CPU) do not count.",
+  "forbidden": [
+    "cpu",
+    "architecture",
+    "instruction set",
+    "isa",
+    "processor",
+    "intel",
+    "amd",
+    "apple"
+  ],
+  "seedAnswers": [
+    {
+      "canonical": "x86",
+      "aliases": [
+        "ia-32",
+        "i386",
+        "i686",
+        "x86-32",
+        "80x86"
+      ],
+      "prior": 0.2039
+    },
+    {
+      "canonical": "ARM",
+      "aliases": [
+        "arm32",
+        "aarch32",
+        "advanced risc machine",
+        "acorn risc machine"
+      ],
+      "prior": 0.2039
+    },
+    {
+      "canonical": "x86-64",
+      "aliases": [
+        "x64",
+        "amd64",
+        "intel 64",
+        "em64t"
+      ],
+      "prior": 0.1112
+    },
+    {
+      "canonical": "RISC-V",
+      "aliases": [
+        "risc 5",
+        "rv32i",
+        "rv64i",
+        "rv64gc",
+        "risc five",
+        "rv32",
+        "rv64"
+      ],
+      "prior": 0.1112
+    },
+    {
+      "canonical": "MIPS",
+      "aliases": [
+        "mips32",
+        "mips64",
+        "micromips"
+      ],
+      "prior": 0.0464
+    },
+    {
+      "canonical": "ARM64",
+      "aliases": [
+        "aarch64",
+        "armv8",
+        "armv8-a"
+      ],
+      "prior": 0.0278
+    },
+    {
+      "canonical": "PowerPC",
+      "aliases": [
+        "ppc",
+        "ppc64",
+        "ppc64le"
+      ],
+      "prior": 0.0185
+    },
+    {
+      "canonical": "SPARC",
+      "aliases": [
+        "sparc v8",
+        "sparc v9",
+        "sparc64",
+        "ultrasparc"
+      ],
+      "prior": 0.0139
+    },
+    {
+      "canonical": "RISC",
+      "aliases": [
+        "reduced instruction set computer"
+      ],
+      "prior": 0.0139
+    },
+    {
+      "canonical": "CISC",
+      "aliases": [
+        "complex instruction set computer"
+      ],
+      "prior": 0.0093
+    },
+    {
+      "canonical": "Itanium",
+      "aliases": [
+        "ia-64",
+        "intel itanium",
+        "epic"
+      ],
+      "prior": 0.0046
+    },
+    {
+      "canonical": "Motorola 68000",
+      "aliases": [
+        "68k",
+        "m68k",
+        "68000",
+        "motorola 68k"
+      ],
+      "prior": 0.0056
+    },
+    {
+      "canonical": "MOS 6502",
+      "aliases": [
+        "6502"
+      ],
+      "prior": 0.0056
+    },
+    {
+      "canonical": "Zilog Z80",
+      "aliases": [
+        "z80"
+      ],
+      "prior": 0.0046
+    },
+    {
+      "canonical": "AVR",
+      "aliases": [
+        "atmel avr",
+        "atmega"
+      ],
+      "prior": 0.0046
+    },
+    {
+      "canonical": "Power ISA",
+      "aliases": [
+        "power",
+        "ibm power",
+        "power9",
+        "power10",
+        "power11"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Thumb",
+      "aliases": [
+        "thumb-2"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "ARMv7",
+      "aliases": [
+        "armv7-a"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "ARMv6",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "ARMv9",
+      "aliases": [
+        "armv9-a"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "ARM Cortex-M",
+      "aliases": [
+        "cortex m",
+        "armv7-m",
+        "armv6-m",
+        "armv8-m"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "ARM Cortex-A",
+      "aliases": [
+        "cortex a"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Apple silicon",
+      "aliases": [
+        "m1",
+        "apple m1"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "DEC Alpha",
+      "aliases": [
+        "alpha",
+        "alpha axp"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "VAX",
+      "aliases": [
+        "dec vax"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "PDP-11",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "PDP-8",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "PDP-10",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "PDP-1",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "PA-RISC",
+      "aliases": [
+        "hp pa-risc",
+        "hppa"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "IBM System/360",
+      "aliases": [
+        "system 360",
+        "s/360",
+        "ibm 360"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "IBM System/370",
+      "aliases": [
+        "system 370",
+        "s/370"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "z/Architecture",
+      "aliases": [
+        "s390x",
+        "s/390",
+        "ibm z",
+        "esa/390"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Intel 4004",
+      "aliases": [
+        "4004"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Intel 8008",
+      "aliases": [
+        "8008"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Intel 8080",
+      "aliases": [
+        "8080"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Intel 8085",
+      "aliases": [
+        "8085"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Intel 8086",
+      "aliases": [
+        "8086",
+        "x86-16"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Intel 8088",
+      "aliases": [
+        "8088"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Intel 80286",
+      "aliases": [
+        "286",
+        "80286",
+        "i286"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Intel 80386",
+      "aliases": [
+        "386",
+        "80386"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Intel 80486",
+      "aliases": [
+        "486",
+        "80486",
+        "i486"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Pentium",
+      "aliases": [
+        "p5",
+        "i586"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Intel 8051",
+      "aliases": [
+        "8051",
+        "mcs-51"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Intel 8048",
+      "aliases": [
+        "8048",
+        "mcs-48"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Intel i860",
+      "aliases": [
+        "i860"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Intel i960",
+      "aliases": [
+        "i960"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Intel iAPX 432",
+      "aliases": [
+        "iapx 432"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Motorola 6800",
+      "aliases": [
+        "6800"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Motorola 6809",
+      "aliases": [
+        "6809"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Motorola 68HC11",
+      "aliases": [
+        "68hc11",
+        "hc11"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Motorola 88000",
+      "aliases": [
+        "m88k",
+        "88000",
+        "88k"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Motorola 56000",
+      "aliases": [
+        "dsp56k",
+        "56000"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "ColdFire",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "WDC 65C816",
+      "aliases": [
+        "65816",
+        "65c816"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "WDC 65C02",
+      "aliases": [
+        "65c02"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Zilog Z8000",
+      "aliases": [
+        "z8000"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Zilog eZ80",
+      "aliases": [
+        "ez80"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Zilog Z8",
+      "aliases": [
+        "z8"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Sharp SM83",
+      "aliases": [
+        "sm83",
+        "lr35902"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "SuperH",
+      "aliases": [
+        "sh-4",
+        "hitachi superh",
+        "sh-2"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Hitachi H8",
+      "aliases": [
+        "h8"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "V850",
+      "aliases": [
+        "rh850"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "RX",
+      "aliases": [
+        "renesas rx"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "RL78",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "M32R",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "PIC",
+      "aliases": [
+        "pic16",
+        "microchip pic",
+        "pic18"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "PIC32",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "dsPIC",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "AVR32",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "MSP430",
+      "aliases": [
+        "ti msp430"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "TMS320",
+      "aliases": [
+        "c6000"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "TMS9900",
+      "aliases": [
+        "ti 9900"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "STM8",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "RCA 1802",
+      "aliases": [
+        "1802",
+        "cosmac"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Fairchild F8",
+      "aliases": [
+        "f8"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Signetics 2650",
+      "aliases": [
+        "2650"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "NS32000",
+      "aliases": [
+        "ns32k",
+        "national semiconductor ns32000"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Data General Nova",
+      "aliases": [
+        "nova"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Transputer",
+      "aliases": [
+        "inmos transputer"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "CRISP",
+      "aliases": [
+        "hobbit",
+        "at&t hobbit"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Clipper",
+      "aliases": [
+        "fairchild clipper"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "AMD Am29000",
+      "aliases": [
+        "29k",
+        "am29000"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "IBM 801",
+      "aliases": [
+        "801"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Berkeley RISC",
+      "aliases": [
+        "risc-i",
+        "risc ii"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Cell",
+      "aliases": [
+        "cell be",
+        "cell broadband engine"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Emotion Engine",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Hexagon",
+      "aliases": [
+        "qualcomm hexagon"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Blackfin",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "SHARC",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "TriMedia",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Xtensa",
+      "aliases": [
+        "tensilica xtensa",
+        "esp32"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "ARC",
+      "aliases": [
+        "argonaut risc core",
+        "synopsys arc"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "MicroBlaze",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Nios II",
+      "aliases": [
+        "nios",
+        "nios 2"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "PicoBlaze",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "LatticeMico32",
+      "aliases": [
+        "lm32"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "OpenRISC",
+      "aliases": [
+        "or1k"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "LoongArch",
+      "aliases": [
+        "loongson"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "C-SKY",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "NDS32",
+      "aliases": [
+        "andes"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Elbrus",
+      "aliases": [
+        "elbrus 2000",
+        "e2k"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Sunway",
+      "aliases": [
+        "sw26010",
+        "shenwei",
+        "sw64"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "ETRAX CRIS",
+      "aliases": [
+        "cris"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "TriCore",
+      "aliases": [
+        "infineon tricore"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Epiphany",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "TILE-Gx",
+      "aliases": [
+        "tilera",
+        "tile64"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Propeller",
+      "aliases": [
+        "parallax propeller"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "XCore",
+      "aliases": [
+        "xmos"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Transmeta Crusoe",
+      "aliases": [
+        "crusoe",
+        "transmeta"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Mill",
+      "aliases": [
+        "mill architecture",
+        "mill cpu"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "MMIX",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "MIX",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "DLX",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "LC-3",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "LEGv8",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Y86",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "SIC/XE",
+      "aliases": [
+        "sic"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "CHIP-8",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Little Man Computer",
+      "aliases": [
+        "LMC"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Subleq",
+      "aliases": [
+        "oisc",
+        "one instruction set computer"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "eBPF",
+      "aliases": [
+        "bpf"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "WebAssembly",
+      "aliases": [
+        "wasm"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "JVM bytecode",
+      "aliases": [
+        "java bytecode",
+        "jvm"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "CIL",
+      "aliases": [
+        "msil",
+        "common intermediate language"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Jazelle",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "LLVM IR",
+      "aliases": [
+        "llvm"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "PTX",
+      "aliases": [
+        "nvidia ptx"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "CDC 6600",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Cray-1",
+      "aliases": [
+        "cray"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Burroughs B5000",
+      "aliases": [
+        "b5000",
+        "burroughs large systems"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "UNIVAC 1100",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Lisp machine",
+      "aliases": [
+        "symbolics"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "VLIW",
+      "aliases": [
+        "very long instruction word"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "MISC",
+      "aliases": [
+        "minimal instruction set computer"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Harvard architecture",
+      "aliases": [
+        "harvard",
+        "modified harvard"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Von Neumann architecture",
+      "aliases": [
+        "von neumann",
+        "princeton architecture"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Stack machine",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Dataflow architecture",
+      "aliases": [
+        "dataflow"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "SSE",
+      "aliases": [
+        "streaming simd extensions"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "SSE2",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "SSE3",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "SSSE3",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "SSE4",
+      "aliases": [
+        "sse4.1",
+        "sse4.2"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "AVX",
+      "aliases": [
+        "advanced vector extensions"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "AVX2",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "AVX-512",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "AVX10",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "APX",
+      "aliases": [
+        "advanced performance extensions",
+        "intel apx"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "AMX",
+      "aliases": [
+        "advanced matrix extensions"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "MMX",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "3DNow!",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "AES-NI",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "FMA",
+      "aliases": [
+        "fma3",
+        "fma4"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "BMI",
+      "aliases": [
+        "bmi1",
+        "bmi2"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "x87",
+      "aliases": [
+        "8087"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "SGX",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "NEON",
+      "aliases": [
+        "advanced simd",
+        "arm neon"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "SVE",
+      "aliases": [
+        "scalable vector extension",
+        "sve2"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "SME",
+      "aliases": [
+        "scalable matrix extension"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Helium",
+      "aliases": [
+        "mve"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "AltiVec",
+      "aliases": [
+        "vmx"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "VIS",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "RVV",
+      "aliases": [
+        "risc-v vector extension"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Zen",
+      "aliases": [
+        "amd zen",
+        "zen 2",
+        "zen 3",
+        "zen 4",
+        "zen 5"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Skylake",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Haswell",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Sandy Bridge",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Ivy Bridge",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Broadwell",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Kaby Lake",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Coffee Lake",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Ice Lake",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Tiger Lake",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Alder Lake",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Raptor Lake",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Meteor Lake",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Arrow Lake",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Lunar Lake",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Panther Lake",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Nehalem",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Westmere",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "NetBurst",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Intel Core",
+      "aliases": [
+        "core",
+        "core 2"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "P6",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Atom",
+      "aliases": [
+        "intel atom"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Silvermont",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Bulldozer",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Jaguar",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Bobcat",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "K8",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "K7",
+      "aliases": [
+        "athlon"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "K10",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "K6",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "K5",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "big.LITTLE",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Neoverse",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Larrabee",
+      "aliases": [
+        "xeon phi"
+      ],
+      "prior": 0.0005
+    }
+  ],
+  "pearl": "Itanium",
+  "sources": [
+    "Wikipedia: Comparison of instruction set architectures",
+    "Wikipedia: List of instruction sets"
+  ],
+  "funFact": "The first ARM chip was designed at Acorn and first ran in April 1985.",
+  "retired": true
+}

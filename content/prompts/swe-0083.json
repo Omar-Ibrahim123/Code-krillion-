@@ -1,0 +1,412 @@
+{
+  "id": "swe-0083",
+  "text": "Name a NoSQL database",
+  "category": "databases",
+  "difficulty": "hard",
+  "answerKind": "database",
+  "validationRules": "A non-relational database or data store: document, key-value, wide-column, graph, multi-model, time-series or embedded key-value engine. Managed cloud NoSQL services count. Relational databases do not count; multi-model products are judged on their main model.",
+  "forbidden": [
+    "nosql",
+    "database",
+    "db",
+    "key-value",
+    "document"
+  ],
+  "seedAnswers": [
+    {
+      "canonical": "MongoDB",
+      "aliases": [
+        "Mongo"
+      ],
+      "prior": 0.25
+    },
+    {
+      "canonical": "Redis",
+      "aliases": [],
+      "prior": 0.13
+    },
+    {
+      "canonical": "Apache Cassandra",
+      "aliases": [
+        "Cassandra"
+      ],
+      "prior": 0.08
+    },
+    {
+      "canonical": "Amazon DynamoDB",
+      "aliases": [
+        "DynamoDB",
+        "Dynamo"
+      ],
+      "prior": 0.08
+    },
+    {
+      "canonical": "Couchbase",
+      "aliases": [],
+      "prior": 0.02
+    },
+    {
+      "canonical": "Apache CouchDB",
+      "aliases": [
+        "CouchDB"
+      ],
+      "prior": 0.02
+    },
+    {
+      "canonical": "Neo4j",
+      "aliases": [],
+      "prior": 0.04
+    },
+    {
+      "canonical": "Apache HBase",
+      "aliases": [
+        "HBase"
+      ],
+      "prior": 0.015
+    },
+    {
+      "canonical": "Elasticsearch",
+      "aliases": [],
+      "prior": 0.02
+    },
+    {
+      "canonical": "Cloud Firestore",
+      "aliases": [
+        "Firestore"
+      ],
+      "prior": 0.015
+    },
+    {
+      "canonical": "Firebase Realtime Database",
+      "aliases": [
+        "Firebase"
+      ],
+      "prior": 0.015
+    },
+    {
+      "canonical": "Azure Cosmos DB",
+      "aliases": [
+        "Cosmos DB"
+      ],
+      "prior": 0.012
+    },
+    {
+      "canonical": "Google Cloud Bigtable",
+      "aliases": [
+        "Bigtable",
+        "Cloud Bigtable"
+      ],
+      "prior": 0.008
+    },
+    {
+      "canonical": "Memcached",
+      "aliases": [],
+      "prior": 0.008
+    },
+    {
+      "canonical": "ScyllaDB",
+      "aliases": [
+        "Scylla"
+      ],
+      "prior": 0.006
+    },
+    {
+      "canonical": "Riak",
+      "aliases": [
+        "Riak KV"
+      ],
+      "prior": 0.003
+    },
+    {
+      "canonical": "ArangoDB",
+      "aliases": [],
+      "prior": 0.003
+    },
+    {
+      "canonical": "OrientDB",
+      "aliases": [],
+      "prior": 0.003
+    },
+    {
+      "canonical": "RavenDB",
+      "aliases": [],
+      "prior": 0.003
+    },
+    {
+      "canonical": "RethinkDB",
+      "aliases": [],
+      "prior": 0.003
+    },
+    {
+      "canonical": "MarkLogic",
+      "aliases": [],
+      "prior": 0.003
+    },
+    {
+      "canonical": "Aerospike",
+      "aliases": [],
+      "prior": 0.003
+    },
+    {
+      "canonical": "etcd",
+      "aliases": [],
+      "prior": 0.003
+    },
+    {
+      "canonical": "FoundationDB",
+      "aliases": [],
+      "prior": 0.003
+    },
+    {
+      "canonical": "LevelDB",
+      "aliases": [],
+      "prior": 0.003
+    },
+    {
+      "canonical": "RocksDB",
+      "aliases": [],
+      "prior": 0.003
+    },
+    {
+      "canonical": "Berkeley DB",
+      "aliases": [
+        "BDB"
+      ],
+      "prior": 0.003
+    },
+    {
+      "canonical": "LMDB",
+      "aliases": [
+        "Lightning Memory-Mapped Database"
+      ],
+      "prior": 0.003
+    },
+    {
+      "canonical": "Project Voldemort",
+      "aliases": [
+        "Voldemort"
+      ],
+      "prior": 0.003
+    },
+    {
+      "canonical": "Hypertable",
+      "aliases": [],
+      "prior": 0.003
+    },
+    {
+      "canonical": "Apache Accumulo",
+      "aliases": [
+        "Accumulo"
+      ],
+      "prior": 0.003
+    },
+    {
+      "canonical": "InfluxDB",
+      "aliases": [],
+      "prior": 0.003
+    },
+    {
+      "canonical": "JanusGraph",
+      "aliases": [],
+      "prior": 0.003
+    },
+    {
+      "canonical": "Amazon Neptune",
+      "aliases": [
+        "Neptune"
+      ],
+      "prior": 0.003
+    },
+    {
+      "canonical": "Dgraph",
+      "aliases": [],
+      "prior": 0.003
+    },
+    {
+      "canonical": "TigerGraph",
+      "aliases": [],
+      "prior": 0.003
+    },
+    {
+      "canonical": "Memgraph",
+      "aliases": [],
+      "prior": 0.003
+    },
+    {
+      "canonical": "Amazon DocumentDB",
+      "aliases": [
+        "DocumentDB"
+      ],
+      "prior": 0.003
+    },
+    {
+      "canonical": "Amazon Keyspaces",
+      "aliases": [
+        "Keyspaces"
+      ],
+      "prior": 0.003
+    },
+    {
+      "canonical": "Amazon SimpleDB",
+      "aliases": [
+        "SimpleDB"
+      ],
+      "prior": 0.003
+    },
+    {
+      "canonical": "Azure Table Storage",
+      "aliases": [
+        "Azure Tables"
+      ],
+      "prior": 0.003
+    },
+    {
+      "canonical": "Google Cloud Datastore",
+      "aliases": [
+        "Datastore"
+      ],
+      "prior": 0.003
+    },
+    {
+      "canonical": "Realm",
+      "aliases": [],
+      "prior": 0.003
+    },
+    {
+      "canonical": "PouchDB",
+      "aliases": [],
+      "prior": 0.003
+    },
+    {
+      "canonical": "LiteDB",
+      "aliases": [],
+      "prior": 0.003
+    },
+    {
+      "canonical": "NeDB",
+      "aliases": [],
+      "prior": 0.003
+    },
+    {
+      "canonical": "Tarantool",
+      "aliases": [],
+      "prior": 0.003
+    },
+    {
+      "canonical": "Hazelcast",
+      "aliases": [],
+      "prior": 0.003
+    },
+    {
+      "canonical": "Apache Ignite",
+      "aliases": [
+        "Ignite"
+      ],
+      "prior": 0.003
+    },
+    {
+      "canonical": "KeyDB",
+      "aliases": [],
+      "prior": 0.003
+    },
+    {
+      "canonical": "Dragonfly",
+      "aliases": [
+        "DragonflyDB"
+      ],
+      "prior": 0.003
+    },
+    {
+      "canonical": "Valkey",
+      "aliases": [],
+      "prior": 0.003
+    },
+    {
+      "canonical": "Microsoft Garnet",
+      "aliases": [
+        "Garnet"
+      ],
+      "prior": 0.003
+    },
+    {
+      "canonical": "Infinispan",
+      "aliases": [],
+      "prior": 0.003
+    },
+    {
+      "canonical": "Oracle NoSQL Database",
+      "aliases": [
+        "Oracle NoSQL"
+      ],
+      "prior": 0.003
+    },
+    {
+      "canonical": "IBM Cloudant",
+      "aliases": [
+        "Cloudant"
+      ],
+      "prior": 0.003
+    },
+    {
+      "canonical": "Fauna",
+      "aliases": [
+        "FaunaDB"
+      ],
+      "prior": 0.003
+    },
+    {
+      "canonical": "SurrealDB",
+      "aliases": [],
+      "prior": 0.003
+    },
+    {
+      "canonical": "Mnesia",
+      "aliases": [],
+      "prior": 0.003
+    },
+    {
+      "canonical": "Tokyo Cabinet",
+      "aliases": [],
+      "prior": 0.003
+    },
+    {
+      "canonical": "Kyoto Cabinet",
+      "aliases": [],
+      "prior": 0.003
+    },
+    {
+      "canonical": "BadgerDB",
+      "aliases": [
+        "Badger"
+      ],
+      "prior": 0.003
+    },
+    {
+      "canonical": "bbolt",
+      "aliases": [
+        "BoltDB",
+        "Bolt"
+      ],
+      "prior": 0.003
+    },
+    {
+      "canonical": "ZODB",
+      "aliases": [
+        "Zope Object Database"
+      ],
+      "prior": 0.003
+    },
+    {
+      "canonical": "Datomic",
+      "aliases": [],
+      "prior": 0.003
+    }
+  ],
+  "pearl": "Mnesia",
+  "sources": [
+    "Wikipedia: NoSQL",
+    "DB-Engines ranking"
+  ],
+  "funFact": "Mnesia ships with Erlang/OTP and runs in the same address space as the application that uses it.",
+  "retired": true
+}

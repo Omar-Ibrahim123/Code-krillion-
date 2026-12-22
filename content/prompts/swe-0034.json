@@ -1,0 +1,749 @@
+{
+  "id": "swe-0034",
+  "text": "Name a CSS named colour",
+  "category": "web",
+  "difficulty": "easy",
+  "answerKind": "css-color",
+  "validationRules": "One of the 148 named colours in CSS Color Module Level 4, with or without spaces, gray or grey. Hex codes, system colours and the keywords transparent and currentcolor do not count.",
+  "forbidden": [
+    "color",
+    "colour",
+    "css",
+    "hex",
+    "rgb"
+  ],
+  "seedAnswers": [
+    {
+      "canonical": "aliceblue",
+      "aliases": [],
+      "prior": 0.0038
+    },
+    {
+      "canonical": "antiquewhite",
+      "aliases": [],
+      "prior": 0.0008
+    },
+    {
+      "canonical": "aqua",
+      "aliases": [],
+      "prior": 0.0191
+    },
+    {
+      "canonical": "aquamarine",
+      "aliases": [],
+      "prior": 0.0008
+    },
+    {
+      "canonical": "azure",
+      "aliases": [],
+      "prior": 0.0008
+    },
+    {
+      "canonical": "beige",
+      "aliases": [],
+      "prior": 0.0008
+    },
+    {
+      "canonical": "bisque",
+      "aliases": [],
+      "prior": 0.0008
+    },
+    {
+      "canonical": "black",
+      "aliases": [],
+      "prior": 0.0335
+    },
+    {
+      "canonical": "blanchedalmond",
+      "aliases": [],
+      "prior": 0.0008
+    },
+    {
+      "canonical": "blue",
+      "aliases": [],
+      "prior": 0.0957
+    },
+    {
+      "canonical": "blueviolet",
+      "aliases": [],
+      "prior": 0.0008
+    },
+    {
+      "canonical": "brown",
+      "aliases": [],
+      "prior": 0.0048
+    },
+    {
+      "canonical": "burlywood",
+      "aliases": [],
+      "prior": 0.0008
+    },
+    {
+      "canonical": "cadetblue",
+      "aliases": [],
+      "prior": 0.0008
+    },
+    {
+      "canonical": "chartreuse",
+      "aliases": [],
+      "prior": 0.0038
+    },
+    {
+      "canonical": "chocolate",
+      "aliases": [],
+      "prior": 0.0008
+    },
+    {
+      "canonical": "coral",
+      "aliases": [],
+      "prior": 0.0115
+    },
+    {
+      "canonical": "cornflowerblue",
+      "aliases": [],
+      "prior": 0.0287
+    },
+    {
+      "canonical": "cornsilk",
+      "aliases": [],
+      "prior": 0.0008
+    },
+    {
+      "canonical": "crimson",
+      "aliases": [],
+      "prior": 0.0115
+    },
+    {
+      "canonical": "cyan",
+      "aliases": [],
+      "prior": 0.0191
+    },
+    {
+      "canonical": "darkblue",
+      "aliases": [],
+      "prior": 0.0038
+    },
+    {
+      "canonical": "darkcyan",
+      "aliases": [],
+      "prior": 0.0008
+    },
+    {
+      "canonical": "darkgoldenrod",
+      "aliases": [],
+      "prior": 0.0008
+    },
+    {
+      "canonical": "darkgray",
+      "aliases": [
+        "darkgrey"
+      ],
+      "prior": 0.0008
+    },
+    {
+      "canonical": "darkgreen",
+      "aliases": [],
+      "prior": 0.0008
+    },
+    {
+      "canonical": "darkkhaki",
+      "aliases": [],
+      "prior": 0.0008
+    },
+    {
+      "canonical": "darkmagenta",
+      "aliases": [],
+      "prior": 0.0008
+    },
+    {
+      "canonical": "darkolivegreen",
+      "aliases": [],
+      "prior": 0.0008
+    },
+    {
+      "canonical": "darkorange",
+      "aliases": [],
+      "prior": 0.0008
+    },
+    {
+      "canonical": "darkorchid",
+      "aliases": [],
+      "prior": 0.0008
+    },
+    {
+      "canonical": "darkred",
+      "aliases": [],
+      "prior": 0.0008
+    },
+    {
+      "canonical": "darksalmon",
+      "aliases": [],
+      "prior": 0.0008
+    },
+    {
+      "canonical": "darkseagreen",
+      "aliases": [],
+      "prior": 0.0008
+    },
+    {
+      "canonical": "darkslateblue",
+      "aliases": [],
+      "prior": 0.0008
+    },
+    {
+      "canonical": "darkslategray",
+      "aliases": [
+        "darkslategrey"
+      ],
+      "prior": 0.0008
+    },
+    {
+      "canonical": "darkturquoise",
+      "aliases": [],
+      "prior": 0.0008
+    },
+    {
+      "canonical": "darkviolet",
+      "aliases": [],
+      "prior": 0.0008
+    },
+    {
+      "canonical": "deeppink",
+      "aliases": [],
+      "prior": 0.0008
+    },
+    {
+      "canonical": "deepskyblue",
+      "aliases": [],
+      "prior": 0.0008
+    },
+    {
+      "canonical": "dimgray",
+      "aliases": [
+        "dimgrey"
+      ],
+      "prior": 0.0008
+    },
+    {
+      "canonical": "dodgerblue",
+      "aliases": [],
+      "prior": 0.0077
+    },
+    {
+      "canonical": "firebrick",
+      "aliases": [],
+      "prior": 0.0008
+    },
+    {
+      "canonical": "floralwhite",
+      "aliases": [],
+      "prior": 0.0008
+    },
+    {
+      "canonical": "forestgreen",
+      "aliases": [],
+      "prior": 0.0008
+    },
+    {
+      "canonical": "fuchsia",
+      "aliases": [
+        "fuschia",
+        "fushia",
+        "fuscia"
+      ],
+      "prior": 0.0057
+    },
+    {
+      "canonical": "gainsboro",
+      "aliases": [],
+      "prior": 0.0008
+    },
+    {
+      "canonical": "ghostwhite",
+      "aliases": [],
+      "prior": 0.0008
+    },
+    {
+      "canonical": "gold",
+      "aliases": [],
+      "prior": 0.0077
+    },
+    {
+      "canonical": "goldenrod",
+      "aliases": [],
+      "prior": 0.0008
+    },
+    {
+      "canonical": "gray",
+      "aliases": [
+        "grey"
+      ],
+      "prior": 0.0096
+    },
+    {
+      "canonical": "green",
+      "aliases": [],
+      "prior": 0.0479
+    },
+    {
+      "canonical": "greenyellow",
+      "aliases": [],
+      "prior": 0.0008
+    },
+    {
+      "canonical": "honeydew",
+      "aliases": [],
+      "prior": 0.0008
+    },
+    {
+      "canonical": "hotpink",
+      "aliases": [],
+      "prior": 0.0287
+    },
+    {
+      "canonical": "indianred",
+      "aliases": [],
+      "prior": 0.0008
+    },
+    {
+      "canonical": "indigo",
+      "aliases": [],
+      "prior": 0.0057
+    },
+    {
+      "canonical": "ivory",
+      "aliases": [],
+      "prior": 0.0008
+    },
+    {
+      "canonical": "khaki",
+      "aliases": [],
+      "prior": 0.0008
+    },
+    {
+      "canonical": "lavender",
+      "aliases": [],
+      "prior": 0.0029
+    },
+    {
+      "canonical": "lavenderblush",
+      "aliases": [],
+      "prior": 0.0008
+    },
+    {
+      "canonical": "lawngreen",
+      "aliases": [],
+      "prior": 0.0008
+    },
+    {
+      "canonical": "lemonchiffon",
+      "aliases": [],
+      "prior": 0.0008
+    },
+    {
+      "canonical": "lightblue",
+      "aliases": [],
+      "prior": 0.0077
+    },
+    {
+      "canonical": "lightcoral",
+      "aliases": [],
+      "prior": 0.0008
+    },
+    {
+      "canonical": "lightcyan",
+      "aliases": [],
+      "prior": 0.0008
+    },
+    {
+      "canonical": "lightgoldenrodyellow",
+      "aliases": [],
+      "prior": 0.0008
+    },
+    {
+      "canonical": "lightgray",
+      "aliases": [
+        "lightgrey"
+      ],
+      "prior": 0.0008
+    },
+    {
+      "canonical": "lightgreen",
+      "aliases": [],
+      "prior": 0.0029
+    },
+    {
+      "canonical": "lightpink",
+      "aliases": [],
+      "prior": 0.0008
+    },
+    {
+      "canonical": "lightsalmon",
+      "aliases": [],
+      "prior": 0.0008
+    },
+    {
+      "canonical": "lightseagreen",
+      "aliases": [],
+      "prior": 0.0008
+    },
+    {
+      "canonical": "lightskyblue",
+      "aliases": [],
+      "prior": 0.0008
+    },
+    {
+      "canonical": "lightslategray",
+      "aliases": [
+        "lightslategrey"
+      ],
+      "prior": 0.0008
+    },
+    {
+      "canonical": "lightsteelblue",
+      "aliases": [],
+      "prior": 0.0008
+    },
+    {
+      "canonical": "lightyellow",
+      "aliases": [],
+      "prior": 0.0008
+    },
+    {
+      "canonical": "lime",
+      "aliases": [],
+      "prior": 0.0096
+    },
+    {
+      "canonical": "limegreen",
+      "aliases": [],
+      "prior": 0.0008
+    },
+    {
+      "canonical": "linen",
+      "aliases": [],
+      "prior": 0.0008
+    },
+    {
+      "canonical": "magenta",
+      "aliases": [],
+      "prior": 0.0144
+    },
+    {
+      "canonical": "maroon",
+      "aliases": [],
+      "prior": 0.0048
+    },
+    {
+      "canonical": "mediumaquamarine",
+      "aliases": [],
+      "prior": 0.0008
+    },
+    {
+      "canonical": "mediumblue",
+      "aliases": [],
+      "prior": 0.0008
+    },
+    {
+      "canonical": "mediumorchid",
+      "aliases": [],
+      "prior": 0.0008
+    },
+    {
+      "canonical": "mediumpurple",
+      "aliases": [],
+      "prior": 0.0008
+    },
+    {
+      "canonical": "mediumseagreen",
+      "aliases": [],
+      "prior": 0.0008
+    },
+    {
+      "canonical": "mediumslateblue",
+      "aliases": [],
+      "prior": 0.0008
+    },
+    {
+      "canonical": "mediumspringgreen",
+      "aliases": [],
+      "prior": 0.0008
+    },
+    {
+      "canonical": "mediumturquoise",
+      "aliases": [],
+      "prior": 0.0008
+    },
+    {
+      "canonical": "mediumvioletred",
+      "aliases": [],
+      "prior": 0.0008
+    },
+    {
+      "canonical": "midnightblue",
+      "aliases": [],
+      "prior": 0.0008
+    },
+    {
+      "canonical": "mintcream",
+      "aliases": [],
+      "prior": 0.0008
+    },
+    {
+      "canonical": "mistyrose",
+      "aliases": [],
+      "prior": 0.0008
+    },
+    {
+      "canonical": "moccasin",
+      "aliases": [],
+      "prior": 0.0008
+    },
+    {
+      "canonical": "navajowhite",
+      "aliases": [],
+      "prior": 0.0008
+    },
+    {
+      "canonical": "navy",
+      "aliases": [],
+      "prior": 0.0096
+    },
+    {
+      "canonical": "oldlace",
+      "aliases": [],
+      "prior": 0.0008
+    },
+    {
+      "canonical": "olive",
+      "aliases": [],
+      "prior": 0.0008
+    },
+    {
+      "canonical": "olivedrab",
+      "aliases": [],
+      "prior": 0.0008
+    },
+    {
+      "canonical": "orange",
+      "aliases": [],
+      "prior": 0.0144
+    },
+    {
+      "canonical": "orangered",
+      "aliases": [],
+      "prior": 0.0008
+    },
+    {
+      "canonical": "orchid",
+      "aliases": [],
+      "prior": 0.0008
+    },
+    {
+      "canonical": "palegoldenrod",
+      "aliases": [],
+      "prior": 0.0008
+    },
+    {
+      "canonical": "palegreen",
+      "aliases": [],
+      "prior": 0.0008
+    },
+    {
+      "canonical": "paleturquoise",
+      "aliases": [],
+      "prior": 0.0008
+    },
+    {
+      "canonical": "palevioletred",
+      "aliases": [],
+      "prior": 0.0008
+    },
+    {
+      "canonical": "papayawhip",
+      "aliases": [],
+      "prior": 0.0191
+    },
+    {
+      "canonical": "peachpuff",
+      "aliases": [],
+      "prior": 0.0029
+    },
+    {
+      "canonical": "peru",
+      "aliases": [],
+      "prior": 0.0008
+    },
+    {
+      "canonical": "pink",
+      "aliases": [],
+      "prior": 0.0144
+    },
+    {
+      "canonical": "plum",
+      "aliases": [],
+      "prior": 0.0008
+    },
+    {
+      "canonical": "powderblue",
+      "aliases": [],
+      "prior": 0.0008
+    },
+    {
+      "canonical": "purple",
+      "aliases": [],
+      "prior": 0.0191
+    },
+    {
+      "canonical": "rebeccapurple",
+      "aliases": [
+        "rebecca"
+      ],
+      "prior": 0.0479
+    },
+    {
+      "canonical": "red",
+      "aliases": [],
+      "prior": 0.1245
+    },
+    {
+      "canonical": "rosybrown",
+      "aliases": [],
+      "prior": 0.0008
+    },
+    {
+      "canonical": "royalblue",
+      "aliases": [],
+      "prior": 0.0008
+    },
+    {
+      "canonical": "saddlebrown",
+      "aliases": [],
+      "prior": 0.0008
+    },
+    {
+      "canonical": "salmon",
+      "aliases": [],
+      "prior": 0.0144
+    },
+    {
+      "canonical": "sandybrown",
+      "aliases": [],
+      "prior": 0.0008
+    },
+    {
+      "canonical": "seagreen",
+      "aliases": [],
+      "prior": 0.0008
+    },
+    {
+      "canonical": "seashell",
+      "aliases": [],
+      "prior": 0.0008
+    },
+    {
+      "canonical": "sienna",
+      "aliases": [],
+      "prior": 0.0008
+    },
+    {
+      "canonical": "silver",
+      "aliases": [],
+      "prior": 0.0038
+    },
+    {
+      "canonical": "skyblue",
+      "aliases": [],
+      "prior": 0.0077
+    },
+    {
+      "canonical": "slateblue",
+      "aliases": [],
+      "prior": 0.0008
+    },
+    {
+      "canonical": "slategray",
+      "aliases": [
+        "slategrey"
+      ],
+      "prior": 0.0008
+    },
+    {
+      "canonical": "snow",
+      "aliases": [],
+      "prior": 0.0008
+    },
+    {
+      "canonical": "springgreen",
+      "aliases": [],
+      "prior": 0.0008
+    },
+    {
+      "canonical": "steelblue",
+      "aliases": [],
+      "prior": 0.0038
+    },
+    {
+      "canonical": "tan",
+      "aliases": [],
+      "prior": 0.0008
+    },
+    {
+      "canonical": "teal",
+      "aliases": [],
+      "prior": 0.0115
+    },
+    {
+      "canonical": "thistle",
+      "aliases": [],
+      "prior": 0.0008
+    },
+    {
+      "canonical": "tomato",
+      "aliases": [],
+      "prior": 0.0479
+    },
+    {
+      "canonical": "turquoise",
+      "aliases": [],
+      "prior": 0.0038
+    },
+    {
+      "canonical": "violet",
+      "aliases": [],
+      "prior": 0.0057
+    },
+    {
+      "canonical": "wheat",
+      "aliases": [],
+      "prior": 0.0008
+    },
+    {
+      "canonical": "white",
+      "aliases": [],
+      "prior": 0.0287
+    },
+    {
+      "canonical": "whitesmoke",
+      "aliases": [],
+      "prior": 0.0008
+    },
+    {
+      "canonical": "yellow",
+      "aliases": [],
+      "prior": 0.0144
+    },
+    {
+      "canonical": "yellowgreen",
+      "aliases": [],
+      "prior": 0.0008
+    }
+  ],
+  "pearl": "rebeccapurple",
+  "sources": [
+    "W3C: CSS Color Module Level 4, Named Colors",
+    "MDN: <named-color>"
+  ],
+  "funFact": "rebeccapurple is #663399 and was added in 2014 in memory of Rebecca Meyer, the daughter of CSS author Eric Meyer.",
+  "retired": true
+}

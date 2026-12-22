@@ -1,0 +1,905 @@
+{
+  "id": "swe-0251",
+  "text": "Name something in computing that is shaped like a tree",
+  "category": "cs-basics",
+  "difficulty": "medium",
+  "answerKind": "tree-thing",
+  "validationRules": "A structure, system, file, diagram or data structure in computing that has a root and branches, or is organised as a hierarchy.",
+  "forbidden": [
+    "tree",
+    "plant",
+    "oak",
+    "christmas tree",
+    "leaf",
+    "root",
+    "computer"
+  ],
+  "seedAnswers": [
+    {
+      "canonical": "File system",
+      "aliases": [
+        "folders",
+        "directories",
+        "files",
+        "file directory",
+        "folder structure",
+        "files and folders",
+        "directory",
+        "file explorer",
+        "windows explorer",
+        "file structure",
+        "folder",
+        "directory structure",
+        "file system hierarchy",
+        "directory tree",
+        "file tree",
+        "folders and files",
+        "file manager",
+        "subfolders",
+        "finder",
+        "computer folders",
+        "file folders",
+        "windows folders",
+        "my documents"
+      ],
+      "prior": 0.2872
+    },
+    {
+      "canonical": "Binary tree",
+      "aliases": [
+        "binary trees"
+      ],
+      "prior": 0.1131
+    },
+    {
+      "canonical": "Binary search tree",
+      "aliases": [
+        "bst",
+        "binary search trees",
+        "search tree"
+      ],
+      "prior": 0.0609
+    },
+    {
+      "canonical": "HTML",
+      "aliases": [
+        "dom",
+        "dom tree",
+        "html dom",
+        "web page",
+        "document object model",
+        "html tags",
+        "html document",
+        "html elements",
+        "website",
+        "html page",
+        "html tree",
+        "website structure",
+        "web page structure",
+        "html code",
+        "html structure"
+      ],
+      "prior": 0.1044
+    },
+    {
+      "canonical": "Decision tree",
+      "aliases": [
+        "decision trees",
+        "random forest",
+        "decision making",
+        "if statements",
+        "if else",
+        "flowchart",
+        "if else statements",
+        "nested if statements",
+        "choices"
+      ],
+      "prior": 0.0609
+    },
+    {
+      "canonical": "Git branches",
+      "aliases": [
+        "git",
+        "git tree",
+        "git history",
+        "branches",
+        "version control",
+        "github",
+        "commit history",
+        "git repo",
+        "git branch",
+        "git commits",
+        "commits",
+        "git log"
+      ],
+      "prior": 0.0609
+    },
+    {
+      "canonical": "Heap",
+      "aliases": [
+        "min heap",
+        "max heap",
+        "binary heap",
+        "priority queue",
+        "heaps"
+      ],
+      "prior": 0.0261
+    },
+    {
+      "canonical": "Family tree",
+      "aliases": [
+        "genealogy",
+        "ancestry"
+      ],
+      "prior": 0.0174
+    },
+    {
+      "canonical": "Class hierarchy",
+      "aliases": [
+        "inheritance",
+        "class inheritance",
+        "classes",
+        "object inheritance",
+        "oop",
+        "superclass",
+        "object oriented programming",
+        "parent and child classes",
+        "class diagram",
+        "class tree"
+      ],
+      "prior": 0.0174
+    },
+    {
+      "canonical": "Recursion",
+      "aliases": [
+        "recursion tree",
+        "recursive calls",
+        "fibonacci",
+        "recursive function",
+        "call tree",
+        "call graph",
+        "recursive functions",
+        "fibonacci recursion",
+        "function calls",
+        "merge sort",
+        "merge sort recursion",
+        "recursive call tree"
+      ],
+      "prior": 0.0174
+    },
+    {
+      "canonical": "Network",
+      "aliases": [
+        "computer network",
+        "network topology",
+        "tree topology",
+        "the internet",
+        "spanning tree",
+        "spanning tree protocol",
+        "lan",
+        "topology",
+        "network tree",
+        "star network"
+      ],
+      "prior": 0.013
+    },
+    {
+      "canonical": "DNS",
+      "aliases": [
+        "domain names",
+        "domain name system",
+        "domains",
+        "dns hierarchy",
+        "urls",
+        "url",
+        "domain",
+        "subdomains"
+      ],
+      "prior": 0.0104
+    },
+    {
+      "canonical": "Abstract syntax tree",
+      "aliases": [
+        "ast",
+        "syntax tree",
+        "parse tree",
+        "parsing",
+        "compiler",
+        "parser",
+        "compilers",
+        "parser tree",
+        "expression tree",
+        "source code",
+        "math expression",
+        "code"
+      ],
+      "prior": 0.0174
+    },
+    {
+      "canonical": "JSON",
+      "aliases": [
+        "xml",
+        "yaml",
+        "nested json",
+        "json file",
+        "json object",
+        "xml file",
+        "nested dictionary",
+        "nested objects",
+        "json data"
+      ],
+      "prior": 0.0104
+    },
+    {
+      "canonical": "Trie",
+      "aliases": [
+        "prefix tree",
+        "autocomplete",
+        "radix tree",
+        "tries",
+        "prefix trie"
+      ],
+      "prior": 0.013
+    },
+    {
+      "canonical": "Game tree",
+      "aliases": [
+        "chess",
+        "minimax",
+        "tic tac toe",
+        "chess engine",
+        "game ai",
+        "minimax tree",
+        "chess moves",
+        "monte carlo tree search"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Skill tree",
+      "aliases": [
+        "tech tree",
+        "video game skill tree",
+        "dialogue tree",
+        "behavior tree",
+        "skill trees",
+        "dialog tree",
+        "behaviour tree"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "AVL tree",
+      "aliases": [
+        "avl",
+        "balanced tree",
+        "balanced binary tree",
+        "self balancing tree"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Red-black tree",
+      "aliases": [
+        "red black"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "B-tree",
+      "aliases": [
+        "database index",
+        "database",
+        "database indexes",
+        "index",
+        "b plus tree",
+        "databases"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Segment tree",
+      "aliases": [
+        "fenwick tree",
+        "interval tree",
+        "binary indexed tree"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Process tree",
+      "aliases": [
+        "processes",
+        "linux processes",
+        "operating system processes",
+        "parent process",
+        "systemd",
+        "child processes",
+        "init",
+        "pstree",
+        "task manager"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Menu",
+      "aliases": [
+        "menus",
+        "dropdown menu",
+        "navigation menu",
+        "sitemap",
+        "start menu",
+        "nested menu",
+        "website navigation",
+        "dropdown",
+        "submenu",
+        "nested menus",
+        "breadcrumbs"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "React components",
+      "aliases": [
+        "react",
+        "component tree",
+        "components",
+        "ui components",
+        "widget tree",
+        "flutter widgets",
+        "virtual dom",
+        "react component tree",
+        "user interface",
+        "react app",
+        "flutter"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Comments section",
+      "aliases": [
+        "reddit comments",
+        "comment thread",
+        "reddit",
+        "threads",
+        "comments",
+        "forum",
+        "reddit thread",
+        "email thread",
+        "threaded comments",
+        "nested comments",
+        "replies",
+        "forum threads",
+        "twitter thread",
+        "reddit comment thread"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Tournament bracket",
+      "aliases": [
+        "tournament",
+        "bracket"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Neural network",
+      "aliases": [
+        "neural net",
+        "gradient boosting",
+        "neural networks",
+        "xgboost",
+        "machine learning",
+        "ai"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Merkle tree",
+      "aliases": [
+        "hash tree",
+        "blockchain",
+        "bitcoin",
+        "merkle",
+        "merkle trees"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Dependencies",
+      "aliases": [
+        "dependency tree",
+        "npm packages",
+        "node modules",
+        "package dependencies",
+        "npm",
+        "packages",
+        "dependency graph",
+        "package.json",
+        "imports",
+        "libraries"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Huffman tree",
+      "aliases": [
+        "huffman coding",
+        "compression",
+        "zip",
+        "huffman",
+        "huffman code",
+        "zip file",
+        "data compression"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Quadtree",
+      "aliases": [
+        "octree",
+        "kd tree",
+        "oct tree",
+        "r tree"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Scene graph",
+      "aliases": [
+        "unity hierarchy",
+        "blender",
+        "skeleton",
+        "3d model",
+        "unity scene",
+        "bones",
+        "game objects",
+        "rig",
+        "unity",
+        "bone hierarchy",
+        "godot scene tree",
+        "godot",
+        "armature",
+        "scene tree"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Fractals",
+      "aliases": [
+        "fractal tree",
+        "fractal",
+        "l-system",
+        "pythagoras tree",
+        "fractal trees",
+        "speed tree"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Windows registry",
+      "aliases": [
+        "registry",
+        "regedit",
+        "registry editor",
+        "windows registry editor"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Org chart",
+      "aliases": [
+        "users",
+        "user permissions",
+        "active directory",
+        "permissions",
+        "organization",
+        "user roles",
+        "roles",
+        "hierarchy",
+        "ldap",
+        "users and groups",
+        "company hierarchy",
+        "organizational chart"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Multilevel page table",
+      "aliases": [
+        "page table",
+        "virtual memory",
+        "memory",
+        "cache hierarchy",
+        "memory hierarchy",
+        "page tables"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Python packages",
+      "aliases": [
+        "modules",
+        "namespaces",
+        "package structure",
+        "java packages",
+        "module",
+        "project structure",
+        "package",
+        "python modules",
+        "namespace",
+        "import tree",
+        "code structure",
+        "codebase"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Search results",
+      "aliases": [
+        "bfs",
+        "dfs",
+        "depth first search",
+        "breadth first search",
+        "search algorithm",
+        "graph traversal",
+        "search",
+        "graph",
+        "state space",
+        "search tree algorithm"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Data structures",
+      "aliases": [
+        "tree data structure",
+        "data structure",
+        "nodes"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Table of contents",
+      "aliases": [
+        "outline",
+        "document outline",
+        "mind map",
+        "headings",
+        "document",
+        "word document",
+        "book",
+        "bullet points",
+        "bulleted list",
+        "notes",
+        "heading levels"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "USB hub",
+      "aliases": [
+        "usb devices",
+        "device manager",
+        "device tree",
+        "usb",
+        "ports",
+        "cables",
+        "wires",
+        "cable management",
+        "motherboard",
+        "pci tree",
+        "power strip",
+        "extension cords",
+        "circuit",
+        "wiring",
+        "circuit board"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Christmas tree lights",
+      "aliases": [
+        "christmas tree in python",
+        "print a triangle",
+        "pyramid of stars",
+        "ascii tree",
+        "console christmas tree",
+        "star pattern",
+        "ascii art",
+        "ascii christmas tree",
+        "pyramid",
+        "print a pyramid",
+        "the tree command"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Permission groups",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Certificate chain",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Clock tree",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Adder tree",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Cartesian tree",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Splay tree",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Treap",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Suffix tree",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "2-3 tree",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Ternary tree",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "N-ary tree",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Van Emde Boas tree",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Bounding volume hierarchy",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "BSP tree",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "LSM tree",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Rope",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Tournament tree",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Threaded binary tree",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Link/cut tree",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Disjoint set forest",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Phylogenetic tree",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Fault tree",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Attack tree",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Query plan",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "CSS selectors",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "SVG file",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Accessibility tree",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "ZFS",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "IP routing table",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Subnets",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Multicast tree",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Distributed hash table",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "ZooKeeper",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Kubernetes ownership",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Terraform modules",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Bazel targets",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Makefile",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Tree shaking",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Exception hierarchy",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Unix paths",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Man pages",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Windows Start menu folders",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Prolog proof tree",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Lisp code",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Tree-sitter",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Fork bomb",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Test suites",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Commit graph",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Taxonomy",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Ontology",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Categories in a shop",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "App navigation",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Shader graph",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Procedural plants",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Blockchain forks",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Phone tree",
+      "aliases": [],
+      "prior": 0.0005
+    }
+  ],
+  "pearl": "Merkle tree",
+  "sources": [
+    "Written from general knowledge; not checked against a source list"
+  ],
+  "funFact": "Every Git commit and every Bitcoin block relies on the same idea: a tree of hashes, named after Ralph Merkle.",
+  "track": "dsa"
+}

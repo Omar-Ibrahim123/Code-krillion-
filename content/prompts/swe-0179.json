@@ -1,0 +1,1610 @@
+{
+  "id": "swe-0179",
+  "text": "Name a cipher",
+  "category": "security",
+  "difficulty": "hard",
+  "answerKind": "cipher",
+  "validationRules": "A named cipher of any era: classical hand ciphers, cipher machines, block and stream ciphers and public-key encryption schemes. Modes of operation (AES-GCM) are accepted. Hash functions (SHA-256, MD5) and plain encodings (Base64) are not ciphers.",
+  "forbidden": [
+    "cipher",
+    "encryption",
+    "cryptography",
+    "sha256",
+    "md5",
+    "base64",
+    "hash",
+    "bcrypt",
+    "cypher"
+  ],
+  "seedAnswers": [
+    {
+      "canonical": "Caesar cipher",
+      "aliases": [
+        "caesar",
+        "ceasar",
+        "caesar shift",
+        "shift cipher",
+        "cesar"
+      ],
+      "prior": 0.2205
+    },
+    {
+      "canonical": "AES",
+      "aliases": [
+        "rijndael",
+        "advanced encryption standard",
+        "aes-256",
+        "aes-128",
+        "aes-192"
+      ],
+      "prior": 0.1411
+    },
+    {
+      "canonical": "Vigenère cipher",
+      "aliases": [
+        "vigenere",
+        "vigenere cipher",
+        "viginere"
+      ],
+      "prior": 0.0882
+    },
+    {
+      "canonical": "RSA",
+      "aliases": [
+        "rivest shamir adleman",
+        "rsa-oaep"
+      ],
+      "prior": 0.0529
+    },
+    {
+      "canonical": "Enigma",
+      "aliases": [
+        "enigma machine",
+        "enigma cipher"
+      ],
+      "prior": 0.0441
+    },
+    {
+      "canonical": "DES",
+      "aliases": [
+        "data encryption standard"
+      ],
+      "prior": 0.0353
+    },
+    {
+      "canonical": "ROT13",
+      "aliases": [],
+      "prior": 0.0353
+    },
+    {
+      "canonical": "Substitution cipher",
+      "aliases": [
+        "substitution",
+        "simple substitution",
+        "monoalphabetic substitution",
+        "cryptogram"
+      ],
+      "prior": 0.022
+    },
+    {
+      "canonical": "Blowfish",
+      "aliases": [],
+      "prior": 0.0176
+    },
+    {
+      "canonical": "ChaCha20",
+      "aliases": [
+        "chacha",
+        "chacha20-poly1305",
+        "xchacha20"
+      ],
+      "prior": 0.0176
+    },
+    {
+      "canonical": "Triple DES",
+      "aliases": [
+        "3des",
+        "tdes",
+        "des3"
+      ],
+      "prior": 0.0132
+    },
+    {
+      "canonical": "One-time pad",
+      "aliases": [
+        "otp",
+        "vernam",
+        "vernam cipher"
+      ],
+      "prior": 0.0132
+    },
+    {
+      "canonical": "Twofish",
+      "aliases": [],
+      "prior": 0.0106
+    },
+    {
+      "canonical": "RC4",
+      "aliases": [
+        "arc4",
+        "arcfour"
+      ],
+      "prior": 0.0106
+    },
+    {
+      "canonical": "Atbash",
+      "aliases": [
+        "atbash cipher"
+      ],
+      "prior": 0.0071
+    },
+    {
+      "canonical": "Playfair",
+      "aliases": [
+        "playfair cipher"
+      ],
+      "prior": 0.0071
+    },
+    {
+      "canonical": "Transposition cipher",
+      "aliases": [
+        "transposition",
+        "columnar transposition",
+        "double transposition"
+      ],
+      "prior": 0.0053
+    },
+    {
+      "canonical": "XOR cipher",
+      "aliases": [
+        "xor"
+      ],
+      "prior": 0.0053
+    },
+    {
+      "canonical": "Hill cipher",
+      "aliases": [
+        "hill"
+      ],
+      "prior": 0.0044
+    },
+    {
+      "canonical": "Rail fence cipher",
+      "aliases": [
+        "rail fence",
+        "zigzag cipher"
+      ],
+      "prior": 0.0035
+    },
+    {
+      "canonical": "Pigpen cipher",
+      "aliases": [
+        "pigpen",
+        "masonic cipher",
+        "freemason's cipher"
+      ],
+      "prior": 0.0035
+    },
+    {
+      "canonical": "Affine cipher",
+      "aliases": [
+        "affine"
+      ],
+      "prior": 0.0035
+    },
+    {
+      "canonical": "Salsa20",
+      "aliases": [
+        "salsa",
+        "xsalsa20"
+      ],
+      "prior": 0.0035
+    },
+    {
+      "canonical": "Serpent",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "RC2",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "RC5",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "RC6",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "IDEA",
+      "aliases": [
+        "international data encryption algorithm"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "CAST-128",
+      "aliases": [
+        "cast5",
+        "cast"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "CAST-256",
+      "aliases": [
+        "cast6"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Camellia",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "ARIA",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "SEED",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "LEA",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "HIGHT",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "SM4",
+      "aliases": [
+        "sms4"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Kuznyechik",
+      "aliases": [
+        "grasshopper"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "GOST",
+      "aliases": [
+        "magma",
+        "gost 28147-89"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Kalyna",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Threefish",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "3-Way",
+      "aliases": [
+        "threeway"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "TEA",
+      "aliases": [
+        "tiny encryption algorithm"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "XTEA",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "XXTEA",
+      "aliases": [
+        "corrected block tea"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Skipjack",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "MARS",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Simon",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Speck",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "PRESENT",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "PRINCE",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "GIFT",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Midori",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "SKINNY",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "KATAN",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "LED",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "CLEFIA",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Piccolo",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "TWINE",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "KLEIN",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Rectangle",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "QARMA",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "NOEKEON",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Square",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "SHARK",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "SAFER",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "LOKI",
+      "aliases": [
+        "loki97"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "FEAL",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "MISTY1",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "KASUMI",
+      "aliases": [
+        "a5/3"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Khufu",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Khafre",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Lucifer",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Anubis",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "KHAZAD",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "ICE",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "CMEA",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "DEAL",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "DFC",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "E2",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "FROG",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Hasty Pudding",
+      "aliases": [
+        "hasty pudding cipher",
+        "hpc"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "MAGENTA",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "CRYPTON",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "MacGuffin",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "MMB",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "NewDES",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "DESX",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "BaseKing",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "BEAR",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "LION",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Akelarre",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Red Pike",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "SHACAL",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "COCONUT98",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "SC2000",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "M6",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Belt",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Cryptomeria",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Adiantum",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "FF1",
+      "aliases": [
+        "format-preserving encryption",
+        "ff3"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "ASCON",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Grain",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Trivium",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Rabbit",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "HC-256",
+      "aliases": [
+        "hc-128"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "SOSEMANUK",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "MICKEY",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "SNOW",
+      "aliases": [
+        "snow 3g",
+        "snow 2.0",
+        "snow-v"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "ZUC",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "A5/1",
+      "aliases": [
+        "a5"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "A5/2",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "E0",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "CSS",
+      "aliases": [
+        "content scramble system"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "DVB-CSA",
+      "aliases": [
+        "common scrambling algorithm"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Crypto1",
+      "aliases": [
+        "mifare"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "ISAAC",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "SEAL",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Panama",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Py",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Phelix",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Helix",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Turing",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "SOBER",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "WAKE",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "MUGI",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Spritz",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "VMPC",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "FISH",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Pike",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Achterbahn",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Solitaire",
+      "aliases": [
+        "pontifex",
+        "solitaire cipher"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "KeeLoq",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Hitag2",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "DST40",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "TEA1",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "AES-GCM",
+      "aliases": [
+        "gcm"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "CBC",
+      "aliases": [
+        "aes cbc",
+        "cipher block chaining"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "CTR",
+      "aliases": [
+        "aes ctr",
+        "counter mode"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "ECB",
+      "aliases": [
+        "aes ecb",
+        "electronic codebook"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "CCM",
+      "aliases": [
+        "aes ccm"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "SIV",
+      "aliases": [
+        "aes siv",
+        "aes-gcm-siv"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "XTS",
+      "aliases": [
+        "aes xts"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "OCB",
+      "aliases": [
+        "aes ocb"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "CFB",
+      "aliases": [
+        "aes cfb"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "OFB",
+      "aliases": [
+        "aes ofb"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "AEGIS",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "ACORN",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Ketje",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Xoodyak",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "ElGamal",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Paillier",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Rabin cryptosystem",
+      "aliases": [
+        "rabin"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "McEliece",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Niederreiter",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "NTRU",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Kyber",
+      "aliases": [
+        "ml-kem",
+        "crystals-kyber"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "ECIES",
+      "aliases": [
+        "elliptic curve",
+        "ecc",
+        "elliptic curve cryptography"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Goldwasser-Micali",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Cramer-Shoup",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Merkle-Hellman",
+      "aliases": [
+        "knapsack cryptosystem"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Okamoto-Uchiyama",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Benaloh",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Blum-Goldwasser",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Damgård-Jurik",
+      "aliases": [
+        "damgard-jurik"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Naccache-Stern",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "SM2",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "BGV",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "BFV",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "CKKS",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Boneh-Franklin",
+      "aliases": [
+        "identity based encryption"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Diffie-Hellman",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "PGP",
+      "aliases": [
+        "pretty good privacy"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Fernet",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Massey-Omura",
+      "aliases": [
+        "three-pass protocol"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Scytale",
+      "aliases": [
+        "skytale"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Polybius square",
+      "aliases": [
+        "polybius"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Autokey cipher",
+      "aliases": [
+        "autokey"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Beaufort cipher",
+      "aliases": [
+        "beaufort"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Running key cipher",
+      "aliases": [
+        "running key"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Book cipher",
+      "aliases": [
+        "book",
+        "ottendorf"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Beale ciphers",
+      "aliases": [
+        "beale",
+        "beale cipher"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Gronsfeld cipher",
+      "aliases": [
+        "gronsfeld"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Porta cipher",
+      "aliases": [
+        "porta"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Trithemius cipher",
+      "aliases": [
+        "trithemius",
+        "tabula recta"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Alberti cipher",
+      "aliases": [
+        "alberti",
+        "cipher disk"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Bacon's cipher",
+      "aliases": [
+        "bacon",
+        "baconian",
+        "baconian cipher"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Bifid cipher",
+      "aliases": [
+        "bifid"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Trifid cipher",
+      "aliases": [
+        "trifid"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Four-square cipher",
+      "aliases": [
+        "four square"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Two-square cipher",
+      "aliases": [
+        "two square"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "ADFGVX cipher",
+      "aliases": [
+        "adfgvx",
+        "adfgx"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Nihilist cipher",
+      "aliases": [
+        "nihilist"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "VIC cipher",
+      "aliases": [
+        "vic"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Straddling checkerboard",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Homophonic substitution",
+      "aliases": [
+        "homophonic"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Great Cipher",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Polyalphabetic cipher",
+      "aliases": [
+        "polyalphabetic"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Fractionated Morse",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Morbit",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Pollux",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Tap code",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Route cipher",
+      "aliases": [
+        "route"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Myszkowski transposition",
+      "aliases": [
+        "myszkowski"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Grille cipher",
+      "aliases": [
+        "cardan grille",
+        "grille",
+        "fleissner grille"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Keyword cipher",
+      "aliases": [
+        "keyword"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Kama Sutra cipher",
+      "aliases": [
+        "mlecchita vikalpa"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Reverse cipher",
+      "aliases": [
+        "reverse",
+        "mirror cipher"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "ROT47",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "ROT5",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "ROT18",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "A1Z26",
+      "aliases": [
+        "number cipher"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Rosicrucian cipher",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Templar cipher",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Dorabella cipher",
+      "aliases": [
+        "dorabella"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Zodiac cipher",
+      "aliases": [
+        "zodiac",
+        "zodiac 408",
+        "z340"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Copiale cipher",
+      "aliases": [
+        "copiale"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Dancing men cipher",
+      "aliases": [
+        "dancing men"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Babington cipher",
+      "aliases": [
+        "mary queen of scots cipher"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Kryptos",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Chaocipher",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Hutton cipher",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Jefferson disk",
+      "aliases": [
+        "jefferson wheel",
+        "wheel cypher",
+        "bazeries cylinder",
+        "m-94"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Gromark",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Ragbaby",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Quagmire",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Bazeries cipher",
+      "aliases": [
+        "bazeries"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Cadenus",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Navajo code",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Rasterschlüssel 44",
+      "aliases": [
+        "rasterschlussel 44"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "DRYAD",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Smithy code",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Lorenz cipher",
+      "aliases": [
+        "lorenz",
+        "tunny",
+        "lorenz sz40"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Purple",
+      "aliases": [
+        "type b"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Red cipher",
+      "aliases": [
+        "red"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "SIGABA",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Typex",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Hebern rotor machine",
+      "aliases": [
+        "hebern"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Hagelin M-209",
+      "aliases": [
+        "m-209",
+        "hagelin"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "C-52",
+      "aliases": [
+        "cx-52"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Fialka",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Siemens T52",
+      "aliases": [
+        "geheimschreiber",
+        "sturgeon"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "KL-7",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "KW-26",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Rockex",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "NEMA",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "JADE",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "CORAL",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "JN-25",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Rotor cipher",
+      "aliases": [
+        "rotor machine",
+        "rotor"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "SIGSALY",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "SG-41",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Kryha",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Lacida",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "BATON",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Block cipher",
+      "aliases": [
+        "block"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Stream cipher",
+      "aliases": [
+        "stream"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Feistel cipher",
+      "aliases": [
+        "feistel",
+        "feistel network"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Symmetric cipher",
+      "aliases": [
+        "symmetric"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Asymmetric cipher",
+      "aliases": [
+        "asymmetric",
+        "public key"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Substitution-permutation network",
+      "aliases": [
+        "spn",
+        "product cipher"
+      ],
+      "prior": 0.0004
+    }
+  ],
+  "pearl": "Playfair",
+  "sources": [
+    "Wikipedia: Block cipher",
+    "Wikipedia: Stream cipher",
+    "Wikipedia: Classical cipher"
+  ],
+  "funFact": "ROT13 is its own inverse, so applying it twice returns the original text.",
+  "track": "dsa"
+}

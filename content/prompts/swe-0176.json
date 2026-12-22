@@ -1,0 +1,912 @@
+{
+  "id": "swe-0176",
+  "text": "Name an optimizer used to train neural networks",
+  "category": "data-ai",
+  "difficulty": "hard",
+  "answerKind": "optimizer",
+  "validationRules": "A named optimisation algorithm that has been used to train neural networks: gradient-based, second-order, adaptive, evolutionary or a named wrapper (SAM, Lookahead). Learning-rate schedules, loss functions, regularisers and frameworks do not count.",
+  "forbidden": [
+    "optimizer",
+    "neural network",
+    "gradient",
+    "backpropagation",
+    "backprop",
+    "learning rate",
+    "pytorch",
+    "relu",
+    "dropout"
+  ],
+  "seedAnswers": [
+    {
+      "canonical": "Adam",
+      "aliases": [
+        "adaptive moment estimation"
+      ],
+      "prior": 0.3117
+    },
+    {
+      "canonical": "SGD",
+      "aliases": [
+        "stochastic gradient descent",
+        "vanilla sgd"
+      ],
+      "prior": 0.1834
+    },
+    {
+      "canonical": "RMSProp",
+      "aliases": [
+        "root mean square propagation"
+      ],
+      "prior": 0.0733
+    },
+    {
+      "canonical": "AdamW",
+      "aliases": [
+        "adam with weight decay",
+        "decoupled weight decay"
+      ],
+      "prior": 0.0642
+    },
+    {
+      "canonical": "Adagrad",
+      "aliases": [
+        "adaptive gradient"
+      ],
+      "prior": 0.0459
+    },
+    {
+      "canonical": "Gradient descent",
+      "aliases": [
+        "gd",
+        "batch gradient descent",
+        "full batch gradient descent",
+        "steepest descent"
+      ],
+      "prior": 0.0367
+    },
+    {
+      "canonical": "Momentum",
+      "aliases": [
+        "sgd with momentum",
+        "sgd momentum",
+        "heavy ball",
+        "classical momentum",
+        "polyak momentum"
+      ],
+      "prior": 0.0275
+    },
+    {
+      "canonical": "Adadelta",
+      "aliases": [],
+      "prior": 0.0137
+    },
+    {
+      "canonical": "Muon",
+      "aliases": [],
+      "prior": 0.0137
+    },
+    {
+      "canonical": "Nesterov accelerated gradient",
+      "aliases": [
+        "nag",
+        "nesterov",
+        "nesterov momentum"
+      ],
+      "prior": 0.0091
+    },
+    {
+      "canonical": "Mini-batch gradient descent",
+      "aliases": [
+        "mini batch",
+        "minibatch sgd",
+        "mini batch stochastic gradient descent"
+      ],
+      "prior": 0.0091
+    },
+    {
+      "canonical": "L-BFGS",
+      "aliases": [
+        "limited memory bfgs"
+      ],
+      "prior": 0.0046
+    },
+    {
+      "canonical": "Lion",
+      "aliases": [
+        "evolved sign momentum"
+      ],
+      "prior": 0.0046
+    },
+    {
+      "canonical": "Nadam",
+      "aliases": [
+        "nesterov adam"
+      ],
+      "prior": 0.0046
+    },
+    {
+      "canonical": "Adamax",
+      "aliases": [],
+      "prior": 0.0037
+    },
+    {
+      "canonical": "AMSGrad",
+      "aliases": [],
+      "prior": 0.0037
+    },
+    {
+      "canonical": "Adafactor",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "LAMB",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "LARS",
+      "aliases": [
+        "layer-wise adaptive rate scaling",
+        "larc"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "FTRL",
+      "aliases": [
+        "follow the regularized leader",
+        "ftrl-proximal"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Rprop",
+      "aliases": [
+        "resilient propagation",
+        "resilient backpropagation"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Shampoo",
+      "aliases": [
+        "distributed shampoo"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "SOAP",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "K-FAC",
+      "aliases": [
+        "kronecker-factored approximate curvature"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "E-KFAC",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Sophia",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "SAM",
+      "aliases": [
+        "sharpness aware minimization"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "ASAM",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Lookahead",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "RAdam",
+      "aliases": [
+        "rectified adam"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Ranger",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "NAdamW",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "SparseAdam",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "ASGD",
+      "aliases": [
+        "averaged sgd",
+        "averaged stochastic gradient descent"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "SWA",
+      "aliases": [
+        "stochastic weight averaging"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Polyak averaging",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "AdaBelief",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "AdaBound",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "AdaMod",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "AdamP",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Yogi",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Padam",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "QHAdam",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "QHM",
+      "aliases": [
+        "quasi-hyperbolic momentum"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "AggMo",
+      "aliases": [
+        "aggregated momentum"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "NovoGrad",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "SM3",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Adan",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Prodigy",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "D-Adaptation",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "DoG",
+      "aliases": [
+        "distance over gradients"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "DoWG",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Mechanic",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Schedule-Free",
+      "aliases": [
+        "schedule free adam",
+        "schedule-free adamw",
+        "schedule free sgd"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Adam-mini",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "GaLore",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "LoMo",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "AdaLomo",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "BAdam",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "MeZO",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "CAME",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Tiger",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Amos",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "ADOPT",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Grams",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Cautious Adam",
+      "aliases": [
+        "cadamw"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "MARS",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "PSGD",
+      "aliases": [
+        "preconditioned sgd",
+        "psgd kron",
+        "kron"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Scion",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Dion",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "AdEMAMix",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "8-bit Adam",
+      "aliases": [
+        "adam8bit",
+        "adamw8bit"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "1-bit Adam",
+      "aliases": [
+        "onebit adam"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "signSGD",
+      "aliases": [
+        "sign gradient descent"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "DiffGrad",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Fromage",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Madam",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Nero",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "MADGRAD",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Apollo",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "AdaHessian",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Dual averaging",
+      "aliases": [
+        "adagrad dual averaging",
+        "adagradda"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Adai",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "AdaShift",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Noisy Adam",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Positive-negative momentum",
+      "aliases": [
+        "pnm",
+        "adapnm"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "AccSGD",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "SWATS",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "YellowFin",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "LaProp",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "SGDW",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "SGDR",
+      "aliases": [
+        "warm restarts",
+        "sgd with warm restarts"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "SGLD",
+      "aliases": [
+        "stochastic gradient langevin dynamics"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "SVRG",
+      "aliases": [
+        "stochastic variance reduced gradient"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "SAGA",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "SAG",
+      "aliases": [
+        "stochastic average gradient"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "SARAH",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "SPIDER",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "STORM",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Hogwild!",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "DiLoCo",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Local SGD",
+      "aliases": [
+        "fedavg",
+        "federated averaging"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Downpour SGD",
+      "aliases": [
+        "downpour"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Elastic averaging SGD",
+      "aliases": [
+        "easgd"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "DP-SGD",
+      "aliases": [
+        "differentially private sgd"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "GSAM",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "LookSAM",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "PCGrad",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Natural gradient descent",
+      "aliases": [
+        "natural gradient"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Newton's method",
+      "aliases": [
+        "newton",
+        "newton method",
+        "newton-raphson"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Quasi-Newton",
+      "aliases": [
+        "quasi newton method"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "BFGS",
+      "aliases": [
+        "broyden fletcher goldfarb shanno"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Gauss-Newton",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Levenberg-Marquardt",
+      "aliases": [
+        "lm"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Conjugate gradient",
+      "aliases": [
+        "conjugate gradient descent",
+        "cg"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Scaled conjugate gradient",
+      "aliases": [
+        "scg"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Hessian-free optimization",
+      "aliases": [
+        "hessian free",
+        "truncated newton"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Quickprop",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Delta-bar-delta",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Coordinate descent",
+      "aliases": [
+        "block coordinate descent"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Mirror descent",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Proximal gradient",
+      "aliases": [
+        "proximal gradient descent",
+        "proximal adagrad"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Frank-Wolfe",
+      "aliases": [
+        "conditional gradient"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "ADMM",
+      "aliases": [
+        "alternating direction method of multipliers"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Extended Kalman filter",
+      "aliases": [
+        "kalman filter",
+        "ekf"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Genetic algorithm",
+      "aliases": [
+        "genetic algorithms"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Neuroevolution",
+      "aliases": [
+        "neat"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Evolution strategies",
+      "aliases": [
+        "es",
+        "evolutionary strategies"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "CMA-ES",
+      "aliases": [
+        "covariance matrix adaptation"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Differential evolution",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Particle swarm optimization",
+      "aliases": [
+        "pso",
+        "particle swarm"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Simulated annealing",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "SPSA",
+      "aliases": [
+        "simultaneous perturbation"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Random search",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Hill climbing",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Bayes by backprop",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "VOGN",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "IVON",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Vadam",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "VeLO",
+      "aliases": [
+        "learned optimizer"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Clipped SGD",
+      "aliases": [
+        "gradient clipping"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Normalized gradient descent",
+      "aliases": [
+        "normalized sgd"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Delta rule",
+      "aliases": [
+        "perceptron rule",
+        "widrow-hoff",
+        "lms",
+        "perceptron learning rule"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "WSAM",
+      "aliases": [],
+      "prior": 0.0005
+    }
+  ],
+  "pearl": "Lion",
+  "sources": [
+    "PyTorch documentation: torch.optim",
+    "Keras documentation: Optimizers",
+    "arXiv"
+  ],
+  "funFact": "RMSProp was never published as a paper; it comes from lecture slides by Geoffrey Hinton.",
+  "retired": true
+}

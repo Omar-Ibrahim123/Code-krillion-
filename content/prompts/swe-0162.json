@@ -1,0 +1,443 @@
+{
+  "id": "swe-0162",
+  "text": "Name an esoteric programming language",
+  "category": "languages",
+  "difficulty": "hard",
+  "answerKind": "language",
+  "validationRules": "A recognized esoteric or joke programming language (esolang), including code-golf languages. Mainstream languages, markup and general-purpose languages that are merely unusual do not count.",
+  "forbidden": [
+    "esolang",
+    "esoteric",
+    "language"
+  ],
+  "seedAnswers": [
+    {
+      "canonical": "Brainfuck",
+      "aliases": [
+        "brainf*ck",
+        "brainf**k",
+        "bf",
+        "brainfsck"
+      ],
+      "prior": 0.33
+    },
+    {
+      "canonical": "Befunge",
+      "aliases": [
+        "befunge-93",
+        "befunge-98",
+        "funge-98"
+      ],
+      "prior": 0.05
+    },
+    {
+      "canonical": "Malbolge",
+      "aliases": [],
+      "prior": 0.06
+    },
+    {
+      "canonical": "Whitespace",
+      "aliases": [],
+      "prior": 0.06
+    },
+    {
+      "canonical": "INTERCAL",
+      "aliases": [
+        "compiler language with no pronounceable acronym"
+      ],
+      "prior": 0.05
+    },
+    {
+      "canonical": "LOLCODE",
+      "aliases": [],
+      "prior": 0.08
+    },
+    {
+      "canonical": "Piet",
+      "aliases": [],
+      "prior": 0.02
+    },
+    {
+      "canonical": "Shakespeare Programming Language",
+      "aliases": [
+        "spl",
+        "shakespeare"
+      ],
+      "prior": 0.02
+    },
+    {
+      "canonical": "Chef",
+      "aliases": [
+        "chef language"
+      ],
+      "prior": 0.01
+    },
+    {
+      "canonical": "Ook!",
+      "aliases": [],
+      "prior": 0.01
+    },
+    {
+      "canonical": "JSFuck",
+      "aliases": [],
+      "prior": 0.02
+    },
+    {
+      "canonical": "Unlambda",
+      "aliases": [],
+      "prior": 0.005
+    },
+    {
+      "canonical": "Rockstar",
+      "aliases": [
+        "rockstar lang"
+      ],
+      "prior": 0.01
+    },
+    {
+      "canonical": "ArnoldC",
+      "aliases": [],
+      "prior": 0.01
+    },
+    {
+      "canonical": "Emojicode",
+      "aliases": [],
+      "prior": 0.005
+    },
+    {
+      "canonical": "COW",
+      "aliases": [
+        "cow language"
+      ],
+      "prior": 0.003
+    },
+    {
+      "canonical": "FALSE",
+      "aliases": [
+        "false language"
+      ],
+      "prior": 0.002
+    },
+    {
+      "canonical": "Glass",
+      "aliases": [
+        "glass language"
+      ],
+      "prior": 0.001
+    },
+    {
+      "canonical": "Velato",
+      "aliases": [],
+      "prior": 0.002
+    },
+    {
+      "canonical": "Thue",
+      "aliases": [],
+      "prior": 0.002
+    },
+    {
+      "canonical": "Underload",
+      "aliases": [],
+      "prior": 0.002
+    },
+    {
+      "canonical": "FRACTRAN",
+      "aliases": [],
+      "prior": 0.002
+    },
+    {
+      "canonical": "Whirl",
+      "aliases": [],
+      "prior": 0.001
+    },
+    {
+      "canonical": "Chicken",
+      "aliases": [
+        "chicken language"
+      ],
+      "prior": 0.003
+    },
+    {
+      "canonical": "Deadfish",
+      "aliases": [],
+      "prior": 0.002
+    },
+    {
+      "canonical": "HQ9+",
+      "aliases": [],
+      "prior": 0.004
+    },
+    {
+      "canonical": "Hexagony",
+      "aliases": [],
+      "prior": 0.002
+    },
+    {
+      "canonical": "Folders",
+      "aliases": [
+        "folders language"
+      ],
+      "prior": 0.002
+    },
+    {
+      "canonical": "Taxi",
+      "aliases": [
+        "taxi language"
+      ],
+      "prior": 0.001
+    },
+    {
+      "canonical": "Beatnik",
+      "aliases": [],
+      "prior": 0.001
+    },
+    {
+      "canonical": "Brain-Flak",
+      "aliases": [],
+      "prior": 0.002
+    },
+    {
+      "canonical": "Lenguage",
+      "aliases": [],
+      "prior": 0.001
+    },
+    {
+      "canonical": "Unary",
+      "aliases": [
+        "unary language"
+      ],
+      "prior": 0.001
+    },
+    {
+      "canonical": "Binary lambda calculus",
+      "aliases": [
+        "blc"
+      ],
+      "prior": 0.001
+    },
+    {
+      "canonical": "Iota",
+      "aliases": [
+        "iota language"
+      ],
+      "prior": 0.001
+    },
+    {
+      "canonical": "Jot",
+      "aliases": [
+        "jot language"
+      ],
+      "prior": 0.001
+    },
+    {
+      "canonical": "Zot",
+      "aliases": [],
+      "prior": 0.001
+    },
+    {
+      "canonical": "SNUSP",
+      "aliases": [],
+      "prior": 0.001
+    },
+    {
+      "canonical": "Wierd",
+      "aliases": [],
+      "prior": 0.001
+    },
+    {
+      "canonical": "Aheui",
+      "aliases": [],
+      "prior": 0.001
+    },
+    {
+      "canonical": "Bitwise Cyclic Tag",
+      "aliases": [
+        "bct"
+      ],
+      "prior": 0.001
+    },
+    {
+      "canonical": "Boolfuck",
+      "aliases": [],
+      "prior": 0.001
+    },
+    {
+      "canonical": "Smallfuck",
+      "aliases": [],
+      "prior": 0.001
+    },
+    {
+      "canonical": "/// (Slashes)",
+      "aliases": [
+        "itflabtijtslwi"
+      ],
+      "prior": 0.001
+    },
+    {
+      "canonical": "><> (Fish)",
+      "aliases": [
+        "fish language"
+      ],
+      "prior": 0.001
+    },
+    {
+      "canonical": "GolfScript",
+      "aliases": [],
+      "prior": 0.003
+    },
+    {
+      "canonical": "CJam",
+      "aliases": [],
+      "prior": 0.002
+    },
+    {
+      "canonical": "Pyth",
+      "aliases": [],
+      "prior": 0.002
+    },
+    {
+      "canonical": "Jelly",
+      "aliases": [
+        "jelly language"
+      ],
+      "prior": 0.002
+    },
+    {
+      "canonical": "05AB1E",
+      "aliases": [
+        "osabie"
+      ],
+      "prior": 0.002
+    },
+    {
+      "canonical": "Vyxal",
+      "aliases": [],
+      "prior": 0.001
+    },
+    {
+      "canonical": "Japt",
+      "aliases": [],
+      "prior": 0.001
+    },
+    {
+      "canonical": "Husk",
+      "aliases": [
+        "husk language"
+      ],
+      "prior": 0.001
+    },
+    {
+      "canonical": "Mornington Crescent",
+      "aliases": [],
+      "prior": 0.002
+    },
+    {
+      "canonical": "Lazy K",
+      "aliases": [],
+      "prior": 0.001
+    },
+    {
+      "canonical": "Grass",
+      "aliases": [
+        "grass language"
+      ],
+      "prior": 0.001
+    },
+    {
+      "canonical": "Kipple",
+      "aliases": [],
+      "prior": 0.001
+    },
+    {
+      "canonical": "Dis",
+      "aliases": [
+        "dis language"
+      ],
+      "prior": 0.001
+    },
+    {
+      "canonical": "Emmental",
+      "aliases": [],
+      "prior": 0.001
+    },
+    {
+      "canonical": "Wenyan",
+      "aliases": [
+        "wenyan-lang"
+      ],
+      "prior": 0.002
+    },
+    {
+      "canonical": "BlooP",
+      "aliases": [
+        "floop",
+        "bloop and floop"
+      ],
+      "prior": 0.001
+    },
+    {
+      "canonical": "DreamBerd",
+      "aliases": [
+        "gulf of mexico"
+      ],
+      "prior": 0.002
+    },
+    {
+      "canonical": "TrumpScript",
+      "aliases": [],
+      "prior": 0.001
+    },
+    {
+      "canonical": "Fetlang",
+      "aliases": [],
+      "prior": 0.001
+    },
+    {
+      "canonical": "Brainloller",
+      "aliases": [],
+      "prior": 0.001
+    },
+    {
+      "canonical": "Braincopter",
+      "aliases": [],
+      "prior": 0.001
+    },
+    {
+      "canonical": "Trefunge",
+      "aliases": [],
+      "prior": 0.001
+    },
+    {
+      "canonical": "Orthagonal",
+      "aliases": [],
+      "prior": 0.001
+    },
+    {
+      "canonical": "Argh!",
+      "aliases": [],
+      "prior": 0.001
+    },
+    {
+      "canonical": "Seed",
+      "aliases": [
+        "seed language"
+      ],
+      "prior": 0.001
+    },
+    {
+      "canonical": "P′′ (P double prime)",
+      "aliases": [
+        "p prime prime",
+        "p double prime"
+      ],
+      "prior": 0.001
+    }
+  ],
+  "pearl": "Piet",
+  "sources": [
+    "Wikipedia: Esoteric programming language",
+    "esolangs.org"
+  ],
+  "funFact": "Malbolge was designed in 1998 to be nearly impossible to program; the first working program took about two years and a search algorithm.",
+  "retired": true
+}

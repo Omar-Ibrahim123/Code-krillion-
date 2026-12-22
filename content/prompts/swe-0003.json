@@ -1,0 +1,1014 @@
+{
+  "id": "swe-0003",
+  "text": "Name a Git command",
+  "category": "tools",
+  "difficulty": "medium",
+  "answerKind": "git-command",
+  "validationRules": "A Git subcommand shipped with Git (porcelain or plumbing), with or without the 'git' prefix. git lfs and gitk also count. Options, flags and aliases a user defined do not.",
+  "forbidden": [
+    "git",
+    "command",
+    "git command"
+  ],
+  "seedAnswers": [
+    {
+      "canonical": "git add",
+      "aliases": [
+        "add"
+      ],
+      "prior": 0.1528
+    },
+    {
+      "canonical": "git commit",
+      "aliases": [
+        "commit"
+      ],
+      "prior": 0.1681
+    },
+    {
+      "canonical": "git push",
+      "aliases": [
+        "push"
+      ],
+      "prior": 0.0917
+    },
+    {
+      "canonical": "git pull",
+      "aliases": [
+        "pull"
+      ],
+      "prior": 0.0611
+    },
+    {
+      "canonical": "git clone",
+      "aliases": [
+        "clone"
+      ],
+      "prior": 0.0382
+    },
+    {
+      "canonical": "git status",
+      "aliases": [
+        "status"
+      ],
+      "prior": 0.0382
+    },
+    {
+      "canonical": "git checkout",
+      "aliases": [
+        "checkout"
+      ],
+      "prior": 0.0306
+    },
+    {
+      "canonical": "git branch",
+      "aliases": [
+        "branch"
+      ],
+      "prior": 0.0229
+    },
+    {
+      "canonical": "git merge",
+      "aliases": [
+        "merge"
+      ],
+      "prior": 0.0229
+    },
+    {
+      "canonical": "git rebase",
+      "aliases": [
+        "rebase"
+      ],
+      "prior": 0.0229
+    },
+    {
+      "canonical": "git log",
+      "aliases": [
+        "log"
+      ],
+      "prior": 0.0153
+    },
+    {
+      "canonical": "git diff",
+      "aliases": [
+        "diff"
+      ],
+      "prior": 0.0115
+    },
+    {
+      "canonical": "git fetch",
+      "aliases": [
+        "fetch"
+      ],
+      "prior": 0.0115
+    },
+    {
+      "canonical": "git stash",
+      "aliases": [
+        "stash"
+      ],
+      "prior": 0.0115
+    },
+    {
+      "canonical": "git reset",
+      "aliases": [
+        "reset"
+      ],
+      "prior": 0.0115
+    },
+    {
+      "canonical": "git init",
+      "aliases": [
+        "init"
+      ],
+      "prior": 0.0115
+    },
+    {
+      "canonical": "git cherry-pick",
+      "aliases": [
+        "cherry-pick"
+      ],
+      "prior": 0.0076
+    },
+    {
+      "canonical": "git revert",
+      "aliases": [
+        "revert"
+      ],
+      "prior": 0.0046
+    },
+    {
+      "canonical": "git tag",
+      "aliases": [
+        "tag"
+      ],
+      "prior": 0.0031
+    },
+    {
+      "canonical": "git switch",
+      "aliases": [
+        "switch"
+      ],
+      "prior": 0.0031
+    },
+    {
+      "canonical": "git restore",
+      "aliases": [
+        "restore"
+      ],
+      "prior": 0.0023
+    },
+    {
+      "canonical": "git rm",
+      "aliases": [
+        "rm"
+      ],
+      "prior": 0.0023
+    },
+    {
+      "canonical": "git mv",
+      "aliases": [
+        "mv"
+      ],
+      "prior": 0.0015
+    },
+    {
+      "canonical": "git show",
+      "aliases": [
+        "show"
+      ],
+      "prior": 0.0023
+    },
+    {
+      "canonical": "git blame",
+      "aliases": [
+        "blame"
+      ],
+      "prior": 0.0046
+    },
+    {
+      "canonical": "git bisect",
+      "aliases": [
+        "bisect"
+      ],
+      "prior": 0.0038
+    },
+    {
+      "canonical": "git reflog",
+      "aliases": [
+        "reflog"
+      ],
+      "prior": 0.0031
+    },
+    {
+      "canonical": "git remote",
+      "aliases": [
+        "remote"
+      ],
+      "prior": 0.0031
+    },
+    {
+      "canonical": "git config",
+      "aliases": [
+        "config"
+      ],
+      "prior": 0.0031
+    },
+    {
+      "canonical": "git clean",
+      "aliases": [
+        "clean"
+      ],
+      "prior": 0.0015
+    },
+    {
+      "canonical": "git describe",
+      "aliases": [
+        "describe"
+      ],
+      "prior": 0.001
+    },
+    {
+      "canonical": "git grep",
+      "aliases": [
+        "grep"
+      ],
+      "prior": 0.001
+    },
+    {
+      "canonical": "git gc",
+      "aliases": [
+        "gc"
+      ],
+      "prior": 0.001
+    },
+    {
+      "canonical": "git worktree",
+      "aliases": [
+        "worktree"
+      ],
+      "prior": 0.0011
+    },
+    {
+      "canonical": "git submodule",
+      "aliases": [
+        "submodule"
+      ],
+      "prior": 0.0011
+    },
+    {
+      "canonical": "git sparse-checkout",
+      "aliases": [
+        "sparse-checkout"
+      ],
+      "prior": 0.001
+    },
+    {
+      "canonical": "git am",
+      "aliases": [
+        "am"
+      ],
+      "prior": 0.001
+    },
+    {
+      "canonical": "git apply",
+      "aliases": [
+        "apply"
+      ],
+      "prior": 0.001
+    },
+    {
+      "canonical": "git archive",
+      "aliases": [
+        "archive"
+      ],
+      "prior": 0.001
+    },
+    {
+      "canonical": "git bundle",
+      "aliases": [
+        "bundle"
+      ],
+      "prior": 0.001
+    },
+    {
+      "canonical": "git format-patch",
+      "aliases": [
+        "format-patch"
+      ],
+      "prior": 0.001
+    },
+    {
+      "canonical": "git notes",
+      "aliases": [
+        "notes"
+      ],
+      "prior": 0.001
+    },
+    {
+      "canonical": "git range-diff",
+      "aliases": [
+        "range-diff"
+      ],
+      "prior": 0.001
+    },
+    {
+      "canonical": "git shortlog",
+      "aliases": [
+        "shortlog"
+      ],
+      "prior": 0.001
+    },
+    {
+      "canonical": "git maintenance",
+      "aliases": [
+        "maintenance"
+      ],
+      "prior": 0.001
+    },
+    {
+      "canonical": "git fast-export",
+      "aliases": [
+        "fast-export"
+      ],
+      "prior": 0.001
+    },
+    {
+      "canonical": "git fast-import",
+      "aliases": [
+        "fast-import"
+      ],
+      "prior": 0.001
+    },
+    {
+      "canonical": "git filter-branch",
+      "aliases": [
+        "filter-branch"
+      ],
+      "prior": 0.001
+    },
+    {
+      "canonical": "git mergetool",
+      "aliases": [
+        "mergetool"
+      ],
+      "prior": 0.001
+    },
+    {
+      "canonical": "git pack-refs",
+      "aliases": [
+        "pack-refs"
+      ],
+      "prior": 0.001
+    },
+    {
+      "canonical": "git prune",
+      "aliases": [
+        "prune"
+      ],
+      "prior": 0.001
+    },
+    {
+      "canonical": "git repack",
+      "aliases": [
+        "repack"
+      ],
+      "prior": 0.001
+    },
+    {
+      "canonical": "git replace",
+      "aliases": [
+        "replace"
+      ],
+      "prior": 0.001
+    },
+    {
+      "canonical": "git annotate",
+      "aliases": [
+        "annotate"
+      ],
+      "prior": 0.001
+    },
+    {
+      "canonical": "git bugreport",
+      "aliases": [
+        "bugreport"
+      ],
+      "prior": 0.001
+    },
+    {
+      "canonical": "git count-objects",
+      "aliases": [
+        "count-objects"
+      ],
+      "prior": 0.001
+    },
+    {
+      "canonical": "git diagnose",
+      "aliases": [
+        "diagnose"
+      ],
+      "prior": 0.001
+    },
+    {
+      "canonical": "git difftool",
+      "aliases": [
+        "difftool"
+      ],
+      "prior": 0.001
+    },
+    {
+      "canonical": "git fsck",
+      "aliases": [
+        "fsck"
+      ],
+      "prior": 0.001
+    },
+    {
+      "canonical": "git help",
+      "aliases": [
+        "help"
+      ],
+      "prior": 0.001
+    },
+    {
+      "canonical": "git instaweb",
+      "aliases": [
+        "instaweb"
+      ],
+      "prior": 0.001
+    },
+    {
+      "canonical": "git merge-tree",
+      "aliases": [
+        "merge-tree"
+      ],
+      "prior": 0.001
+    },
+    {
+      "canonical": "git rerere",
+      "aliases": [
+        "rerere"
+      ],
+      "prior": 0.001
+    },
+    {
+      "canonical": "git show-branch",
+      "aliases": [
+        "show-branch"
+      ],
+      "prior": 0.001
+    },
+    {
+      "canonical": "git verify-commit",
+      "aliases": [
+        "verify-commit"
+      ],
+      "prior": 0.001
+    },
+    {
+      "canonical": "git verify-tag",
+      "aliases": [
+        "verify-tag"
+      ],
+      "prior": 0.001
+    },
+    {
+      "canonical": "git version",
+      "aliases": [
+        "version"
+      ],
+      "prior": 0.001
+    },
+    {
+      "canonical": "git whatchanged",
+      "aliases": [
+        "whatchanged"
+      ],
+      "prior": 0.001
+    },
+    {
+      "canonical": "git archimport",
+      "aliases": [
+        "archimport"
+      ],
+      "prior": 0.001
+    },
+    {
+      "canonical": "git cvsexportcommit",
+      "aliases": [
+        "cvsexportcommit"
+      ],
+      "prior": 0.001
+    },
+    {
+      "canonical": "git cvsimport",
+      "aliases": [
+        "cvsimport"
+      ],
+      "prior": 0.001
+    },
+    {
+      "canonical": "git cvsserver",
+      "aliases": [
+        "cvsserver"
+      ],
+      "prior": 0.001
+    },
+    {
+      "canonical": "git imap-send",
+      "aliases": [
+        "imap-send"
+      ],
+      "prior": 0.001
+    },
+    {
+      "canonical": "git p4",
+      "aliases": [
+        "p4"
+      ],
+      "prior": 0.001
+    },
+    {
+      "canonical": "git quiltimport",
+      "aliases": [
+        "quiltimport"
+      ],
+      "prior": 0.001
+    },
+    {
+      "canonical": "git request-pull",
+      "aliases": [
+        "request-pull"
+      ],
+      "prior": 0.001
+    },
+    {
+      "canonical": "git send-email",
+      "aliases": [
+        "send-email"
+      ],
+      "prior": 0.001
+    },
+    {
+      "canonical": "git svn",
+      "aliases": [
+        "svn"
+      ],
+      "prior": 0.001
+    },
+    {
+      "canonical": "git checkout-index",
+      "aliases": [
+        "checkout-index"
+      ],
+      "prior": 0.001
+    },
+    {
+      "canonical": "git commit-graph",
+      "aliases": [
+        "commit-graph"
+      ],
+      "prior": 0.001
+    },
+    {
+      "canonical": "git commit-tree",
+      "aliases": [
+        "commit-tree"
+      ],
+      "prior": 0.001
+    },
+    {
+      "canonical": "git hash-object",
+      "aliases": [
+        "hash-object"
+      ],
+      "prior": 0.001
+    },
+    {
+      "canonical": "git index-pack",
+      "aliases": [
+        "index-pack"
+      ],
+      "prior": 0.001
+    },
+    {
+      "canonical": "git merge-file",
+      "aliases": [
+        "merge-file"
+      ],
+      "prior": 0.001
+    },
+    {
+      "canonical": "git merge-index",
+      "aliases": [
+        "merge-index"
+      ],
+      "prior": 0.001
+    },
+    {
+      "canonical": "git mktag",
+      "aliases": [
+        "mktag"
+      ],
+      "prior": 0.001
+    },
+    {
+      "canonical": "git mktree",
+      "aliases": [
+        "mktree"
+      ],
+      "prior": 0.001
+    },
+    {
+      "canonical": "git multi-pack-index",
+      "aliases": [
+        "multi-pack-index"
+      ],
+      "prior": 0.001
+    },
+    {
+      "canonical": "git pack-objects",
+      "aliases": [
+        "pack-objects"
+      ],
+      "prior": 0.001
+    },
+    {
+      "canonical": "git prune-packed",
+      "aliases": [
+        "prune-packed"
+      ],
+      "prior": 0.001
+    },
+    {
+      "canonical": "git read-tree",
+      "aliases": [
+        "read-tree"
+      ],
+      "prior": 0.001
+    },
+    {
+      "canonical": "git replay",
+      "aliases": [
+        "replay"
+      ],
+      "prior": 0.001
+    },
+    {
+      "canonical": "git symbolic-ref",
+      "aliases": [
+        "symbolic-ref"
+      ],
+      "prior": 0.001
+    },
+    {
+      "canonical": "git unpack-objects",
+      "aliases": [
+        "unpack-objects"
+      ],
+      "prior": 0.001
+    },
+    {
+      "canonical": "git update-index",
+      "aliases": [
+        "update-index"
+      ],
+      "prior": 0.001
+    },
+    {
+      "canonical": "git update-ref",
+      "aliases": [
+        "update-ref"
+      ],
+      "prior": 0.001
+    },
+    {
+      "canonical": "git write-tree",
+      "aliases": [
+        "write-tree"
+      ],
+      "prior": 0.001
+    },
+    {
+      "canonical": "git cat-file",
+      "aliases": [
+        "cat-file"
+      ],
+      "prior": 0.001
+    },
+    {
+      "canonical": "git cherry",
+      "aliases": [
+        "cherry"
+      ],
+      "prior": 0.001
+    },
+    {
+      "canonical": "git diff-files",
+      "aliases": [
+        "diff-files"
+      ],
+      "prior": 0.001
+    },
+    {
+      "canonical": "git diff-index",
+      "aliases": [
+        "diff-index"
+      ],
+      "prior": 0.001
+    },
+    {
+      "canonical": "git diff-tree",
+      "aliases": [
+        "diff-tree"
+      ],
+      "prior": 0.001
+    },
+    {
+      "canonical": "git for-each-ref",
+      "aliases": [
+        "for-each-ref"
+      ],
+      "prior": 0.001
+    },
+    {
+      "canonical": "git for-each-repo",
+      "aliases": [
+        "for-each-repo"
+      ],
+      "prior": 0.001
+    },
+    {
+      "canonical": "git get-tar-commit-id",
+      "aliases": [
+        "get-tar-commit-id"
+      ],
+      "prior": 0.001
+    },
+    {
+      "canonical": "git ls-files",
+      "aliases": [
+        "ls-files"
+      ],
+      "prior": 0.001
+    },
+    {
+      "canonical": "git ls-remote",
+      "aliases": [
+        "ls-remote"
+      ],
+      "prior": 0.001
+    },
+    {
+      "canonical": "git ls-tree",
+      "aliases": [
+        "ls-tree"
+      ],
+      "prior": 0.001
+    },
+    {
+      "canonical": "git merge-base",
+      "aliases": [
+        "merge-base"
+      ],
+      "prior": 0.001
+    },
+    {
+      "canonical": "git name-rev",
+      "aliases": [
+        "name-rev"
+      ],
+      "prior": 0.001
+    },
+    {
+      "canonical": "git pack-redundant",
+      "aliases": [
+        "pack-redundant"
+      ],
+      "prior": 0.001
+    },
+    {
+      "canonical": "git rev-list",
+      "aliases": [
+        "rev-list"
+      ],
+      "prior": 0.001
+    },
+    {
+      "canonical": "git rev-parse",
+      "aliases": [
+        "rev-parse"
+      ],
+      "prior": 0.001
+    },
+    {
+      "canonical": "git show-index",
+      "aliases": [
+        "show-index"
+      ],
+      "prior": 0.001
+    },
+    {
+      "canonical": "git show-ref",
+      "aliases": [
+        "show-ref"
+      ],
+      "prior": 0.001
+    },
+    {
+      "canonical": "git unpack-file",
+      "aliases": [
+        "unpack-file"
+      ],
+      "prior": 0.001
+    },
+    {
+      "canonical": "git var",
+      "aliases": [
+        "var"
+      ],
+      "prior": 0.001
+    },
+    {
+      "canonical": "git verify-pack",
+      "aliases": [
+        "verify-pack"
+      ],
+      "prior": 0.001
+    },
+    {
+      "canonical": "git daemon",
+      "aliases": [
+        "daemon"
+      ],
+      "prior": 0.001
+    },
+    {
+      "canonical": "git fetch-pack",
+      "aliases": [
+        "fetch-pack"
+      ],
+      "prior": 0.001
+    },
+    {
+      "canonical": "git http-backend",
+      "aliases": [
+        "http-backend"
+      ],
+      "prior": 0.001
+    },
+    {
+      "canonical": "git send-pack",
+      "aliases": [
+        "send-pack"
+      ],
+      "prior": 0.001
+    },
+    {
+      "canonical": "git update-server-info",
+      "aliases": [
+        "update-server-info"
+      ],
+      "prior": 0.001
+    },
+    {
+      "canonical": "git check-attr",
+      "aliases": [
+        "check-attr"
+      ],
+      "prior": 0.001
+    },
+    {
+      "canonical": "git check-ignore",
+      "aliases": [
+        "check-ignore"
+      ],
+      "prior": 0.001
+    },
+    {
+      "canonical": "git check-mailmap",
+      "aliases": [
+        "check-mailmap"
+      ],
+      "prior": 0.001
+    },
+    {
+      "canonical": "git check-ref-format",
+      "aliases": [
+        "check-ref-format"
+      ],
+      "prior": 0.001
+    },
+    {
+      "canonical": "git column",
+      "aliases": [
+        "column"
+      ],
+      "prior": 0.001
+    },
+    {
+      "canonical": "git credential",
+      "aliases": [
+        "credential"
+      ],
+      "prior": 0.001
+    },
+    {
+      "canonical": "git fmt-merge-msg",
+      "aliases": [
+        "fmt-merge-msg"
+      ],
+      "prior": 0.001
+    },
+    {
+      "canonical": "git hook",
+      "aliases": [
+        "hook"
+      ],
+      "prior": 0.001
+    },
+    {
+      "canonical": "git interpret-trailers",
+      "aliases": [
+        "interpret-trailers"
+      ],
+      "prior": 0.001
+    },
+    {
+      "canonical": "git mailinfo",
+      "aliases": [
+        "mailinfo"
+      ],
+      "prior": 0.001
+    },
+    {
+      "canonical": "git mailsplit",
+      "aliases": [
+        "mailsplit"
+      ],
+      "prior": 0.001
+    },
+    {
+      "canonical": "git merge-one-file",
+      "aliases": [
+        "merge-one-file"
+      ],
+      "prior": 0.001
+    },
+    {
+      "canonical": "git patch-id",
+      "aliases": [
+        "patch-id"
+      ],
+      "prior": 0.001
+    },
+    {
+      "canonical": "git stripspace",
+      "aliases": [
+        "stripspace"
+      ],
+      "prior": 0.001
+    },
+    {
+      "canonical": "git gui",
+      "aliases": [
+        "gui"
+      ],
+      "prior": 0.001
+    },
+    {
+      "canonical": "git citool",
+      "aliases": [
+        "citool"
+      ],
+      "prior": 0.001
+    },
+    {
+      "canonical": "git lfs",
+      "aliases": [
+        "lfs",
+        "git large file storage"
+      ],
+      "prior": 0.001
+    },
+    {
+      "canonical": "git refs",
+      "aliases": [
+        "refs"
+      ],
+      "prior": 0.001
+    },
+    {
+      "canonical": "gitk",
+      "aliases": [],
+      "prior": 0.001
+    }
+  ],
+  "pearl": "git bisect",
+  "sources": [
+    "git-scm.com: Git reference manual"
+  ],
+  "funFact": "git bisect runs a binary search over your history to find the commit that broke things.",
+  "track": "tech"
+}

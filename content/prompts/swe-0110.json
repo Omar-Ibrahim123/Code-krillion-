@@ -1,0 +1,293 @@
+{
+  "id": "swe-0110",
+  "text": "Name a neural network activation function",
+  "category": "data-ai",
+  "difficulty": "medium",
+  "answerKind": "activation-function",
+  "validationRules": "A named activation function used in neural networks (ReLU, sigmoid, GELU, softmax), including gated variants (SwiGLU). Loss functions, optimizers and layer types (dropout, batch norm) do not count.",
+  "forbidden": [
+    "activation",
+    "function",
+    "neuron",
+    "nonlinearity"
+  ],
+  "seedAnswers": [
+    {
+      "canonical": "ReLU",
+      "aliases": [
+        "rectified linear unit",
+        "rectifier"
+      ],
+      "prior": 0.3
+    },
+    {
+      "canonical": "Sigmoid",
+      "aliases": [
+        "logistic function",
+        "logistic sigmoid",
+        "logistic"
+      ],
+      "prior": 0.18
+    },
+    {
+      "canonical": "Tanh",
+      "aliases": [
+        "hyperbolic tangent"
+      ],
+      "prior": 0.1
+    },
+    {
+      "canonical": "Softmax",
+      "aliases": [],
+      "prior": 0.06
+    },
+    {
+      "canonical": "Leaky ReLU",
+      "aliases": [
+        "LReLU",
+        "leaky rectified linear unit"
+      ],
+      "prior": 0.05
+    },
+    {
+      "canonical": "GELU",
+      "aliases": [
+        "Gaussian error linear unit"
+      ],
+      "prior": 0.03
+    },
+    {
+      "canonical": "Swish",
+      "aliases": [
+        "SiLU",
+        "sigmoid linear unit"
+      ],
+      "prior": 0.015
+    },
+    {
+      "canonical": "ELU",
+      "aliases": [
+        "exponential linear unit"
+      ],
+      "prior": 0.01
+    },
+    {
+      "canonical": "Linear",
+      "aliases": [
+        "identity",
+        "linear activation"
+      ],
+      "prior": 0.008
+    },
+    {
+      "canonical": "Step function",
+      "aliases": [
+        "binary step",
+        "Heaviside",
+        "Heaviside step function",
+        "threshold function"
+      ],
+      "prior": 0.008
+    },
+    {
+      "canonical": "Softplus",
+      "aliases": [],
+      "prior": 0.005
+    },
+    {
+      "canonical": "SELU",
+      "aliases": [
+        "scaled exponential linear unit"
+      ],
+      "prior": 0.004
+    },
+    {
+      "canonical": "PReLU",
+      "aliases": [
+        "parametric ReLU"
+      ],
+      "prior": 0.003
+    },
+    {
+      "canonical": "SwiGLU",
+      "aliases": [],
+      "prior": 0.003
+    },
+    {
+      "canonical": "Mish",
+      "aliases": [],
+      "prior": 0.002
+    },
+    {
+      "canonical": "RReLU",
+      "aliases": [
+        "randomized leaky ReLU"
+      ],
+      "prior": 0.003
+    },
+    {
+      "canonical": "CELU",
+      "aliases": [],
+      "prior": 0.003
+    },
+    {
+      "canonical": "ReLU6",
+      "aliases": [],
+      "prior": 0.003
+    },
+    {
+      "canonical": "GLU",
+      "aliases": [
+        "gated linear unit"
+      ],
+      "prior": 0.003
+    },
+    {
+      "canonical": "GeGLU",
+      "aliases": [],
+      "prior": 0.003
+    },
+    {
+      "canonical": "ReGLU",
+      "aliases": [],
+      "prior": 0.003
+    },
+    {
+      "canonical": "Hard sigmoid",
+      "aliases": [],
+      "prior": 0.003
+    },
+    {
+      "canonical": "Hard tanh",
+      "aliases": [],
+      "prior": 0.003
+    },
+    {
+      "canonical": "Hard swish",
+      "aliases": [
+        "h-swish"
+      ],
+      "prior": 0.003
+    },
+    {
+      "canonical": "QuickGELU",
+      "aliases": [],
+      "prior": 0.003
+    },
+    {
+      "canonical": "Maxout",
+      "aliases": [],
+      "prior": 0.003
+    },
+    {
+      "canonical": "Softsign",
+      "aliases": [],
+      "prior": 0.003
+    },
+    {
+      "canonical": "Gaussian",
+      "aliases": [
+        "radial basis function",
+        "RBF"
+      ],
+      "prior": 0.003
+    },
+    {
+      "canonical": "Sine",
+      "aliases": [
+        "sinusoid",
+        "SIREN",
+        "sin"
+      ],
+      "prior": 0.003
+    },
+    {
+      "canonical": "Squareplus",
+      "aliases": [],
+      "prior": 0.003
+    },
+    {
+      "canonical": "LogSigmoid",
+      "aliases": [],
+      "prior": 0.003
+    },
+    {
+      "canonical": "LogSoftmax",
+      "aliases": [],
+      "prior": 0.003
+    },
+    {
+      "canonical": "Softmin",
+      "aliases": [],
+      "prior": 0.003
+    },
+    {
+      "canonical": "Tanhshrink",
+      "aliases": [],
+      "prior": 0.003
+    },
+    {
+      "canonical": "Softshrink",
+      "aliases": [
+        "soft shrinkage"
+      ],
+      "prior": 0.003
+    },
+    {
+      "canonical": "Hardshrink",
+      "aliases": [
+        "hard shrinkage"
+      ],
+      "prior": 0.003
+    },
+    {
+      "canonical": "Bent identity",
+      "aliases": [],
+      "prior": 0.003
+    },
+    {
+      "canonical": "Arctan",
+      "aliases": [
+        "inverse tangent"
+      ],
+      "prior": 0.003
+    },
+    {
+      "canonical": "ISRU",
+      "aliases": [
+        "inverse square root unit"
+      ],
+      "prior": 0.003
+    },
+    {
+      "canonical": "ISRLU",
+      "aliases": [],
+      "prior": 0.003
+    },
+    {
+      "canonical": "Sparsemax",
+      "aliases": [],
+      "prior": 0.003
+    },
+    {
+      "canonical": "Snake",
+      "aliases": [],
+      "prior": 0.003
+    },
+    {
+      "canonical": "Sign",
+      "aliases": [
+        "signum"
+      ],
+      "prior": 0.003
+    }
+  ],
+  "pearl": "SwiGLU",
+  "sources": [
+    "Wikipedia: Activation function",
+    "Shazeer 2020: GLU Variants Improve Transformer",
+    "PyTorch docs: Non-linear activations"
+  ],
+  "funFact": "The paper behind SwiGLU attributes its success, 'as all else, to divine benevolence'.",
+  "retired": true
+}

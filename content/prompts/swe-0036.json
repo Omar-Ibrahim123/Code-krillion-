@@ -1,0 +1,1325 @@
+{
+  "id": "swe-0036",
+  "text": "Name a Python standard library module",
+  "category": "languages",
+  "difficulty": "hard",
+  "answerKind": "python-module",
+  "validationRules": "A module or package that ships with CPython, in any version, including ones since removed (cgi, imp, distutils). Third-party packages such as numpy and requests do not count.",
+  "forbidden": [
+    "module",
+    "python",
+    "library",
+    "standard library",
+    "numpy",
+    "pandas",
+    "requests",
+    "import"
+  ],
+  "seedAnswers": [
+    {
+      "canonical": "os",
+      "aliases": [
+        "os module"
+      ],
+      "prior": 0.1371
+    },
+    {
+      "canonical": "sys",
+      "aliases": [],
+      "prior": 0.1028
+    },
+    {
+      "canonical": "math",
+      "aliases": [],
+      "prior": 0.0943
+    },
+    {
+      "canonical": "random",
+      "aliases": [],
+      "prior": 0.0771
+    },
+    {
+      "canonical": "json",
+      "aliases": [],
+      "prior": 0.0686
+    },
+    {
+      "canonical": "datetime",
+      "aliases": [],
+      "prior": 0.06
+    },
+    {
+      "canonical": "re",
+      "aliases": [
+        "regex",
+        "regexp",
+        "regular expressions"
+      ],
+      "prior": 0.0428
+    },
+    {
+      "canonical": "time",
+      "aliases": [],
+      "prior": 0.0343
+    },
+    {
+      "canonical": "collections",
+      "aliases": [],
+      "prior": 0.03
+    },
+    {
+      "canonical": "itertools",
+      "aliases": [],
+      "prior": 0.0257
+    },
+    {
+      "canonical": "functools",
+      "aliases": [],
+      "prior": 0.0128
+    },
+    {
+      "canonical": "logging",
+      "aliases": [],
+      "prior": 0.0103
+    },
+    {
+      "canonical": "asyncio",
+      "aliases": [],
+      "prior": 0.0103
+    },
+    {
+      "canonical": "subprocess",
+      "aliases": [],
+      "prior": 0.0085
+    },
+    {
+      "canonical": "pathlib",
+      "aliases": [
+        "path"
+      ],
+      "prior": 0.0103
+    },
+    {
+      "canonical": "argparse",
+      "aliases": [],
+      "prior": 0.0068
+    },
+    {
+      "canonical": "threading",
+      "aliases": [],
+      "prior": 0.0068
+    },
+    {
+      "canonical": "csv",
+      "aliases": [],
+      "prior": 0.0068
+    },
+    {
+      "canonical": "typing",
+      "aliases": [],
+      "prior": 0.0051
+    },
+    {
+      "canonical": "unittest",
+      "aliases": [
+        "unittest.mock",
+        "mock"
+      ],
+      "prior": 0.0043
+    },
+    {
+      "canonical": "urllib",
+      "aliases": [
+        "urllib.request",
+        "urllib.parse",
+        "urllib.error",
+        "urllib2"
+      ],
+      "prior": 0.0034
+    },
+    {
+      "canonical": "socket",
+      "aliases": [],
+      "prior": 0.0034
+    },
+    {
+      "canonical": "string",
+      "aliases": [],
+      "prior": 0.0034
+    },
+    {
+      "canonical": "statistics",
+      "aliases": [
+        "stats"
+      ],
+      "prior": 0.0034
+    },
+    {
+      "canonical": "sqlite3",
+      "aliases": [
+        "sqlite"
+      ],
+      "prior": 0.0034
+    },
+    {
+      "canonical": "os.path",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "multiprocessing",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "concurrent.futures",
+      "aliases": [
+        "concurrent",
+        "futures"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "concurrent.interpreters",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "xml",
+      "aliases": [
+        "xml.dom",
+        "xml.dom.minidom",
+        "minidom"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "xml.etree.ElementTree",
+      "aliases": [
+        "elementtree",
+        "etree",
+        "xml.etree"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "xml.sax",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "http",
+      "aliases": [
+        "http.server",
+        "http.client",
+        "httplib",
+        "simplehttpserver"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "http.cookies",
+      "aliases": [
+        "http.cookiejar",
+        "cookielib"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "html",
+      "aliases": [
+        "html.parser",
+        "html.entities"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "email",
+      "aliases": [
+        "email.message",
+        "email.mime"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "importlib",
+      "aliases": [
+        "importlib.metadata",
+        "importlib.resources"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "collections.abc",
+      "aliases": [
+        "abc collections"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "curses",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "tkinter",
+      "aliases": [
+        "tk",
+        "tkinter.ttk",
+        "ttk"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "logging.handlers",
+      "aliases": [
+        "logging.config"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "wsgiref",
+      "aliases": [
+        "wsgi"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "dbm",
+      "aliases": [
+        "gdbm"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "configparser",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "contextlib",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "dataclasses",
+      "aliases": [
+        "dataclass"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "pickle",
+      "aliases": [
+        "cpickle"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "io",
+      "aliases": [
+        "stringio",
+        "bytesio"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "zoneinfo",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "tomllib",
+      "aliases": [
+        "toml"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "encodings",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "ctypes",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "json.tool",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "antigravity",
+      "aliases": [
+        "import antigravity"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "this",
+      "aliases": [
+        "import this",
+        "zen of python"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "__future__",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "__main__",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "builtins",
+      "aliases": [
+        "builtin"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "_thread",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "annotationlib",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "compression",
+      "aliases": [
+        "compression.zstd",
+        "zstd"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "string.templatelib",
+      "aliases": [
+        "templatelib"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "profiling",
+      "aliases": [
+        "profiling.sampling"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "venv",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "queue",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "abc",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "array",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "ast",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "atexit",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "base64",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "bdb",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "binascii",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "bisect",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "bz2",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "calendar",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "cmath",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "cmd",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "code",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "codecs",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "codeop",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "colorsys",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "compileall",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "contextvars",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "copy",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "copyreg",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "cProfile",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "profile",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "decimal",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "difflib",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "dis",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "doctest",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "ensurepip",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "enum",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "errno",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "faulthandler",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "fcntl",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "filecmp",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "fileinput",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "fnmatch",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "fractions",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "ftplib",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "gc",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "getopt",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "getpass",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "gettext",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "glob",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "graphlib",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "grp",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "gzip",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "hashlib",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "heapq",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "hmac",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "idlelib",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "imaplib",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "inspect",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "ipaddress",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "keyword",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "linecache",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "locale",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "lzma",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "mailbox",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "marshal",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "mimetypes",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "mmap",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "modulefinder",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "msvcrt",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "netrc",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "ntpath",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "nturl2path",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "numbers",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "opcode",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "operator",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "optparse",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "pdb",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "pickletools",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "pkgutil",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "platform",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "plistlib",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "poplib",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "posix",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "posixpath",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "pprint",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "pstats",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "pty",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "pwd",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "py_compile",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "pyclbr",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "pydoc",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "pyexpat",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "quopri",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "readline",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "reprlib",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "resource",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "rlcompleter",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "runpy",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "sched",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "secrets",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "select",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "selectors",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "shelve",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "shlex",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "shutil",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "signal",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "site",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "smtplib",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "socketserver",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "sre_parse",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "sre_compile",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "ssl",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "stat",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "stringprep",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "struct",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "symtable",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "sysconfig",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "syslog",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "tabnanny",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "tarfile",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "tempfile",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "termios",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "test",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "textwrap",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "timeit",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "token",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "tokenize",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "trace",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "traceback",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "tracemalloc",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "tty",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "turtle",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "turtledemo",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "types",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "unicodedata",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "uuid",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "warnings",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "wave",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "weakref",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "webbrowser",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "winreg",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "winsound",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "xmlrpc",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "zipapp",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "zipfile",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "zipimport",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "zlib",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "aifc",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "asynchat",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "asyncore",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "audioop",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "binhex",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "cgi",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "cgitb",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "chunk",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "commands",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "crypt",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "distutils",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "formatter",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "imghdr",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "imp",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "lib2to3",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "macpath",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "mailcap",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "md5",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "msilib",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "nis",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "nntplib",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "ossaudiodev",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "parser",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "pipes",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "sets",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "sha",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "smtpd",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "sndhdr",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "spwd",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "sunau",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "symbol",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "telnetlib",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "uu",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "xdrlib",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "dummy_threading",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "user",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "new",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "exceptions",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "anydbm",
+      "aliases": [],
+      "prior": 0.0004
+    }
+  ],
+  "pearl": "antigravity",
+  "sources": [
+    "Python documentation: Python Module Index",
+    "PEP 594"
+  ],
+  "funFact": "Running import antigravity opens an xkcd comic in your web browser.",
+  "retired": true
+}

@@ -1,0 +1,1545 @@
+{
+  "id": "swe-0028",
+  "text": "Name a game engine",
+  "category": "tools",
+  "difficulty": "hard",
+  "answerKind": "game-engine",
+  "validationRules": "Software for building video games: a commercial, open-source or in-house engine, or a game framework or library commonly called one. Games themselves count only where the engine shares the name.",
+  "forbidden": [
+    "engine",
+    "game",
+    "game engine",
+    "games"
+  ],
+  "seedAnswers": [
+    {
+      "canonical": "Unity",
+      "aliases": [
+        "unity engine",
+        "unity3d",
+        "unity 2d",
+        "unity 6"
+      ],
+      "prior": 0.2593
+    },
+    {
+      "canonical": "Unreal Engine",
+      "aliases": [
+        "unreal",
+        "ue",
+        "ue4",
+        "ue5",
+        "unreal engine 5",
+        "unreal engine 4",
+        "unreal 5",
+        "ue3",
+        "udk",
+        "unreal engine 3"
+      ],
+      "prior": 0.2222
+    },
+    {
+      "canonical": "Godot",
+      "aliases": [
+        "godot engine",
+        "godot 4"
+      ],
+      "prior": 0.1296
+    },
+    {
+      "canonical": "GameMaker",
+      "aliases": [
+        "gamemaker studio",
+        "gms2",
+        "gamemaker studio 2",
+        "gms",
+        "yoyo games"
+      ],
+      "prior": 0.037
+    },
+    {
+      "canonical": "Source",
+      "aliases": [
+        "source engine",
+        "valve source",
+        "source 1"
+      ],
+      "prior": 0.0185
+    },
+    {
+      "canonical": "Source 2",
+      "aliases": [
+        "source 2 engine"
+      ],
+      "prior": 0.0093
+    },
+    {
+      "canonical": "CryEngine",
+      "aliases": [
+        "cryengine 3"
+      ],
+      "prior": 0.0185
+    },
+    {
+      "canonical": "Frostbite",
+      "aliases": [
+        "frostbite engine"
+      ],
+      "prior": 0.0139
+    },
+    {
+      "canonical": "RPG Maker",
+      "aliases": [
+        "rpg maker mv",
+        "rpg maker mz",
+        "rpg maker vx",
+        "rpg maker vx ace",
+        "rpg maker xp",
+        "rpg maker 2003"
+      ],
+      "prior": 0.0111
+    },
+    {
+      "canonical": "Roblox",
+      "aliases": [
+        "roblox studio",
+        "roblox engine"
+      ],
+      "prior": 0.0111
+    },
+    {
+      "canonical": "Phaser",
+      "aliases": [
+        "phaser js",
+        "phaser 3"
+      ],
+      "prior": 0.0093
+    },
+    {
+      "canonical": "Pygame",
+      "aliases": [
+        "pygame ce"
+      ],
+      "prior": 0.0093
+    },
+    {
+      "canonical": "id Tech",
+      "aliases": [
+        "id tech engine",
+        "id tech 7",
+        "id tech 3",
+        "id tech 4",
+        "id tech 5",
+        "id tech 6",
+        "id tech 1",
+        "id tech 2",
+        "id tech 8"
+      ],
+      "prior": 0.0074
+    },
+    {
+      "canonical": "Scratch",
+      "aliases": [],
+      "prior": 0.0037
+    },
+    {
+      "canonical": "Bevy",
+      "aliases": [
+        "bevy engine"
+      ],
+      "prior": 0.0056
+    },
+    {
+      "canonical": "Construct",
+      "aliases": [
+        "construct 3",
+        "construct 2"
+      ],
+      "prior": 0.0037
+    },
+    {
+      "canonical": "LÖVE",
+      "aliases": [
+        "love",
+        "love2d",
+        "löve2d"
+      ],
+      "prior": 0.0037
+    },
+    {
+      "canonical": "Unreal Engine 1",
+      "aliases": [
+        "unreal engine 2",
+        "ue1",
+        "ue2"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Doom engine",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Quake engine",
+      "aliases": [
+        "quake",
+        "quake 3 engine",
+        "quake 2 engine",
+        "darkplaces",
+        "ioquake3",
+        "quakespasm"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "GoldSrc",
+      "aliases": [
+        "gold source"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Build engine",
+      "aliases": [
+        "build",
+        "ken silverman build"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "RAGE",
+      "aliases": [
+        "rockstar advanced game engine",
+        "rage engine",
+        "rockstar engine",
+        "rage game engine"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "RenderWare",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Decima",
+      "aliases": [
+        "decima engine"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "RE Engine",
+      "aliases": [
+        "re",
+        "resident evil engine",
+        "capcom re engine"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "MT Framework",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Fox Engine",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Creation Engine",
+      "aliases": [
+        "creation",
+        "creation engine 2",
+        "creation kit"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Gamebryo",
+      "aliases": [
+        "netimmerse"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Anvil",
+      "aliases": [
+        "anvilnext",
+        "anvil engine",
+        "scimitar"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Snowdrop",
+      "aliases": [
+        "snowdrop engine"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Dunia",
+      "aliases": [
+        "dunia engine",
+        "dunia 2"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Disrupt",
+      "aliases": [
+        "disrupt engine"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "UbiArt Framework",
+      "aliases": [
+        "ubiart"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "REDengine",
+      "aliases": [
+        "redengine 4",
+        "redengine 3"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "IW engine",
+      "aliases": [
+        "iw",
+        "infinity ward engine",
+        "call of duty engine"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Northlight",
+      "aliases": [
+        "northlight engine"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Glacier",
+      "aliases": [
+        "glacier engine",
+        "glacier 2"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Void Engine",
+      "aliases": [
+        "void"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Unigine",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Lumberyard",
+      "aliases": [
+        "amazon lumberyard"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Open 3D Engine",
+      "aliases": [
+        "o3de",
+        "o3d",
+        "open 3d"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Torque",
+      "aliases": [
+        "torque 3d",
+        "torque game engine",
+        "torque 2d"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Cocos2d",
+      "aliases": [
+        "cocos",
+        "cocos creator",
+        "cocos2d x"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "libGDX",
+      "aliases": [
+        "gdx"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "MonoGame",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "XNA",
+      "aliases": [
+        "microsoft xna",
+        "xna framework",
+        "fna"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "SDL",
+      "aliases": [
+        "sdl2",
+        "simple directmedia layer",
+        "sdl3"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "SFML",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "raylib",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Allegro",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Defold",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "GDevelop",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Stencyl",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Clickteam Fusion",
+      "aliases": [
+        "clickteam",
+        "multimedia fusion",
+        "clickteam fusion 2 5",
+        "mmf2",
+        "the games factory",
+        "klik and play"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Solar2D",
+      "aliases": [
+        "corona",
+        "corona sdk",
+        "corona engine"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Ren'Py",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Twine",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Ink",
+      "aliases": [
+        "inky"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Adventure Game Studio",
+      "aliases": [
+        "ags"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Visionaire Studio",
+      "aliases": [
+        "visionaire"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "SCUMM",
+      "aliases": [
+        "scumm engine"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "ScummVM",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Z-machine",
+      "aliases": [
+        "infocom z machine"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Inform",
+      "aliases": [
+        "inform 7"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "TADS",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Sierra AGI",
+      "aliases": [
+        "adventure game interpreter",
+        "agi"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Sierra SCI",
+      "aliases": [
+        "sierra creative interpreter",
+        "sci"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Bitsy",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "PICO-8",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "TIC-80",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Pyxel",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "PuzzleScript",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Three.js",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Babylon.js",
+      "aliases": [
+        "babylon"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "PlayCanvas",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "PixiJS",
+      "aliases": [
+        "pixi"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Kaboom",
+      "aliases": [
+        "kaboom js",
+        "kaplay"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Excalibur",
+      "aliases": [
+        "excalibur js"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "melonJS",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Impact",
+      "aliases": [
+        "impactjs"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Crafty",
+      "aliases": [
+        "crafty js"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "A-Frame",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Kontra",
+      "aliases": [
+        "kontra js"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "LittleJS",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Ct.js",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Panda3D",
+      "aliases": [
+        "panda"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Ursina",
+      "aliases": [
+        "ursina engine"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Arcade",
+      "aliases": [
+        "python arcade"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Pyglet",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Cocos2d-Python",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "jMonkeyEngine",
+      "aliases": [
+        "jmonkey",
+        "jme"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "LWJGL",
+      "aliases": [
+        "lightweight java game library"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Slick2D",
+      "aliases": [
+        "slick"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Greenfoot",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Amethyst",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Fyrox",
+      "aliases": [
+        "rg3d"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Macroquad",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "ggez",
+      "aliases": [
+        "good game easily"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Piston",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Ebitengine",
+      "aliases": [
+        "ebiten"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Flax",
+      "aliases": [
+        "flax engine"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Stride",
+      "aliases": [
+        "xenko",
+        "paradox engine",
+        "stride3d"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Evergine",
+      "aliases": [
+        "wave engine"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Banshee",
+      "aliases": [
+        "bsf"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "NeoAxis",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Heaps",
+      "aliases": [
+        "heaps io"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "HaxeFlixel",
+      "aliases": [
+        "flixel"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "OpenFL",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Kha",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Armory",
+      "aliases": [
+        "armory3d"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Blender Game Engine",
+      "aliases": [
+        "bge",
+        "upbge",
+        "blender"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "OGRE",
+      "aliases": [
+        "ogre3d"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Irrlicht",
+      "aliases": [
+        "irrlicht engine"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Crystal Space",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Horde3D",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "The Forge",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Redot",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Leadwerks",
+      "aliases": [
+        "ultra engine"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "3D GameStudio",
+      "aliases": [
+        "gamestudio",
+        "acknex",
+        "a8"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "S2Engine",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Esenthel",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Blitz3D",
+      "aliases": [
+        "blitz basic",
+        "blitzmax"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "DarkBASIC",
+      "aliases": [
+        "darkbasic pro"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "AppGameKit",
+      "aliases": [
+        "agk"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "GameGuru",
+      "aliases": [
+        "fps creator",
+        "fpsc"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "FPS Maker",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Buildbox",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Felgo",
+      "aliases": [
+        "v play"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "GameSalad",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Flowlab",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Core",
+      "aliases": [
+        "core games",
+        "manticore"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Dreams",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "UEFN",
+      "aliases": [
+        "unreal editor for fortnite",
+        "fortnite creative"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Shiva",
+      "aliases": [
+        "shiva3d"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Vision Engine",
+      "aliases": [
+        "havok vision",
+        "trinigy"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "HeroEngine",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "BigWorld",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Infinity Engine",
+      "aliases": [
+        "infinity"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Aurora Engine",
+      "aliases": [
+        "aurora"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Odyssey Engine",
+      "aliases": [
+        "odyssey"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Eclipse Engine",
+      "aliases": [
+        "eclipse"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Jade engine",
+      "aliases": [
+        "jade"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "LithTech",
+      "aliases": [
+        "jupiter ex"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Serious Engine",
+      "aliases": [
+        "serious"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "X-Ray",
+      "aliases": [
+        "x ray engine"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "4A Engine",
+      "aliases": [
+        "4a"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Chrome Engine",
+      "aliases": [
+        "c engine",
+        "dying light engine"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Dawn Engine",
+      "aliases": [
+        "dawn"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Foundation",
+      "aliases": [
+        "foundation engine"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Crystal Engine",
+      "aliases": [
+        "cdc",
+        "crystal dynamics engine"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Horizon Engine",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Luminous Engine",
+      "aliases": [
+        "luminous",
+        "luminous studio"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Crystal Tools",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Dragon Engine",
+      "aliases": [
+        "dragon"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Hedgehog Engine",
+      "aliases": [
+        "hedgehog"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Phyre Engine",
+      "aliases": [
+        "phyre"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Enfusion",
+      "aliases": [
+        "enfusion engine",
+        "real virtuality"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Clausewitz",
+      "aliases": [
+        "clausewitz engine",
+        "paradox clausewitz",
+        "jomini"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Essence Engine",
+      "aliases": [
+        "essence"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "SAGE",
+      "aliases": [
+        "sage engine",
+        "strategy action game engine",
+        "w3d",
+        "westwood 3d"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Warscape",
+      "aliases": [
+        "warscape engine",
+        "tw engine"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "GEM",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Spring",
+      "aliases": [
+        "spring rts",
+        "recoil"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "OpenRA",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Titan engine",
+      "aliases": [
+        "titan"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Diesel",
+      "aliases": [
+        "diesel engine"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Stingray",
+      "aliases": [
+        "bitsquid",
+        "autodesk stingray"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Divinity Engine",
+      "aliases": [
+        "divinity"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Nebula",
+      "aliases": [
+        "nebula device"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Freescape",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Filmation",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Voxel Space",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Jedi",
+      "aliases": [
+        "jedi engine"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Dark Engine",
+      "aliases": [
+        "dark"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Gamebryo LightSpeed",
+      "aliases": [
+        "lightspeed"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Asura",
+      "aliases": [
+        "asura engine"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Slipspace Engine",
+      "aliases": [
+        "slipspace",
+        "blam",
+        "blam engine"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "ForzaTech",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "EGO Engine",
+      "aliases": [
+        "ego",
+        "neon"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Madness Engine",
+      "aliases": [
+        "madness"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Ignite",
+      "aliases": [
+        "ea ignite"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Prism3D",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "SpriteKit",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "SceneKit",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "RealityKit",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "MUGEN",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Ikemen GO",
+      "aliases": [
+        "ikemen"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "OpenBOR",
+      "aliases": [
+        "beats of rage"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "ZZT",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Game Boy Studio",
+      "aliases": [
+        "gb studio"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "NESmaker",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Wintermute",
+      "aliases": [
+        "wintermute engine"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Wolf RPG Editor",
+      "aliases": [
+        "wolf rpg"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "KiriKiri",
+      "aliases": [
+        "kirikiri2",
+        "krkr"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "NScripter",
+      "aliases": [
+        "onscripter"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "TyranoBuilder",
+      "aliases": [
+        "tyrano",
+        "tyranoscript"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Naninovel",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Fungus",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Minetest",
+      "aliases": [
+        "luanti"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Fancade",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "RPG in a Box",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Smile Game Builder",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "MicroStudio",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Castle Game Engine",
+      "aliases": [
+        "castle"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Oxygine",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Starling",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Marmalade",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "MOAI",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Gideros",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Polycode",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Cafu",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Urho3D",
+      "aliases": [
+        "urho",
+        "u3d"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Atomic Game Engine",
+      "aliases": [
+        "atomic"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Wicked Engine",
+      "aliases": [
+        "wicked"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Hazel",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Overload",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Spartan Engine",
+      "aliases": [
+        "spartan"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Lumix Engine",
+      "aliases": [
+        "lumix"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "GamePlay3D",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Turbulenz",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Superpowers",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Verge3D",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Wonderland Engine",
+      "aliases": [
+        "wonderland"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Needle Engine",
+      "aliases": [
+        "needle"
+      ],
+      "prior": 0.0005
+    }
+  ],
+  "pearl": "ScummVM",
+  "sources": [
+    "Wikipedia: List of game engines"
+  ],
+  "funFact": "Doom was released in 1993, and its engine source code followed in 1997.",
+  "track": "tech"
+}

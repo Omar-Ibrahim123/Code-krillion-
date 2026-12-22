@@ -1,0 +1,499 @@
+{
+  "id": "swe-0004",
+  "text": "Name a data structure",
+  "category": "cs-basics",
+  "difficulty": "easy",
+  "answerKind": "data-structure",
+  "validationRules": "A recognized data structure or abstract data type, including named tree, heap, list and probabilistic variants. Algorithms, primitive types and generic words do not count.",
+  "forbidden": [
+    "data structure",
+    "structure",
+    "data",
+    "ds"
+  ],
+  "seedAnswers": [
+    {
+      "canonical": "Array",
+      "aliases": [],
+      "prior": 0.17
+    },
+    {
+      "canonical": "Linked list",
+      "aliases": [
+        "singly linked list"
+      ],
+      "prior": 0.1228
+    },
+    {
+      "canonical": "Stack",
+      "aliases": [],
+      "prior": 0.085
+    },
+    {
+      "canonical": "Queue",
+      "aliases": [],
+      "prior": 0.0661
+    },
+    {
+      "canonical": "Hash table",
+      "aliases": [
+        "hash map"
+      ],
+      "prior": 0.0944
+    },
+    {
+      "canonical": "Binary tree",
+      "aliases": [],
+      "prior": 0.0283
+    },
+    {
+      "canonical": "Binary search tree",
+      "aliases": [
+        "BST"
+      ],
+      "prior": 0.0283
+    },
+    {
+      "canonical": "Tree",
+      "aliases": [],
+      "prior": 0.0283
+    },
+    {
+      "canonical": "Graph",
+      "aliases": [],
+      "prior": 0.0283
+    },
+    {
+      "canonical": "Heap",
+      "aliases": [
+        "binary heap",
+        "min-heap",
+        "max-heap"
+      ],
+      "prior": 0.0283
+    },
+    {
+      "canonical": "Trie",
+      "aliases": [
+        "prefix tree",
+        "digital tree"
+      ],
+      "prior": 0.0189
+    },
+    {
+      "canonical": "Set",
+      "aliases": [],
+      "prior": 0.0094
+    },
+    {
+      "canonical": "Associative array",
+      "aliases": [
+        "dictionary",
+        "dict",
+        "map",
+        "symbol table"
+      ],
+      "prior": 0.0189
+    },
+    {
+      "canonical": "Priority queue",
+      "aliases": [],
+      "prior": 0.0094
+    },
+    {
+      "canonical": "Doubly linked list",
+      "aliases": [],
+      "prior": 0.0113
+    },
+    {
+      "canonical": "Circular linked list",
+      "aliases": [],
+      "prior": 0.0028
+    },
+    {
+      "canonical": "Deque",
+      "aliases": [
+        "double-ended queue"
+      ],
+      "prior": 0.0057
+    },
+    {
+      "canonical": "Circular buffer",
+      "aliases": [
+        "ring buffer",
+        "circular queue",
+        "cyclic buffer"
+      ],
+      "prior": 0.0047
+    },
+    {
+      "canonical": "Dynamic array",
+      "aliases": [
+        "ArrayList",
+        "vector",
+        "resizable array",
+        "growable array"
+      ],
+      "prior": 0.0076
+    },
+    {
+      "canonical": "Skip list",
+      "aliases": [],
+      "prior": 0.0038
+    },
+    {
+      "canonical": "AVL tree",
+      "aliases": [],
+      "prior": 0.0057
+    },
+    {
+      "canonical": "Red-black tree",
+      "aliases": [
+        "RB tree"
+      ],
+      "prior": 0.0057
+    },
+    {
+      "canonical": "B-tree",
+      "aliases": [
+        "B plus tree"
+      ],
+      "prior": 0.0085
+    },
+    {
+      "canonical": "Segment tree",
+      "aliases": [],
+      "prior": 0.0028
+    },
+    {
+      "canonical": "Fenwick tree",
+      "aliases": [
+        "binary indexed tree"
+      ],
+      "prior": 0.0019
+    },
+    {
+      "canonical": "Disjoint-set",
+      "aliases": [
+        "union-find",
+        "disjoint set union",
+        "DSU",
+        "merge-find set"
+      ],
+      "prior": 0.0038
+    },
+    {
+      "canonical": "Bloom filter",
+      "aliases": [],
+      "prior": 0.0057
+    },
+    {
+      "canonical": "Suffix tree",
+      "aliases": [],
+      "prior": 0.0019
+    },
+    {
+      "canonical": "Suffix array",
+      "aliases": [],
+      "prior": 0.001
+    },
+    {
+      "canonical": "Radix tree",
+      "aliases": [
+        "Patricia trie",
+        "compact prefix tree",
+        "compressed trie"
+      ],
+      "prior": 0.001
+    },
+    {
+      "canonical": "Splay tree",
+      "aliases": [],
+      "prior": 0.0019
+    },
+    {
+      "canonical": "Treap",
+      "aliases": [],
+      "prior": 0.001
+    },
+    {
+      "canonical": "K-d tree",
+      "aliases": [
+        "k-dimensional tree"
+      ],
+      "prior": 0.001
+    },
+    {
+      "canonical": "Quadtree",
+      "aliases": [],
+      "prior": 0.0014
+    },
+    {
+      "canonical": "Octree",
+      "aliases": [],
+      "prior": 0.001
+    },
+    {
+      "canonical": "R-tree",
+      "aliases": [],
+      "prior": 0.001
+    },
+    {
+      "canonical": "Interval tree",
+      "aliases": [],
+      "prior": 0.001
+    },
+    {
+      "canonical": "Binomial heap",
+      "aliases": [],
+      "prior": 0.001
+    },
+    {
+      "canonical": "Fibonacci heap",
+      "aliases": [],
+      "prior": 0.001
+    },
+    {
+      "canonical": "Pairing heap",
+      "aliases": [],
+      "prior": 0.001
+    },
+    {
+      "canonical": "Min-max heap",
+      "aliases": [],
+      "prior": 0.001
+    },
+    {
+      "canonical": "D-ary heap",
+      "aliases": [],
+      "prior": 0.001
+    },
+    {
+      "canonical": "Leftist heap",
+      "aliases": [],
+      "prior": 0.001
+    },
+    {
+      "canonical": "Skew heap",
+      "aliases": [],
+      "prior": 0.001
+    },
+    {
+      "canonical": "Matrix",
+      "aliases": [
+        "2D array",
+        "two-dimensional array",
+        "multidimensional array"
+      ],
+      "prior": 0.0038
+    },
+    {
+      "canonical": "Sparse matrix",
+      "aliases": [],
+      "prior": 0.001
+    },
+    {
+      "canonical": "Bit array",
+      "aliases": [
+        "bitset",
+        "bitmap",
+        "bit vector"
+      ],
+      "prior": 0.0019
+    },
+    {
+      "canonical": "Tuple",
+      "aliases": [],
+      "prior": 0.0028
+    },
+    {
+      "canonical": "Struct",
+      "aliases": [
+        "record"
+      ],
+      "prior": 0.0028
+    },
+    {
+      "canonical": "Tagged union",
+      "aliases": [
+        "sum type",
+        "variant",
+        "discriminated union"
+      ],
+      "prior": 0.001
+    },
+    {
+      "canonical": "Multiset",
+      "aliases": [
+        "bag"
+      ],
+      "prior": 0.001
+    },
+    {
+      "canonical": "Multimap",
+      "aliases": [],
+      "prior": 0.001
+    },
+    {
+      "canonical": "Sorted set",
+      "aliases": [
+        "ordered set"
+      ],
+      "prior": 0.001
+    },
+    {
+      "canonical": "Rope",
+      "aliases": [],
+      "prior": 0.001
+    },
+    {
+      "canonical": "Gap buffer",
+      "aliases": [],
+      "prior": 0.001
+    },
+    {
+      "canonical": "Piece table",
+      "aliases": [],
+      "prior": 0.001
+    },
+    {
+      "canonical": "Directed acyclic graph",
+      "aliases": [
+        "DAG"
+      ],
+      "prior": 0.0019
+    },
+    {
+      "canonical": "Adjacency list",
+      "aliases": [],
+      "prior": 0.001
+    },
+    {
+      "canonical": "Adjacency matrix",
+      "aliases": [],
+      "prior": 0.001
+    },
+    {
+      "canonical": "Hash set",
+      "aliases": [],
+      "prior": 0.0019
+    },
+    {
+      "canonical": "Count-min sketch",
+      "aliases": [],
+      "prior": 0.001
+    },
+    {
+      "canonical": "HyperLogLog",
+      "aliases": [],
+      "prior": 0.001
+    },
+    {
+      "canonical": "Cuckoo filter",
+      "aliases": [],
+      "prior": 0.001
+    },
+    {
+      "canonical": "Merkle tree",
+      "aliases": [
+        "hash tree"
+      ],
+      "prior": 0.001
+    },
+    {
+      "canonical": "Van Emde Boas tree",
+      "aliases": [
+        "vEB tree"
+      ],
+      "prior": 0.001
+    },
+    {
+      "canonical": "Scapegoat tree",
+      "aliases": [],
+      "prior": 0.001
+    },
+    {
+      "canonical": "2-3 tree",
+      "aliases": [
+        "two-three tree"
+      ],
+      "prior": 0.001
+    },
+    {
+      "canonical": "2-3-4 tree",
+      "aliases": [],
+      "prior": 0.001
+    },
+    {
+      "canonical": "AA tree",
+      "aliases": [],
+      "prior": 0.001
+    },
+    {
+      "canonical": "Cartesian tree",
+      "aliases": [],
+      "prior": 0.001
+    },
+    {
+      "canonical": "Zipper",
+      "aliases": [],
+      "prior": 0.001
+    },
+    {
+      "canonical": "Finger tree",
+      "aliases": [],
+      "prior": 0.001
+    },
+    {
+      "canonical": "Unrolled linked list",
+      "aliases": [],
+      "prior": 0.001
+    },
+    {
+      "canonical": "XOR linked list",
+      "aliases": [],
+      "prior": 0.001
+    },
+    {
+      "canonical": "Self-organizing list",
+      "aliases": [],
+      "prior": 0.001
+    },
+    {
+      "canonical": "List",
+      "aliases": [],
+      "prior": 0.0057
+    },
+    {
+      "canonical": "String",
+      "aliases": [],
+      "prior": 0.0019
+    },
+    {
+      "canonical": "Persistent data structure",
+      "aliases": [
+        "persistent vector",
+        "immutable list"
+      ],
+      "prior": 0.001
+    },
+    {
+      "canonical": "Hash array mapped trie",
+      "aliases": [
+        "HAMT"
+      ],
+      "prior": 0.001
+    },
+    {
+      "canonical": "Tensor",
+      "aliases": [],
+      "prior": 0.001
+    }
+  ],
+  "pearl": "Rope",
+  "sources": [
+    "Wikipedia: List of data structures"
+  ],
+  "funFact": "Ropes store long strings as trees, so editors can insert into the middle of a huge file cheaply.",
+  "track": "dsa"
+}

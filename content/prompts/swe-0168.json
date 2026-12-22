@@ -1,0 +1,1231 @@
+{
+  "id": "swe-0168",
+  "text": "Name an NP-hard problem: easy to describe, too slow to solve perfectly",
+  "category": "cs-basics",
+  "difficulty": "hard",
+  "answerKind": "problem",
+  "validationRules": "A named computational problem known to be NP-hard or NP-complete, in its decision or optimisation form. Harder problems that are also NP-hard (halting problem, TQBF) and puzzles or games proved NP-hard in generalised form count. Problems in P (shortest path, 2-SAT) and problems not known to be NP-hard (integer factorisation, graph isomorphism) do not.",
+  "forbidden": [
+    "np",
+    "np complete",
+    "np hard",
+    "p vs np",
+    "problem",
+    "factoring",
+    "integer factorization",
+    "graph isomorphism",
+    "2-sat",
+    "shortest path"
+  ],
+  "seedAnswers": [
+    {
+      "canonical": "Travelling salesman problem",
+      "aliases": [
+        "tsp",
+        "traveling salesman",
+        "travelling salesman",
+        "traveling salesperson",
+        "travelling salesperson",
+        "traveling salesman problem",
+        "salesman problem"
+      ],
+      "prior": 0.2615
+    },
+    {
+      "canonical": "Knapsack problem",
+      "aliases": [
+        "knapsack",
+        "0-1 knapsack",
+        "backpack problem",
+        "bounded knapsack",
+        "unbounded knapsack"
+      ],
+      "prior": 0.1121
+    },
+    {
+      "canonical": "Boolean satisfiability",
+      "aliases": [
+        "sat",
+        "satisfiability",
+        "boolean satisfiability problem",
+        "sat problem",
+        "circuit sat",
+        "circuit satisfiability",
+        "cnf sat"
+      ],
+      "prior": 0.0934
+    },
+    {
+      "canonical": "3-SAT",
+      "aliases": [
+        "three sat",
+        "3 satisfiability",
+        "3cnf sat"
+      ],
+      "prior": 0.056
+    },
+    {
+      "canonical": "Graph coloring",
+      "aliases": [
+        "graph colouring",
+        "vertex coloring",
+        "chromatic number",
+        "3-coloring",
+        "k-coloring",
+        "3-colouring",
+        "3-colorability",
+        "map coloring",
+        "coloring"
+      ],
+      "prior": 0.056
+    },
+    {
+      "canonical": "Clique problem",
+      "aliases": [
+        "clique",
+        "max clique",
+        "maximum clique",
+        "k-clique"
+      ],
+      "prior": 0.0467
+    },
+    {
+      "canonical": "Vertex cover",
+      "aliases": [
+        "minimum vertex cover",
+        "min vertex cover",
+        "node cover"
+      ],
+      "prior": 0.0374
+    },
+    {
+      "canonical": "Hamiltonian path",
+      "aliases": [
+        "hamilton path",
+        "hamiltonian path problem"
+      ],
+      "prior": 0.028
+    },
+    {
+      "canonical": "Hamiltonian cycle",
+      "aliases": [
+        "hamiltonian circuit",
+        "hamilton cycle",
+        "hamiltonian"
+      ],
+      "prior": 0.0187
+    },
+    {
+      "canonical": "Subset sum",
+      "aliases": [
+        "subset sum problem"
+      ],
+      "prior": 0.028
+    },
+    {
+      "canonical": "Bin packing",
+      "aliases": [
+        "bin packing problem"
+      ],
+      "prior": 0.0112
+    },
+    {
+      "canonical": "Set cover",
+      "aliases": [
+        "set covering",
+        "minimum set cover",
+        "set cover problem"
+      ],
+      "prior": 0.0093
+    },
+    {
+      "canonical": "Independent set",
+      "aliases": [
+        "maximum independent set",
+        "max independent set"
+      ],
+      "prior": 0.0093
+    },
+    {
+      "canonical": "Halting problem",
+      "aliases": [
+        "halting"
+      ],
+      "prior": 0.0056
+    },
+    {
+      "canonical": "Partition problem",
+      "aliases": [
+        "partition",
+        "number partitioning",
+        "equal subset partition"
+      ],
+      "prior": 0.0047
+    },
+    {
+      "canonical": "Sudoku",
+      "aliases": [
+        "generalized sudoku"
+      ],
+      "prior": 0.0056
+    },
+    {
+      "canonical": "Integer programming",
+      "aliases": [
+        "integer linear programming",
+        "ilp",
+        "0-1 integer programming",
+        "mixed integer programming",
+        "mip",
+        "milp"
+      ],
+      "prior": 0.0056
+    },
+    {
+      "canonical": "Longest path problem",
+      "aliases": [
+        "longest path",
+        "longest simple path"
+      ],
+      "prior": 0.0047
+    },
+    {
+      "canonical": "Minesweeper",
+      "aliases": [
+        "minesweeper consistency"
+      ],
+      "prior": 0.0028
+    },
+    {
+      "canonical": "Exact cover",
+      "aliases": [
+        "exact cover by 3-sets",
+        "x3c"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Hitting set",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Set packing",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Set splitting",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "3-dimensional matching",
+      "aliases": [
+        "3d matching",
+        "3dm",
+        "three dimensional matching"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Max cut",
+      "aliases": [
+        "maximum cut"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Max-SAT",
+      "aliases": [
+        "maximum satisfiability",
+        "max 2 sat",
+        "max 3 sat"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "1-in-3 SAT",
+      "aliases": [
+        "one in three sat"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Not-all-equal 3-SAT",
+      "aliases": [
+        "nae 3sat",
+        "nae sat"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Planar 3-SAT",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "3-partition",
+      "aliases": [
+        "three partition"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Steiner tree",
+      "aliases": [
+        "steiner tree problem",
+        "minimum steiner tree"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Feedback vertex set",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Feedback arc set",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Dominating set",
+      "aliases": [
+        "minimum dominating set"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Clique cover",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Edge coloring",
+      "aliases": [
+        "chromatic index",
+        "edge colouring"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Total coloring",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Domatic number",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Minimum maximal matching",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Subgraph isomorphism",
+      "aliases": [
+        "subgraph isomorphism problem"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Maximum common subgraph",
+      "aliases": [
+        "largest common subgraph"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Graph homomorphism",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Graph bandwidth",
+      "aliases": [
+        "bandwidth minimization"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Pathwidth",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Treewidth",
+      "aliases": [
+        "tree decomposition"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Crossing number",
+      "aliases": [
+        "graph crossing number"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Graph genus",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Graph partitioning",
+      "aliases": [
+        "graph partition",
+        "balanced partition"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Minimum bisection",
+      "aliases": [
+        "graph bisection"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Sparsest cut",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Multiway cut",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Minimum k-cut",
+      "aliases": [
+        "k-cut"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Densest k-subgraph",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Biclique",
+      "aliases": [
+        "maximum edge biclique"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Metric dimension",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "k-center",
+      "aliases": [
+        "vertex k-center",
+        "metric k-center"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "k-median",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "k-means clustering",
+      "aliases": [
+        "k-means"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Facility location",
+      "aliases": [
+        "facility location problem"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Degree-constrained spanning tree",
+      "aliases": [
+        "minimum degree spanning tree"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "k-minimum spanning tree",
+      "aliases": [
+        "k-mst"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Maximum leaf spanning tree",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Disjoint paths",
+      "aliases": [
+        "vertex disjoint paths",
+        "edge disjoint paths"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Multi-commodity flow",
+      "aliases": [
+        "integer multicommodity flow"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Snake in the box",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Job shop scheduling",
+      "aliases": [
+        "job shop",
+        "job scheduling",
+        "job shop problem"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Flow shop scheduling",
+      "aliases": [
+        "flow shop"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Open shop scheduling",
+      "aliases": [
+        "open shop"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Multiprocessor scheduling",
+      "aliases": [
+        "makespan minimization",
+        "load balancing"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Scheduling",
+      "aliases": [
+        "scheduling problem"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Job sequencing with deadlines",
+      "aliases": [
+        "job sequencing"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Resource-constrained project scheduling",
+      "aliases": [
+        "rcpsp",
+        "project scheduling"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Timetabling",
+      "aliases": [
+        "course scheduling",
+        "timetable problem"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Nurse scheduling",
+      "aliases": [
+        "nurse rostering",
+        "nurse scheduling problem"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Vehicle routing",
+      "aliases": [
+        "vrp",
+        "vehicle routing problem"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Rural postman",
+      "aliases": [
+        "rural postman problem"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Bottleneck travelling salesman",
+      "aliases": [
+        "bottleneck tsp"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Travelling purchaser problem",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Quadratic assignment",
+      "aliases": [
+        "quadratic assignment problem",
+        "qap"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Generalized assignment problem",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Cutting stock",
+      "aliases": [
+        "cutting stock problem"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Strip packing",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Rectangle packing",
+      "aliases": [
+        "2d packing",
+        "packing problem"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Change-making problem",
+      "aliases": [
+        "coin change",
+        "coin problem"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Art gallery problem",
+      "aliases": [
+        "art gallery"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Register allocation",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Instruction scheduling",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Quadratic programming",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "QUBO",
+      "aliases": [
+        "quadratic unconstrained binary optimization",
+        "ising model",
+        "ising spin glass"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Constraint satisfaction",
+      "aliases": [
+        "csp",
+        "constraint satisfaction problem"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Closest vector problem",
+      "aliases": [
+        "cvp"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Shortest vector problem",
+      "aliases": [
+        "svp"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Low-rank matrix completion",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Sparse approximation",
+      "aliases": [
+        "sparse coding"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Syndrome decoding",
+      "aliases": [
+        "maximum likelihood decoding",
+        "decoding linear codes"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Tensor rank",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Nonnegative matrix factorization",
+      "aliases": [
+        "nmf"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Bounded tiling",
+      "aliases": [
+        "tiling",
+        "wang tiling",
+        "tiling problem"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Closest string",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Longest common subsequence of many strings",
+      "aliases": [
+        "multiple lcs"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Shortest common superstring",
+      "aliases": [
+        "superstring problem",
+        "shortest superstring",
+        "shortest common supersequence"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Multiple sequence alignment",
+      "aliases": [
+        "msa"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Protein folding",
+      "aliases": [
+        "protein structure prediction"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Maximum parsimony",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Regex matching with backreferences",
+      "aliases": [
+        "regex backreferences",
+        "regex matching"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Pancake sorting",
+      "aliases": [
+        "pancake flipping"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Sorting by reversals",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Circuit minimization",
+      "aliases": [
+        "boolean formula minimization",
+        "logic minimization"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Optimal decision tree",
+      "aliases": [
+        "decision tree learning"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Neural network training",
+      "aliases": [
+        "training a neural network"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Bayesian network inference",
+      "aliases": [
+        "bayesian inference"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Feature selection",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Correlation clustering",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Winner determination",
+      "aliases": [
+        "combinatorial auction"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Kemeny ranking",
+      "aliases": [
+        "rank aggregation"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "View serializability",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Query optimization",
+      "aliases": [
+        "join ordering",
+        "join order"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Dependency resolution",
+      "aliases": [
+        "package dependency resolution",
+        "version solving"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "ML type inference",
+      "aliases": [
+        "hindley-milner type inference"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Post correspondence problem",
+      "aliases": [
+        "pcp"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "True quantified Boolean formula",
+      "aliases": [
+        "tqbf",
+        "qbf",
+        "qsat",
+        "quantified boolean formula"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Motion planning",
+      "aliases": [
+        "piano movers problem",
+        "piano movers"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Wire routing",
+      "aliases": [
+        "vlsi routing"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "n-Queens completion",
+      "aliases": [
+        "n queens",
+        "queens completion"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Tetris",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Super Mario Bros.",
+      "aliases": [
+        "super mario",
+        "mario"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Candy Crush Saga",
+      "aliases": [
+        "candy crush",
+        "bejeweled"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Lemmings",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Pokémon",
+      "aliases": [
+        "pokemon"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "The Legend of Zelda",
+      "aliases": [
+        "zelda"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Donkey Kong",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Metroid",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Pac-Man",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Portal",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Sokoban",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Rush Hour",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Mahjong solitaire",
+      "aliases": [
+        "mahjong"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "FreeCell",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Klondike solitaire",
+      "aliases": [
+        "solitaire",
+        "klondike"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Battleship",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Nonogram",
+      "aliases": [
+        "picross"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Kakuro",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "KenKen",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Slitherlink",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Nurikabe",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Hashiwokakero",
+      "aliases": [
+        "bridges",
+        "hashi"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Masyu",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Shikaku",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Heyawake",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Fillomino",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Hitori",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Numberlink",
+      "aliases": [
+        "flow free"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Light Up",
+      "aliases": [
+        "akari"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Jigsaw puzzle",
+      "aliases": [
+        "edge matching puzzle",
+        "eternity ii"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Crossword construction",
+      "aliases": [
+        "crossword",
+        "crossword puzzle"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Cryptarithm",
+      "aliases": [
+        "verbal arithmetic",
+        "alphametics"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Rubik's Cube (optimal solution)",
+      "aliases": [
+        "rubik's cube",
+        "optimal rubik's cube"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "15 puzzle",
+      "aliases": [
+        "n puzzle",
+        "fifteen puzzle",
+        "8 puzzle",
+        "sliding puzzle"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Peg solitaire",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "SameGame",
+      "aliases": [
+        "clickomania"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "2048",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Threes",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Flood-It",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Latin square completion",
+      "aliases": [
+        "latin squares"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Scrabble",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Generalized chess",
+      "aliases": [
+        "chess"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Generalized Go",
+      "aliases": [
+        "go"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Generalized checkers",
+      "aliases": [
+        "checkers",
+        "draughts"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Reversi",
+      "aliases": [
+        "othello"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Hex",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Generalized geography",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Magic: The Gathering",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Celeste",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Origami flat folding",
+      "aliases": [
+        "flat foldability",
+        "map folding",
+        "origami"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Dots and Boxes",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Instant Insanity",
+      "aliases": [],
+      "prior": 0.0005
+    }
+  ],
+  "pearl": "Minesweeper",
+  "sources": [
+    "Garey and Johnson: Computers and Intractability",
+    "Wikipedia: List of NP-complete problems",
+    "Karp's 21 NP-complete problems"
+  ],
+  "funFact": "Minesweeper consistency was proved NP-complete by Richard Kaye in 2000.",
+  "track": "dsa"
+}

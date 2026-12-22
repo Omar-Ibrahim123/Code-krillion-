@@ -1,0 +1,1042 @@
+{
+  "id": "swe-0221",
+  "text": "Name an app for design, photos, video or 3D",
+  "category": "design",
+  "difficulty": "easy",
+  "answerKind": "design-app",
+  "validationRules": "Software for design, prototyping, image or photo editing, illustration, video, animation, 3D modelling or CAD, current or discontinued.",
+  "forbidden": [
+    "app",
+    "design",
+    "photo editor",
+    "adobe",
+    "camera"
+  ],
+  "seedAnswers": [
+    {
+      "canonical": "Photoshop",
+      "aliases": [
+        "adobe photoshop",
+        "ps"
+      ],
+      "prior": 0.2207
+    },
+    {
+      "canonical": "Figma",
+      "aliases": [],
+      "prior": 0.1325
+    },
+    {
+      "canonical": "Canva",
+      "aliases": [],
+      "prior": 0.1059
+    },
+    {
+      "canonical": "Blender",
+      "aliases": [
+        "blender 3d"
+      ],
+      "prior": 0.0795
+    },
+    {
+      "canonical": "Adobe Illustrator",
+      "aliases": [
+        "illustrator"
+      ],
+      "prior": 0.0442
+    },
+    {
+      "canonical": "Premiere Pro",
+      "aliases": [
+        "adobe premiere",
+        "premiere",
+        "adobe premiere pro"
+      ],
+      "prior": 0.0442
+    },
+    {
+      "canonical": "CapCut",
+      "aliases": [],
+      "prior": 0.0353
+    },
+    {
+      "canonical": "After Effects",
+      "aliases": [
+        "adobe after effects",
+        "ae"
+      ],
+      "prior": 0.0177
+    },
+    {
+      "canonical": "Lightroom",
+      "aliases": [
+        "adobe lightroom"
+      ],
+      "prior": 0.0177
+    },
+    {
+      "canonical": "AutoCAD",
+      "aliases": [
+        "autodesk autocad"
+      ],
+      "prior": 0.0177
+    },
+    {
+      "canonical": "Procreate",
+      "aliases": [],
+      "prior": 0.0133
+    },
+    {
+      "canonical": "GIMP",
+      "aliases": [
+        "gnu image manipulation program"
+      ],
+      "prior": 0.0133
+    },
+    {
+      "canonical": "iMovie",
+      "aliases": [],
+      "prior": 0.0106
+    },
+    {
+      "canonical": "Microsoft Paint",
+      "aliases": [
+        "ms paint",
+        "paint",
+        "paint 3d"
+      ],
+      "prior": 0.0106
+    },
+    {
+      "canonical": "DaVinci Resolve",
+      "aliases": [
+        "davinci",
+        "resolve"
+      ],
+      "prior": 0.0106
+    },
+    {
+      "canonical": "SolidWorks",
+      "aliases": [],
+      "prior": 0.0106
+    },
+    {
+      "canonical": "Final Cut Pro",
+      "aliases": [
+        "final cut"
+      ],
+      "prior": 0.0088
+    },
+    {
+      "canonical": "Adobe InDesign",
+      "aliases": [
+        "indesign"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Adobe XD",
+      "aliases": [
+        "xd"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Sketch",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Maya",
+      "aliases": [
+        "autodesk maya"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "3ds Max",
+      "aliases": [
+        "3d studio max",
+        "autodesk 3ds max"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Cinema 4D",
+      "aliases": [
+        "c4d"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Fusion 360",
+      "aliases": [
+        "autodesk fusion",
+        "fusion"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "SketchUp",
+      "aliases": [
+        "google sketchup"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "ZBrush",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Tinkercad",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Inkscape",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Affinity Designer",
+      "aliases": [
+        "affinity",
+        "affinity photo",
+        "affinity publisher"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "CorelDRAW",
+      "aliases": [
+        "corel",
+        "corel painter"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Macromedia Flash",
+      "aliases": [
+        "flash",
+        "adobe flash",
+        "adobe animate",
+        "macromedia",
+        "animate"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Google Photos",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Snapseed",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "VSCO",
+      "aliases": [
+        "vsco cam"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Instagram",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Picasa",
+      "aliases": [
+        "google picasa"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Paint.NET",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Paint Tool SAI",
+      "aliases": [
+        "sai"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Clip Studio Paint",
+      "aliases": [
+        "clip studio",
+        "manga studio"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "MS Publisher",
+      "aliases": [
+        "publisher",
+        "microsoft publisher"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "PowerPoint",
+      "aliases": [
+        "microsoft powerpoint",
+        "google slides",
+        "keynote"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Sony Vegas",
+      "aliases": [
+        "vegas",
+        "vegas pro"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Windows Movie Maker",
+      "aliases": [
+        "movie maker"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "OBS",
+      "aliases": [
+        "obs studio"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Autodesk Inventor",
+      "aliases": [
+        "inventor"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Autodesk Revit",
+      "aliases": [
+        "revit"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Unreal Engine",
+      "aliases": [
+        "unreal"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Unity",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Houdini",
+      "aliases": [
+        "sidefx houdini"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Substance Painter",
+      "aliases": [
+        "substance",
+        "substance 3d painter",
+        "adobe substance"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Midjourney",
+      "aliases": [
+        "dall-e",
+        "stable diffusion",
+        "sora"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Balsamiq",
+      "aliases": [
+        "balsamiq mockups"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "InVision",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Miro",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Figjam",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Framer",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Webflow",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Penpot",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Zeplin",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Principle",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Origami Studio",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "ProtoPie",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Axure RP",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Marvel",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Lucidchart",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Visio",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "draw.io",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Excalidraw",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Krita",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "MediBang Paint",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Ibis Paint",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Autodesk SketchBook",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Aseprite",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Piskel",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Pixelmator",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Photopea",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Pixlr",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "PicsArt",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Facetune",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "FaceApp",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Prisma",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Afterlight",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Photo Booth",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Apple Photos",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Apple Motion",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Adobe Express",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Adobe Firefly",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Adobe Fresco",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Adobe Bridge",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Adobe Audition",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Adobe Dreamweaver",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Adobe Fireworks",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Adobe Acrobat",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Capture One",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Darktable",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "RawTherapee",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Luminar",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "DxO PhotoLab",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Topaz Photo AI",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "PhotoScape",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "IrfanView",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "ACDSee",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Paint Shop Pro",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "HandBrake",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Kdenlive",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Shotcut",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "OpenShot",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Olive",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Lightworks",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Avid Media Composer",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Camtasia",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "ScreenFlow",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Filmora",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "InShot",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "KineMaster",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "VivaVideo",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Clipchamp",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "VideoLeap",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "LumaFusion",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Nuke",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Natron",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "HitFilm",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Rive",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Lottie",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Toon Boom Harmony",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "OpenToonz",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Synfig",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Pencil2D",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "TVPaint",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "FlipaClip",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Moho",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Spine",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Live2D",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Dragonframe",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Rhino",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Grasshopper",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Onshape",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "FreeCAD",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "OpenSCAD",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "CATIA",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Siemens NX",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Creo",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Solid Edge",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "ArchiCAD",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Sweet Home 3D",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "LightWave 3D",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Modo",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Marvelous Designer",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Spline",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Womp",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "MagicaVoxel",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Nomad Sculpt",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "KeyShot",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "V-Ray",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Lumion",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Twinmotion",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Enscape",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Cura",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "QuarkXPress",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Scribus",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Affinity Studio",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "FontForge",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Glyphs",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "KiCad",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Altium Designer",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Eagle",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "MacPaint",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Deluxe Paint",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Kid Pix",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Tux Paint",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Mario Paint",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Coolors",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Unfold",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Mocha",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Runway",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Descript",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Leonardo AI",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Galileo AI",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Stitch",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Vectorworks",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Microsoft Designer",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Photomator",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Darkroom",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Halide",
+      "aliases": [],
+      "prior": 0.0005
+    }
+  ],
+  "pearl": "Macromedia Flash",
+  "sources": [
+    "Written from general knowledge; not checked against a source list"
+  ],
+  "funFact": "Blender became free software in 2002 after fans raised 100,000 euros in seven weeks to buy it.",
+  "retired": true
+}

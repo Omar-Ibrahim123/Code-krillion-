@@ -1,0 +1,1170 @@
+{
+  "id": "swe-0256",
+  "text": "Name a cryptocurrency",
+  "category": "security",
+  "difficulty": "medium",
+  "answerKind": "cryptocurrency",
+  "validationRules": "A cryptocurrency, stablecoin or crypto token, live or defunct. Exchanges, wallets and NFTs do not count.",
+  "forbidden": [
+    "crypto",
+    "coin",
+    "nft",
+    "blockchain",
+    "coinbase",
+    "binance exchange"
+  ],
+  "seedAnswers": [
+    {
+      "canonical": "Bitcoin",
+      "aliases": [
+        "btc",
+        "satoshi"
+      ],
+      "prior": 0.3695
+    },
+    {
+      "canonical": "Ethereum",
+      "aliases": [
+        "eth",
+        "ether",
+        "etherium",
+        "etherum"
+      ],
+      "prior": 0.1495
+    },
+    {
+      "canonical": "Dogecoin",
+      "aliases": [
+        "doge"
+      ],
+      "prior": 0.1408
+    },
+    {
+      "canonical": "Solana",
+      "aliases": [
+        "sol"
+      ],
+      "prior": 0.0351
+    },
+    {
+      "canonical": "Litecoin",
+      "aliases": [
+        "ltc"
+      ],
+      "prior": 0.0176
+    },
+    {
+      "canonical": "XRP",
+      "aliases": [
+        "ripple"
+      ],
+      "prior": 0.0176
+    },
+    {
+      "canonical": "Shiba Inu",
+      "aliases": [
+        "shib",
+        "shiba",
+        "shiba inu coin",
+        "shiba coin"
+      ],
+      "prior": 0.0132
+    },
+    {
+      "canonical": "Tether",
+      "aliases": [
+        "usdt"
+      ],
+      "prior": 0.0105
+    },
+    {
+      "canonical": "Trump coin",
+      "aliases": [
+        "trump",
+        "official trump"
+      ],
+      "prior": 0.0132
+    },
+    {
+      "canonical": "USD Coin",
+      "aliases": [
+        "usdc"
+      ],
+      "prior": 0.007
+    },
+    {
+      "canonical": "Cardano",
+      "aliases": [
+        "ada"
+      ],
+      "prior": 0.007
+    },
+    {
+      "canonical": "Monero",
+      "aliases": [
+        "xmr"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "BNB",
+      "aliases": [
+        "binance coin",
+        "binance",
+        "build and build"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Hawk Tuah coin",
+      "aliases": [
+        "hawk",
+        "hawk tuah",
+        "haliey welch coin"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Pepe",
+      "aliases": [
+        "pepe coin"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Terra",
+      "aliases": [
+        "luna",
+        "terra luna",
+        "terrausd",
+        "ust"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Squid Game token",
+      "aliases": [
+        "squid",
+        "squid game coin",
+        "squid coin",
+        "squid game"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Bitcoin Cash",
+      "aliases": [
+        "bch"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Ethereum Classic",
+      "aliases": [
+        "etc"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Polkadot",
+      "aliases": [
+        "dot"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Polygon",
+      "aliases": [
+        "matic",
+        "pol"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Avalanche",
+      "aliases": [
+        "avax"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Chainlink",
+      "aliases": [
+        "link"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Tron",
+      "aliases": [
+        "trx"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Stellar",
+      "aliases": [
+        "xlm",
+        "lumen",
+        "lumens",
+        "stellar lumens"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Uniswap",
+      "aliases": [
+        "uni"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Dai",
+      "aliases": [
+        "makerdao dai"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Toncoin",
+      "aliases": [
+        "ton",
+        "the open network",
+        "gram"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Melania coin",
+      "aliases": [
+        "melania",
+        "melania meme"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Fartcoin",
+      "aliases": [
+        "fart"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "FTT",
+      "aliases": [
+        "ftx token",
+        "ftx"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Worldcoin",
+      "aliases": [
+        "wld",
+        "world"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Pi Network",
+      "aliases": [
+        "pi",
+        "pi coin",
+        "pi network coin"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Hyperliquid",
+      "aliases": [
+        "hype"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Zcash",
+      "aliases": [
+        "zec"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Dogwifhat",
+      "aliases": [
+        "wif"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Internet Computer",
+      "aliases": [
+        "icp"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Basic Attention Token",
+      "aliases": [
+        "bat",
+        "brave token"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Moo Deng",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Banana coin",
+      "aliases": [
+        "banano"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Libra",
+      "aliases": [
+        "diem",
+        "facebook libra"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "SafeMoon",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Bitcoin SV",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Bitcoin Gold",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Dash",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "NEO",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "EOS",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "IOTA",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "NEM",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Tezos",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Cosmos",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Algorand",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "VeChain",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Filecoin",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Hedera",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Near",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Aptos",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Sui",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Arbitrum",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Optimism",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Fantom",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Cronos",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Flow",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Theta",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "The Sandbox",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Decentraland",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Axie Infinity",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "ApeCoin",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Gala",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Enjin",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Helium",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Render",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "The Graph",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Aave",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Maker",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Compound",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Curve",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "SushiSwap",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "PancakeSwap",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Yearn Finance",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Synthetix",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "1inch",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Loopring",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Immutable",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Stacks",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Kaspa",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Quant",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Ondo",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Jupiter",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Pyth",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Bonk",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Floki",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Pudgy Penguins",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Peanut the Squirrel",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Goatseus Maximus",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "SPX6900",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Mog Coin",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Brett",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Popcat",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Pump.fun",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Bittensor",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Fetch.ai",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Virtuals Protocol",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Story",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Celestia",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Sei",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Injective",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Mantle",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Blast",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Starknet",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "zkSync",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "LayerZero",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "EigenLayer",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Ethena",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Pendle",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Lido",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "TrueUSD",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Binance USD",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "PayPal USD",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "FDUSD",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Euro Coin",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Ripple USD",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "World Liberty Financial",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "USD1",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "OKB",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Bitget Token",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "KuCoin Token",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "LEO Token",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Huobi Token",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Namecoin",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Peercoin",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Primecoin",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Feathercoin",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Vertcoin",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "DigiByte",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Ravencoin",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Nano",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Siacoin",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Decred",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Horizen",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Zilliqa",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Qtum",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Waves",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Lisk",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Ontology",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "ICON",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Holo",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Stratis",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Steem",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Hive",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Augur",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Golem",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Civic",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Status",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "OMG Network",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Bancor",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Kin",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "BitTorrent",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "BitConnect",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "OneCoin",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Coinye",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "PotCoin",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Garlicoin",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Dentacoin",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Titcoin",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Petro",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Kodakcoin",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Mooncoin",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Auroracoin",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "BlackCoin",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Mastercoin",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Chia",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Stepn",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Celsius",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Voyager Token",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Chiliz",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Rollbit Coin",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Beam",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Grin",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "MobileCoin",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Oasis",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Secret",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Kusama",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Moonbeam",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Elrond",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Harmony",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Celo",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Terra Classic",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Baby Doge Coin",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Dogelon Mars",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Cheems",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Grimace Coin",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Ordi",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Sats",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Rune",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Osmosis",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "THORChain",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "dYdX",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Raydium",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Orca",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Conflux",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Monad",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Berachain",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Movement",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Plasma",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Aster",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Canton",
+      "aliases": [],
+      "prior": 0.0005
+    }
+  ],
+  "pearl": "Coinye",
+  "sources": [
+    "Written from general knowledge; not checked against a source list"
+  ],
+  "funFact": "Dogecoin was made as a joke in 2013. Ten thousand bitcoin once bought two pizzas.",
+  "track": "tech"
+}

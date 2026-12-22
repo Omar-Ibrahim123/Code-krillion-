@@ -1,0 +1,550 @@
+{
+  "id": "swe-0111",
+  "text": "Name a built-in Python exception",
+  "category": "languages",
+  "difficulty": "medium",
+  "answerKind": "exception-class",
+  "validationRules": "An exception or warning class available in Python's builtins module without importing anything, in any Python 3 release. The four builtins that existed only in Python 2 or as aliases are accepted. Exceptions from the standard library or third-party packages, such as json.JSONDecodeError, do not count.",
+  "forbidden": [
+    "error",
+    "python",
+    "try",
+    "except",
+    "raise",
+    "traceback",
+    "bug"
+  ],
+  "seedAnswers": [
+    {
+      "canonical": "ValueError",
+      "aliases": [
+        "Value"
+      ],
+      "prior": 0.1526
+    },
+    {
+      "canonical": "TypeError",
+      "aliases": [
+        "Type"
+      ],
+      "prior": 0.1144
+    },
+    {
+      "canonical": "KeyError",
+      "aliases": [
+        "Key"
+      ],
+      "prior": 0.0953
+    },
+    {
+      "canonical": "IndexError",
+      "aliases": [
+        "index out of range",
+        "list index out of range",
+        "index out of bounds",
+        "Index"
+      ],
+      "prior": 0.0859
+    },
+    {
+      "canonical": "ZeroDivisionError",
+      "aliases": [
+        "divide by zero",
+        "division by zero",
+        "zero division",
+        "divide by zero error",
+        "division by zero error",
+        "zerodivideerror"
+      ],
+      "prior": 0.0763
+    },
+    {
+      "canonical": "SyntaxError",
+      "aliases": [
+        "invalid syntax",
+        "Syntax"
+      ],
+      "prior": 0.0477
+    },
+    {
+      "canonical": "AttributeError",
+      "aliases": [
+        "attr error",
+        "Attribute"
+      ],
+      "prior": 0.0381
+    },
+    {
+      "canonical": "NameError",
+      "aliases": [
+        "Name"
+      ],
+      "prior": 0.0381
+    },
+    {
+      "canonical": "ImportError",
+      "aliases": [
+        "Import"
+      ],
+      "prior": 0.0191
+    },
+    {
+      "canonical": "ModuleNotFoundError",
+      "aliases": [
+        "module not found",
+        "no module named"
+      ],
+      "prior": 0.0191
+    },
+    {
+      "canonical": "FileNotFoundError",
+      "aliases": [
+        "file not found"
+      ],
+      "prior": 0.0287
+    },
+    {
+      "canonical": "RuntimeError",
+      "aliases": [
+        "Runtime"
+      ],
+      "prior": 0.0191
+    },
+    {
+      "canonical": "OSError",
+      "aliases": [
+        "ioerror",
+        "io",
+        "environmenterror",
+        "windowserror",
+        "input output error",
+        "OS"
+      ],
+      "prior": 0.0143
+    },
+    {
+      "canonical": "KeyboardInterrupt",
+      "aliases": [
+        "keyboardinterrupterror",
+        "ctrl c",
+        "keyboard interruption"
+      ],
+      "prior": 0.0191
+    },
+    {
+      "canonical": "Exception",
+      "aliases": [
+        "base class exception"
+      ],
+      "prior": 0.0143
+    },
+    {
+      "canonical": "IndentationError",
+      "aliases": [
+        "indent error",
+        "unexpected indent",
+        "indentation",
+        "indent"
+      ],
+      "prior": 0.0143
+    },
+    {
+      "canonical": "StopIteration",
+      "aliases": [
+        "stopiterationerror"
+      ],
+      "prior": 0.0096
+    },
+    {
+      "canonical": "AssertionError",
+      "aliases": [
+        "assert error",
+        "assertion"
+      ],
+      "prior": 0.0096
+    },
+    {
+      "canonical": "NotImplementedError",
+      "aliases": [
+        "not implemented"
+      ],
+      "prior": 0.0096
+    },
+    {
+      "canonical": "RecursionError",
+      "aliases": [
+        "maximum recursion depth exceeded",
+        "max recursion depth",
+        "recursion depth",
+        "Recursion"
+      ],
+      "prior": 0.0057
+    },
+    {
+      "canonical": "MemoryError",
+      "aliases": [
+        "out of memory",
+        "oom",
+        "Memory"
+      ],
+      "prior": 0.0047
+    },
+    {
+      "canonical": "OverflowError",
+      "aliases": [
+        "Overflow"
+      ],
+      "prior": 0.0038
+    },
+    {
+      "canonical": "PermissionError",
+      "aliases": [
+        "permission denied",
+        "permissions error",
+        "Permission"
+      ],
+      "prior": 0.0038
+    },
+    {
+      "canonical": "TimeoutError",
+      "aliases": [
+        "timed out",
+        "Timeout"
+      ],
+      "prior": 0.0038
+    },
+    {
+      "canonical": "ConnectionError",
+      "aliases": [
+        "Connection"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "UnicodeDecodeError",
+      "aliases": [
+        "decode error",
+        "UnicodeDecode"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "UnicodeEncodeError",
+      "aliases": [
+        "encode error",
+        "UnicodeEncode"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "UnicodeTranslateError",
+      "aliases": [
+        "translate error",
+        "UnicodeTranslate"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "UnicodeError",
+      "aliases": [
+        "unicode"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "BaseException",
+      "aliases": [
+        "baseexceptionerror"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "SystemExit",
+      "aliases": [
+        "exit",
+        "sys.exit",
+        "systemexiterror"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "GeneratorExit",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "StopAsyncIteration",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "ArithmeticError",
+      "aliases": [
+        "math error",
+        "arithmetic"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "FloatingPointError",
+      "aliases": [
+        "float error",
+        "FloatingPoint"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "LookupError",
+      "aliases": [
+        "Lookup"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "UnboundLocalError",
+      "aliases": [
+        "unbound local",
+        "unbound error",
+        "local variable referenced before assignment"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "ReferenceError",
+      "aliases": [
+        "Reference"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "BufferError",
+      "aliases": [
+        "Buffer"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "EOFError",
+      "aliases": [
+        "end of file error",
+        "end of file",
+        "EOF"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "TabError",
+      "aliases": [
+        "inconsistent tabs",
+        "Tab"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "SystemError",
+      "aliases": [
+        "System"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "BlockingIOError",
+      "aliases": [
+        "BlockingIO"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "ChildProcessError",
+      "aliases": [
+        "ChildProcess"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "BrokenPipeError",
+      "aliases": [
+        "BrokenPipe"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "ConnectionAbortedError",
+      "aliases": [
+        "ConnectionAborted"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "ConnectionRefusedError",
+      "aliases": [
+        "ConnectionRefused"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "ConnectionResetError",
+      "aliases": [
+        "connection reset by peer",
+        "ConnectionReset"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "FileExistsError",
+      "aliases": [
+        "file already exists",
+        "file already exists error",
+        "FileExists"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "InterruptedError",
+      "aliases": [
+        "interrupt error",
+        "Interrupted"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "IsADirectoryError",
+      "aliases": [
+        "is directory error",
+        "IsADirectory"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "NotADirectoryError",
+      "aliases": [
+        "not directory error",
+        "NotADirectory"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "ProcessLookupError",
+      "aliases": [
+        "process not found",
+        "ProcessLookup"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "ExceptionGroup",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "BaseExceptionGroup",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "EncodingWarning",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "PythonFinalizationError",
+      "aliases": [
+        "finalization error",
+        "PythonFinalization"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "ImportCycleError",
+      "aliases": [
+        "circular import",
+        "circular import error",
+        "ImportCycle"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Warning",
+      "aliases": [
+        "warnings"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "UserWarning",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "DeprecationWarning",
+      "aliases": [
+        "deprecated warning",
+        "deprecated",
+        "deprecation"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "PendingDeprecationWarning",
+      "aliases": [
+        "pending deprecation"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "SyntaxWarning",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "RuntimeWarning",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "FutureWarning",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "ImportWarning",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "UnicodeWarning",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "BytesWarning",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "ResourceWarning",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "StandardError",
+      "aliases": [
+        "Standard"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "VMSError",
+      "aliases": [
+        "VMS"
+      ],
+      "prior": 0.0005
+    }
+  ],
+  "pearl": "ZeroDivisionError",
+  "sources": [
+    "Python documentation: Built-in Exceptions"
+  ],
+  "funFact": "KeyboardInterrupt inherits from BaseException so that a plain except Exception does not swallow Ctrl+C.",
+  "retired": true
+}

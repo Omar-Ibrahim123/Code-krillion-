@@ -1,0 +1,460 @@
+{
+  "id": "swe-0011",
+  "text": "Name a web browser",
+  "category": "web",
+  "difficulty": "easy",
+  "answerKind": "web-browser",
+  "validationRules": "A web browser that has been publicly released, current or historic, desktop, mobile or text-based. Rendering engines alone (Blink, Gecko, WebKit) and search engines do not count.",
+  "forbidden": [
+    "browser",
+    "web browser",
+    "web",
+    "internet"
+  ],
+  "seedAnswers": [
+    {
+      "canonical": "Google Chrome",
+      "aliases": [
+        "chrome"
+      ],
+      "prior": 0.2572
+    },
+    {
+      "canonical": "Mozilla Firefox",
+      "aliases": [
+        "firefox",
+        "ff"
+      ],
+      "prior": 0.1852
+    },
+    {
+      "canonical": "Safari",
+      "aliases": [],
+      "prior": 0.1029
+    },
+    {
+      "canonical": "Microsoft Edge",
+      "aliases": [
+        "edge",
+        "edge legacy",
+        "spartan"
+      ],
+      "prior": 0.0823
+    },
+    {
+      "canonical": "Opera",
+      "aliases": [],
+      "prior": 0.0309
+    },
+    {
+      "canonical": "Brave",
+      "aliases": [],
+      "prior": 0.0309
+    },
+    {
+      "canonical": "Internet Explorer",
+      "aliases": [
+        "ie",
+        "msie"
+      ],
+      "prior": 0.0514
+    },
+    {
+      "canonical": "Chromium",
+      "aliases": [],
+      "prior": 0.0103
+    },
+    {
+      "canonical": "Vivaldi",
+      "aliases": [],
+      "prior": 0.0103
+    },
+    {
+      "canonical": "Arc",
+      "aliases": [],
+      "prior": 0.0103
+    },
+    {
+      "canonical": "Tor Browser",
+      "aliases": [
+        "tor"
+      ],
+      "prior": 0.0103
+    },
+    {
+      "canonical": "DuckDuckGo Browser",
+      "aliases": [
+        "duckduckgo"
+      ],
+      "prior": 0.0021
+    },
+    {
+      "canonical": "Samsung Internet",
+      "aliases": [],
+      "prior": 0.0031
+    },
+    {
+      "canonical": "UC Browser",
+      "aliases": [],
+      "prior": 0.0021
+    },
+    {
+      "canonical": "Opera GX",
+      "aliases": [],
+      "prior": 0.0021
+    },
+    {
+      "canonical": "Opera Mini",
+      "aliases": [],
+      "prior": 0.001
+    },
+    {
+      "canonical": "Netscape Navigator",
+      "aliases": [
+        "netscape"
+      ],
+      "prior": 0.0154
+    },
+    {
+      "canonical": "NCSA Mosaic",
+      "aliases": [
+        "mosaic"
+      ],
+      "prior": 0.0051
+    },
+    {
+      "canonical": "Lynx",
+      "aliases": [],
+      "prior": 0.0051
+    },
+    {
+      "canonical": "Links",
+      "aliases": [],
+      "prior": 0.001
+    },
+    {
+      "canonical": "ELinks",
+      "aliases": [],
+      "prior": 0.001
+    },
+    {
+      "canonical": "w3m",
+      "aliases": [],
+      "prior": 0.001
+    },
+    {
+      "canonical": "Konqueror",
+      "aliases": [],
+      "prior": 0.001
+    },
+    {
+      "canonical": "GNOME Web",
+      "aliases": [
+        "epiphany"
+      ],
+      "prior": 0.001
+    },
+    {
+      "canonical": "Midori",
+      "aliases": [],
+      "prior": 0.001
+    },
+    {
+      "canonical": "Pale Moon",
+      "aliases": [],
+      "prior": 0.001
+    },
+    {
+      "canonical": "Waterfox",
+      "aliases": [],
+      "prior": 0.001
+    },
+    {
+      "canonical": "SeaMonkey",
+      "aliases": [],
+      "prior": 0.001
+    },
+    {
+      "canonical": "LibreWolf",
+      "aliases": [],
+      "prior": 0.001
+    },
+    {
+      "canonical": "Floorp",
+      "aliases": [],
+      "prior": 0.001
+    },
+    {
+      "canonical": "Zen Browser",
+      "aliases": [
+        "zen"
+      ],
+      "prior": 0.001
+    },
+    {
+      "canonical": "Ladybird",
+      "aliases": [],
+      "prior": 0.001
+    },
+    {
+      "canonical": "Yandex Browser",
+      "aliases": [
+        "yandex"
+      ],
+      "prior": 0.001
+    },
+    {
+      "canonical": "Maxthon",
+      "aliases": [],
+      "prior": 0.001
+    },
+    {
+      "canonical": "qutebrowser",
+      "aliases": [],
+      "prior": 0.001
+    },
+    {
+      "canonical": "Falkon",
+      "aliases": [],
+      "prior": 0.001
+    },
+    {
+      "canonical": "Dillo",
+      "aliases": [],
+      "prior": 0.001
+    },
+    {
+      "canonical": "NetSurf",
+      "aliases": [],
+      "prior": 0.001
+    },
+    {
+      "canonical": "Mozilla Application Suite",
+      "aliases": [
+        "mozilla suite"
+      ],
+      "prior": 0.001
+    },
+    {
+      "canonical": "Camino",
+      "aliases": [],
+      "prior": 0.001
+    },
+    {
+      "canonical": "Flock",
+      "aliases": [],
+      "prior": 0.001
+    },
+    {
+      "canonical": "Galeon",
+      "aliases": [],
+      "prior": 0.001
+    },
+    {
+      "canonical": "K-Meleon",
+      "aliases": [],
+      "prior": 0.001
+    },
+    {
+      "canonical": "Puffin",
+      "aliases": [],
+      "prior": 0.001
+    },
+    {
+      "canonical": "Dolphin Browser",
+      "aliases": [],
+      "prior": 0.001
+    },
+    {
+      "canonical": "Kiwi Browser",
+      "aliases": [],
+      "prior": 0.001
+    },
+    {
+      "canonical": "Amazon Silk",
+      "aliases": [
+        "silk"
+      ],
+      "prior": 0.001
+    },
+    {
+      "canonical": "Orion",
+      "aliases": [],
+      "prior": 0.001
+    },
+    {
+      "canonical": "SRWare Iron",
+      "aliases": [
+        "iron"
+      ],
+      "prior": 0.001
+    },
+    {
+      "canonical": "Ungoogled Chromium",
+      "aliases": [],
+      "prior": 0.001
+    },
+    {
+      "canonical": "Mullvad Browser",
+      "aliases": [],
+      "prior": 0.001
+    },
+    {
+      "canonical": "Iceweasel",
+      "aliases": [],
+      "prior": 0.001
+    },
+    {
+      "canonical": "GNU IceCat",
+      "aliases": [
+        "icecat"
+      ],
+      "prior": 0.001
+    },
+    {
+      "canonical": "WorldWideWeb",
+      "aliases": [
+        "nexus"
+      ],
+      "prior": 0.0021
+    },
+    {
+      "canonical": "Cello",
+      "aliases": [],
+      "prior": 0.001
+    },
+    {
+      "canonical": "ViolaWWW",
+      "aliases": [],
+      "prior": 0.001
+    },
+    {
+      "canonical": "Erwise",
+      "aliases": [],
+      "prior": 0.001
+    },
+    {
+      "canonical": "Amaya",
+      "aliases": [],
+      "prior": 0.001
+    },
+    {
+      "canonical": "HotJava",
+      "aliases": [],
+      "prior": 0.001
+    },
+    {
+      "canonical": "OmniWeb",
+      "aliases": [],
+      "prior": 0.001
+    },
+    {
+      "canonical": "iCab",
+      "aliases": [],
+      "prior": 0.001
+    },
+    {
+      "canonical": "SigmaOS",
+      "aliases": [],
+      "prior": 0.001
+    },
+    {
+      "canonical": "Thorium",
+      "aliases": [],
+      "prior": 0.001
+    },
+    {
+      "canonical": "Comet",
+      "aliases": [],
+      "prior": 0.001
+    },
+    {
+      "canonical": "ChatGPT Atlas",
+      "aliases": [
+        "atlas"
+      ],
+      "prior": 0.001
+    },
+    {
+      "canonical": "Dia",
+      "aliases": [],
+      "prior": 0.001
+    },
+    {
+      "canonical": "Firefox Focus",
+      "aliases": [],
+      "prior": 0.001
+    },
+    {
+      "canonical": "Opera Neon",
+      "aliases": [],
+      "prior": 0.001
+    },
+    {
+      "canonical": "Arena",
+      "aliases": [],
+      "prior": 0.001
+    },
+    {
+      "canonical": "MidasWWW",
+      "aliases": [],
+      "prior": 0.001
+    },
+    {
+      "canonical": "Lunascape",
+      "aliases": [],
+      "prior": 0.001
+    },
+    {
+      "canonical": "Avant Browser",
+      "aliases": [],
+      "prior": 0.001
+    },
+    {
+      "canonical": "Sleipnir",
+      "aliases": [],
+      "prior": 0.001
+    },
+    {
+      "canonical": "Basilisk",
+      "aliases": [],
+      "prior": 0.001
+    },
+    {
+      "canonical": "Min",
+      "aliases": [],
+      "prior": 0.001
+    },
+    {
+      "canonical": "Beaker",
+      "aliases": [],
+      "prior": 0.001
+    },
+    {
+      "canonical": "Servo",
+      "aliases": [],
+      "prior": 0.001
+    },
+    {
+      "canonical": "Nyxt",
+      "aliases": [],
+      "prior": 0.001
+    },
+    {
+      "canonical": "Luakit",
+      "aliases": [],
+      "prior": 0.001
+    },
+    {
+      "canonical": "surf",
+      "aliases": [],
+      "prior": 0.001
+    }
+  ],
+  "pearl": "WorldWideWeb",
+  "sources": [
+    "Wikipedia: List of web browsers"
+  ],
+  "funFact": "The first web browser was called WorldWideWeb and was later renamed Nexus to avoid confusion with the web itself.",
+  "retired": true
+}

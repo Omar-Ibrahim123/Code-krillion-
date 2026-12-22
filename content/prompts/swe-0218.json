@@ -1,0 +1,861 @@
+{
+  "id": "swe-0218",
+  "text": "Name a column you'd find in a table of users",
+  "category": "databases",
+  "difficulty": "medium",
+  "answerKind": "user-column",
+  "validationRules": "A piece of information about a user that an app or website would plausibly store as one column in its users table.",
+  "forbidden": [
+    "column",
+    "data",
+    "user",
+    "information",
+    "table"
+  ],
+  "seedAnswers": [
+    {
+      "canonical": "Username",
+      "aliases": [
+        "login",
+        "handle",
+        "user",
+        "screen name"
+      ],
+      "prior": 0.1285
+    },
+    {
+      "canonical": "Email",
+      "aliases": [
+        "email address",
+        "mail"
+      ],
+      "prior": 0.1457
+    },
+    {
+      "canonical": "Name",
+      "aliases": [
+        "full name",
+        "names"
+      ],
+      "prior": 0.1113
+    },
+    {
+      "canonical": "ID",
+      "aliases": [
+        "user id",
+        "uuid",
+        "primary key",
+        "id number",
+        "guid",
+        "user number"
+      ],
+      "prior": 0.1285
+    },
+    {
+      "canonical": "Password",
+      "aliases": [
+        "passwords"
+      ],
+      "prior": 0.0857
+    },
+    {
+      "canonical": "First name",
+      "aliases": [
+        "fname",
+        "given name",
+        "forename"
+      ],
+      "prior": 0.0342
+    },
+    {
+      "canonical": "Last name",
+      "aliases": [
+        "surname",
+        "lname",
+        "family name"
+      ],
+      "prior": 0.0257
+    },
+    {
+      "canonical": "Phone number",
+      "aliases": [
+        "phone",
+        "mobile number",
+        "telephone",
+        "cell number",
+        "telephone number",
+        "mobile"
+      ],
+      "prior": 0.0342
+    },
+    {
+      "canonical": "Address",
+      "aliases": [
+        "home address",
+        "street address",
+        "street",
+        "mailing address",
+        "shipping address",
+        "billing address"
+      ],
+      "prior": 0.0257
+    },
+    {
+      "canonical": "Age",
+      "aliases": [],
+      "prior": 0.03
+    },
+    {
+      "canonical": "Password hash",
+      "aliases": [
+        "hashed password",
+        "hash",
+        "encrypted password"
+      ],
+      "prior": 0.0172
+    },
+    {
+      "canonical": "Date of birth",
+      "aliases": [
+        "birthday",
+        "dob",
+        "birth date",
+        "birthdate date"
+      ],
+      "prior": 0.0172
+    },
+    {
+      "canonical": "Created at",
+      "aliases": [
+        "date created",
+        "created",
+        "creation date",
+        "join date",
+        "date joined",
+        "signup date",
+        "registration date",
+        "created on",
+        "account created",
+        "joined"
+      ],
+      "prior": 0.0172
+    },
+    {
+      "canonical": "Role",
+      "aliases": [
+        "user role",
+        "user type",
+        "is admin",
+        "admin",
+        "permissions",
+        "access level",
+        "account type",
+        "privileges"
+      ],
+      "prior": 0.0103
+    },
+    {
+      "canonical": "Gender",
+      "aliases": [
+        "sex"
+      ],
+      "prior": 0.0086
+    },
+    {
+      "canonical": "Last login",
+      "aliases": [
+        "last seen",
+        "last active",
+        "last login date",
+        "last logged in",
+        "last online"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Updated at",
+      "aliases": [
+        "last updated",
+        "last modified",
+        "modified",
+        "updated"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Profile picture",
+      "aliases": [
+        "avatar",
+        "photo",
+        "profile photo",
+        "picture",
+        "pfp",
+        "image",
+        "profile image",
+        "avatar url"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Country",
+      "aliases": [
+        "nation",
+        "nationality"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "City",
+      "aliases": [
+        "town"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Postal code",
+      "aliases": [
+        "zip code",
+        "zip",
+        "postcode"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "State",
+      "aliases": [
+        "province",
+        "region"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Bio",
+      "aliases": [
+        "about",
+        "about me",
+        "description",
+        "biography"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Status",
+      "aliases": [
+        "active",
+        "is active",
+        "account status",
+        "enabled",
+        "online status"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Password salt",
+      "aliases": [
+        "salt"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Middle name",
+      "aliases": [
+        "middle initial"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Nickname",
+      "aliases": [
+        "display name",
+        "alias",
+        "preferred name"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Email verified",
+      "aliases": [
+        "is verified",
+        "verified",
+        "verified at",
+        "email confirmed"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Language",
+      "aliases": [
+        "locale",
+        "preferred language"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Time zone",
+      "aliases": [
+        "tz"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Phone verified",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Subscription",
+      "aliases": [
+        "plan",
+        "subscription plan",
+        "tier",
+        "membership",
+        "subscription status",
+        "is premium",
+        "premium",
+        "subscription tier",
+        "plan type"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Credit card",
+      "aliases": [
+        "card number",
+        "credit card number",
+        "payment method",
+        "payment info",
+        "payment",
+        "billing info"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Balance",
+      "aliases": [
+        "account balance",
+        "credits",
+        "money",
+        "points",
+        "wallet"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "IP address",
+      "aliases": [
+        "ip",
+        "last ip"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Company",
+      "aliases": [
+        "organization",
+        "organisation",
+        "employer",
+        "company name",
+        "company id",
+        "organization id"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Job title",
+      "aliases": [
+        "occupation",
+        "job",
+        "title",
+        "profession",
+        "position"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Department",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Salary",
+      "aliases": [
+        "income",
+        "pay"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Deleted at",
+      "aliases": [
+        "deleted",
+        "is deleted",
+        "soft delete"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Login count",
+      "aliases": [
+        "number of logins",
+        "logins",
+        "login attempts",
+        "failed login attempts"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Session token",
+      "aliases": [
+        "token",
+        "auth token",
+        "session id",
+        "access token",
+        "api key",
+        "refresh token"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Two-factor enabled",
+      "aliases": [
+        "2fa enabled",
+        "2fa",
+        "mfa enabled",
+        "two factor secret",
+        "totp secret",
+        "2fa secret"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Website",
+      "aliases": [
+        "url",
+        "homepage",
+        "website url"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Preferences",
+      "aliases": [
+        "settings",
+        "user settings",
+        "theme",
+        "dark mode",
+        "notification settings"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Followers",
+      "aliases": [
+        "follower count",
+        "friends",
+        "following",
+        "friend count",
+        "number of followers"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Google ID",
+      "aliases": [
+        "oauth id",
+        "provider",
+        "oauth provider",
+        "github id",
+        "stripe id",
+        "stripe customer id",
+        "external id"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Location",
+      "aliases": [
+        "latitude",
+        "longitude",
+        "coordinates"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Social security number",
+      "aliases": [
+        "ssn",
+        "sin",
+        "national id",
+        "social insurance number"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Student ID",
+      "aliases": [
+        "student number",
+        "employee id",
+        "employee number",
+        "account number",
+        "customer id"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Height",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Weight",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Eye colour",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Hair colour",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Blood type",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Marital status",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Ethnicity",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Religion",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Favourite colour",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Security question",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Security answer",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Password reset token",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Password changed at",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Referral code",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Referred by",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Manager",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Team",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "School",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Grade",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "GPA",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Major",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Pronouns",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Honorific",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Suffix",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Slug",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Signature",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Banner image",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Device",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Browser",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Operating system",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Push token",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Marketing opt-in",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Terms accepted at",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Newsletter",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Banned",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Ban reason",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Karma",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Level",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Experience points",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Rank",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "High score",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Streak",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Post count",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Order count",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Notes",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Tags",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Version",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Currency",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Tax ID",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Passport number",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Driver's licence number",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Emergency contact",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Start date",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "End date",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Trial ends at",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Group",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Tenant ID",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Created by",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Updated by",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Is bot",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Last password",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Public key",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Onboarding complete",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Feature flags",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Fax number",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Cart",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Interests",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Relationship status",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Zodiac sign",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Pets",
+      "aliases": [],
+      "prior": 0.0005
+    }
+  ],
+  "pearl": "Password salt",
+  "sources": [
+    "Written from general knowledge; not checked against a source list"
+  ],
+  "funFact": "Storing the password itself is the classic mistake. Store a slow, salted hash.",
+  "retired": true
+}

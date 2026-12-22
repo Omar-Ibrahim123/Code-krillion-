@@ -1,0 +1,1175 @@
+{
+  "id": "swe-0208",
+  "text": "Name a robot or AI from a film, show, book or game",
+  "category": "data-ai",
+  "difficulty": "easy",
+  "answerKind": "fictional-ai",
+  "validationRules": "A named fictional robot, android, computer or artificial intelligence, or a fictional group of them, from any story or game.",
+  "forbidden": [
+    "robot",
+    "ai",
+    "android",
+    "computer"
+  ],
+  "seedAnswers": [
+    {
+      "canonical": "R2-D2",
+      "aliases": [
+        "r2",
+        "artoo",
+        "artoo detoo"
+      ],
+      "prior": 0.1352
+    },
+    {
+      "canonical": "The Terminator",
+      "aliases": [
+        "t-800",
+        "t-1000",
+        "arnold"
+      ],
+      "prior": 0.1082
+    },
+    {
+      "canonical": "WALL-E",
+      "aliases": [],
+      "prior": 0.1082
+    },
+    {
+      "canonical": "C-3PO",
+      "aliases": [
+        "threepio",
+        "c3p0"
+      ],
+      "prior": 0.0721
+    },
+    {
+      "canonical": "Ultron",
+      "aliases": [],
+      "prior": 0.0451
+    },
+    {
+      "canonical": "JARVIS",
+      "aliases": [
+        "friday",
+        "edith"
+      ],
+      "prior": 0.0631
+    },
+    {
+      "canonical": "HAL 9000",
+      "aliases": [
+        "hal"
+      ],
+      "prior": 0.0631
+    },
+    {
+      "canonical": "Optimus Prime",
+      "aliases": [
+        "optimus"
+      ],
+      "prior": 0.0451
+    },
+    {
+      "canonical": "Skynet",
+      "aliases": [],
+      "prior": 0.027
+    },
+    {
+      "canonical": "Bender",
+      "aliases": [
+        "bender bending rodriguez"
+      ],
+      "prior": 0.027
+    },
+    {
+      "canonical": "Baymax",
+      "aliases": [],
+      "prior": 0.018
+    },
+    {
+      "canonical": "GLaDOS",
+      "aliases": [
+        "glados portal",
+        "wheatley"
+      ],
+      "prior": 0.027
+    },
+    {
+      "canonical": "BB-8",
+      "aliases": [],
+      "prior": 0.0108
+    },
+    {
+      "canonical": "Cortana",
+      "aliases": [],
+      "prior": 0.0108
+    },
+    {
+      "canonical": "EVE",
+      "aliases": [
+        "eva",
+        "eve from wall e"
+      ],
+      "prior": 0.009
+    },
+    {
+      "canonical": "Bumblebee",
+      "aliases": [],
+      "prior": 0.009
+    },
+    {
+      "canonical": "Megatron",
+      "aliases": [],
+      "prior": 0.0054
+    },
+    {
+      "canonical": "Agent Smith",
+      "aliases": [
+        "smith"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Vision",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "RoboCop",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Data",
+      "aliases": [
+        "lieutenant commander data",
+        "lt commander data"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Ava",
+      "aliases": [
+        "ex machina"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Samantha",
+      "aliases": [
+        "os1"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "M3GAN",
+      "aliases": [
+        "megan"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "K-2SO",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Marvin the Paranoid Android",
+      "aliases": [
+        "marvin",
+        "paranoid android"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "KITT",
+      "aliases": [
+        "knight rider",
+        "kit"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "The Iron Giant",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Mega Man",
+      "aliases": [
+        "rockman",
+        "proto man"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Rosie",
+      "aliases": [
+        "rosie the robot",
+        "rosey",
+        "rosie jetson"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "TARS",
+      "aliases": [
+        "tars interstellar"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "CASE",
+      "aliases": [
+        "case interstellar"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Ash",
+      "aliases": [
+        "ash alien"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Bishop",
+      "aliases": [
+        "bishop aliens",
+        "lance bishop"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Roy Batty",
+      "aliases": [
+        "roy",
+        "replicant",
+        "replicants"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Rachael",
+      "aliases": [
+        "rachel blade runner"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Sonny",
+      "aliases": [
+        "sonny i robot"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "VIKI",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "AM",
+      "aliases": [
+        "allied mastercomputer"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "SHODAN",
+      "aliases": [
+        "system shock"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "2B",
+      "aliases": [
+        "yorha 2b",
+        "9s"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Dalek",
+      "aliases": [
+        "daleks"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Cybermen",
+      "aliases": [
+        "cyberman",
+        "cybermat"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "K-9",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Astro Boy",
+      "aliases": [
+        "tetsuwan atom"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Doraemon",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Gort",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Robby the Robot",
+      "aliases": [
+        "robby"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "The Machine",
+      "aliases": [
+        "the machine person of interest"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Holly",
+      "aliases": [
+        "red dwarf",
+        "kryten"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Claptrap",
+      "aliases": [
+        "cl4p-tp"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "HK-47",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "EDI",
+      "aliases": [
+        "edi mass effect"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Legion",
+      "aliases": [
+        "geth"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "GERTY",
+      "aliases": [
+        "gerty moon"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "IG-11",
+      "aliases": [
+        "ig-88"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Battle droid",
+      "aliases": [
+        "battle droids",
+        "b1 battle droid",
+        "roger roger"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "General Grievous",
+      "aliases": [
+        "grievous"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Cylon",
+      "aliases": [
+        "cylons",
+        "number six",
+        "caprica six"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Dolores",
+      "aliases": [
+        "dolores abernathy"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Maeve",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "AUTO",
+      "aliases": [
+        "auto wall e"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Johnny 5",
+      "aliases": [
+        "johnny five",
+        "number 5"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Red Queen",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Plankton's computer Karen",
+      "aliases": [
+        "karen",
+        "karen plankton"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Starscream",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Soundwave",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Grimlock",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "WOPR",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Joshua",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "MU-TH-UR 6000",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "David 8",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Walter",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Chappie",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Atom",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Alita",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Astro Bot",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "BMO",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Zenyatta",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Bastion",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Genji",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Orisa",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Echo",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Clank",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Metal Sonic",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Dr. Robotnik's Badniks",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Gizmoduck",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Mecha Godzilla",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Gundam",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Evangelion",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Voltron",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Zane",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Cyborg",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Brainiac",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Metallo",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Red Tornado",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Jocasta",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Zola",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Dum-E",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Nebula",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Awesome Android",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Sentinel",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Deep Thought",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Eddie",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Multivac",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "R. Daneel Olivaw",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Robbie",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Wintermute",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Neuromancer",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Mike",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Tik-Tok",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Tin Man",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Maria",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Colossus",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Proteus IV",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Alpha 60",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Master Control Program",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Clu",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Quorra",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "The Architect",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "The Oracle",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Lore",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "The Borg",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "The Doctor",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Landru",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "M-5",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Murderbot",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "The Creator's Alphie",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Roz",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Rodney Copperbottom",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Fugitoid",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Gir",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Jenny XJ-9",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Robotboy",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Cubix",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Medabots",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Crow T. Robot",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Tom Servo",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Gypsy",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Twiki",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Dr. Theopolis",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Bubo",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "ED-209",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Weebo",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Teddy",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Gigolo Joe",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Andrew Martin",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "T-X",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Rev-9",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Marcus Wright",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Chopper",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Droideka",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "L3-37",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "General Kalani",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "D-O",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Gonk droid",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Mouse droid",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "GERTY 3000",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "PAL",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Monster Boy's Norma",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Calculon",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Robot Devil",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Roberto",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Clamps",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Hedonismbot",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Janet",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Vicki",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Bubbles",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Tachikoma",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Motoko Kusanagi",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Chi",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Vivy",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Android 18",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Android 17",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Cell",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Arale",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Franky",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Codsworth",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Nick Valentine",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Liberty Prime",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Mr. House",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Yes Man",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Curie",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Connor",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Kara",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Markus",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Aigis",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "KOS-MOS",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Robo",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Sigma",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Zero",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "X",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "BT-7274",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Ghost",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "343 Guilty Spark",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "The Weapon",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Atlas and P-body",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "SAM",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Ada",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Pod 042",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Jehuty",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Metal Gear REX",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Elster",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Cait",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Blitzcrank",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Orianna",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Viktor",
+      "aliases": [],
+      "prior": 0.0005
+    }
+  ],
+  "pearl": "Marvin the Paranoid Android",
+  "sources": [
+    "Written from general knowledge; not checked against a source list"
+  ],
+  "funFact": "HAL 9000 sings Daisy Bell because a real IBM 704 had sung it in 1961.",
+  "track": "ai"
+}

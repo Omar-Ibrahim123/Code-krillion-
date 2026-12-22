@@ -1,0 +1,1594 @@
+{
+  "id": "swe-0174",
+  "text": "Name a browser Web API",
+  "category": "web",
+  "difficulty": "hard",
+  "answerKind": "web-api",
+  "validationRules": "An API that browsers expose to web pages, by its spec name (Fetch API, WebRTC) or by its best-known interface or function (localStorage, setTimeout). Third-party web APIs (Google Maps), libraries and HTTP concepts such as REST do not count.",
+  "forbidden": [
+    "api",
+    "web api",
+    "browser",
+    "rest",
+    "graphql",
+    "google maps",
+    "javascript",
+    "html",
+    "css"
+  ],
+  "seedAnswers": [
+    {
+      "canonical": "Fetch API",
+      "aliases": [
+        "fetch",
+        "window.fetch",
+        "abort controller",
+        "headers",
+        "request",
+        "response"
+      ],
+      "prior": 0.1854
+    },
+    {
+      "canonical": "Web Storage API",
+      "aliases": [
+        "local storage",
+        "session storage",
+        "web storage",
+        "window.localstorage"
+      ],
+      "prior": 0.1205
+    },
+    {
+      "canonical": "DOM",
+      "aliases": [
+        "document object model",
+        "dom api",
+        "document",
+        "queryselector",
+        "getelementbyid",
+        "document.queryselector",
+        "addeventlistener",
+        "event target",
+        "html dom"
+      ],
+      "prior": 0.0834
+    },
+    {
+      "canonical": "Geolocation API",
+      "aliases": [
+        "geolocation",
+        "navigator.geolocation",
+        "location api"
+      ],
+      "prior": 0.0556
+    },
+    {
+      "canonical": "WebSocket API",
+      "aliases": [
+        "websocket",
+        "websockets"
+      ],
+      "prior": 0.0464
+    },
+    {
+      "canonical": "Canvas API",
+      "aliases": [
+        "canvas",
+        "2d canvas",
+        "canvasrenderingcontext2d",
+        "html canvas",
+        "html5 canvas",
+        "offscreencanvas"
+      ],
+      "prior": 0.0371
+    },
+    {
+      "canonical": "WebRTC",
+      "aliases": [
+        "rtcpeerconnection",
+        "rtc"
+      ],
+      "prior": 0.0278
+    },
+    {
+      "canonical": "WebGL",
+      "aliases": [
+        "webgl2"
+      ],
+      "prior": 0.0278
+    },
+    {
+      "canonical": "IndexedDB",
+      "aliases": [
+        "indexed database",
+        "idb"
+      ],
+      "prior": 0.0232
+    },
+    {
+      "canonical": "Web Audio API",
+      "aliases": [
+        "web audio",
+        "audiocontext",
+        "audio api"
+      ],
+      "prior": 0.0185
+    },
+    {
+      "canonical": "Service Worker API",
+      "aliases": [
+        "service worker",
+        "service workers"
+      ],
+      "prior": 0.0185
+    },
+    {
+      "canonical": "Web Workers API",
+      "aliases": [
+        "web worker",
+        "web workers",
+        "worker",
+        "shared worker"
+      ],
+      "prior": 0.0185
+    },
+    {
+      "canonical": "Notifications API",
+      "aliases": [
+        "notifications",
+        "notification",
+        "web notifications",
+        "notification api"
+      ],
+      "prior": 0.0139
+    },
+    {
+      "canonical": "Intersection Observer API",
+      "aliases": [
+        "intersection observer"
+      ],
+      "prior": 0.0139
+    },
+    {
+      "canonical": "XMLHttpRequest",
+      "aliases": [
+        "xhr",
+        "ajax",
+        "xmlhttprequest api"
+      ],
+      "prior": 0.0139
+    },
+    {
+      "canonical": "History API",
+      "aliases": [
+        "history",
+        "pushstate",
+        "history.pushstate",
+        "window.history"
+      ],
+      "prior": 0.0111
+    },
+    {
+      "canonical": "Clipboard API",
+      "aliases": [
+        "clipboard",
+        "navigator.clipboard"
+      ],
+      "prior": 0.0111
+    },
+    {
+      "canonical": "Web Speech API",
+      "aliases": [
+        "web speech",
+        "speech recognition",
+        "speech synthesis",
+        "text to speech"
+      ],
+      "prior": 0.0074
+    },
+    {
+      "canonical": "WebGPU API",
+      "aliases": [
+        "webgpu"
+      ],
+      "prior": 0.0093
+    },
+    {
+      "canonical": "Timers",
+      "aliases": [
+        "settimeout",
+        "setinterval",
+        "cleartimeout",
+        "timer"
+      ],
+      "prior": 0.0093
+    },
+    {
+      "canonical": "Console API",
+      "aliases": [
+        "console"
+      ],
+      "prior": 0.0074
+    },
+    {
+      "canonical": "Mutation Observer API",
+      "aliases": [
+        "mutation observer"
+      ],
+      "prior": 0.0046
+    },
+    {
+      "canonical": "Resize Observer API",
+      "aliases": [
+        "resize observer"
+      ],
+      "prior": 0.0046
+    },
+    {
+      "canonical": "Gamepad API",
+      "aliases": [
+        "gamepad"
+      ],
+      "prior": 0.0037
+    },
+    {
+      "canonical": "WebUSB API",
+      "aliases": [
+        "webusb"
+      ],
+      "prior": 0.0037
+    },
+    {
+      "canonical": "Web Bluetooth API",
+      "aliases": [
+        "web bluetooth",
+        "bluetooth",
+        "bluetooth api"
+      ],
+      "prior": 0.0037
+    },
+    {
+      "canonical": "Drag and Drop API",
+      "aliases": [
+        "drag and drop",
+        "html drag and drop"
+      ],
+      "prior": 0.0037
+    },
+    {
+      "canonical": "Payment Request API",
+      "aliases": [
+        "payment request",
+        "payments",
+        "payment api"
+      ],
+      "prior": 0.0028
+    },
+    {
+      "canonical": "Push API",
+      "aliases": [
+        "push",
+        "push notifications",
+        "web push"
+      ],
+      "prior": 0.0028
+    },
+    {
+      "canonical": "Attribution Reporting API",
+      "aliases": [
+        "attribution reporting"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Audio Output Devices API",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Audio Session API",
+      "aliases": [
+        "audio session"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Background Fetch API",
+      "aliases": [
+        "background fetch"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Background Sync API",
+      "aliases": [
+        "background sync"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Background Tasks API",
+      "aliases": [
+        "requestidlecallback",
+        "background tasks"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "requestAnimationFrame",
+      "aliases": [
+        "raf",
+        "animation frame"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Badging API",
+      "aliases": [
+        "badging",
+        "badge api"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Battery Status API",
+      "aliases": [
+        "battery",
+        "battery api",
+        "battery status",
+        "getbattery"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Barcode Detection API",
+      "aliases": [
+        "barcode detection",
+        "barcode detector",
+        "shape detection api"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Beacon API",
+      "aliases": [
+        "beacon",
+        "sendbeacon"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Broadcast Channel API",
+      "aliases": [
+        "broadcast channel"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Channel Messaging API",
+      "aliases": [
+        "channel messaging",
+        "message channel"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "postMessage",
+      "aliases": [
+        "window.postmessage",
+        "web messaging"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Compression Streams API",
+      "aliases": [
+        "compression streams"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Compute Pressure API",
+      "aliases": [
+        "compute pressure"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Contact Picker API",
+      "aliases": [
+        "contact picker",
+        "contacts api"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Content Index API",
+      "aliases": [
+        "content index"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "CSS Custom Highlight API",
+      "aliases": [
+        "custom highlight",
+        "highlight api"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Cookie Store API",
+      "aliases": [
+        "cookie store"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "document.cookie",
+      "aliases": [
+        "cookies",
+        "cookie",
+        "cookie api"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Credential Management API",
+      "aliases": [
+        "credential management",
+        "credentials api"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Digital Credentials API",
+      "aliases": [
+        "digital credentials"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "CSS Font Loading API",
+      "aliases": [
+        "font loading",
+        "fontface",
+        "css font loading"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "CSS Painting API",
+      "aliases": [
+        "css painting",
+        "paint api",
+        "paint worklet"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "CSS Properties and Values API",
+      "aliases": [
+        "registerproperty"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "CSS Typed Object Model API",
+      "aliases": [
+        "css typed om",
+        "typed om"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "CSSOM",
+      "aliases": [
+        "css object model",
+        "getcomputedstyle"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "CSSOM View API",
+      "aliases": [
+        "cssom view",
+        "scrollintoview",
+        "getboundingclientrect",
+        "scrollto"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "matchMedia",
+      "aliases": [
+        "media query list",
+        "window.matchmedia"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Device Memory API",
+      "aliases": [
+        "device memory"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Device Orientation Events",
+      "aliases": [
+        "device orientation",
+        "device motion",
+        "device orientation api"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Device Posture API",
+      "aliases": [
+        "device posture"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Document Picture-in-Picture API",
+      "aliases": [
+        "document picture in picture"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Picture-in-Picture API",
+      "aliases": [
+        "picture in picture",
+        "pip"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "EditContext API",
+      "aliases": [
+        "edit context"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Encoding API",
+      "aliases": [
+        "encoding",
+        "textencoder",
+        "textdecoder"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Encrypted Media Extensions",
+      "aliases": [
+        "eme",
+        "encrypted media extensions api"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "EyeDropper API",
+      "aliases": [
+        "eyedropper"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "FedCM API",
+      "aliases": [
+        "fedcm",
+        "federated credential management"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Fenced Frame API",
+      "aliases": [
+        "fenced frame"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "File API",
+      "aliases": [
+        "file",
+        "filereader",
+        "blob"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "File and Directory Entries API",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "File System API",
+      "aliases": [
+        "file system",
+        "file system access",
+        "file system access api",
+        "showopenfilepicker",
+        "origin private file system",
+        "opfs"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Force Touch Events",
+      "aliases": [
+        "force touch"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Fullscreen API",
+      "aliases": [
+        "fullscreen",
+        "requestfullscreen"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Geometry Interfaces",
+      "aliases": [
+        "dommatrix",
+        "domrect"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Houdini APIs",
+      "aliases": [
+        "houdini",
+        "css houdini"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "HTML Sanitizer API",
+      "aliases": [
+        "sanitizer",
+        "sanitizer api"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Idle Detection API",
+      "aliases": [
+        "idle detection"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Image Capture API",
+      "aliases": [
+        "image capture"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Ink API",
+      "aliases": [
+        "ink"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Insertable Streams",
+      "aliases": [
+        "insertable streams for mediastreamtrack"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Invoker Commands API",
+      "aliases": [
+        "invoker commands"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "JS Self-Profiling API",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Keyboard API",
+      "aliases": [
+        "keyboard",
+        "keyboard lock"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Launch Handler API",
+      "aliases": [
+        "launch handler"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Local Font Access API",
+      "aliases": [
+        "local font access"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Media Capabilities API",
+      "aliases": [
+        "media capabilities"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Media Capture and Streams API",
+      "aliases": [
+        "getusermedia",
+        "media streams",
+        "mediastream",
+        "mediadevices",
+        "camera api",
+        "webcam",
+        "media stream api",
+        "media capture"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Media Session API",
+      "aliases": [
+        "media session"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Media Source Extensions",
+      "aliases": [
+        "mse",
+        "media source",
+        "media source api"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "MediaStream Recording API",
+      "aliases": [
+        "mediarecorder",
+        "media recorder api",
+        "mediastream recording"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "HTMLMediaElement",
+      "aliases": [
+        "audio",
+        "video",
+        "audio element",
+        "video element"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Navigation API",
+      "aliases": [
+        "navigation"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Navigator",
+      "aliases": [
+        "window.navigator"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Location",
+      "aliases": [
+        "window.location"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Window",
+      "aliases": [
+        "window object",
+        "alert",
+        "window.open"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Screen",
+      "aliases": [
+        "window.screen"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Network Information API",
+      "aliases": [
+        "network information",
+        "navigator.connection"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Observable API",
+      "aliases": [
+        "observable",
+        "observables"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Page Visibility API",
+      "aliases": [
+        "page visibility",
+        "visibilitychange",
+        "visibility api"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Performance API",
+      "aliases": [
+        "performance",
+        "performance.now",
+        "performance observer",
+        "performance timeline"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Navigation Timing API",
+      "aliases": [
+        "navigation timing"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Resource Timing API",
+      "aliases": [
+        "resource timing"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "User Timing API",
+      "aliases": [
+        "user timing",
+        "performance.mark"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Server Timing API",
+      "aliases": [
+        "server timing"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Long Tasks API",
+      "aliases": [
+        "long tasks"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Paint Timing API",
+      "aliases": [
+        "paint timing"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Event Timing API",
+      "aliases": [
+        "event timing"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Element Timing API",
+      "aliases": [
+        "element timing"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Layout Instability API",
+      "aliases": [
+        "layout instability"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Long Animation Frames API",
+      "aliases": [
+        "long animation frames",
+        "loaf"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Periodic Background Sync API",
+      "aliases": [
+        "periodic background sync"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Permissions API",
+      "aliases": [
+        "permissions"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Pointer Events",
+      "aliases": [
+        "pointer events api"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Pointer Lock API",
+      "aliases": [
+        "pointer lock"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Popover API",
+      "aliases": [
+        "popover"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Presentation API",
+      "aliases": [
+        "presentation"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Prioritized Task Scheduling API",
+      "aliases": [
+        "prioritized task scheduling",
+        "scheduler",
+        "scheduler.posttask",
+        "scheduler api"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Private State Token API",
+      "aliases": [
+        "private state token",
+        "trust tokens"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Prompt API",
+      "aliases": [
+        "built-in ai",
+        "language model api"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Writer API",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Rewriter API",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Proofreader API",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Summarizer API",
+      "aliases": [
+        "summarizer"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Translator API",
+      "aliases": [
+        "translator",
+        "language detector api",
+        "language detector"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Remote Playback API",
+      "aliases": [
+        "remote playback"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Reporting API",
+      "aliases": [
+        "reporting",
+        "reporting observer"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Screen Capture API",
+      "aliases": [
+        "screen capture",
+        "getdisplaymedia",
+        "screen share",
+        "screen sharing"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Screen Orientation API",
+      "aliases": [
+        "screen orientation"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Screen Wake Lock API",
+      "aliases": [
+        "screen wake lock",
+        "wake lock",
+        "wake lock api"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Selection API",
+      "aliases": [
+        "selection",
+        "getselection"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Range API",
+      "aliases": [
+        "range"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Sensor API",
+      "aliases": [
+        "sensor",
+        "generic sensor api",
+        "sensors",
+        "accelerometer",
+        "gyroscope",
+        "magnetometer"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Ambient Light Sensor",
+      "aliases": [
+        "ambient light",
+        "ambient light events"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Proximity Events",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Server-Sent Events",
+      "aliases": [
+        "sse",
+        "eventsource",
+        "server sent event"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Shared Storage API",
+      "aliases": [
+        "shared storage"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Speculation Rules API",
+      "aliases": [
+        "speculation rules"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Storage API",
+      "aliases": [
+        "storage",
+        "storage manager",
+        "navigator.storage"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Storage Access API",
+      "aliases": [
+        "storage access"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Storage Buckets API",
+      "aliases": [
+        "storage buckets"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Cache API",
+      "aliases": [
+        "cachestorage",
+        "cache",
+        "caches"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Streams API",
+      "aliases": [
+        "streams",
+        "readablestream"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "SVG",
+      "aliases": [
+        "svg api"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Topics API",
+      "aliases": [
+        "topics"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Protected Audience API",
+      "aliases": [
+        "protected audience",
+        "fledge"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Touch Events",
+      "aliases": [
+        "touch",
+        "touch api"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Trusted Types API",
+      "aliases": [
+        "trusted types"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "UI Events",
+      "aliases": [
+        "keyboard events",
+        "mouse events"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Custom Events",
+      "aliases": [
+        "customevent"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "URL API",
+      "aliases": [
+        "url",
+        "urlsearchparams"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "URL Fragment Text Directives",
+      "aliases": [
+        "text fragments",
+        "scroll to text fragment"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "URL Pattern API",
+      "aliases": [
+        "url pattern"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "User-Agent Client Hints API",
+      "aliases": [
+        "client hints",
+        "user agent client hints"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "User Activation API",
+      "aliases": [
+        "user activation"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Vibration API",
+      "aliases": [
+        "vibration",
+        "vibrate",
+        "navigator.vibrate"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "View Transitions API",
+      "aliases": [
+        "view transition",
+        "view transitions",
+        "view transition api"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Viewport Segments API",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Visual Viewport API",
+      "aliases": [
+        "visual viewport"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "VirtualKeyboard API",
+      "aliases": [
+        "virtual keyboard"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Web Animations API",
+      "aliases": [
+        "web animations",
+        "waapi",
+        "element.animate"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Web Authentication API",
+      "aliases": [
+        "webauthn",
+        "web authentication",
+        "passkeys"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Payment Handler API",
+      "aliases": [
+        "payment handler"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Web Components",
+      "aliases": [
+        "web component"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Custom Elements",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Shadow DOM",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "WebCodecs API",
+      "aliases": [
+        "webcodecs"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Web Crypto API",
+      "aliases": [
+        "web crypto",
+        "crypto",
+        "subtlecrypto",
+        "crypto.randomuuid",
+        "getrandomvalues",
+        "crypto api"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "WebHID API",
+      "aliases": [
+        "webhid",
+        "hid"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Web Locks API",
+      "aliases": [
+        "web locks",
+        "locks"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Web MIDI API",
+      "aliases": [
+        "web midi",
+        "midi"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Web NFC API",
+      "aliases": [
+        "web nfc",
+        "nfc"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Web Serial API",
+      "aliases": [
+        "web serial",
+        "serial"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Direct Sockets API",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Web Share API",
+      "aliases": [
+        "web share",
+        "navigator.share",
+        "share",
+        "share api"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "WebTransport API",
+      "aliases": [
+        "webtransport"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "WebOTP API",
+      "aliases": [
+        "webotp"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "WebVR API",
+      "aliases": [
+        "webvr"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "WebVTT",
+      "aliases": [
+        "text track"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "WebXR Device API",
+      "aliases": [
+        "webxr",
+        "webxr api"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Window Controls Overlay API",
+      "aliases": [
+        "window controls overlay"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Window Management API",
+      "aliases": [
+        "window management"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "WebNN",
+      "aliases": [
+        "web neural network",
+        "web neural network api"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Web SQL",
+      "aliases": [
+        "web sql database"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Application Cache",
+      "aliases": [
+        "appcache"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "WebAssembly",
+      "aliases": [
+        "wasm",
+        "webassembly js api"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Worklets",
+      "aliases": [
+        "worklet",
+        "audio worklet"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "structuredClone",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "queueMicrotask",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "DOMParser",
+      "aliases": [
+        "xmlserializer"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "XPath",
+      "aliases": [
+        "document.evaluate"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "XSLTProcessor",
+      "aliases": [
+        "xslt"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "FormData",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Constraint Validation API",
+      "aliases": [
+        "constraint validation",
+        "form validation"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "ElementInternals",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "TreeWalker",
+      "aliases": [
+        "node iterator"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "contentEditable",
+      "aliases": [
+        "execcommand",
+        "document.execcommand"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Input Events",
+      "aliases": [
+        "beforeinput"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Get Installed Related Apps API",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "File Handling API",
+      "aliases": [
+        "file handling"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Dialog element",
+      "aliases": [
+        "dialog",
+        "showmodal"
+      ],
+      "prior": 0.0005
+    }
+  ],
+  "pearl": "Gamepad API",
+  "sources": [
+    "MDN Web Docs: Web APIs"
+  ],
+  "funFact": "Firefox stopped exposing the Battery Status API to web pages over tracking concerns.",
+  "retired": true
+}

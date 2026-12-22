@@ -1,0 +1,437 @@
+{
+  "id": "swe-0001",
+  "text": "Name a sorting algorithm",
+  "category": "algorithms",
+  "difficulty": "easy",
+  "answerKind": "algorithm",
+  "validationRules": "A named, recognized sorting algorithm or well-known variant. Joke algorithms with a recognized name (bogosort, sleep sort) count. Data structures and generic words do not.",
+  "forbidden": [
+    "sort",
+    "sorting",
+    "algorithm",
+    "sorting algorithm"
+  ],
+  "seedAnswers": [
+    {
+      "canonical": "Quicksort",
+      "aliases": [
+        "qsort",
+        "partition-exchange sort",
+        "quick"
+      ],
+      "prior": 0.2163
+    },
+    {
+      "canonical": "Bubble sort",
+      "aliases": [
+        "sinking sort",
+        "bubble"
+      ],
+      "prior": 0.1671
+    },
+    {
+      "canonical": "Merge sort",
+      "aliases": [
+        "merge"
+      ],
+      "prior": 0.1475
+    },
+    {
+      "canonical": "Insertion sort",
+      "aliases": [
+        "insert sort",
+        "insertion",
+        "insert"
+      ],
+      "prior": 0.0688
+    },
+    {
+      "canonical": "Selection sort",
+      "aliases": [
+        "selection",
+        "select"
+      ],
+      "prior": 0.0492
+    },
+    {
+      "canonical": "Heapsort",
+      "aliases": [
+        "heap"
+      ],
+      "prior": 0.0492
+    },
+    {
+      "canonical": "Timsort",
+      "aliases": [
+        "tim"
+      ],
+      "prior": 0.0197
+    },
+    {
+      "canonical": "Radix sort",
+      "aliases": [
+        "LSD radix sort",
+        "MSD radix sort",
+        "radix"
+      ],
+      "prior": 0.0246
+    },
+    {
+      "canonical": "Counting sort",
+      "aliases": [
+        "count sort",
+        "counting",
+        "count"
+      ],
+      "prior": 0.0147
+    },
+    {
+      "canonical": "Bucket sort",
+      "aliases": [
+        "bin sort",
+        "bucket"
+      ],
+      "prior": 0.0147
+    },
+    {
+      "canonical": "Shellsort",
+      "aliases": [
+        "Shell's method",
+        "shell"
+      ],
+      "prior": 0.0098
+    },
+    {
+      "canonical": "Bogosort",
+      "aliases": [
+        "permutation sort",
+        "monkey sort",
+        "shotgun sort",
+        "bogo"
+      ],
+      "prior": 0.0197
+    },
+    {
+      "canonical": "Introsort",
+      "aliases": [
+        "introspective sort"
+      ],
+      "prior": 0.0039
+    },
+    {
+      "canonical": "Cocktail shaker sort",
+      "aliases": [
+        "cocktail sort",
+        "shaker sort",
+        "bidirectional bubble sort",
+        "ripple sort",
+        "shuttle sort",
+        "cocktail"
+      ],
+      "prior": 0.0039
+    },
+    {
+      "canonical": "Gnome sort",
+      "aliases": [],
+      "prior": 0.0029
+    },
+    {
+      "canonical": "Comb sort",
+      "aliases": [],
+      "prior": 0.0029
+    },
+    {
+      "canonical": "Cycle sort",
+      "aliases": [],
+      "prior": 0.002
+    },
+    {
+      "canonical": "Pancake sort",
+      "aliases": [
+        "pancake sorting"
+      ],
+      "prior": 0.0029
+    },
+    {
+      "canonical": "Stooge sort",
+      "aliases": [],
+      "prior": 0.002
+    },
+    {
+      "canonical": "Slowsort",
+      "aliases": [],
+      "prior": 0.001
+    },
+    {
+      "canonical": "Sleep sort",
+      "aliases": [
+        "sleep"
+      ],
+      "prior": 0.0029
+    },
+    {
+      "canonical": "Tree sort",
+      "aliases": [
+        "binary tree sort"
+      ],
+      "prior": 0.002
+    },
+    {
+      "canonical": "Block sort",
+      "aliases": [
+        "block merge sort",
+        "WikiSort"
+      ],
+      "prior": 0.001
+    },
+    {
+      "canonical": "Smoothsort",
+      "aliases": [],
+      "prior": 0.0015
+    },
+    {
+      "canonical": "Patience sort",
+      "aliases": [
+        "patience sorting"
+      ],
+      "prior": 0.001
+    },
+    {
+      "canonical": "Strand sort",
+      "aliases": [],
+      "prior": 0.001
+    },
+    {
+      "canonical": "Odd-even sort",
+      "aliases": [
+        "odd-even transposition sort",
+        "brick sort"
+      ],
+      "prior": 0.001
+    },
+    {
+      "canonical": "Bitonic sort",
+      "aliases": [
+        "bitonic sorter"
+      ],
+      "prior": 0.002
+    },
+    {
+      "canonical": "Batcher's odd-even mergesort",
+      "aliases": [
+        "batcher sort",
+        "odd-even merge sort"
+      ],
+      "prior": 0.001
+    },
+    {
+      "canonical": "Pigeonhole sort",
+      "aliases": [],
+      "prior": 0.001
+    },
+    {
+      "canonical": "Spreadsort",
+      "aliases": [],
+      "prior": 0.001
+    },
+    {
+      "canonical": "Flashsort",
+      "aliases": [],
+      "prior": 0.001
+    },
+    {
+      "canonical": "Library sort",
+      "aliases": [
+        "gapped insertion sort"
+      ],
+      "prior": 0.001
+    },
+    {
+      "canonical": "Tournament sort",
+      "aliases": [],
+      "prior": 0.001
+    },
+    {
+      "canonical": "Cubesort",
+      "aliases": [],
+      "prior": 0.001
+    },
+    {
+      "canonical": "Pdqsort",
+      "aliases": [
+        "pattern-defeating quicksort"
+      ],
+      "prior": 0.001
+    },
+    {
+      "canonical": "Dual-pivot quicksort",
+      "aliases": [],
+      "prior": 0.001
+    },
+    {
+      "canonical": "Three-way quicksort",
+      "aliases": [
+        "3-way quicksort",
+        "three way partition quicksort"
+      ],
+      "prior": 0.001
+    },
+    {
+      "canonical": "Powersort",
+      "aliases": [],
+      "prior": 0.001
+    },
+    {
+      "canonical": "Burstsort",
+      "aliases": [],
+      "prior": 0.001
+    },
+    {
+      "canonical": "Spaghetti sort",
+      "aliases": [],
+      "prior": 0.001
+    },
+    {
+      "canonical": "Bead sort",
+      "aliases": [
+        "gravity sort",
+        "abacus sort"
+      ],
+      "prior": 0.001
+    },
+    {
+      "canonical": "Quantum bogosort",
+      "aliases": [],
+      "prior": 0.001
+    },
+    {
+      "canonical": "Bozosort",
+      "aliases": [],
+      "prior": 0.001
+    },
+    {
+      "canonical": "Stalin sort",
+      "aliases": [
+        "stalin"
+      ],
+      "prior": 0.001
+    },
+    {
+      "canonical": "Miracle sort",
+      "aliases": [],
+      "prior": 0.001
+    },
+    {
+      "canonical": "Topological sort",
+      "aliases": [
+        "topsort",
+        "toposort"
+      ],
+      "prior": 0.0029
+    },
+    {
+      "canonical": "External merge sort",
+      "aliases": [
+        "external sort",
+        "external sorting"
+      ],
+      "prior": 0.001
+    },
+    {
+      "canonical": "Binary insertion sort",
+      "aliases": [],
+      "prior": 0.001
+    },
+    {
+      "canonical": "Merge-insertion sort",
+      "aliases": [
+        "Ford-Johnson algorithm",
+        "Ford-Johnson sort"
+      ],
+      "prior": 0.001
+    },
+    {
+      "canonical": "Polyphase merge sort",
+      "aliases": [],
+      "prior": 0.001
+    },
+    {
+      "canonical": "Cascade merge sort",
+      "aliases": [],
+      "prior": 0.001
+    },
+    {
+      "canonical": "Proxmap sort",
+      "aliases": [],
+      "prior": 0.001
+    },
+    {
+      "canonical": "American flag sort",
+      "aliases": [],
+      "prior": 0.001
+    },
+    {
+      "canonical": "Samplesort",
+      "aliases": [],
+      "prior": 0.001
+    },
+    {
+      "canonical": "Shear sort",
+      "aliases": [],
+      "prior": 0.001
+    },
+    {
+      "canonical": "Cartesian tree sort",
+      "aliases": [],
+      "prior": 0.001
+    },
+    {
+      "canonical": "Weak-heap sort",
+      "aliases": [],
+      "prior": 0.001
+    },
+    {
+      "canonical": "Funnelsort",
+      "aliases": [],
+      "prior": 0.001
+    },
+    {
+      "canonical": "Postman sort",
+      "aliases": [],
+      "prior": 0.001
+    },
+    {
+      "canonical": "Splaysort",
+      "aliases": [],
+      "prior": 0.001
+    },
+    {
+      "canonical": "Parallel merge sort",
+      "aliases": [],
+      "prior": 0.001
+    },
+    {
+      "canonical": "Unshuffle sort",
+      "aliases": [],
+      "prior": 0.001
+    },
+    {
+      "canonical": "Exchange sort",
+      "aliases": [],
+      "prior": 0.001
+    },
+    {
+      "canonical": "Quickselect sort",
+      "aliases": [
+        "Hoare partition sort"
+      ],
+      "prior": 0.001
+    }
+  ],
+  "pearl": "Sleep sort",
+  "sources": [
+    "Wikipedia: Sorting algorithm"
+  ],
+  "funFact": "Sleep sort first appeared as an anonymous 4chan post in 2011.",
+  "track": "dsa"
+}

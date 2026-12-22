@@ -1,0 +1,638 @@
+{
+  "id": "swe-0233",
+  "text": "Name something you need to train an AI model",
+  "category": "data-ai",
+  "difficulty": "medium",
+  "answerKind": "training-ingredient",
+  "validationRules": "An ingredient, resource, tool, person or step involved in training a machine learning model.",
+  "forbidden": [
+    "ai",
+    "model",
+    "training"
+  ],
+  "seedAnswers": [
+    {
+      "canonical": "Data",
+      "aliases": [
+        "training data",
+        "lots of data",
+        "big data",
+        "information",
+        "good data",
+        "clean data",
+        "quality data",
+        "a lot of data"
+      ],
+      "prior": 0.3716
+    },
+    {
+      "canonical": "GPU",
+      "aliases": [
+        "gpus",
+        "graphics card",
+        "graphics cards",
+        "nvidia gpu",
+        "h100",
+        "nvidia",
+        "video card",
+        "tpu",
+        "tpus"
+      ],
+      "prior": 0.1394
+    },
+    {
+      "canonical": "Dataset",
+      "aliases": [
+        "datasets",
+        "training set"
+      ],
+      "prior": 0.065
+    },
+    {
+      "canonical": "Computing power",
+      "aliases": [
+        "compute",
+        "processing power",
+        "computer power",
+        "computational power",
+        "powerful computer",
+        "supercomputer",
+        "hardware",
+        "good computer"
+      ],
+      "prior": 0.0465
+    },
+    {
+      "canonical": "Electricity",
+      "aliases": [
+        "power",
+        "energy"
+      ],
+      "prior": 0.0372
+    },
+    {
+      "canonical": "Money",
+      "aliases": [
+        "funding",
+        "budget",
+        "investors",
+        "investment",
+        "cash"
+      ],
+      "prior": 0.0279
+    },
+    {
+      "canonical": "Python",
+      "aliases": [
+        "programming language",
+        "code",
+        "jupyter notebook",
+        "numpy",
+        "coding",
+        "software",
+        "a program"
+      ],
+      "prior": 0.0279
+    },
+    {
+      "canonical": "Machine learning framework",
+      "aliases": [
+        "tensorflow",
+        "pytorch",
+        "keras",
+        "a framework",
+        "scikit-learn",
+        "library",
+        "hugging face"
+      ],
+      "prior": 0.0093
+    },
+    {
+      "canonical": "Computer",
+      "aliases": [
+        "pc",
+        "laptop"
+      ],
+      "prior": 0.0279
+    },
+    {
+      "canonical": "Labels",
+      "aliases": [
+        "labelled data",
+        "labeled data",
+        "annotations",
+        "tags",
+        "data labels",
+        "annotated data",
+        "annotation",
+        "labelling",
+        "human labelers"
+      ],
+      "prior": 0.0139
+    },
+    {
+      "canonical": "Time",
+      "aliases": [
+        "patience"
+      ],
+      "prior": 0.0185
+    },
+    {
+      "canonical": "Algorithm",
+      "aliases": [
+        "algorithms",
+        "learning algorithm"
+      ],
+      "prior": 0.0185
+    },
+    {
+      "canonical": "Memory",
+      "aliases": [
+        "ram",
+        "vram",
+        "memory chips"
+      ],
+      "prior": 0.0093
+    },
+    {
+      "canonical": "Water",
+      "aliases": [
+        "cooling",
+        "cooling system",
+        "liquid cooling",
+        "fans"
+      ],
+      "prior": 0.0075
+    },
+    {
+      "canonical": "Neural network",
+      "aliases": [
+        "neural net",
+        "architecture",
+        "model architecture",
+        "transformer",
+        "network",
+        "neural networks"
+      ],
+      "prior": 0.0139
+    },
+    {
+      "canonical": "Data centre",
+      "aliases": [
+        "data center",
+        "servers",
+        "server",
+        "cloud computing",
+        "cloud",
+        "gpu cluster",
+        "cluster",
+        "aws",
+        "data centers",
+        "server farm"
+      ],
+      "prior": 0.0093
+    },
+    {
+      "canonical": "Loss function",
+      "aliases": [
+        "loss",
+        "cost function",
+        "error function",
+        "objective function",
+        "loss functions"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Gradient descent",
+      "aliases": [
+        "optimizer",
+        "optimiser",
+        "adam",
+        "sgd",
+        "stochastic gradient descent",
+        "optimization"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Backpropagation",
+      "aliases": [
+        "backprop"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Test data",
+      "aliases": [
+        "test set",
+        "testing",
+        "testing data",
+        "test cases",
+        "evaluation",
+        "tests",
+        "benchmark",
+        "benchmarks",
+        "evaluation metric"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Validation set",
+      "aliases": [
+        "validation",
+        "validation data",
+        "cross validation"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Epochs",
+      "aliases": [
+        "epoch",
+        "iterations",
+        "repetition",
+        "training loop",
+        "iteration",
+        "loops"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Learning rate",
+      "aliases": [
+        "hyperparameters",
+        "hyperparameter",
+        "batch size",
+        "hyperparameter tuning"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Weights",
+      "aliases": [
+        "parameters",
+        "weight",
+        "weights and biases",
+        "biases",
+        "parameter",
+        "initial weights"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Human feedback",
+      "aliases": [
+        "feedback",
+        "rlhf",
+        "reinforcement learning",
+        "reward",
+        "rewards",
+        "reward function",
+        "humans",
+        "people",
+        "human raters",
+        "human input"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Engineers",
+      "aliases": [
+        "programmers",
+        "ml engineers",
+        "researchers",
+        "data scientists",
+        "a programmer",
+        "developers",
+        "experts",
+        "smart people",
+        "engineer",
+        "scientists",
+        "data scientist"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Maths",
+      "aliases": [
+        "math",
+        "linear algebra",
+        "calculus",
+        "statistics",
+        "matrix multiplication",
+        "matrices",
+        "vectors",
+        "probability",
+        "derivatives"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Books",
+      "aliases": [
+        "the internet",
+        "websites",
+        "wikipedia",
+        "web scraping",
+        "web scraper",
+        "articles",
+        "reddit",
+        "text",
+        "web pages",
+        "words"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Images",
+      "aliases": [
+        "pictures",
+        "photos",
+        "videos",
+        "cat pictures"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Storage",
+      "aliases": [
+        "hard drive",
+        "ssd",
+        "database",
+        "disk space",
+        "hard drives",
+        "databases",
+        "data storage",
+        "storage space"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Tokens",
+      "aliases": [
+        "tokenizer",
+        "tokenization",
+        "tokeniser"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "CPU",
+      "aliases": [
+        "processor",
+        "cpus",
+        "chips",
+        "chip",
+        "computer chips"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Data cleaning",
+      "aliases": [
+        "preprocessing",
+        "data preprocessing",
+        "data processing",
+        "cleaning data",
+        "feature engineering",
+        "features",
+        "normalization",
+        "data preparation",
+        "data collection"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Prompts",
+      "aliases": [
+        "prompt",
+        "prompt engineering",
+        "examples",
+        "example",
+        "questions and answers",
+        "questions"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "A goal",
+      "aliases": [
+        "purpose",
+        "a problem",
+        "task",
+        "objective",
+        "an idea",
+        "use case"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Activation function",
+      "aliases": [
+        "activation functions",
+        "relu"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "A pretrained model",
+      "aliases": [
+        "base model",
+        "fine-tuning",
+        "foundation model",
+        "transfer learning",
+        "an existing model"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Synthetic data",
+      "aliases": [
+        "other models",
+        "distillation",
+        "another ai",
+        "another model"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Checkpoints",
+      "aliases": [
+        "checkpoint",
+        "backups",
+        "saving progress"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Permission",
+      "aliases": [
+        "consent",
+        "copyright",
+        "licenses",
+        "ethics",
+        "legal permission",
+        "copyrighted material",
+        "licence"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "CUDA",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Fast networking",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Coffee",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Data augmentation",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Regularization",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Dropout",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Random seed",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Embeddings",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Forward pass",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Gradients",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Learning rate schedule",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Monitoring",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Experiment tracking",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Normalisation layers",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Docker",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Git",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Scaling laws",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Early stopping",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Shuffling",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Train-test split",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Sensors",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Simulation",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Load balancing",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Mixed precision",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Batching",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Ground truth",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Baseline",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Research papers",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Sleep",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Luck",
+      "aliases": [],
+      "prior": 0.0005
+    }
+  ],
+  "pearl": "Gradient descent",
+  "sources": [
+    "Written from general knowledge; not checked against a source list"
+  ],
+  "funFact": "Training is rolling downhill with your eyes closed. The maths name for it is gradient descent.",
+  "track": "ai"
+}

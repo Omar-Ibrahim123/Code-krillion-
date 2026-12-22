@@ -1,0 +1,1010 @@
+{
+  "id": "swe-0209",
+  "text": "Name a Microsoft product",
+  "category": "tools",
+  "difficulty": "easy",
+  "answerKind": "microsoft-product",
+  "validationRules": "A product, app, service, device, language or game brand made or owned by Microsoft, current or discontinued.",
+  "forbidden": [
+    "microsoft",
+    "product",
+    "software"
+  ],
+  "seedAnswers": [
+    {
+      "canonical": "Windows",
+      "aliases": [
+        "windows 11",
+        "windows 10",
+        "windows xp",
+        "windows 7",
+        "windows 95",
+        "windows 98",
+        "windows vista",
+        "windows 8",
+        "microsoft windows"
+      ],
+      "prior": 0.1572
+    },
+    {
+      "canonical": "Microsoft Word",
+      "aliases": [
+        "word",
+        "ms word"
+      ],
+      "prior": 0.1135
+    },
+    {
+      "canonical": "Microsoft Excel",
+      "aliases": [
+        "excel",
+        "ms excel"
+      ],
+      "prior": 0.1048
+    },
+    {
+      "canonical": "Xbox",
+      "aliases": [
+        "xbox one",
+        "xbox 360",
+        "xbox series x",
+        "xbox live"
+      ],
+      "prior": 0.1048
+    },
+    {
+      "canonical": "Microsoft Office",
+      "aliases": [
+        "office",
+        "ms office",
+        "office 365",
+        "microsoft 365",
+        "m365"
+      ],
+      "prior": 0.0699
+    },
+    {
+      "canonical": "PowerPoint",
+      "aliases": [
+        "microsoft powerpoint"
+      ],
+      "prior": 0.0436
+    },
+    {
+      "canonical": "Microsoft Teams",
+      "aliases": [
+        "teams",
+        "ms teams"
+      ],
+      "prior": 0.0436
+    },
+    {
+      "canonical": "Azure",
+      "aliases": [
+        "microsoft azure"
+      ],
+      "prior": 0.0262
+    },
+    {
+      "canonical": "Outlook",
+      "aliases": [
+        "microsoft outlook",
+        "hotmail"
+      ],
+      "prior": 0.0262
+    },
+    {
+      "canonical": "Visual Studio Code",
+      "aliases": [
+        "vs code"
+      ],
+      "prior": 0.0262
+    },
+    {
+      "canonical": "Surface",
+      "aliases": [
+        "microsoft surface",
+        "surface pro",
+        "surface laptop",
+        "surface book",
+        "surface go"
+      ],
+      "prior": 0.0175
+    },
+    {
+      "canonical": "Bing",
+      "aliases": [
+        "microsoft bing"
+      ],
+      "prior": 0.0131
+    },
+    {
+      "canonical": "Microsoft Edge",
+      "aliases": [
+        "edge"
+      ],
+      "prior": 0.0131
+    },
+    {
+      "canonical": "Copilot",
+      "aliases": [
+        "microsoft copilot",
+        "bing chat"
+      ],
+      "prior": 0.0175
+    },
+    {
+      "canonical": "Visual Studio",
+      "aliases": [],
+      "prior": 0.0105
+    },
+    {
+      "canonical": "OneDrive",
+      "aliases": [
+        "skydrive"
+      ],
+      "prior": 0.0105
+    },
+    {
+      "canonical": "OneNote",
+      "aliases": [
+        "microsoft onenote"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Internet Explorer",
+      "aliases": [
+        "ie",
+        "ie6"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "GitHub",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Minecraft",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "LinkedIn",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Skype",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "SQL Server",
+      "aliases": [
+        "microsoft sql server",
+        "mssql"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "SharePoint",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Microsoft Access",
+      "aliases": [
+        "access"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Microsoft Publisher",
+      "aliases": [
+        "publisher"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Power BI",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Microsoft Paint",
+      "aliases": [
+        "paint",
+        "ms paint",
+        "paint 3d"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Notepad",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "PowerShell",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "MS-DOS",
+      "aliases": [
+        "dos"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "C#",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "TypeScript",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": ".NET",
+      "aliases": [
+        ".net framework",
+        "net"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Clippy",
+      "aliases": [
+        "clippit",
+        "office assistant"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Zune",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Kinect",
+      "aliases": [
+        "xbox kinect"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "HoloLens",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Windows Phone",
+      "aliases": [
+        "windows mobile",
+        "lumia"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Xbox Game Pass",
+      "aliases": [
+        "game pass"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Cortana",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Microsoft Defender",
+      "aliases": [
+        "windows defender",
+        "defender"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Active Directory",
+      "aliases": [
+        "entra id",
+        "azure ad",
+        "entra"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Exchange",
+      "aliases": [
+        "microsoft exchange",
+        "exchange server"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Halo",
+      "aliases": [
+        "halo infinite"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Flight Simulator",
+      "aliases": [
+        "microsoft flight simulator"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Age of Empires",
+      "aliases": [
+        "aoe"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Windows Server",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "WSL",
+      "aliases": [
+        "windows subsystem for linux"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Solitaire",
+      "aliases": [
+        "microsoft solitaire",
+        "solitaire collection"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Minesweeper",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Encarta",
+      "aliases": [
+        "microsoft encarta"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Internet Information Services",
+      "aliases": [
+        "iis"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Visual Basic",
+      "aliases": [
+        "vb",
+        "vba",
+        "visual basic .net"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Microsoft Store",
+      "aliases": [
+        "windows store"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Windows Media Player",
+      "aliases": [
+        "media player"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "MSN",
+      "aliases": [
+        "msn messenger",
+        "windows live messenger"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Forza",
+      "aliases": [
+        "forza horizon",
+        "forza motorsport"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Azure DevOps",
+      "aliases": [
+        "visual studio team services",
+        "tfs",
+        "team foundation server"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Power Automate",
+      "aliases": [
+        "microsoft flow"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Intune",
+      "aliases": [
+        "microsoft intune"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Call of Duty",
+      "aliases": [
+        "cod"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "F#",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Q#",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Silverlight",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Visual FoxPro",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Visio",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Microsoft Project",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Microsoft Forms",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Microsoft Planner",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Microsoft To Do",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Microsoft Loop",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Microsoft Whiteboard",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Microsoft Lists",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Microsoft Sway",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Yammer",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Viva",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Dynamics 365",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Power Apps",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Microsoft Fabric",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Cosmos DB",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Azure Functions",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Hyper-V",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Windows Terminal",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "WordPad",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Movie Maker",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Windows Hello",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "BitLocker",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "DirectX",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Direct3D",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "ASP.NET",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Blazor",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Xamarin",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": ".NET MAUI",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Playwright",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "npm",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Sysinternals",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Process Explorer",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "PowerToys",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "winget",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Task Manager",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Microsoft Bob",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Comic Chat",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "FrontPage",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Expression Web",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Microsoft Works",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Microsoft Money",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "MapPoint",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Bing Maps",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Groove Music",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Zune HD",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Microsoft Band",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Surface Duo",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Surface Hub",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Xbox Elite Controller",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "IntelliMouse",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Sidewinder",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Natural Keyboard",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Kin",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Xbox Cloud Gaming",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Mixer",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Gears of War",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Sea of Thieves",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Fable",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Banjo-Kazooie",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Diablo",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "World of Warcraft",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Overwatch",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Candy Crush",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "The Elder Scrolls",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Fallout",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Doom",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "StarCraft",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "SwiftKey",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Nuance Dragon",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Clipchamp",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Windows Sandbox",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Recall",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Phi",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Semantic Kernel",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Security Copilot",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Microsoft Authenticator",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Phone Link",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Your Phone",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Snipping Tool",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Sticky Notes",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Sentinel",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "System Center",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "BizTalk",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Xenix",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "OS/2",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Windows CE",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Windows NT",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Windows ME",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Singularity",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Midori",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Photosynth",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Seeing AI",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Tay",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Wunderlist",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Flash Fill",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "LifeCam",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "BASIC",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Altair BASIC",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "QBasic",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Small Basic",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Visual C++",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Kusto",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Garnet",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Dapr",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "TypeChat",
+      "aliases": [],
+      "prior": 0.0005
+    }
+  ],
+  "pearl": "Zune",
+  "sources": [
+    "Written from general knowledge; not checked against a source list"
+  ],
+  "funFact": "Clippy was officially called Clippit.",
+  "retired": true
+}

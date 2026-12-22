@@ -1,0 +1,1004 @@
+{
+  "id": "swe-0254",
+  "text": "Name a tech trend everyone has been talking about",
+  "category": "web",
+  "difficulty": "medium",
+  "answerKind": "tech-trend",
+  "validationRules": "A technology, idea, movement or buzzword that has had a wave of attention in tech in recent years, including AI, chips, crypto, security, devices and ways of working.",
+  "forbidden": [
+    "tech",
+    "trend",
+    "computers",
+    "the internet",
+    "internet",
+    "phones"
+  ],
+  "seedAnswers": [
+    {
+      "canonical": "AI",
+      "aliases": [
+        "artificial intelligence",
+        "ai models",
+        "ai boom",
+        "machine learning",
+        "ml",
+        "deep learning"
+      ],
+      "prior": 0.3184
+    },
+    {
+      "canonical": "Generative AI",
+      "aliases": [
+        "genai",
+        "chatgpt",
+        "llms",
+        "llm",
+        "ai art",
+        "large language models",
+        "chatbots",
+        "ai chatbots",
+        "ai generated content",
+        "claude",
+        "image generation"
+      ],
+      "prior": 0.0843
+    },
+    {
+      "canonical": "AI agents",
+      "aliases": [
+        "agentic ai",
+        "agents",
+        "ai agent",
+        "agentic",
+        "openclaw",
+        "clawdbot",
+        "multi agent systems",
+        "agentic coding",
+        "claude code",
+        "moltbook"
+      ],
+      "prior": 0.0749
+    },
+    {
+      "canonical": "Quantum computing",
+      "aliases": [
+        "quantum",
+        "quantum computers",
+        "quantum computer"
+      ],
+      "prior": 0.0656
+    },
+    {
+      "canonical": "Cryptocurrency",
+      "aliases": [
+        "crypto",
+        "bitcoin",
+        "ethereum",
+        "cryptocurrencies",
+        "dogecoin",
+        "memecoins",
+        "stablecoins"
+      ],
+      "prior": 0.0656
+    },
+    {
+      "canonical": "Vibe coding",
+      "aliases": [
+        "vibe code",
+        "vibe coder",
+        "ai coding"
+      ],
+      "prior": 0.0469
+    },
+    {
+      "canonical": "Humanoid robots",
+      "aliases": [
+        "robots",
+        "robotics",
+        "humanoids",
+        "tesla optimus",
+        "robot",
+        "humanoid robot",
+        "physical ai",
+        "figure ai"
+      ],
+      "prior": 0.0375
+    },
+    {
+      "canonical": "NFTs",
+      "aliases": [
+        "nft",
+        "non fungible tokens",
+        "bored apes"
+      ],
+      "prior": 0.0281
+    },
+    {
+      "canonical": "Self-driving cars",
+      "aliases": [
+        "autonomous vehicles",
+        "self driving",
+        "robotaxis",
+        "waymo",
+        "self driving car",
+        "robotaxi",
+        "driverless cars",
+        "tesla autopilot",
+        "autonomous cars"
+      ],
+      "prior": 0.0234
+    },
+    {
+      "canonical": "Virtual reality",
+      "aliases": [
+        "vr",
+        "vr headsets",
+        "apple vision pro",
+        "vision pro",
+        "meta quest",
+        "oculus",
+        "vr headset",
+        "spatial computing"
+      ],
+      "prior": 0.0187
+    },
+    {
+      "canonical": "Metaverse",
+      "aliases": [
+        "horizon worlds"
+      ],
+      "prior": 0.0187
+    },
+    {
+      "canonical": "Blockchain",
+      "aliases": [
+        "web3",
+        "web 3.0",
+        "decentralization",
+        "smart contracts",
+        "defi"
+      ],
+      "prior": 0.0187
+    },
+    {
+      "canonical": "Cybersecurity",
+      "aliases": [
+        "data breaches",
+        "security",
+        "ransomware",
+        "zero trust",
+        "cyberattacks",
+        "hacking"
+      ],
+      "prior": 0.014
+    },
+    {
+      "canonical": "Data centres",
+      "aliases": [
+        "data centers",
+        "ai data centers",
+        "stargate",
+        "hyperscalers",
+        "data center",
+        "data centers in space",
+        "space data centers",
+        "orbital data centers"
+      ],
+      "prior": 0.0112
+    },
+    {
+      "canonical": "Cloud computing",
+      "aliases": [
+        "cloud",
+        "serverless",
+        "cloud gaming",
+        "hybrid cloud",
+        "aws"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Augmented reality",
+      "aliases": [
+        "ar",
+        "smart glasses",
+        "meta glasses",
+        "ar glasses",
+        "mixed reality",
+        "xr",
+        "ray ban meta",
+        "meta ray bans",
+        "extended reality",
+        "ai glasses"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Electric vehicles",
+      "aliases": [
+        "ev",
+        "evs",
+        "electric cars",
+        "tesla",
+        "solid state batteries",
+        "electric car"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Chips",
+      "aliases": [
+        "gpus",
+        "semiconductors",
+        "nvidia",
+        "chip shortage",
+        "gpu",
+        "gpu shortage",
+        "ai chips",
+        "nvidia stock",
+        "semiconductor",
+        "chip war",
+        "tsmc",
+        "2nm chips"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "RAM shortage",
+      "aliases": [
+        "ram prices",
+        "ram",
+        "expensive ram",
+        "memory shortage",
+        "dram shortage",
+        "ram price"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Internet of things",
+      "aliases": [
+        "iot",
+        "smart home",
+        "smart homes",
+        "smart devices",
+        "smart fridge"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "5G",
+      "aliases": [
+        "6g",
+        "5g towers"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Deepfakes",
+      "aliases": [
+        "deepfake",
+        "ai video",
+        "sora",
+        "ai videos",
+        "ai voices"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "AI slop",
+      "aliases": [
+        "slop",
+        "dead internet theory",
+        "enshittification",
+        "dead internet",
+        "brainrot"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "AI bubble",
+      "aliases": [
+        "tech bubble",
+        "ai stocks",
+        "stock market"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Tech layoffs",
+      "aliases": [
+        "layoffs",
+        "ai taking jobs",
+        "ai layoffs",
+        "job losses",
+        "ai replacing jobs",
+        "job market",
+        "cs job market",
+        "bad job market",
+        "return to office"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Remote work",
+      "aliases": [
+        "work from home",
+        "wfh",
+        "hybrid work",
+        "zoom",
+        "digital nomads",
+        "four day work week"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Big data",
+      "aliases": [
+        "data science",
+        "data analytics",
+        "data lakes",
+        "data",
+        "data mining",
+        "data lake"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Short videos",
+      "aliases": [
+        "tiktok",
+        "reels",
+        "short form video",
+        "tiktok ban",
+        "short form content",
+        "youtube shorts",
+        "social media",
+        "shorts",
+        "livestreaming"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Foldable phones",
+      "aliases": [
+        "folding phones",
+        "foldables",
+        "flip phones",
+        "trifold phone",
+        "foldable phone",
+        "foldable iphone",
+        "folding phone",
+        "trifold"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Social media bans",
+      "aliases": [
+        "social media ban",
+        "age verification",
+        "social media ban for kids",
+        "kids social media ban",
+        "online safety act",
+        "id verification",
+        "phone bans",
+        "banning social media",
+        "age checks"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "SpaceX",
+      "aliases": [
+        "starlink",
+        "rockets",
+        "space travel",
+        "reusable rockets",
+        "satellite internet",
+        "space",
+        "starship",
+        "space tourism",
+        "artemis",
+        "satellites"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Drones",
+      "aliases": [
+        "drone delivery",
+        "drone",
+        "drone warfare",
+        "delivery drones"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "3D printing",
+      "aliases": [
+        "3d printers",
+        "3d printer",
+        "bambu lab",
+        "3d printed houses"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Brain chips",
+      "aliases": [
+        "neuralink",
+        "brain computer interface",
+        "bci",
+        "brain implants",
+        "brain computer interfaces",
+        "brain chip"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "MCP",
+      "aliases": [
+        "model context protocol",
+        "context engineering",
+        "prompt engineering",
+        "rag",
+        "skills",
+        "subagents"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Open source AI",
+      "aliases": [
+        "deepseek",
+        "open weights",
+        "local llms",
+        "running models locally",
+        "local ai",
+        "open weight models",
+        "edge ai",
+        "on device ai",
+        "ollama",
+        "chinese ai",
+        "llama",
+        "mac mini"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Rust",
+      "aliases": [
+        "rust rewrite",
+        "typescript",
+        "bun",
+        "rewriting it in rust",
+        "webassembly",
+        "rust programming",
+        "wasm",
+        "programming in rust",
+        "zig",
+        "htmx"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "DevOps",
+      "aliases": [
+        "kubernetes",
+        "docker",
+        "containers",
+        "microservices",
+        "platform engineering",
+        "mlops",
+        "devsecops",
+        "ci/cd",
+        "gitops"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Low-code",
+      "aliases": [
+        "no code",
+        "no code tools",
+        "low code no code",
+        "lovable"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Edge computing",
+      "aliases": [
+        "edge",
+        "fog computing"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Privacy",
+      "aliases": [
+        "data privacy",
+        "vpn",
+        "gdpr",
+        "digital sovereignty",
+        "data sovereignty",
+        "degoogling",
+        "online privacy",
+        "encryption",
+        "sovereign cloud",
+        "surveillance",
+        "geopatriation",
+        "vpns",
+        "right to repair",
+        "digital id"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Passkeys",
+      "aliases": [
+        "passkey",
+        "passwordless",
+        "biometrics",
+        "face id",
+        "passwordless login",
+        "facial recognition"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Wearables",
+      "aliases": [
+        "smart watches",
+        "smartwatch",
+        "smart rings",
+        "oura ring",
+        "ai pin",
+        "ai wearables",
+        "smart ring",
+        "fitness trackers",
+        "whoop",
+        "apple watch"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Green tech",
+      "aliases": [
+        "sustainability",
+        "green computing",
+        "renewable energy",
+        "nuclear power",
+        "nuclear energy",
+        "clean energy",
+        "fusion",
+        "nuclear fusion",
+        "solar power",
+        "small modular reactors",
+        "fusion energy",
+        "solar"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Digital twins",
+      "aliases": [
+        "digital twin",
+        "simulation",
+        "world models",
+        "world model"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Gene editing",
+      "aliases": [
+        "crispr",
+        "biotech",
+        "bioinformatics",
+        "alphafold",
+        "mrna",
+        "ai drug discovery",
+        "biotechnology",
+        "bio computing",
+        "dna storage"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Handheld gaming PCs",
+      "aliases": [
+        "steam deck",
+        "nintendo switch 2",
+        "gta 6",
+        "steam machine",
+        "esports",
+        "switch 2",
+        "retro gaming",
+        "handheld gaming",
+        "gaming handhelds",
+        "handheld consoles",
+        "rog ally",
+        "ray tracing",
+        "dlss"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Linux",
+      "aliases": [
+        "linux gaming",
+        "switching to linux",
+        "linux on desktop",
+        "leaving windows",
+        "windows 11",
+        "end of windows 10",
+        "year of the linux desktop",
+        "steamos",
+        "arch linux",
+        "omarchy"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Voice assistants",
+      "aliases": [
+        "alexa",
+        "siri",
+        "voice ai",
+        "smart speakers",
+        "ai assistants",
+        "ai companions",
+        "ai girlfriends",
+        "ai girlfriend",
+        "ai friend"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "AI browsers",
+      "aliases": [
+        "ai browser",
+        "atlas",
+        "perplexity comet",
+        "chatgpt atlas",
+        "comet",
+        "ai search",
+        "ai overviews",
+        "geo",
+        "google ai overviews"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Post-quantum cryptography",
+      "aliases": [
+        "pqc",
+        "quantum safe encryption",
+        "quantum encryption",
+        "q day",
+        "quantum resistant encryption",
+        "post quantum"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "AGI",
+      "aliases": [
+        "superintelligence",
+        "artificial general intelligence",
+        "asi",
+        "ai safety",
+        "ai regulation",
+        "ai alignment",
+        "singularity",
+        "ai act"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Subscriptions",
+      "aliases": [
+        "subscription services",
+        "saas",
+        "subscription everything",
+        "ads everywhere",
+        "saaspocalypse",
+        "streaming",
+        "streaming services",
+        "software as a service"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Digital payments",
+      "aliases": [
+        "apple pay",
+        "fintech",
+        "tap to pay",
+        "prediction markets",
+        "mobile payments",
+        "polymarket",
+        "kalshi",
+        "buy now pay later",
+        "cashless",
+        "contactless payments",
+        "digital currency",
+        "cbdc"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "USB-C",
+      "aliases": [
+        "wireless charging",
+        "fast charging",
+        "magsafe",
+        "usb-c iphone",
+        "qi2",
+        "e ink"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Air taxis",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Hyperloop",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Lab-grown meat",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Neuromorphic computing",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Photonic chips",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Chiplets",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "RISC-V",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Confidential computing",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Homomorphic encryption",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Digital provenance",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Supply chain security",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Composable architecture",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Headless CMS",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Jamstack",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "GraphQL",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Local-first software",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Server components",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Spec-driven development",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Observability",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "FinOps",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Data mesh",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Lakehouse",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Vector databases",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Feature stores",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "AIOps",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Quantum networking",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "LiDAR",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Smart cities",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Vertical farming",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Ambient computing",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Haptic suits",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Holograms",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "DAOs",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Play-to-earn",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Tokenization",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Soulbound tokens",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Creator economy",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Fediverse",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Dumbphones",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Repairable laptops",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Mechanical keyboards",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Matter",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Ultra-wideband",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Wi-Fi 7",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Satellite texting",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Exoskeletons",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Asteroid mining",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Synthetic data",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Tokenmaxxing",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Ralph loops",
+      "aliases": [],
+      "prior": 0.0005
+    }
+  ],
+  "pearl": "Post-quantum cryptography",
+  "sources": [
+    "https://realpython.com/ref/ai-coding-glossary/",
+    "https://tech.co/news/ai-glossary-terms",
+    "https://www.netlingo.com/tips/ai-slang-dictionary-30-terms-to-know-in-2026.php",
+    "https://www.gartner.com/en/articles/top-technology-trends-2026"
+  ],
+  "funFact": "Gartner's hype cycle has a stage called the Trough of Disillusionment. Most trends on this list have visited.",
+  "track": "tech"
+}

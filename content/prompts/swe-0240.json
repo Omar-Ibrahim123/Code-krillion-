@@ -1,0 +1,847 @@
+{
+  "id": "swe-0240",
+  "text": "Name a way to measure how good a model is",
+  "category": "data-ai",
+  "difficulty": "hard",
+  "answerKind": "ml-metric",
+  "validationRules": "A metric, score, loss, test or benchmark used to judge a machine learning or statistical model.",
+  "forbidden": [
+    "ai",
+    "model",
+    "good",
+    "score",
+    "measure",
+    "number"
+  ],
+  "seedAnswers": [
+    {
+      "canonical": "Accuracy",
+      "aliases": [
+        "accurate",
+        "accuracy score",
+        "percent correct",
+        "correctness",
+        "how accurate it is",
+        "percentage correct"
+      ],
+      "prior": 0.3939
+    },
+    {
+      "canonical": "Loss",
+      "aliases": [
+        "loss function",
+        "training loss",
+        "validation loss",
+        "cost",
+        "cost function",
+        "test loss"
+      ],
+      "prior": 0.0886
+    },
+    {
+      "canonical": "Precision",
+      "aliases": [],
+      "prior": 0.0788
+    },
+    {
+      "canonical": "Benchmark",
+      "aliases": [
+        "benchmarks",
+        "benchmarking",
+        "leaderboard",
+        "leaderboards",
+        "benchmark score"
+      ],
+      "prior": 0.0591
+    },
+    {
+      "canonical": "Speed",
+      "aliases": [
+        "latency",
+        "time",
+        "fast",
+        "how fast it is",
+        "tokens per second",
+        "inference time",
+        "response time",
+        "throughput",
+        "inference speed"
+      ],
+      "prior": 0.0394
+    },
+    {
+      "canonical": "F1 score",
+      "aliases": [
+        "f1",
+        "f score",
+        "f measure"
+      ],
+      "prior": 0.0394
+    },
+    {
+      "canonical": "Recall",
+      "aliases": [
+        "sensitivity",
+        "true positive rate",
+        "tpr"
+      ],
+      "prior": 0.0394
+    },
+    {
+      "canonical": "Testing",
+      "aliases": [
+        "test",
+        "tests",
+        "test set",
+        "test data",
+        "test accuracy",
+        "test it",
+        "test cases",
+        "exam",
+        "exams",
+        "test score"
+      ],
+      "prior": 0.0295
+    },
+    {
+      "canonical": "Error rate",
+      "aliases": [
+        "error",
+        "errors",
+        "number of errors",
+        "mistakes",
+        "error percentage",
+        "percent error"
+      ],
+      "prior": 0.0197
+    },
+    {
+      "canonical": "Mean squared error",
+      "aliases": [
+        "mse",
+        "squared error",
+        "mean square error"
+      ],
+      "prior": 0.0197
+    },
+    {
+      "canonical": "R-squared",
+      "aliases": [
+        "r2",
+        "coefficient of determination",
+        "r value"
+      ],
+      "prior": 0.0118
+    },
+    {
+      "canonical": "Confusion matrix",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Cross-entropy",
+      "aliases": [
+        "cross entropy loss",
+        "log loss",
+        "binary cross entropy"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Mean absolute error",
+      "aliases": [
+        "mae",
+        "absolute error",
+        "l1 loss"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Root mean squared error",
+      "aliases": [
+        "rmse",
+        "root mean square error"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "ROC curve",
+      "aliases": [
+        "roc",
+        "receiver operating characteristic"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "AUC",
+      "aliases": [
+        "area under the curve",
+        "roc auc",
+        "auroc",
+        "auc roc"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Human evaluation",
+      "aliases": [
+        "human feedback",
+        "user feedback",
+        "feedback",
+        "user satisfaction",
+        "human preference",
+        "ask people",
+        "user ratings",
+        "reviews",
+        "vibes",
+        "vibe check",
+        "user reviews",
+        "thumbs up",
+        "survey"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Turing test",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "False positive rate",
+      "aliases": [
+        "false positives",
+        "false positive",
+        "fpr",
+        "type i error",
+        "type 1 error"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "False negative rate",
+      "aliases": [
+        "false negatives",
+        "false negative",
+        "fnr",
+        "type ii error",
+        "type 2 error"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Specificity",
+      "aliases": [
+        "true negative rate",
+        "tnr"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Cross-validation",
+      "aliases": [
+        "k fold cross validation",
+        "k-fold",
+        "validation",
+        "validation accuracy",
+        "validation set"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Perplexity",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "BLEU",
+      "aliases": [
+        "bleu score"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "ROUGE",
+      "aliases": [
+        "rouge score"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Elo rating",
+      "aliases": [
+        "elo",
+        "lmarena",
+        "chatbot arena",
+        "elo score",
+        "arena"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "A/B test",
+      "aliases": [
+        "ab testing"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Cost to run",
+      "aliases": [
+        "price",
+        "efficiency",
+        "energy use",
+        "cost per token",
+        "cheap",
+        "token usage",
+        "power consumption",
+        "computational cost"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Size",
+      "aliases": [
+        "parameters",
+        "number of parameters",
+        "parameter count",
+        "context window",
+        "memory usage",
+        "model size",
+        "context length"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Hallucination rate",
+      "aliases": [
+        "hallucinations",
+        "truthfulness",
+        "factuality",
+        "truthfulqa",
+        "factual accuracy",
+        "hallucination"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Reward",
+      "aliases": [
+        "cumulative reward",
+        "win rate",
+        "reward score",
+        "score in a game"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Consistency",
+      "aliases": [
+        "reliability",
+        "robustness",
+        "stability",
+        "repeatability"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Bias",
+      "aliases": [
+        "fairness",
+        "bias score",
+        "demographic parity",
+        "variance",
+        "bias and variance",
+        "equalized odds"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Overfitting",
+      "aliases": [
+        "generalization",
+        "train test gap",
+        "generalisation",
+        "generalization error",
+        "learning curve",
+        "overfitting check"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "MMLU",
+      "aliases": [
+        "mmlu pro"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "SWE-bench",
+      "aliases": [
+        "swe bench verified",
+        "swe bench pro"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "HumanEval",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Humanity's Last Exam",
+      "aliases": [
+        "hle"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "ARC-AGI",
+      "aliases": [
+        "arc",
+        "arc-agi-2",
+        "arc agi 3",
+        "arc prize"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "GPQA",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Terminal-Bench",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "IQ test",
+      "aliases": [
+        "iq",
+        "sat",
+        "sat score",
+        "bar exam",
+        "lsat",
+        "math test",
+        "math olympiad",
+        "aime"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "P-value",
+      "aliases": [
+        "statistical significance",
+        "t test",
+        "chi squared",
+        "chi-squared test"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Correlation",
+      "aliases": [
+        "pearson correlation",
+        "correlation coefficient",
+        "pearson",
+        "spearman"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Intersection over union",
+      "aliases": [
+        "iou",
+        "jaccard",
+        "jaccard index",
+        "dice score",
+        "dice coefficient"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Mean average precision",
+      "aliases": [
+        "map",
+        "average precision",
+        "map@50",
+        "precision at k",
+        "ndcg"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Confidence",
+      "aliases": [
+        "probability",
+        "confidence score",
+        "likelihood",
+        "log likelihood",
+        "confidence interval",
+        "calibration"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Standard deviation",
+      "aliases": [
+        "residuals",
+        "standard error",
+        "residual",
+        "sum of squared errors",
+        "sse"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Silhouette score",
+      "aliases": [
+        "silhouette",
+        "elbow method",
+        "davies bouldin index",
+        "inertia"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "AIC",
+      "aliases": [
+        "bic",
+        "akaike information criterion",
+        "bayesian information criterion",
+        "adjusted r squared"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "FID",
+      "aliases": [
+        "frechet inception distance",
+        "inception score",
+        "clip score"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Word error rate",
+      "aliases": [
+        "wer",
+        "character error rate",
+        "cer"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Balanced accuracy",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Top-5 accuracy",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Top-1 accuracy",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Hinge loss",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Huber loss",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "KL divergence",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "MAPE",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "SMAPE",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Cohen's kappa",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Matthews correlation coefficient",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Gini coefficient",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Lift chart",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "KS statistic",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Precision-recall curve",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Brier score",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Expected calibration error",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "METEOR",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "BERTScore",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "chrF",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "COMET",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "PSNR",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "SSIM",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "LPIPS",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Mean reciprocal rank",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Hit rate",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Recall at k",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Exact match",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Pass@k",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "LLM as a judge",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Red teaming",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Ablation study",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Baseline comparison",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Holdout set",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Bootstrapping",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Adjusted Rand index",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Normalized mutual information",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "GSM8K",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "HellaSwag",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "WinoGrande",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "BIG-bench",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "GLUE",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "SuperGLUE",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "LiveCodeBench",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "FrontierMath",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "MATH",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "OSWorld",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "WebArena",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "GAIA",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Tau-bench",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "MMMU",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Aider Polyglot",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Codeforces rating",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Pelican on a bicycle",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Strawberry test",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "FLOPs",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Convergence",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Explainability",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Safety score",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Net promoter score",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Customer retention",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Revenue",
+      "aliases": [],
+      "prior": 0.0005
+    }
+  ],
+  "pearl": "Confusion matrix",
+  "sources": [
+    "https://benchmarkingagents.com/benchmarks-list",
+    "Written from general knowledge; not checked against a source list"
+  ],
+  "funFact": "A model that always says \"no fraud\" can be 99.9 percent accurate and completely useless.",
+  "track": "ai"
+}

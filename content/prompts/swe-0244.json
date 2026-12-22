@@ -1,0 +1,907 @@
+{
+  "id": "swe-0244",
+  "text": "Name something you can do to a list or array",
+  "category": "algorithms",
+  "difficulty": "easy",
+  "answerKind": "list-op",
+  "validationRules": "An operation, method or built-in function applied to a list or array in any common language, or a general description of one.",
+  "forbidden": [
+    "list",
+    "array",
+    "code",
+    "use it"
+  ],
+  "seedAnswers": [
+    {
+      "canonical": "Append",
+      "aliases": [
+        "push",
+        "add",
+        "add to the end",
+        "push_back",
+        "add an element",
+        "add item",
+        "add element",
+        "add items to it",
+        "add to it",
+        "add stuff",
+        "add something",
+        "put something in it",
+        "appending",
+        "add items",
+        "append to it",
+        "add to end",
+        "append an element",
+        "append an item",
+        "append it",
+        "push it",
+        "add it"
+      ],
+      "prior": 0.2048
+    },
+    {
+      "canonical": "Sort",
+      "aliases": [
+        "sorted",
+        "order",
+        "sorting",
+        "sort it",
+        "arrange",
+        "order it",
+        "arrange it"
+      ],
+      "prior": 0.1707
+    },
+    {
+      "canonical": "Pop",
+      "aliases": [
+        "remove last",
+        "remove the last element",
+        "pop back",
+        "pop it"
+      ],
+      "prior": 0.0853
+    },
+    {
+      "canonical": "Reverse",
+      "aliases": [
+        "reversed",
+        "flip",
+        "backwards",
+        "reversing",
+        "reverse it",
+        "flip it",
+        "backwards it"
+      ],
+      "prior": 0.0597
+    },
+    {
+      "canonical": "Remove",
+      "aliases": [
+        "delete",
+        "erase",
+        "remove an element",
+        "delete an element",
+        "remove item",
+        "delete element",
+        "del",
+        "remove it",
+        "delete it",
+        "erase it",
+        "del it"
+      ],
+      "prior": 0.0597
+    },
+    {
+      "canonical": "Insert",
+      "aliases": [
+        "unshift",
+        "add to the front",
+        "prepend",
+        "insert at index",
+        "push front",
+        "emplace",
+        "insert it",
+        "unshift it",
+        "prepend it",
+        "emplace it"
+      ],
+      "prior": 0.0427
+    },
+    {
+      "canonical": "Index",
+      "aliases": [
+        "access",
+        "get an element",
+        "access an element",
+        "indexing",
+        "indexof",
+        "read",
+        "get",
+        "lookup",
+        "find index",
+        "access by index",
+        "retrieve",
+        "index into it",
+        "get the first element",
+        "get an item",
+        "get the last element",
+        "pick an element",
+        "index it",
+        "access it",
+        "indexof it",
+        "read it",
+        "get it",
+        "lookup it",
+        "retrieve it"
+      ],
+      "prior": 0.0427
+    },
+    {
+      "canonical": "Loop through",
+      "aliases": [
+        "iterate",
+        "loop",
+        "foreach",
+        "traverse",
+        "for loop",
+        "loop over",
+        "iterate over",
+        "iterating",
+        "enumerate",
+        "iteration",
+        "traversal",
+        "iterate through",
+        "iterate it",
+        "loop it",
+        "foreach it",
+        "traverse it",
+        "enumerate it",
+        "traversal it"
+      ],
+      "prior": 0.0341
+    },
+    {
+      "canonical": "Get the length",
+      "aliases": [
+        "length",
+        "len",
+        "size",
+        "count elements",
+        "get length",
+        "find the length",
+        "find length",
+        "length it",
+        "len it",
+        "size it"
+      ],
+      "prior": 0.0341
+    },
+    {
+      "canonical": "Search",
+      "aliases": [
+        "find",
+        "linear search",
+        "binary search",
+        "search for an element",
+        "searching",
+        "contains",
+        "includes",
+        "in",
+        "check if in",
+        "check membership",
+        "find an element",
+        "find something",
+        "look for an element",
+        "search through it",
+        "search it",
+        "find it",
+        "contains it",
+        "includes it"
+      ],
+      "prior": 0.0256
+    },
+    {
+      "canonical": "Slice",
+      "aliases": [
+        "splice",
+        "subarray",
+        "slicing",
+        "sublist",
+        "substring",
+        "cut",
+        "take",
+        "chunk",
+        "slice it",
+        "splice it",
+        "subarray it",
+        "sublist it",
+        "cut it",
+        "take it",
+        "chunk it"
+      ],
+      "prior": 0.0256
+    },
+    {
+      "canonical": "Map",
+      "aliases": [
+        "transform",
+        "apply a function",
+        "list comprehension",
+        "select",
+        "map it",
+        "transform it",
+        "select it"
+      ],
+      "prior": 0.0171
+    },
+    {
+      "canonical": "Filter",
+      "aliases": [
+        "where",
+        "filtering",
+        "filter it",
+        "where it"
+      ],
+      "prior": 0.0128
+    },
+    {
+      "canonical": "Sum",
+      "aliases": [
+        "add up",
+        "total",
+        "accumulate",
+        "sum it",
+        "add all",
+        "total it",
+        "accumulate it"
+      ],
+      "prior": 0.0128
+    },
+    {
+      "canonical": "Max",
+      "aliases": [
+        "find the max",
+        "maximum",
+        "find maximum",
+        "min",
+        "minimum",
+        "find the largest",
+        "find the minimum",
+        "max value",
+        "find max",
+        "find min",
+        "get max",
+        "max it",
+        "maximum it",
+        "min it",
+        "minimum it"
+      ],
+      "prior": 0.0128
+    },
+    {
+      "canonical": "Reduce",
+      "aliases": [
+        "fold",
+        "aggregate",
+        "reduce it",
+        "fold it",
+        "aggregate it"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Merge",
+      "aliases": [
+        "concatenate",
+        "concat",
+        "combine",
+        "join two lists",
+        "extend",
+        "add lists",
+        "merge lists",
+        "concatenation",
+        "union",
+        "append another list",
+        "merge it",
+        "concatenate it",
+        "concat it",
+        "combine it",
+        "extend it"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Update",
+      "aliases": [
+        "change",
+        "replace",
+        "modify",
+        "edit",
+        "set",
+        "change an element",
+        "assign",
+        "replace an element",
+        "mutate",
+        "overwrite",
+        "edit an element",
+        "update an element",
+        "change a value",
+        "update a value",
+        "update it",
+        "change it",
+        "replace it",
+        "modify it",
+        "edit it",
+        "set it",
+        "assign it",
+        "mutate it",
+        "overwrite it"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Clear",
+      "aliases": [
+        "empty",
+        "make it empty",
+        "clear it",
+        "empty it",
+        "delete all",
+        "remove all"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Swap",
+      "aliases": [
+        "swap elements",
+        "swap two elements",
+        "switch elements",
+        "swap items",
+        "swap two items",
+        "swap values",
+        "swap it"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Copy",
+      "aliases": [
+        "clone",
+        "duplicate",
+        "deep copy",
+        "shallow copy",
+        "copy it",
+        "clone it",
+        "duplicate it"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Join",
+      "aliases": [
+        "to string",
+        "convert to string",
+        "implode",
+        "stringify",
+        "join it",
+        "implode it",
+        "stringify it"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Remove duplicates",
+      "aliases": [
+        "dedupe",
+        "unique",
+        "distinct",
+        "convert to set",
+        "make it a set",
+        "to set",
+        "deduplicate",
+        "turn into a set",
+        "dedupe it",
+        "unique it",
+        "distinct it",
+        "deduplicate it"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Split",
+      "aliases": [
+        "partition",
+        "divide",
+        "split in half",
+        "halve",
+        "split in two",
+        "split it",
+        "divide it",
+        "halve it"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Shuffle",
+      "aliases": [
+        "randomize",
+        "randomise",
+        "permute",
+        "scramble",
+        "shuffle it",
+        "randomize it",
+        "randomise it",
+        "permute it",
+        "scramble it"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Shift",
+      "aliases": [
+        "remove first",
+        "remove the first element",
+        "dequeue",
+        "pop front",
+        "popleft",
+        "shift it",
+        "dequeue it",
+        "popleft it"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Count",
+      "aliases": [
+        "count occurrences",
+        "frequency",
+        "frequency count",
+        "count items",
+        "tally",
+        "count it",
+        "frequency it",
+        "tally it"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Print",
+      "aliases": [
+        "display",
+        "output",
+        "console log",
+        "log",
+        "show",
+        "print it",
+        "display it",
+        "output it",
+        "log it",
+        "show it"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Average",
+      "aliases": [
+        "mean",
+        "find the average",
+        "median",
+        "find the mean",
+        "mode",
+        "average it",
+        "mean it",
+        "median it",
+        "mode it"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Fill",
+      "aliases": [
+        "initialize",
+        "initialise",
+        "populate",
+        "create",
+        "declare",
+        "make",
+        "allocate",
+        "define",
+        "instantiate",
+        "fill it",
+        "initialize it",
+        "initialise it",
+        "populate it",
+        "create it",
+        "declare it",
+        "allocate it",
+        "define it",
+        "instantiate it"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Resize",
+      "aliases": [
+        "reallocate",
+        "grow",
+        "expand",
+        "shrink",
+        "reserve",
+        "increase size",
+        "make it bigger",
+        "make it smaller",
+        "resize it",
+        "reallocate it",
+        "grow it",
+        "expand it",
+        "shrink it",
+        "reserve it"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Flatten",
+      "aliases": [
+        "flat",
+        "flatmap",
+        "unnest",
+        "flatten it",
+        "flat it",
+        "flatmap it",
+        "unnest it"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Zip",
+      "aliases": [
+        "pair up",
+        "zip together",
+        "unzip",
+        "zip it",
+        "unzip it"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Rotate",
+      "aliases": [
+        "rotate left",
+        "rotation",
+        "rotate right",
+        "cyclic shift",
+        "circular shift",
+        "rotate it"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Any",
+      "aliases": [
+        "some",
+        "any true",
+        "exists",
+        "any it",
+        "some it",
+        "exists it"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "All",
+      "aliases": [
+        "every",
+        "all true",
+        "all it",
+        "every it"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Compare",
+      "aliases": [
+        "check equality",
+        "equals",
+        "compare two lists",
+        "check if equal",
+        "equality",
+        "compare it",
+        "equals it",
+        "equality it"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Unpack",
+      "aliases": [
+        "destructure",
+        "spread",
+        "spread operator",
+        "destructuring",
+        "unpacking",
+        "unpack it",
+        "destructure it",
+        "spread it"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Nest",
+      "aliases": [
+        "2d array",
+        "make it 2d",
+        "nested list",
+        "nest it",
+        "reshape",
+        "multidimensional array",
+        "matrix",
+        "reshape it",
+        "matrix it"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Pick a random element",
+      "aliases": [
+        "random",
+        "random choice",
+        "choose",
+        "sample",
+        "choice",
+        "random element",
+        "random it",
+        "choose it",
+        "sample it",
+        "choice it"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Check if empty",
+      "aliases": [
+        "is empty",
+        "empty check",
+        "isempty it"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Multiply",
+      "aliases": [
+        "repeat",
+        "repeat it",
+        "dot product",
+        "scale",
+        "multiply elements",
+        "multiply it",
+        "scale it"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Group by",
+      "aliases": [
+        "group",
+        "bucket",
+        "categorize",
+        "group it",
+        "bucket it",
+        "groupby it",
+        "categorize it"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Hash",
+      "aliases": [
+        "convert to dictionary",
+        "make a hash map",
+        "to dictionary",
+        "index by",
+        "to map",
+        "convert to tuple",
+        "cast",
+        "convert",
+        "hash it",
+        "cast it",
+        "convert it"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Pass to a function",
+      "aliases": [
+        "return it",
+        "pass it",
+        "return",
+        "pass as argument",
+        "reference",
+        "point to",
+        "reference it"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Push onto a stack",
+      "aliases": [
+        "use as a stack",
+        "use as a queue",
+        "stack",
+        "queue",
+        "enqueue",
+        "heapify",
+        "make a heap",
+        "stack it",
+        "queue it",
+        "enqueue it",
+        "heapify it"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Intersect",
+      "aliases": [
+        "intersection",
+        "difference",
+        "set difference",
+        "find common elements",
+        "common elements",
+        "intersect it",
+        "difference it"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Go out of bounds",
+      "aliases": [
+        "index out of bounds",
+        "overflow",
+        "overflow it"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Prefix sum",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Transpose",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Sliding window",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Bisect",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Take while",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Drop while",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Freeze",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Serialize",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Sort descending",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Nth element",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Pad",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Interleave",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Find last",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Cartesian product",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Permutations",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Combinations",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Pivot",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Compact",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Memoize",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Vectorize",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Broadcast",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Stream",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Yield",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Find duplicates",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Second largest",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Two pointers",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Stalin sort",
+      "aliases": [],
+      "prior": 0.0005
+    }
+  ],
+  "pearl": "Rotate",
+  "sources": [
+    "Written from general knowledge; not checked against a source list"
+  ],
+  "funFact": "Removing the first item of an array makes every other item shuffle along by one. That is why queues exist.",
+  "track": "dsa"
+}

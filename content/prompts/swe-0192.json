@@ -1,0 +1,1145 @@
+{
+  "id": "swe-0192",
+  "text": "Name a software architecture style",
+  "category": "design",
+  "difficulty": "hard",
+  "answerKind": "architecture-style",
+  "validationRules": "A named style or pattern that organises a whole application or system at the architectural level, including presentation, data and deployment architectures. Low-level object design patterns (singleton, factory) and principles (SOLID, DRY) do not count.",
+  "forbidden": [
+    "architecture",
+    "software",
+    "software architecture",
+    "design",
+    "pattern",
+    "style",
+    "architecture style"
+  ],
+  "seedAnswers": [
+    {
+      "canonical": "Microservices",
+      "aliases": [
+        "microservice",
+        "microservice architecture"
+      ],
+      "prior": 0.2196
+    },
+    {
+      "canonical": "Monolith",
+      "aliases": [
+        "monolithic",
+        "monolithic architecture",
+        "monolyth"
+      ],
+      "prior": 0.1373
+    },
+    {
+      "canonical": "MVC",
+      "aliases": [
+        "model view controller"
+      ],
+      "prior": 0.0915
+    },
+    {
+      "canonical": "Event-driven architecture",
+      "aliases": [
+        "event driven",
+        "EDA",
+        "event based",
+        "evented"
+      ],
+      "prior": 0.0732
+    },
+    {
+      "canonical": "Client-server",
+      "aliases": [
+        "client server architecture"
+      ],
+      "prior": 0.0458
+    },
+    {
+      "canonical": "Serverless",
+      "aliases": [
+        "serverless architecture",
+        "FaaS",
+        "functions as a service",
+        "function as a service",
+        "lambda functions"
+      ],
+      "prior": 0.0366
+    },
+    {
+      "canonical": "Layered architecture",
+      "aliases": [
+        "layered",
+        "n-tier",
+        "layers",
+        "n tier architecture",
+        "multitier",
+        "multilayered"
+      ],
+      "prior": 0.0412
+    },
+    {
+      "canonical": "Hexagonal architecture",
+      "aliases": [
+        "hexagonal",
+        "ports and adapters",
+        "ports & adapters",
+        "hex architecture"
+      ],
+      "prior": 0.0274
+    },
+    {
+      "canonical": "Service-oriented architecture",
+      "aliases": [
+        "SOA",
+        "service oriented",
+        "service based",
+        "service based architecture",
+        "web services"
+      ],
+      "prior": 0.0228
+    },
+    {
+      "canonical": "Clean architecture",
+      "aliases": [
+        "clean"
+      ],
+      "prior": 0.0183
+    },
+    {
+      "canonical": "Three-tier architecture",
+      "aliases": [
+        "3 tier",
+        "three tier",
+        "3 tier architecture"
+      ],
+      "prior": 0.011
+    },
+    {
+      "canonical": "Two-tier architecture",
+      "aliases": [
+        "2 tier",
+        "two tier",
+        "2 tier architecture"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Modular monolith",
+      "aliases": [
+        "modulith",
+        "majestic monolith",
+        "modular"
+      ],
+      "prior": 0.011
+    },
+    {
+      "canonical": "MVVM",
+      "aliases": [
+        "model view viewmodel"
+      ],
+      "prior": 0.0138
+    },
+    {
+      "canonical": "Peer-to-peer",
+      "aliases": [
+        "p2p"
+      ],
+      "prior": 0.0092
+    },
+    {
+      "canonical": "CQRS",
+      "aliases": [
+        "command query responsibility segregation",
+        "command query separation",
+        "CQS"
+      ],
+      "prior": 0.0092
+    },
+    {
+      "canonical": "REST",
+      "aliases": [
+        "restful",
+        "representational state transfer",
+        "RESTful architecture",
+        "ROA",
+        "resource-oriented architecture"
+      ],
+      "prior": 0.0092
+    },
+    {
+      "canonical": "Onion architecture",
+      "aliases": [
+        "onion"
+      ],
+      "prior": 0.0054
+    },
+    {
+      "canonical": "Publish-subscribe",
+      "aliases": [
+        "pub sub",
+        "publisher subscriber"
+      ],
+      "prior": 0.0074
+    },
+    {
+      "canonical": "Pipes and filters",
+      "aliases": [
+        "pipe and filter",
+        "pipeline",
+        "pipeline architecture",
+        "pipe filter"
+      ],
+      "prior": 0.0054
+    },
+    {
+      "canonical": "Event sourcing",
+      "aliases": [
+        "event sourced"
+      ],
+      "prior": 0.0054
+    },
+    {
+      "canonical": "Microkernel",
+      "aliases": [
+        "plugin architecture",
+        "plugin",
+        "microkernel architecture"
+      ],
+      "prior": 0.0054
+    },
+    {
+      "canonical": "Domain-driven design",
+      "aliases": [
+        "DDD",
+        "domain driven"
+      ],
+      "prior": 0.0074
+    },
+    {
+      "canonical": "Micro frontends",
+      "aliases": [
+        "micro frontend"
+      ],
+      "prior": 0.0036
+    },
+    {
+      "canonical": "MVP",
+      "aliases": [
+        "model view presenter",
+        "passive view",
+        "supervising controller"
+      ],
+      "prior": 0.0046
+    },
+    {
+      "canonical": "Space-based architecture",
+      "aliases": [
+        "space based",
+        "SBA",
+        "cloud architecture pattern"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Tuple space",
+      "aliases": [
+        "tuple spaces",
+        "linda"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Blackboard",
+      "aliases": [
+        "blackboard system",
+        "blackboard architecture",
+        "blackboard pattern"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Broker",
+      "aliases": [
+        "broker architecture",
+        "message broker",
+        "message bus",
+        "event bus",
+        "broker pattern"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Enterprise service bus",
+      "aliases": [
+        "ESB"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Mediator topology",
+      "aliases": [
+        "event mediator",
+        "mediator architecture"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Orchestration",
+      "aliases": [
+        "orchestration-driven soa",
+        "orchestrated services",
+        "workflow engine"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Choreography",
+      "aliases": [
+        "event choreography"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Saga",
+      "aliases": [
+        "saga pattern"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Shared nothing",
+      "aliases": [
+        "shared nothing architecture",
+        "SN"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Shared everything",
+      "aliases": [
+        "shared disk",
+        "shared memory",
+        "shared memory architecture",
+        "shared database"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Master-slave",
+      "aliases": [
+        "leader follower",
+        "primary replica",
+        "controller worker",
+        "master worker",
+        "primary secondary",
+        "manager worker"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Actor model",
+      "aliases": [
+        "actor",
+        "actors",
+        "actor based",
+        "actor architecture"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Lambda architecture",
+      "aliases": [
+        "lambda"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Kappa architecture",
+      "aliases": [
+        "kappa"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Medallion architecture",
+      "aliases": [
+        "medallion",
+        "bronze silver gold"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Data mesh",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Data lake",
+      "aliases": [
+        "data lakehouse",
+        "lakehouse",
+        "data warehouse"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Data fabric",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Batch processing",
+      "aliases": [
+        "batch",
+        "batch sequential",
+        "batch architecture",
+        "mapreduce"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Stream processing",
+      "aliases": [
+        "streaming",
+        "streaming architecture",
+        "dataflow",
+        "dataflow architecture"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Reactive architecture",
+      "aliases": [
+        "reactive",
+        "reactive systems",
+        "reactive programming",
+        "reactive system"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Component-based architecture",
+      "aliases": [
+        "component based",
+        "component-based software engineering",
+        "CBSE",
+        "component oriented",
+        "component",
+        "components",
+        "COM"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Object-oriented architecture",
+      "aliases": [
+        "object oriented",
+        "distributed objects",
+        "distributed object",
+        "ORB",
+        "CORBA"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Remote procedure call",
+      "aliases": [
+        "RPC",
+        "gRPC",
+        "remote procedure calls"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Message-driven architecture",
+      "aliases": [
+        "message driven",
+        "message passing",
+        "message queue",
+        "messaging",
+        "asynchronous messaging",
+        "message oriented middleware",
+        "message based",
+        "message oriented"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Cell-based architecture",
+      "aliases": [
+        "cell based",
+        "cellular architecture",
+        "cells",
+        "bulkhead"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Self-contained systems",
+      "aliases": [
+        "SCS",
+        "self contained system"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Nanoservices",
+      "aliases": [
+        "nanoservice"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Macroservices",
+      "aliases": [
+        "miniservices",
+        "macroservice"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Vertical slice architecture",
+      "aliases": [
+        "vertical slice",
+        "vertical slices",
+        "feature slices",
+        "feature sliced design",
+        "package by feature"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Screaming architecture",
+      "aliases": [
+        "screaming"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Evolutionary architecture",
+      "aliases": [
+        "evolutionary"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Backend for frontend",
+      "aliases": [
+        "BFF",
+        "backends for frontends"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "API gateway",
+      "aliases": [
+        "gateway",
+        "API gateway pattern"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Service mesh",
+      "aliases": [
+        "sidecar",
+        "mesh",
+        "sidecar pattern",
+        "sidecar architecture"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "API-first",
+      "aliases": [
+        "API led",
+        "headless",
+        "headless architecture",
+        "composable architecture",
+        "MACH",
+        "composable",
+        "API based"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Jamstack",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Single-page application",
+      "aliases": [
+        "SPA",
+        "single page app",
+        "single page",
+        "client-side rendering",
+        "CSR"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Server-side rendering",
+      "aliases": [
+        "SSR",
+        "multi page application",
+        "MPA",
+        "server rendered"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Islands architecture",
+      "aliases": [
+        "islands",
+        "component islands",
+        "island architecture"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Progressive web app",
+      "aliases": [
+        "PWA",
+        "app shell",
+        "offline first"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Local-first",
+      "aliases": [
+        "local first software"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Edge computing",
+      "aliases": [
+        "edge",
+        "edge architecture",
+        "fog computing",
+        "edge first"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Cloud-native",
+      "aliases": [
+        "cloud",
+        "cloud computing",
+        "cloud native architecture"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Twelve-factor app",
+      "aliases": [
+        "12 factor",
+        "twelve factor",
+        "12 factor app"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Multitenant architecture",
+      "aliases": [
+        "multitenancy",
+        "multi-tenant",
+        "SaaS",
+        "single tenant"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Distributed monolith",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Big ball of mud",
+      "aliases": [
+        "ball of mud",
+        "spaghetti",
+        "spaghetti code",
+        "mud ball"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Distributed architecture",
+      "aliases": [
+        "distributed",
+        "distributed system",
+        "distributed systems",
+        "distributed computing"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Grid computing",
+      "aliases": [
+        "grid"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Mainframe architecture",
+      "aliases": [
+        "mainframe",
+        "terminal server",
+        "thin client",
+        "centralized",
+        "centralised",
+        "mainframe terminal"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Thick client",
+      "aliases": [
+        "fat client",
+        "rich client",
+        "smart client",
+        "rich internet application",
+        "desktop client"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Model-view-adapter",
+      "aliases": [
+        "MVA",
+        "mediating controller"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "MVI",
+      "aliases": [
+        "model view intent",
+        "unidirectional data flow",
+        "UDF"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "MVU",
+      "aliases": [
+        "the elm architecture",
+        "TEA",
+        "model view update"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Flux",
+      "aliases": [
+        "redux",
+        "flux architecture"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "HMVC",
+      "aliases": [
+        "hierarchical model view controller"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Presentation-abstraction-control",
+      "aliases": [
+        "PAC"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Model 2",
+      "aliases": [
+        "JSP model 2",
+        "model 1"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Entity-boundary-control",
+      "aliases": [
+        "entity control boundary",
+        "ECB",
+        "BCE",
+        "boundary control entity",
+        "EBI",
+        "entity boundary interactor"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "VIPER",
+      "aliases": [
+        "view interactor presenter entity router"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "RIBs",
+      "aliases": [
+        "uber ribs",
+        "router interactor builder"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Action-domain-responder",
+      "aliases": [
+        "ADR"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Model-template-view",
+      "aliases": [
+        "MTV",
+        "MVT",
+        "model view template"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Naked objects",
+      "aliases": [
+        "naked objects pattern"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "DCI",
+      "aliases": [
+        "data context interaction",
+        "data, context and interaction"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Presentation model",
+      "aliases": [
+        "document view",
+        "application model"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Entity component system",
+      "aliases": [
+        "ECS",
+        "entity component"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Functional core, imperative shell",
+      "aliases": [
+        "functional architecture",
+        "functional"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "A-frame architecture",
+      "aliases": [
+        "a frame"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Active record",
+      "aliases": [
+        "data mapper",
+        "transaction script",
+        "domain model",
+        "table module",
+        "anemic domain model",
+        "repository",
+        "repository pattern",
+        "repository architecture"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Rule-based system",
+      "aliases": [
+        "rule based",
+        "rules engine",
+        "expert system",
+        "production system",
+        "rules based",
+        "rule engine"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Interpreter",
+      "aliases": [
+        "virtual machine",
+        "virtual machine architecture",
+        "interpreter style"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Process control",
+      "aliases": [
+        "control loop",
+        "feedback loop",
+        "closed loop",
+        "MAPE-K"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Data-centric architecture",
+      "aliases": [
+        "data centric",
+        "database centric",
+        "database-centric architecture",
+        "repository style",
+        "shared data",
+        "data-oriented",
+        "data oriented design",
+        "data driven"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Main program and subroutine",
+      "aliases": [
+        "call and return",
+        "main program subroutine",
+        "main and subroutine",
+        "structured",
+        "procedural"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Implicit invocation",
+      "aliases": [
+        "implicit",
+        "event based implicit invocation",
+        "observer"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Mobile code",
+      "aliases": [
+        "code on demand",
+        "remote evaluation",
+        "mobile agent"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Agent-based architecture",
+      "aliases": [
+        "multi agent",
+        "multi-agent system",
+        "agentic",
+        "agent based",
+        "agents",
+        "agentic architecture"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Webhooks",
+      "aliases": [
+        "webhook",
+        "polling",
+        "callback"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "SEDA",
+      "aliases": [
+        "staged event driven architecture",
+        "staged event-driven"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "LMAX",
+      "aliases": [
+        "LMAX disruptor",
+        "disruptor"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Strangler fig",
+      "aliases": [
+        "strangler",
+        "strangler pattern",
+        "strangler fig pattern"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Zero trust",
+      "aliases": [
+        "zero trust architecture",
+        "ZTA"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Hub and spoke",
+      "aliases": [
+        "star architecture"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Event loop architecture",
+      "aliases": [
+        "event loop",
+        "reactor",
+        "reactor pattern",
+        "proactor"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Exokernel",
+      "aliases": [
+        "unikernel",
+        "hybrid kernel",
+        "monolithic kernel"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "LAMP stack",
+      "aliases": [
+        "LAMP",
+        "MEAN",
+        "MEAN stack",
+        "MERN",
+        "MERN stack",
+        "web stack"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "C4 model",
+      "aliases": [
+        "4+1",
+        "4+1 view model",
+        "TOGAF"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Hypermedia-driven application",
+      "aliases": [
+        "HDA",
+        "HATEOAS",
+        "hypermedia",
+        "htmx"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Ambassador",
+      "aliases": [
+        "anti-corruption layer",
+        "ACL"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Sharded architecture",
+      "aliases": [
+        "sharding",
+        "shard",
+        "sharded",
+        "pods",
+        "geodes",
+        "geode",
+        "deployment stamps"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Active-active",
+      "aliases": [
+        "active passive",
+        "multi region"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Containerized architecture",
+      "aliases": [
+        "containers",
+        "containerized",
+        "container based",
+        "containerised",
+        "kubernetes",
+        "containerization"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Model-driven architecture",
+      "aliases": [
+        "MDA",
+        "model driven",
+        "model driven engineering"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Aspect-oriented architecture",
+      "aliases": [
+        "aspect oriented",
+        "AOP",
+        "aspect-oriented programming"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Porto",
+      "aliases": [
+        "explicit architecture"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "IDesign",
+      "aliases": [
+        "the method",
+        "volatility based decomposition"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "BLoC",
+      "aliases": [
+        "business logic component",
+        "BLoC pattern"
+      ],
+      "prior": 0.0005
+    }
+  ],
+  "pearl": "Big ball of mud",
+  "sources": [
+    "Richards and Ford, Fundamentals of Software Architecture",
+    "Wikipedia: List of software architecture styles and patterns",
+    "Fowler, Patterns of Enterprise Application Architecture"
+  ],
+  "funFact": "Melvin Conway published the observation now called Conway's law in 1968.",
+  "retired": true
+}

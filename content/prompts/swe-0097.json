@@ -1,0 +1,325 @@
+{
+  "id": "swe-0097",
+  "text": "Name a CI/CD service or server",
+  "category": "cloud-devops",
+  "difficulty": "medium",
+  "answerKind": "ci-cd",
+  "validationRules": "A product whose main job is building, testing or deploying code automatically: hosted CI services, self-hosted CI servers and GitOps/CD tools (Argo CD, Spinnaker). Hosting platforms with built-in builds (Vercel, Heroku), build tools (Make, Gradle) and Git hosts by themselves do not count.",
+  "forbidden": [
+    "ci",
+    "cd",
+    "ci/cd",
+    "pipeline",
+    "continuous integration",
+    "continuous delivery"
+  ],
+  "seedAnswers": [
+    {
+      "canonical": "GitHub Actions",
+      "aliases": [
+        "GHA",
+        "Actions"
+      ],
+      "prior": 0.26
+    },
+    {
+      "canonical": "Jenkins",
+      "aliases": [],
+      "prior": 0.2
+    },
+    {
+      "canonical": "GitLab CI/CD",
+      "aliases": [
+        "GitLab CI",
+        "GitLab",
+        "GitLab pipelines"
+      ],
+      "prior": 0.1
+    },
+    {
+      "canonical": "CircleCI",
+      "aliases": [],
+      "prior": 0.06
+    },
+    {
+      "canonical": "Travis CI",
+      "aliases": [
+        "Travis"
+      ],
+      "prior": 0.04
+    },
+    {
+      "canonical": "Azure Pipelines",
+      "aliases": [
+        "Azure DevOps",
+        "VSTS",
+        "Azure DevOps Pipelines"
+      ],
+      "prior": 0.03
+    },
+    {
+      "canonical": "Bitbucket Pipelines",
+      "aliases": [],
+      "prior": 0.015
+    },
+    {
+      "canonical": "TeamCity",
+      "aliases": [],
+      "prior": 0.015
+    },
+    {
+      "canonical": "Argo CD",
+      "aliases": [],
+      "prior": 0.015
+    },
+    {
+      "canonical": "Bamboo",
+      "aliases": [
+        "Atlassian Bamboo"
+      ],
+      "prior": 0.01
+    },
+    {
+      "canonical": "Buildkite",
+      "aliases": [],
+      "prior": 0.008
+    },
+    {
+      "canonical": "AWS CodePipeline",
+      "aliases": [
+        "CodePipeline"
+      ],
+      "prior": 0.008
+    },
+    {
+      "canonical": "AWS CodeBuild",
+      "aliases": [
+        "CodeBuild"
+      ],
+      "prior": 0.0028
+    },
+    {
+      "canonical": "Drone CI",
+      "aliases": [
+        "Drone"
+      ],
+      "prior": 0.005
+    },
+    {
+      "canonical": "Tekton",
+      "aliases": [],
+      "prior": 0.004
+    },
+    {
+      "canonical": "Spinnaker",
+      "aliases": [],
+      "prior": 0.004
+    },
+    {
+      "canonical": "Google Cloud Build",
+      "aliases": [
+        "Cloud Build"
+      ],
+      "prior": 0.004
+    },
+    {
+      "canonical": "Flux",
+      "aliases": [
+        "FluxCD"
+      ],
+      "prior": 0.004
+    },
+    {
+      "canonical": "Concourse CI",
+      "aliases": [
+        "Concourse"
+      ],
+      "prior": 0.003
+    },
+    {
+      "canonical": "Woodpecker CI",
+      "aliases": [
+        "Woodpecker"
+      ],
+      "prior": 0.0028
+    },
+    {
+      "canonical": "Argo Workflows",
+      "aliases": [],
+      "prior": 0.0028
+    },
+    {
+      "canonical": "Harness",
+      "aliases": [],
+      "prior": 0.0028
+    },
+    {
+      "canonical": "Semaphore",
+      "aliases": [
+        "Semaphore CI"
+      ],
+      "prior": 0.0028
+    },
+    {
+      "canonical": "Codefresh",
+      "aliases": [],
+      "prior": 0.0028
+    },
+    {
+      "canonical": "Buddy",
+      "aliases": [],
+      "prior": 0.0028
+    },
+    {
+      "canonical": "AppVeyor",
+      "aliases": [],
+      "prior": 0.0028
+    },
+    {
+      "canonical": "Bitrise",
+      "aliases": [],
+      "prior": 0.0028
+    },
+    {
+      "canonical": "Codemagic",
+      "aliases": [],
+      "prior": 0.0028
+    },
+    {
+      "canonical": "GoCD",
+      "aliases": [],
+      "prior": 0.0028
+    },
+    {
+      "canonical": "Hudson",
+      "aliases": [],
+      "prior": 0.0028
+    },
+    {
+      "canonical": "CruiseControl",
+      "aliases": [],
+      "prior": 0.0028
+    },
+    {
+      "canonical": "Zuul",
+      "aliases": [],
+      "prior": 0.0028
+    },
+    {
+      "canonical": "Buildbot",
+      "aliases": [],
+      "prior": 0.0028
+    },
+    {
+      "canonical": "Octopus Deploy",
+      "aliases": [
+        "Octopus"
+      ],
+      "prior": 0.0028
+    },
+    {
+      "canonical": "Jenkins X",
+      "aliases": [],
+      "prior": 0.0028
+    },
+    {
+      "canonical": "Earthly",
+      "aliases": [],
+      "prior": 0.0028
+    },
+    {
+      "canonical": "Dagger",
+      "aliases": [],
+      "prior": 0.0028
+    },
+    {
+      "canonical": "Cirrus CI",
+      "aliases": [],
+      "prior": 0.0028
+    },
+    {
+      "canonical": "Wercker",
+      "aliases": [],
+      "prior": 0.0028
+    },
+    {
+      "canonical": "Shippable",
+      "aliases": [],
+      "prior": 0.0028
+    },
+    {
+      "canonical": "Codeship",
+      "aliases": [],
+      "prior": 0.0028
+    },
+    {
+      "canonical": "SourceHut builds",
+      "aliases": [
+        "builds.sr.ht"
+      ],
+      "prior": 0.0028
+    },
+    {
+      "canonical": "Gitea Actions",
+      "aliases": [
+        "Forgejo Actions"
+      ],
+      "prior": 0.0028
+    },
+    {
+      "canonical": "OneDev",
+      "aliases": [],
+      "prior": 0.0028
+    },
+    {
+      "canonical": "Screwdriver",
+      "aliases": [],
+      "prior": 0.0028
+    },
+    {
+      "canonical": "Spacelift",
+      "aliases": [],
+      "prior": 0.0028
+    },
+    {
+      "canonical": "Atlantis",
+      "aliases": [],
+      "prior": 0.0028
+    },
+    {
+      "canonical": "Keptn",
+      "aliases": [],
+      "prior": 0.0028
+    },
+    {
+      "canonical": "Flagger",
+      "aliases": [],
+      "prior": 0.0028
+    },
+    {
+      "canonical": "Xcode Cloud",
+      "aliases": [],
+      "prior": 0.0028
+    },
+    {
+      "canonical": "Team Foundation Server",
+      "aliases": [
+        "TFS",
+        "Azure DevOps Server"
+      ],
+      "prior": 0.0028
+    },
+    {
+      "canonical": "CloudBees CI",
+      "aliases": [],
+      "prior": 0.0028
+    }
+  ],
+  "pearl": "Hudson",
+  "sources": [
+    "Wikipedia: Comparison of continuous integration software",
+    "CNCF Landscape: CI/CD"
+  ],
+  "funFact": "Jenkins began in 2011 as a fork of Hudson after a naming dispute with Oracle.",
+  "retired": true
+}

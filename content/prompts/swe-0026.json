@@ -1,0 +1,1137 @@
+{
+  "id": "swe-0026",
+  "text": "Name a data type",
+  "category": "cs-basics",
+  "difficulty": "easy",
+  "answerKind": "data-type",
+  "validationRules": "A data type built into a programming language, database or its standard library, or a common abstract or composite type (list, map, tuple). Specific classes invented for one application do not count.",
+  "forbidden": [
+    "data",
+    "type",
+    "data type",
+    "datatype",
+    "variable",
+    "value"
+  ],
+  "seedAnswers": [
+    {
+      "canonical": "Integer",
+      "aliases": [
+        "int",
+        "ints",
+        "integers",
+        "whole number",
+        "signed integer",
+        "signed int"
+      ],
+      "prior": 0.1983
+    },
+    {
+      "canonical": "String",
+      "aliases": [
+        "str",
+        "strings",
+        "std string"
+      ],
+      "prior": 0.1803
+    },
+    {
+      "canonical": "Boolean",
+      "aliases": [
+        "bool",
+        "logical",
+        "true false",
+        "booleans"
+      ],
+      "prior": 0.1172
+    },
+    {
+      "canonical": "Float",
+      "aliases": [
+        "floating point",
+        "floating point number",
+        "single",
+        "real",
+        "floats",
+        "float32",
+        "f32",
+        "single precision"
+      ],
+      "prior": 0.0901
+    },
+    {
+      "canonical": "Char",
+      "aliases": [
+        "character",
+        "chr",
+        "chars",
+        "signed char"
+      ],
+      "prior": 0.0541
+    },
+    {
+      "canonical": "Double",
+      "aliases": [
+        "double precision",
+        "float64",
+        "f64",
+        "double float",
+        "binary64"
+      ],
+      "prior": 0.0361
+    },
+    {
+      "canonical": "Array",
+      "aliases": [
+        "arrays",
+        "vector array"
+      ],
+      "prior": 0.0315
+    },
+    {
+      "canonical": "Long",
+      "aliases": [
+        "long int",
+        "long integer"
+      ],
+      "prior": 0.0108
+    },
+    {
+      "canonical": "Object",
+      "aliases": [
+        "obj"
+      ],
+      "prior": 0.0108
+    },
+    {
+      "canonical": "List",
+      "aliases": [
+        "array list",
+        "linked list"
+      ],
+      "prior": 0.0135
+    },
+    {
+      "canonical": "Byte",
+      "aliases": [
+        "bytes",
+        "octet"
+      ],
+      "prior": 0.0054
+    },
+    {
+      "canonical": "Null",
+      "aliases": [
+        "nil",
+        "null type",
+        "nonetype",
+        "none"
+      ],
+      "prior": 0.0045
+    },
+    {
+      "canonical": "Undefined",
+      "aliases": [],
+      "prior": 0.0036
+    },
+    {
+      "canonical": "Enum",
+      "aliases": [
+        "enumeration",
+        "enumerated",
+        "enumerated type"
+      ],
+      "prior": 0.0036
+    },
+    {
+      "canonical": "Tuple",
+      "aliases": [],
+      "prior": 0.0045
+    },
+    {
+      "canonical": "Dictionary",
+      "aliases": [
+        "dict",
+        "associative array",
+        "hash",
+        "hash table",
+        "hashmap"
+      ],
+      "prior": 0.0072
+    },
+    {
+      "canonical": "Map",
+      "aliases": [
+        "treemap",
+        "ordered map",
+        "unordered map"
+      ],
+      "prior": 0.0036
+    },
+    {
+      "canonical": "Set",
+      "aliases": [
+        "hashset",
+        "frozenset"
+      ],
+      "prior": 0.0045
+    },
+    {
+      "canonical": "Struct",
+      "aliases": [
+        "structure",
+        "record",
+        "composite"
+      ],
+      "prior": 0.0036
+    },
+    {
+      "canonical": "Symbol",
+      "aliases": [],
+      "prior": 0.0027
+    },
+    {
+      "canonical": "Short",
+      "aliases": [
+        "short int",
+        "short integer"
+      ],
+      "prior": 0.0045
+    },
+    {
+      "canonical": "BigInt",
+      "aliases": [
+        "big integer",
+        "bignum",
+        "arbitrary precision integer"
+      ],
+      "prior": 0.0036
+    },
+    {
+      "canonical": "Date",
+      "aliases": [],
+      "prior": 0.0036
+    },
+    {
+      "canonical": "Decimal",
+      "aliases": [
+        "bigdecimal",
+        "dec"
+      ],
+      "prior": 0.0036
+    },
+    {
+      "canonical": "Varchar",
+      "aliases": [
+        "character varying",
+        "nvarchar",
+        "varchar2",
+        "variable character"
+      ],
+      "prior": 0.0054
+    },
+    {
+      "canonical": "Number",
+      "aliases": [
+        "numeric",
+        "num"
+      ],
+      "prior": 0.0054
+    },
+    {
+      "canonical": "Unsigned int",
+      "aliases": [
+        "uint",
+        "unsigned integer",
+        "unsigned",
+        "word"
+      ],
+      "prior": 0.0027
+    },
+    {
+      "canonical": "Long long",
+      "aliases": [
+        "long long int",
+        "unsigned long long"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Unsigned long",
+      "aliases": [
+        "ulong",
+        "unsigned long int"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Unsigned short",
+      "aliases": [
+        "ushort",
+        "unsigned short int"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Unsigned char",
+      "aliases": [
+        "uchar"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Signed byte",
+      "aliases": [
+        "sbyte"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Long double",
+      "aliases": [
+        "extended precision",
+        "long float",
+        "extended"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Quad",
+      "aliases": [
+        "quadruple precision",
+        "float128",
+        "f128",
+        "binary128"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Half",
+      "aliases": [
+        "half precision",
+        "float16",
+        "f16",
+        "binary16"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "bfloat16",
+      "aliases": [
+        "bf16",
+        "brain float"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Float8",
+      "aliases": [
+        "fp8"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "int4",
+      "aliases": [
+        "i4",
+        "nibble"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "int8",
+      "aliases": [
+        "i8",
+        "tinyint"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "int16",
+      "aliases": [
+        "i16",
+        "smallint"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "int32",
+      "aliases": [
+        "i32"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "int64",
+      "aliases": [
+        "i64"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "int128",
+      "aliases": [
+        "i128"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "mediumint",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "uint8",
+      "aliases": [
+        "u8",
+        "uint8 t"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "uint16",
+      "aliases": [
+        "u16",
+        "uint16 t"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "uint32",
+      "aliases": [
+        "u32",
+        "uint32 t"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "uint64",
+      "aliases": [
+        "u64",
+        "uint64 t"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "uint128",
+      "aliases": [
+        "u128"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "usize",
+      "aliases": [
+        "size t",
+        "size"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "isize",
+      "aliases": [
+        "ssize t",
+        "ptrdiff t",
+        "intptr",
+        "nint"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "uintptr",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Bit",
+      "aliases": [
+        "bits",
+        "bit string",
+        "varbit"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Bitfield",
+      "aliases": [
+        "bitset",
+        "bit array",
+        "flags",
+        "bitmap"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Rune",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "wchar_t",
+      "aliases": [
+        "wide char",
+        "wide character",
+        "wchar",
+        "char16 t",
+        "char32 t"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Text",
+      "aliases": [
+        "longtext",
+        "mediumtext",
+        "tinytext",
+        "clob",
+        "ntext",
+        "citext"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Blob",
+      "aliases": [
+        "binary large object",
+        "longblob",
+        "mediumblob",
+        "tinyblob",
+        "bytea",
+        "image"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Binary",
+      "aliases": [
+        "varbinary",
+        "raw"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Bytearray",
+      "aliases": [
+        "bytestring"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Memoryview",
+      "aliases": [
+        "buffer",
+        "arraybuffer",
+        "typed array"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Fixed-length char",
+      "aliases": [
+        "nchar",
+        "bpchar"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Timestamp",
+      "aliases": [
+        "timestamptz",
+        "timestamp with time zone"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Datetime",
+      "aliases": [
+        "datetime2",
+        "smalldatetime",
+        "datetimeoffset"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Time",
+      "aliases": [
+        "timetz"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Interval",
+      "aliases": [
+        "timedelta",
+        "time span",
+        "duration"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Year",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Money",
+      "aliases": [
+        "smallmoney",
+        "currency"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Serial",
+      "aliases": [
+        "bigserial",
+        "smallserial",
+        "auto increment",
+        "autonumber",
+        "identity"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Fixed-point",
+      "aliases": [
+        "fixed"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Complex",
+      "aliases": [
+        "complex number",
+        "imaginary",
+        "complex64",
+        "complex128"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Rational",
+      "aliases": [
+        "fraction",
+        "ratio"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Quaternion",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "UUID",
+      "aliases": [
+        "guid",
+        "uniqueidentifier"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "JSON",
+      "aliases": [
+        "jsonb"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "XML",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Hstore",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Geometry",
+      "aliases": [
+        "geography"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Point",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Polygon",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "inet",
+      "aliases": [
+        "cidr",
+        "ip address"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "macaddr",
+      "aliases": [
+        "mac address"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "tsvector",
+      "aliases": [
+        "tsquery"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "OID",
+      "aliases": [
+        "objectid",
+        "rowid"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Cursor",
+      "aliases": [
+        "refcursor"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Range type",
+      "aliases": [
+        "range",
+        "int4range",
+        "daterange",
+        "slice"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Vector",
+      "aliases": [
+        "vec",
+        "dynamic array",
+        "halfvec"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Matrix",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Tensor",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Dataframe",
+      "aliases": [
+        "series",
+        "tibble"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Factor",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Atom",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Keyword",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "PID",
+      "aliases": [
+        "port"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Pointer",
+      "aliases": [
+        "ptr",
+        "raw pointer",
+        "void pointer",
+        "smart pointer",
+        "unique ptr",
+        "shared ptr"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Reference",
+      "aliases": [
+        "ref",
+        "address"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Void",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Unit",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Never",
+      "aliases": [
+        "bottom",
+        "bottom type",
+        "nothing",
+        "noreturn",
+        "mzero"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Any",
+      "aliases": [
+        "top type",
+        "top"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Unknown",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Dynamic",
+      "aliases": [
+        "variant",
+        "sql variant"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Union",
+      "aliases": [
+        "tagged union",
+        "sum type",
+        "discriminated union",
+        "algebraic data type",
+        "adt"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Option",
+      "aliases": [
+        "optional",
+        "maybe",
+        "nullable"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Either",
+      "aliases": [
+        "result"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Function",
+      "aliases": [
+        "func",
+        "lambda",
+        "closure",
+        "callable",
+        "fn",
+        "delegate",
+        "method",
+        "procedure"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Class",
+      "aliases": [
+        "instance"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Interface",
+      "aliases": [
+        "protocol",
+        "trait"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Generator",
+      "aliases": [
+        "iterator",
+        "iterable",
+        "coroutine"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Promise",
+      "aliases": [
+        "future",
+        "task"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Channel",
+      "aliases": [
+        "chan"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "WeakMap",
+      "aliases": [
+        "weakref",
+        "weak reference"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "WeakSet",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "NaN",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Regex",
+      "aliases": [
+        "regexp",
+        "regular expression",
+        "pattern"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Stack",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Queue",
+      "aliases": [
+        "priority queue"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Deque",
+      "aliases": [
+        "double ended queue"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Heap",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Tree",
+      "aliases": [
+        "binary tree",
+        "trie"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Graph",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Bag",
+      "aliases": [
+        "multiset",
+        "counter"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Collection",
+      "aliases": [
+        "sequence",
+        "seq"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Table",
+      "aliases": [
+        "metatable"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Userdata",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Thread",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Error",
+      "aliases": [
+        "exception"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "File",
+      "aliases": [
+        "file handle",
+        "stream",
+        "handle",
+        "resource"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Cons",
+      "aliases": [
+        "cons cell",
+        "cons pair",
+        "pair"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Property list",
+      "aliases": [
+        "plist"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Scalar",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Str slice",
+      "aliases": [
+        "str ref",
+        "string slice",
+        "string view"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "StringBuilder",
+      "aliases": [
+        "stringbuffer"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Label",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Picture",
+      "aliases": [
+        "pic",
+        "comp 3",
+        "packed decimal",
+        "bcd",
+        "binary coded decimal"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Named tuple",
+      "aliases": [
+        "dataclass"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Block",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Module",
+      "aliases": [
+        "package"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "URL",
+      "aliases": [
+        "uri"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Semaphore",
+      "aliases": [
+        "mutex",
+        "lock"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Primitive",
+      "aliases": [
+        "primitive type"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Literal",
+      "aliases": [
+        "literal type"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Array of arrays",
+      "aliases": [
+        "2d array",
+        "multidimensional array",
+        "jagged array",
+        "nested array"
+      ],
+      "prior": 0.0005
+    }
+  ],
+  "pearl": "Quaternion",
+  "sources": [
+    "Wikipedia: Data type",
+    "Wikipedia: Primitive data type",
+    "PostgreSQL documentation: Data types"
+  ],
+  "funFact": "In C, the only guarantee about char is that sizeof(char) is 1.",
+  "track": "dsa"
+}

@@ -1,0 +1,663 @@
+{
+  "id": "swe-0214",
+  "text": "Name a way to prove who you are when you log in",
+  "category": "security",
+  "difficulty": "easy",
+  "answerKind": "login-method",
+  "validationRules": "Something used to authenticate a person to a device, app or account: a secret, a device, a code, a body measurement, a sign-in service or a human check.",
+  "forbidden": [
+    "login",
+    "log in",
+    "authentication",
+    "sign in",
+    "account"
+  ],
+  "seedAnswers": [
+    {
+      "canonical": "Password",
+      "aliases": [
+        "passwords",
+        "passphrase"
+      ],
+      "prior": 0.2483
+    },
+    {
+      "canonical": "Fingerprint",
+      "aliases": [
+        "touch id",
+        "fingerprint scan",
+        "thumbprint",
+        "fingerprint scanner",
+        "fingerprint reader"
+      ],
+      "prior": 0.1337
+    },
+    {
+      "canonical": "Face ID",
+      "aliases": [
+        "face recognition",
+        "facial recognition",
+        "face scan",
+        "face",
+        "face unlock",
+        "windows hello"
+      ],
+      "prior": 0.1337
+    },
+    {
+      "canonical": "Two-factor authentication",
+      "aliases": [
+        "2fa",
+        "two factor",
+        "mfa",
+        "multi factor authentication",
+        "two step verification",
+        "2 factor",
+        "duo",
+        "duo push",
+        "duo mobile",
+        "multifactor"
+      ],
+      "prior": 0.0859
+    },
+    {
+      "canonical": "PIN",
+      "aliases": [
+        "pin code",
+        "pin number",
+        "passcode"
+      ],
+      "prior": 0.0477
+    },
+    {
+      "canonical": "CAPTCHA",
+      "aliases": [
+        "recaptcha",
+        "i am not a robot",
+        "im not a robot",
+        "not a robot",
+        "captcha test"
+      ],
+      "prior": 0.0286
+    },
+    {
+      "canonical": "Passkey",
+      "aliases": [
+        "passkeys"
+      ],
+      "prior": 0.0334
+    },
+    {
+      "canonical": "Email code",
+      "aliases": [
+        "email verification",
+        "email link",
+        "magic link",
+        "verification email",
+        "email",
+        "confirmation email"
+      ],
+      "prior": 0.0239
+    },
+    {
+      "canonical": "Text message code",
+      "aliases": [
+        "sms",
+        "sms code",
+        "text code",
+        "text message",
+        "phone number",
+        "verification code",
+        "phone verification",
+        "sms verification",
+        "code"
+      ],
+      "prior": 0.0286
+    },
+    {
+      "canonical": "Security question",
+      "aliases": [
+        "security questions",
+        "secret question",
+        "mothers maiden name",
+        "first pet",
+        "pets name"
+      ],
+      "prior": 0.0286
+    },
+    {
+      "canonical": "Username",
+      "aliases": [
+        "user id",
+        "user"
+      ],
+      "prior": 0.0143
+    },
+    {
+      "canonical": "Authenticator app",
+      "aliases": [
+        "google authenticator",
+        "authenticator",
+        "microsoft authenticator",
+        "authy",
+        "totp",
+        "time based code"
+      ],
+      "prior": 0.0191
+    },
+    {
+      "canonical": "Security key",
+      "aliases": [
+        "yubikey",
+        "hardware key",
+        "usb key",
+        "fido key",
+        "fido2",
+        "u2f",
+        "titan key"
+      ],
+      "prior": 0.0143
+    },
+    {
+      "canonical": "Iris scan",
+      "aliases": [
+        "retina scan",
+        "eye scan",
+        "retina",
+        "iris",
+        "iris recognition",
+        "eyes"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Voice recognition",
+      "aliases": [
+        "voice",
+        "voice id",
+        "voiceprint"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Google sign-in",
+      "aliases": [
+        "sign in with google",
+        "google",
+        "login with google",
+        "google account",
+        "google login"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Sign in with Apple",
+      "aliases": [
+        "apple id",
+        "apple"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Facebook login",
+      "aliases": [
+        "facebook",
+        "login with facebook",
+        "sign in with facebook"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Sign in with GitHub",
+      "aliases": [
+        "github",
+        "github login"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Single sign-on",
+      "aliases": [
+        "sso",
+        "okta",
+        "saml"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "OAuth",
+      "aliases": [
+        "oauth2",
+        "oauth 2.0",
+        "openid",
+        "openid connect",
+        "social login"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "One-time password",
+      "aliases": [
+        "otp",
+        "one time code",
+        "one time passcode",
+        "hotp"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "SSH key",
+      "aliases": [
+        "ssh",
+        "private key",
+        "public key",
+        "key pair",
+        "public key cryptography"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Smart card",
+      "aliases": [
+        "id card",
+        "access card",
+        "key card",
+        "badge",
+        "cac card",
+        "cac",
+        "student card"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Pattern unlock",
+      "aliases": [
+        "pattern",
+        "swipe pattern",
+        "android pattern",
+        "unlock pattern"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Signature",
+      "aliases": [
+        "digital signature",
+        "sign your name"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Biometrics",
+      "aliases": [
+        "biometric",
+        "biometric scan",
+        "body scan"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "API key",
+      "aliases": [
+        "api token",
+        "access token",
+        "token",
+        "bearer token",
+        "jwt",
+        "personal access token"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Backup code",
+      "aliases": [
+        "recovery code",
+        "backup codes",
+        "recovery codes",
+        "recovery key",
+        "recovery phrase",
+        "seed phrase"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "QR code",
+      "aliases": [
+        "qr",
+        "scan a qr code",
+        "qr login"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Digital certificate",
+      "aliases": [
+        "certificate",
+        "client certificate",
+        "x.509",
+        "certificates"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "RSA token",
+      "aliases": [
+        "securid",
+        "hardware token",
+        "key fob",
+        "rsa securid",
+        "token generator",
+        "fob",
+        "secure id"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Push notification",
+      "aliases": [
+        "push",
+        "phone prompt",
+        "approve on phone",
+        "phone notification",
+        "app notification",
+        "tap yes on phone",
+        "prompt"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Government ID",
+      "aliases": [
+        "passport",
+        "drivers license",
+        "drivers licence",
+        "photo id",
+        "id",
+        "national id",
+        "bankid",
+        "identity card"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Selfie",
+      "aliases": [
+        "photo of yourself",
+        "video selfie",
+        "photo",
+        "live selfie"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Palm scan",
+      "aliases": [
+        "palm",
+        "hand scan",
+        "hand print",
+        "palm print",
+        "vein scan",
+        "palm vein",
+        "hand geometry"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Phone call",
+      "aliases": [
+        "call",
+        "phone"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Session cookie",
+      "aliases": [
+        "cookie",
+        "cookies",
+        "remember me"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Trusted device",
+      "aliases": [
+        "known device",
+        "trusted browser",
+        "device",
+        "your phone",
+        "location",
+        "ip address"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "DNA",
+      "aliases": [
+        "dna test",
+        "blood"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Heartbeat",
+      "aliases": [
+        "heart rhythm",
+        "ecg",
+        "heartbeat id"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Typing pattern",
+      "aliases": [
+        "keystroke dynamics",
+        "typing rhythm",
+        "typing style"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Kerberos ticket",
+      "aliases": [
+        "kerberos"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Security image",
+      "aliases": [
+        "picture password",
+        "image password"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Date of birth",
+      "aliases": [
+        "birthday",
+        "birth date",
+        "dob"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Credit card number",
+      "aliases": [
+        "card number",
+        "credit card",
+        "bank card",
+        "last four digits"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Social security number",
+      "aliases": [
+        "ssn",
+        "sin",
+        "social insurance number"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "NFC tag",
+      "aliases": [
+        "nfc",
+        "rfid",
+        "rfid chip",
+        "implanted chip",
+        "rfid tag"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "LDAP",
+      "aliases": [
+        "active directory"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Password manager",
+      "aliases": [
+        "lastpass",
+        "1password",
+        "bitwarden",
+        "autofill"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Microsoft account",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Gait recognition",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Ear shape",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Challenge-response",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Secret handshake",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Grid card",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Wallet signature",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Smartwatch unlock",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Bluetooth proximity",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Voice call back",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Behavioral biometrics",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Zero-knowledge proof",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Port knocking",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Dongle",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "WebAuthn",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "RADIUS",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "NTLM",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Login.gov",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Discord login",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Steam Guard",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Tongue print",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Account number",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Employee number",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Notary",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Invitation code",
+      "aliases": [],
+      "prior": 0.0005
+    }
+  ],
+  "pearl": "Security question",
+  "sources": [
+    "Written from general knowledge; not checked against a source list"
+  ],
+  "funFact": "Security questions are weak: researchers at Google found 'pizza' was a very common favourite food.",
+  "retired": true
+}

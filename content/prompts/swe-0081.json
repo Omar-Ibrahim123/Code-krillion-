@@ -1,0 +1,508 @@
+{
+  "id": "swe-0081",
+  "text": "Name a programming language released before 1990",
+  "category": "languages",
+  "difficulty": "medium",
+  "answerKind": "language",
+  "validationRules": "A programming language (including query, shell and scripting languages) whose first public appearance or first implementation was in 1989 or earlier. Later dialects of an old language only count if the dialect itself predates 1990. Haskell (1990) and Python (1991) do not count.",
+  "forbidden": [
+    "language",
+    "programming language",
+    "code"
+  ],
+  "seedAnswers": [
+    {
+      "canonical": "C",
+      "aliases": [],
+      "prior": 0.15
+    },
+    {
+      "canonical": "COBOL",
+      "aliases": [],
+      "prior": 0.09
+    },
+    {
+      "canonical": "Fortran",
+      "aliases": [
+        "Fortran 77",
+        "FORTRAN IV"
+      ],
+      "prior": 0.1
+    },
+    {
+      "canonical": "Lisp",
+      "aliases": [],
+      "prior": 0.06
+    },
+    {
+      "canonical": "BASIC",
+      "aliases": [
+        "Dartmouth BASIC"
+      ],
+      "prior": 0.07
+    },
+    {
+      "canonical": "Pascal",
+      "aliases": [],
+      "prior": 0.06
+    },
+    {
+      "canonical": "C++",
+      "aliases": [
+        "cpp"
+      ],
+      "prior": 0.06
+    },
+    {
+      "canonical": "Smalltalk",
+      "aliases": [
+        "Smalltalk-80"
+      ],
+      "prior": 0.025
+    },
+    {
+      "canonical": "Ada",
+      "aliases": [],
+      "prior": 0.02
+    },
+    {
+      "canonical": "Prolog",
+      "aliases": [],
+      "prior": 0.02
+    },
+    {
+      "canonical": "SQL",
+      "aliases": [
+        "SEQUEL",
+        "Structured Query Language"
+      ],
+      "prior": 0.025
+    },
+    {
+      "canonical": "Perl",
+      "aliases": [],
+      "prior": 0.025
+    },
+    {
+      "canonical": "Objective-C",
+      "aliases": [
+        "ObjC"
+      ],
+      "prior": 0.015
+    },
+    {
+      "canonical": "Assembly language",
+      "aliases": [
+        "assembly",
+        "asm",
+        "assembler"
+      ],
+      "prior": 0.02
+    },
+    {
+      "canonical": "ALGOL",
+      "aliases": [
+        "ALGOL 58",
+        "ALGOL 60"
+      ],
+      "prior": 0.012
+    },
+    {
+      "canonical": "ALGOL 68",
+      "aliases": [],
+      "prior": 0.003
+    },
+    {
+      "canonical": "ALGOL W",
+      "aliases": [],
+      "prior": 0.0012
+    },
+    {
+      "canonical": "Simula",
+      "aliases": [
+        "Simula 67"
+      ],
+      "prior": 0.0012
+    },
+    {
+      "canonical": "APL",
+      "aliases": [],
+      "prior": 0.008
+    },
+    {
+      "canonical": "PL/I",
+      "aliases": [
+        "PL/1"
+      ],
+      "prior": 0.0012
+    },
+    {
+      "canonical": "Forth",
+      "aliases": [],
+      "prior": 0.006
+    },
+    {
+      "canonical": "Logo",
+      "aliases": [],
+      "prior": 0.006
+    },
+    {
+      "canonical": "ML",
+      "aliases": [
+        "Meta Language"
+      ],
+      "prior": 0.0012
+    },
+    {
+      "canonical": "Standard ML",
+      "aliases": [
+        "SML"
+      ],
+      "prior": 0.0012
+    },
+    {
+      "canonical": "Caml",
+      "aliases": [],
+      "prior": 0.0012
+    },
+    {
+      "canonical": "Scheme",
+      "aliases": [],
+      "prior": 0.008
+    },
+    {
+      "canonical": "Common Lisp",
+      "aliases": [
+        "CL"
+      ],
+      "prior": 0.0012
+    },
+    {
+      "canonical": "Emacs Lisp",
+      "aliases": [
+        "Elisp"
+      ],
+      "prior": 0.0012
+    },
+    {
+      "canonical": "AutoLISP",
+      "aliases": [],
+      "prior": 0.0012
+    },
+    {
+      "canonical": "Interlisp",
+      "aliases": [],
+      "prior": 0.0012
+    },
+    {
+      "canonical": "Maclisp",
+      "aliases": [],
+      "prior": 0.0012
+    },
+    {
+      "canonical": "Erlang",
+      "aliases": [],
+      "prior": 0.008
+    },
+    {
+      "canonical": "Eiffel",
+      "aliases": [],
+      "prior": 0.0012
+    },
+    {
+      "canonical": "Modula-2",
+      "aliases": [],
+      "prior": 0.0012
+    },
+    {
+      "canonical": "Modula",
+      "aliases": [],
+      "prior": 0.0012
+    },
+    {
+      "canonical": "Oberon",
+      "aliases": [],
+      "prior": 0.0012
+    },
+    {
+      "canonical": "Miranda",
+      "aliases": [],
+      "prior": 0.0012
+    },
+    {
+      "canonical": "Clean",
+      "aliases": [],
+      "prior": 0.0012
+    },
+    {
+      "canonical": "Hope",
+      "aliases": [],
+      "prior": 0.0012
+    },
+    {
+      "canonical": "SASL",
+      "aliases": [],
+      "prior": 0.0012
+    },
+    {
+      "canonical": "KRC",
+      "aliases": [
+        "Kent Recursive Calculator"
+      ],
+      "prior": 0.0012
+    },
+    {
+      "canonical": "ISWIM",
+      "aliases": [],
+      "prior": 0.0012
+    },
+    {
+      "canonical": "awk",
+      "aliases": [],
+      "prior": 0.005
+    },
+    {
+      "canonical": "Bourne shell",
+      "aliases": [
+        "sh"
+      ],
+      "prior": 0.0012
+    },
+    {
+      "canonical": "C shell",
+      "aliases": [
+        "csh"
+      ],
+      "prior": 0.0012
+    },
+    {
+      "canonical": "KornShell",
+      "aliases": [
+        "ksh"
+      ],
+      "prior": 0.0012
+    },
+    {
+      "canonical": "Bash",
+      "aliases": [
+        "Bourne Again Shell"
+      ],
+      "prior": 0.006
+    },
+    {
+      "canonical": "Tcl",
+      "aliases": [
+        "Tool Command Language"
+      ],
+      "prior": 0.0012
+    },
+    {
+      "canonical": "MATLAB",
+      "aliases": [],
+      "prior": 0.005
+    },
+    {
+      "canonical": "Mathematica",
+      "aliases": [
+        "Wolfram Language"
+      ],
+      "prior": 0.0012
+    },
+    {
+      "canonical": "S",
+      "aliases": [
+        "S language"
+      ],
+      "prior": 0.0012
+    },
+    {
+      "canonical": "PostScript",
+      "aliases": [],
+      "prior": 0.0012
+    },
+    {
+      "canonical": "TeX",
+      "aliases": [],
+      "prior": 0.0012
+    },
+    {
+      "canonical": "SNOBOL",
+      "aliases": [],
+      "prior": 0.0012
+    },
+    {
+      "canonical": "Icon",
+      "aliases": [],
+      "prior": 0.0012
+    },
+    {
+      "canonical": "CLU",
+      "aliases": [],
+      "prior": 0.0012
+    },
+    {
+      "canonical": "BCPL",
+      "aliases": [],
+      "prior": 0.0012
+    },
+    {
+      "canonical": "B",
+      "aliases": [
+        "B language"
+      ],
+      "prior": 0.0012
+    },
+    {
+      "canonical": "CPL",
+      "aliases": [],
+      "prior": 0.0012
+    },
+    {
+      "canonical": "Plankalkül",
+      "aliases": [
+        "Plankalkul"
+      ],
+      "prior": 0.0012
+    },
+    {
+      "canonical": "Short Code",
+      "aliases": [],
+      "prior": 0.0012
+    },
+    {
+      "canonical": "Autocode",
+      "aliases": [],
+      "prior": 0.0012
+    },
+    {
+      "canonical": "FLOW-MATIC",
+      "aliases": [],
+      "prior": 0.0012
+    },
+    {
+      "canonical": "IPL",
+      "aliases": [
+        "Information Processing Language"
+      ],
+      "prior": 0.0012
+    },
+    {
+      "canonical": "JOVIAL",
+      "aliases": [],
+      "prior": 0.0012
+    },
+    {
+      "canonical": "JOSS",
+      "aliases": [],
+      "prior": 0.0012
+    },
+    {
+      "canonical": "RPG",
+      "aliases": [
+        "Report Program Generator"
+      ],
+      "prior": 0.0012
+    },
+    {
+      "canonical": "MUMPS",
+      "aliases": [
+        "M"
+      ],
+      "prior": 0.0012
+    },
+    {
+      "canonical": "Rexx",
+      "aliases": [],
+      "prior": 0.0012
+    },
+    {
+      "canonical": "HyperTalk",
+      "aliases": [],
+      "prior": 0.0012
+    },
+    {
+      "canonical": "Self",
+      "aliases": [],
+      "prior": 0.0012
+    },
+    {
+      "canonical": "ABC",
+      "aliases": [],
+      "prior": 0.0012
+    },
+    {
+      "canonical": "occam",
+      "aliases": [],
+      "prior": 0.0012
+    },
+    {
+      "canonical": "Mesa",
+      "aliases": [],
+      "prior": 0.0012
+    },
+    {
+      "canonical": "Concurrent Pascal",
+      "aliases": [],
+      "prior": 0.0012
+    },
+    {
+      "canonical": "Turbo Pascal",
+      "aliases": [],
+      "prior": 0.0012
+    },
+    {
+      "canonical": "Coral 66",
+      "aliases": [],
+      "prior": 0.0012
+    },
+    {
+      "canonical": "dBase",
+      "aliases": [],
+      "prior": 0.0012
+    },
+    {
+      "canonical": "Clipper",
+      "aliases": [],
+      "prior": 0.0012
+    },
+    {
+      "canonical": "ABAP",
+      "aliases": [],
+      "prior": 0.0012
+    },
+    {
+      "canonical": "Lucid",
+      "aliases": [],
+      "prior": 0.0012
+    },
+    {
+      "canonical": "Speedcoding",
+      "aliases": [],
+      "prior": 0.0012
+    },
+    {
+      "canonical": "COMIT",
+      "aliases": [],
+      "prior": 0.0012
+    },
+    {
+      "canonical": "Euclid",
+      "aliases": [],
+      "prior": 0.0012
+    },
+    {
+      "canonical": "MAD",
+      "aliases": [
+        "Michigan Algorithm Decoder"
+      ],
+      "prior": 0.0012
+    }
+  ],
+  "pearl": "Plankalkül",
+  "sources": [
+    "Wikipedia: Timeline of programming languages",
+    "Wikipedia: History of programming languages"
+  ],
+  "funFact": "Konrad Zuse designed Plankalkül in the 1940s, decades before anyone implemented it.",
+  "retired": true
+}

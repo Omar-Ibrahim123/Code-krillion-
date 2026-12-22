@@ -1,0 +1,850 @@
+{
+  "id": "swe-0242",
+  "text": "Name a trick for getting better answers from a chatbot",
+  "category": "data-ai",
+  "difficulty": "hard",
+  "answerKind": "prompt-trick",
+  "validationRules": "A prompting technique, habit or feature that people use to improve the output of a chatbot or language model, in a few words.",
+  "forbidden": [
+    "ai",
+    "prompt",
+    "chatgpt",
+    "ask",
+    "ask it",
+    "claude",
+    "type"
+  ],
+  "seedAnswers": [
+    {
+      "canonical": "Be specific",
+      "aliases": [
+        "specific",
+        "be more specific",
+        "be clear",
+        "more detail",
+        "add detail",
+        "detailed prompt",
+        "details",
+        "clear instructions",
+        "be detailed",
+        "clarity",
+        "specific prompts",
+        "clear prompt",
+        "detailed prompts",
+        "specificity",
+        "more details",
+        "better prompts",
+        "good prompts",
+        "be precise",
+        "add details",
+        "clear prompts",
+        "detailed instructions",
+        "more specific",
+        "give details"
+      ],
+      "prior": 0.2431
+    },
+    {
+      "canonical": "Give context",
+      "aliases": [
+        "context",
+        "add context",
+        "more context",
+        "background",
+        "background information",
+        "provide context",
+        "giving context",
+        "give it context",
+        "give more context",
+        "explain the situation"
+      ],
+      "prior": 0.1261
+    },
+    {
+      "canonical": "Prompt engineering",
+      "aliases": [
+        "prompting",
+        "engineer the prompt",
+        "better prompt",
+        "prompt better",
+        "write a better prompt"
+      ],
+      "prior": 0.0811
+    },
+    {
+      "canonical": "Give examples",
+      "aliases": [
+        "examples",
+        "few shot",
+        "few shot prompting",
+        "example",
+        "show an example",
+        "one shot",
+        "give an example",
+        "provide examples",
+        "multishot",
+        "use examples"
+      ],
+      "prior": 0.0811
+    },
+    {
+      "canonical": "Give it a role",
+      "aliases": [
+        "role",
+        "roleplay",
+        "act as",
+        "act as an expert",
+        "role prompting",
+        "persona",
+        "you are an expert",
+        "pretend to be",
+        "pretend",
+        "tell it its an expert",
+        "assign a role",
+        "act like",
+        "you are a",
+        "tell it to act as an expert",
+        "persona prompting",
+        "act as a"
+      ],
+      "prior": 0.0811
+    },
+    {
+      "canonical": "Step by step",
+      "aliases": [
+        "think step by step",
+        "chain of thought",
+        "lets think step by step",
+        "ask for steps",
+        "cot",
+        "ask it to think step by step",
+        "break it into steps",
+        "show your work",
+        "explain step by step"
+      ],
+      "prior": 0.0631
+    },
+    {
+      "canonical": "Be polite",
+      "aliases": [
+        "say please",
+        "please",
+        "please and thank you",
+        "politeness",
+        "be nice",
+        "manners",
+        "thank you",
+        "saying please",
+        "say thank you",
+        "kindness"
+      ],
+      "prior": 0.036
+    },
+    {
+      "canonical": "Ask again",
+      "aliases": [
+        "retry",
+        "regenerate",
+        "try again",
+        "repeat the question",
+        "regenerate the answer",
+        "ask multiple times",
+        "redo",
+        "ask it again",
+        "repeat",
+        "reroll",
+        "regenerate response"
+      ],
+      "prior": 0.027
+    },
+    {
+      "canonical": "Threaten it",
+      "aliases": [
+        "threats",
+        "threaten",
+        "threatening",
+        "yell at it",
+        "get angry",
+        "be mean",
+        "insult it",
+        "caps lock",
+        "swear at it",
+        "all caps",
+        "gaslight it",
+        "swearing",
+        "use all caps",
+        "yelling",
+        "emotional manipulation",
+        "guilt trip"
+      ],
+      "prior": 0.027
+    },
+    {
+      "canonical": "Follow-up questions",
+      "aliases": [
+        "follow up",
+        "iterate",
+        "refine",
+        "refine the prompt",
+        "correct it",
+        "give feedback",
+        "keep asking",
+        "iteration",
+        "iterating",
+        "refining",
+        "have a conversation",
+        "feedback",
+        "ask follow up questions",
+        "reprompt",
+        "tell it its wrong",
+        "iterative prompting"
+      ],
+      "prior": 0.027
+    },
+    {
+      "canonical": "Start a new chat",
+      "aliases": [
+        "new chat",
+        "fresh chat",
+        "clear context",
+        "new conversation",
+        "reset",
+        "clear the chat",
+        "start over",
+        "restart",
+        "clear",
+        "compact"
+      ],
+      "prior": 0.018
+    },
+    {
+      "canonical": "Upload a file",
+      "aliases": [
+        "upload files",
+        "attach files",
+        "give it documents",
+        "screenshots",
+        "attach a file",
+        "provide sources",
+        "upload a document",
+        "give sources",
+        "add files",
+        "screenshot",
+        "upload notes",
+        "images",
+        "attach images",
+        "use a picture",
+        "send a screenshot"
+      ],
+      "prior": 0.0135
+    },
+    {
+      "canonical": "Use a better model",
+      "aliases": [
+        "better model",
+        "pay for it",
+        "upgrade",
+        "switch model",
+        "use claude",
+        "premium",
+        "thinking mode",
+        "reasoning model",
+        "use a different model",
+        "thinking model",
+        "different model",
+        "use a smarter model",
+        "buy premium",
+        "use another ai",
+        "extended thinking",
+        "deep research",
+        "turn on thinking",
+        "use opus"
+      ],
+      "prior": 0.018
+    },
+    {
+      "canonical": "Break it down",
+      "aliases": [
+        "break it into parts",
+        "split the task",
+        "smaller tasks",
+        "decompose",
+        "one thing at a time",
+        "smaller questions",
+        "break the problem down",
+        "break down the problem",
+        "prompt chaining",
+        "break up the task",
+        "small steps",
+        "simplify",
+        "simple questions",
+        "divide and conquer",
+        "ask one question at a time"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Ask it to check its work",
+      "aliases": [
+        "double check",
+        "check your work",
+        "self critique",
+        "verify",
+        "ask it to verify",
+        "review its answer",
+        "are you sure",
+        "ask if its sure",
+        "self reflection",
+        "critique itself",
+        "reflection",
+        "fact check",
+        "ask it to double check",
+        "ask are you sure",
+        "tell it to double check"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Set a format",
+      "aliases": [
+        "format",
+        "specify format",
+        "ask for a table",
+        "bullet points",
+        "output format",
+        "use bullet points",
+        "specify the format",
+        "structure",
+        "specify output format",
+        "json",
+        "template",
+        "ask for a list",
+        "ask for bullet points"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Set limits",
+      "aliases": [
+        "constraints",
+        "word limit",
+        "word count",
+        "keep it short",
+        "be concise",
+        "concise",
+        "rules",
+        "add constraints",
+        "set constraints",
+        "give rules",
+        "short prompts",
+        "boundaries",
+        "limit length",
+        "set a word limit",
+        "brevity",
+        "dont use em dashes"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Turn on web search",
+      "aliases": [
+        "web search",
+        "search the web",
+        "browse",
+        "ask for sources",
+        "ask for citations",
+        "use search",
+        "tell it to search",
+        "cite sources",
+        "citations",
+        "sources",
+        "tell it to search the web",
+        "internet search"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Custom instructions",
+      "aliases": [
+        "system prompt",
+        "memory",
+        "custom gpt",
+        "projects",
+        "set preferences",
+        "claude.md",
+        "agents.md",
+        "skills",
+        "custom gpts",
+        "use projects",
+        "personalization",
+        "save memory"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Ask it to ask you questions",
+      "aliases": [
+        "let it ask questions",
+        "ask me questions",
+        "ask clarifying questions",
+        "have it interview you",
+        "clarifying questions",
+        "interview me",
+        "have it ask you questions"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Ask it to write the prompt",
+      "aliases": [
+        "meta prompting",
+        "ask ai to write the prompt",
+        "use ai to write prompts",
+        "have it write the prompt",
+        "ask it to improve your prompt",
+        "have another ai write the prompt",
+        "use ai to write your prompt",
+        "ask chatgpt to write the prompt"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Offer a tip",
+      "aliases": [
+        "tip",
+        "bribe it",
+        "offer money",
+        "tip it",
+        "bribe",
+        "reward it",
+        "ill tip you",
+        "offer a reward",
+        "bribery",
+        "promise money"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Say it is important",
+      "aliases": [
+        "my job depends on it",
+        "its urgent",
+        "urgency",
+        "emotional prompting",
+        "this is important",
+        "high stakes",
+        "tell it your life depends on it",
+        "my life depends on it",
+        "dying grandma",
+        "my grandma",
+        "grandma",
+        "emotion",
+        "make no mistakes",
+        "stakes",
+        "my grandma used to",
+        "tell it to make no mistakes"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Explain it like I'm five",
+      "aliases": [
+        "eli5",
+        "explain like im 5",
+        "explain simply",
+        "explain like im five",
+        "simple terms",
+        "explain it simply",
+        "dumb it down",
+        "tell it your level",
+        "say who its for",
+        "audience",
+        "specify audience",
+        "define the audience",
+        "specify the audience"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Use keywords",
+      "aliases": [
+        "keywords",
+        "use technical terms",
+        "exact terms",
+        "good grammar",
+        "correct spelling",
+        "proper grammar",
+        "use proper grammar",
+        "spelling",
+        "grammar"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Use markup",
+      "aliases": [
+        "xml tags",
+        "markdown",
+        "delimiters",
+        "headings",
+        "quotes",
+        "use xml tags",
+        "use markdown",
+        "brackets",
+        "triple quotes",
+        "tags"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Ask for options",
+      "aliases": [
+        "multiple options",
+        "give me 10 ideas",
+        "ask for several answers",
+        "ask for multiple versions",
+        "brainstorm",
+        "give me options",
+        "best of n",
+        "variations",
+        "ask for alternatives",
+        "compare answers",
+        "compare options",
+        "self consistency",
+        "compare multiple ais"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Jailbreak",
+      "aliases": [
+        "jailbreaking",
+        "ignore previous instructions",
+        "dan",
+        "do anything now",
+        "loophole",
+        "bypass",
+        "trick it",
+        "ignore all previous instructions",
+        "prompt injection",
+        "say its hypothetical",
+        "hypothetical",
+        "hypothetically"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Ask for a plan first",
+      "aliases": [
+        "plan mode",
+        "plan first",
+        "make a plan",
+        "planning",
+        "ask for an outline",
+        "outline",
+        "outline first",
+        "make it plan",
+        "plan"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Tell it what not to do",
+      "aliases": [
+        "negative prompt",
+        "negative prompting",
+        "say what to avoid",
+        "what not to do",
+        "say what you dont want",
+        "negative prompts"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Ask for honest criticism",
+      "aliases": [
+        "be honest",
+        "tell it not to agree",
+        "dont be sycophantic",
+        "play devils advocate",
+        "devils advocate",
+        "be critical",
+        "brutally honest",
+        "be brutally honest",
+        "tell it to be honest",
+        "ask for criticism",
+        "honesty",
+        "no sugarcoating"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "RAG",
+      "aliases": [
+        "retrieval",
+        "retrieval augmented generation",
+        "knowledge base",
+        "context engineering",
+        "notebooklm",
+        "mcp"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Rephrase",
+      "aliases": [
+        "reword",
+        "rephrase the question",
+        "rewrite the prompt",
+        "reword the question",
+        "change the wording",
+        "change the prompt",
+        "rephrase the prompt",
+        "rewording",
+        "rephrasing",
+        "reword it",
+        "reword the prompt",
+        "ask differently",
+        "ask in a different way"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Lower the temperature",
+      "aliases": [
+        "temperature",
+        "change temperature",
+        "change the temperature",
+        "adjust temperature",
+        "settings"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Use English",
+      "aliases": [
+        "ask in english",
+        "another language",
+        "use another language",
+        "different language",
+        "change language",
+        "speak english"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Fine-tuning",
+      "aliases": [
+        "fine tune it",
+        "train it",
+        "train it on your data",
+        "training"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "State the goal",
+      "aliases": [
+        "state your goal",
+        "explain the goal",
+        "define the goal",
+        "goal",
+        "say why",
+        "explain why",
+        "objective",
+        "purpose",
+        "set a goal",
+        "give a goal",
+        "say what you want",
+        "intent",
+        "define success"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Ask it to explain",
+      "aliases": [
+        "explain",
+        "ask for an explanation",
+        "ask why",
+        "ask how",
+        "explain reasoning",
+        "ask for reasoning",
+        "ask it to explain its reasoning",
+        "explain your answer",
+        "justify"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Rubber ducking",
+      "aliases": [
+        "rubber duck",
+        "rubber duck debugging",
+        "talk it through"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Tree of thoughts",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "ReAct",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Prompt templates",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Caveman mode",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Emojis",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Voice mode",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Copy the error message",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Longer prompts",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Use slash commands",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Use agents",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Test-driven prompting",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Least-to-most prompting",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Step-back prompting",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Skeleton of thought",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Generated knowledge",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Prefill the answer",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Put the question last",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Repeat the prompt twice",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Take a deep breath",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Say you know the answer",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Compliment it",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Blame another model",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Debate",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Socratic method",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Zero-shot",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Use code",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Give a deadline",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Say \"ultrathink\"",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Give it tools",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Give test cases",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Reverse prompting",
+      "aliases": [],
+      "prior": 0.0005
+    }
+  ],
+  "pearl": "Rubber ducking",
+  "sources": [
+    "Written from general knowledge; not checked against a source list"
+  ],
+  "funFact": "\"Let's think step by step\" was a real research finding in 2022. Five words, better maths.",
+  "track": "ai"
+}

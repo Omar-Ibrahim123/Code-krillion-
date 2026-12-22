@@ -1,0 +1,1631 @@
+{
+  "id": "swe-0023",
+  "text": "Name a key on a computer keyboard",
+  "category": "systems",
+  "difficulty": "easy",
+  "answerKind": "keyboard-key",
+  "validationRules": "A key found on a real computer keyboard: letters, digits, function keys, modifiers, navigation, numpad, media and laptop keys, on PC, Mac or historic keyboards, in any national layout. Type punctuation keys by name (comma, slash). Shortcuts made of several keys do not count.",
+  "forbidden": [
+    "button",
+    "keyboard",
+    "any key",
+    "letter",
+    "number"
+  ],
+  "seedAnswers": [
+    {
+      "canonical": "Space",
+      "aliases": [
+        "spacebar",
+        "space key"
+      ],
+      "prior": 0.0927
+    },
+    {
+      "canonical": "Enter",
+      "aliases": [
+        "return",
+        "enter key",
+        "return key",
+        "numpad enter",
+        "carriage return"
+      ],
+      "prior": 0.0927
+    },
+    {
+      "canonical": "Escape",
+      "aliases": [
+        "esc",
+        "esc key",
+        "escape key"
+      ],
+      "prior": 0.0695
+    },
+    {
+      "canonical": "Shift",
+      "aliases": [
+        "left shift",
+        "right shift",
+        "shift key",
+        "lshift",
+        "rshift"
+      ],
+      "prior": 0.054
+    },
+    {
+      "canonical": "Control",
+      "aliases": [
+        "ctrl",
+        "ctl",
+        "ctrl key",
+        "control key",
+        "left control",
+        "right control",
+        "left ctrl",
+        "right ctrl"
+      ],
+      "prior": 0.054
+    },
+    {
+      "canonical": "Tab",
+      "aliases": [
+        "tab key",
+        "tabulator"
+      ],
+      "prior": 0.0348
+    },
+    {
+      "canonical": "Alt",
+      "aliases": [
+        "alt key",
+        "left alt",
+        "right alt",
+        "alternate"
+      ],
+      "prior": 0.0348
+    },
+    {
+      "canonical": "Delete",
+      "aliases": [
+        "del",
+        "delete key",
+        "forward delete"
+      ],
+      "prior": 0.0231
+    },
+    {
+      "canonical": "Backspace",
+      "aliases": [
+        "backspace key",
+        "bksp"
+      ],
+      "prior": 0.0309
+    },
+    {
+      "canonical": "Caps Lock",
+      "aliases": [
+        "caps",
+        "capslock key",
+        "capital lock"
+      ],
+      "prior": 0.0309
+    },
+    {
+      "canonical": "Windows key",
+      "aliases": [
+        "windows",
+        "win",
+        "win key",
+        "super",
+        "super key",
+        "meta",
+        "meta key",
+        "start",
+        "start key",
+        "logo key"
+      ],
+      "prior": 0.0154
+    },
+    {
+      "canonical": "Command",
+      "aliases": [
+        "cmd",
+        "command key",
+        "cmd key",
+        "apple key"
+      ],
+      "prior": 0.0154
+    },
+    {
+      "canonical": "Option",
+      "aliases": [
+        "opt",
+        "option key"
+      ],
+      "prior": 0.0031
+    },
+    {
+      "canonical": "Fn",
+      "aliases": [
+        "function",
+        "function key",
+        "fn key",
+        "fn lock"
+      ],
+      "prior": 0.0077
+    },
+    {
+      "canonical": "Home",
+      "aliases": [
+        "home key"
+      ],
+      "prior": 0.0046
+    },
+    {
+      "canonical": "End",
+      "aliases": [
+        "end key"
+      ],
+      "prior": 0.0039
+    },
+    {
+      "canonical": "Insert",
+      "aliases": [
+        "ins",
+        "insert key"
+      ],
+      "prior": 0.0062
+    },
+    {
+      "canonical": "Page Up",
+      "aliases": [
+        "pgup",
+        "pageup key"
+      ],
+      "prior": 0.0039
+    },
+    {
+      "canonical": "Page Down",
+      "aliases": [
+        "pgdn",
+        "pgdown"
+      ],
+      "prior": 0.0031
+    },
+    {
+      "canonical": "Print Screen",
+      "aliases": [
+        "prtsc",
+        "prtscn",
+        "print scr",
+        "prtscr",
+        "printscreen key",
+        "prnt scrn",
+        "screenshot",
+        "snapshot"
+      ],
+      "prior": 0.0077
+    },
+    {
+      "canonical": "Scroll Lock",
+      "aliases": [
+        "scrlk",
+        "scroll lk",
+        "scrlock",
+        "scrolllock key",
+        "scroll"
+      ],
+      "prior": 0.0046
+    },
+    {
+      "canonical": "Pause",
+      "aliases": [
+        "pause break",
+        "break",
+        "pause key",
+        "break key"
+      ],
+      "prior": 0.0031
+    },
+    {
+      "canonical": "Num Lock",
+      "aliases": [
+        "numlk",
+        "number lock",
+        "numlock key",
+        "num",
+        "numeric lock"
+      ],
+      "prior": 0.0046
+    },
+    {
+      "canonical": "SysRq",
+      "aliases": [
+        "system request",
+        "sys req"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Up arrow",
+      "aliases": [
+        "up",
+        "arrow up",
+        "up key",
+        "up arrow key"
+      ],
+      "prior": 0.0062
+    },
+    {
+      "canonical": "Down arrow",
+      "aliases": [
+        "down",
+        "arrow down",
+        "down key",
+        "down arrow key"
+      ],
+      "prior": 0.0031
+    },
+    {
+      "canonical": "Left arrow",
+      "aliases": [
+        "left",
+        "arrow left",
+        "left key",
+        "left arrow key"
+      ],
+      "prior": 0.0031
+    },
+    {
+      "canonical": "Right arrow",
+      "aliases": [
+        "right",
+        "arrow right",
+        "right key",
+        "right arrow key"
+      ],
+      "prior": 0.0031
+    },
+    {
+      "canonical": "Arrow key",
+      "aliases": [
+        "arrow",
+        "arrows",
+        "arrow keys",
+        "cursor key",
+        "cursor keys"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Menu",
+      "aliases": [
+        "menu key",
+        "context menu",
+        "application key",
+        "right click key",
+        "app key"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "AltGr",
+      "aliases": [
+        "alt graph",
+        "altgr key"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Compose",
+      "aliases": [
+        "compose key",
+        "multi key"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Hyper",
+      "aliases": [
+        "hyper key"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Clear",
+      "aliases": [
+        "clear key",
+        "clr"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Help",
+      "aliases": [
+        "help key"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Copilot key",
+      "aliases": [
+        "copilot",
+        "windows copilot"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Globe key",
+      "aliases": [
+        "globe",
+        "emoji key",
+        "emoji"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Power",
+      "aliases": [
+        "power key",
+        "power button",
+        "on off"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Sleep",
+      "aliases": [
+        "sleep key"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Wake",
+      "aliases": [
+        "wake key",
+        "wake up"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Eject",
+      "aliases": [
+        "eject key",
+        "media eject"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Mute",
+      "aliases": [
+        "mute key",
+        "volume mute"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Volume Up",
+      "aliases": [
+        "vol up",
+        "volume",
+        "volume up key"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Volume Down",
+      "aliases": [
+        "vol down",
+        "volume down key"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Play/Pause",
+      "aliases": [
+        "play",
+        "play key",
+        "media play",
+        "play pause key"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Stop",
+      "aliases": [
+        "stop key",
+        "media stop"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Next Track",
+      "aliases": [
+        "next",
+        "skip",
+        "fast forward",
+        "next song"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Previous Track",
+      "aliases": [
+        "previous",
+        "prev track",
+        "prev",
+        "rewind",
+        "previous song"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Microphone Mute",
+      "aliases": [
+        "mic mute",
+        "mic",
+        "microphone",
+        "dictation"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Brightness Up",
+      "aliases": [
+        "brightness",
+        "brightness up key"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Brightness Down",
+      "aliases": [
+        "brightness down key"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Keyboard Backlight",
+      "aliases": [
+        "backlight",
+        "keyboard light",
+        "keyboard brightness"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Airplane Mode",
+      "aliases": [
+        "aeroplane mode",
+        "flight mode",
+        "wifi",
+        "wireless"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Mission Control",
+      "aliases": [
+        "expose"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Launchpad",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Spotlight",
+      "aliases": [
+        "search",
+        "search key"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Calculator",
+      "aliases": [
+        "calc",
+        "calculator key"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Mail",
+      "aliases": [
+        "email",
+        "mail key",
+        "email key"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Browser Home",
+      "aliases": [
+        "homepage",
+        "www",
+        "internet"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Refresh",
+      "aliases": [
+        "reload",
+        "browser refresh"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Browser Back",
+      "aliases": [
+        "back",
+        "back key"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Browser Forward",
+      "aliases": [
+        "forward",
+        "forward key"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Favorites",
+      "aliases": [
+        "favourites",
+        "bookmarks"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Fullscreen",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Touch ID",
+      "aliases": [
+        "fingerprint"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Turbo",
+      "aliases": [
+        "turbo key"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Undo",
+      "aliases": [
+        "undo key"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Redo",
+      "aliases": [
+        "again"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Cut",
+      "aliases": [
+        "cut key"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Copy",
+      "aliases": [
+        "copy key"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Paste",
+      "aliases": [
+        "paste key"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Find",
+      "aliases": [
+        "find key"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Print",
+      "aliases": [
+        "print key"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Select",
+      "aliases": [
+        "select key"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Execute",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Line Feed",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Rub Out",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Run/Stop",
+      "aliases": [
+        "run"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Restore",
+      "aliases": [
+        "restore key"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Commodore key",
+      "aliases": [
+        "commodore"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Shift Lock",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Henkan",
+      "aliases": [
+        "convert",
+        "conversion key"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Muhenkan",
+      "aliases": [
+        "non convert"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Kana",
+      "aliases": [
+        "katakana hiragana",
+        "hiragana",
+        "katakana",
+        "romaji"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Hankaku/Zenkaku",
+      "aliases": [
+        "zenkaku",
+        "hankaku",
+        "zenkaku hankaku",
+        "half width full width"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Eisu",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Hangul",
+      "aliases": [
+        "han yeong",
+        "hangeul",
+        "korean english"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Hanja",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Comma",
+      "aliases": [
+        "comma key",
+        "less than",
+        "left angle bracket"
+      ],
+      "prior": 0.0031
+    },
+    {
+      "canonical": "Period",
+      "aliases": [
+        "full stop",
+        "dot",
+        "point",
+        "period key",
+        "decimal",
+        "decimal point",
+        "greater than",
+        "numpad dot"
+      ],
+      "prior": 0.0031
+    },
+    {
+      "canonical": "Slash",
+      "aliases": [
+        "forward slash",
+        "question mark",
+        "divide",
+        "slash key",
+        "numpad divide",
+        "division",
+        "fwd slash"
+      ],
+      "prior": 0.0031
+    },
+    {
+      "canonical": "Backslash",
+      "aliases": [
+        "pipe",
+        "vertical bar",
+        "backslash key"
+      ],
+      "prior": 0.0031
+    },
+    {
+      "canonical": "Semicolon",
+      "aliases": [
+        "semicolon key"
+      ],
+      "prior": 0.0039
+    },
+    {
+      "canonical": "Colon",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Apostrophe",
+      "aliases": [
+        "quote",
+        "single quote",
+        "quotes",
+        "quotation mark",
+        "double quote",
+        "quotation marks",
+        "speech marks",
+        "double quotes"
+      ],
+      "prior": 0.0023
+    },
+    {
+      "canonical": "Left bracket",
+      "aliases": [
+        "open bracket",
+        "square bracket",
+        "bracket",
+        "left square bracket",
+        "opening bracket",
+        "left brace",
+        "curly brace",
+        "curly bracket",
+        "open square bracket",
+        "brackets",
+        "open brace"
+      ],
+      "prior": 0.0015
+    },
+    {
+      "canonical": "Right bracket",
+      "aliases": [
+        "close bracket",
+        "right square bracket",
+        "closing bracket",
+        "right brace",
+        "closing brace",
+        "close square bracket"
+      ],
+      "prior": 0.0008
+    },
+    {
+      "canonical": "Hyphen",
+      "aliases": [
+        "minus",
+        "dash",
+        "minus key",
+        "hyphen key",
+        "numpad minus",
+        "subtract",
+        "minus sign"
+      ],
+      "prior": 0.0031
+    },
+    {
+      "canonical": "Underscore",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Equals",
+      "aliases": [
+        "equal",
+        "equal sign",
+        "equals sign",
+        "equals key"
+      ],
+      "prior": 0.0015
+    },
+    {
+      "canonical": "Plus",
+      "aliases": [
+        "plus key",
+        "numpad plus",
+        "add",
+        "plus sign"
+      ],
+      "prior": 0.0023
+    },
+    {
+      "canonical": "Backtick",
+      "aliases": [
+        "tilde",
+        "grave",
+        "grave accent",
+        "backquote",
+        "backtick key",
+        "tilde key"
+      ],
+      "prior": 0.0046
+    },
+    {
+      "canonical": "Asterisk",
+      "aliases": [
+        "star",
+        "multiply",
+        "numpad multiply",
+        "times"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Exclamation mark",
+      "aliases": [
+        "exclamation point",
+        "bang",
+        "exclamation",
+        "exclaim"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "At sign",
+      "aliases": [
+        "at",
+        "at symbol"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Hash",
+      "aliases": [
+        "pound",
+        "hashtag",
+        "number sign",
+        "hash key",
+        "octothorpe",
+        "pound sign",
+        "sharp"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Dollar sign",
+      "aliases": [
+        "dollar"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Percent",
+      "aliases": [
+        "percentage",
+        "percent sign",
+        "percentage sign"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Caret",
+      "aliases": [
+        "circumflex",
+        "hat"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Ampersand",
+      "aliases": [
+        "and",
+        "and sign"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Left parenthesis",
+      "aliases": [
+        "open parenthesis",
+        "parenthesis",
+        "left paren",
+        "open paren",
+        "round bracket",
+        "parentheses",
+        "paren"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Right parenthesis",
+      "aliases": [
+        "close parenthesis",
+        "right paren",
+        "close paren",
+        "closing parenthesis"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Section sign",
+      "aliases": [
+        "section"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Euro",
+      "aliases": [
+        "euro sign"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Eszett",
+      "aliases": [
+        "ß",
+        "sharp s",
+        "scharfes s",
+        "ss"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Å",
+      "aliases": [
+        "a ring",
+        "aring"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Ä",
+      "aliases": [
+        "a umlaut",
+        "ae umlaut"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Ö",
+      "aliases": [
+        "o umlaut"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Ü",
+      "aliases": [
+        "u umlaut"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Æ",
+      "aliases": [
+        "ash",
+        "ae"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Ø",
+      "aliases": [
+        "o slash",
+        "o with stroke"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Ñ",
+      "aliases": [
+        "enye",
+        "n tilde",
+        "eñe"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Ç",
+      "aliases": [
+        "c cedilla",
+        "cedilla"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "É",
+      "aliases": [
+        "e acute",
+        "e accent"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "000",
+      "aliases": [
+        "triple zero",
+        "triple zero key"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "00",
+      "aliases": [
+        "double zero",
+        "double zero key"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "A",
+      "aliases": [
+        "A key",
+        "letter A"
+      ],
+      "prior": 0.0309
+    },
+    {
+      "canonical": "B",
+      "aliases": [
+        "B key",
+        "letter B"
+      ],
+      "prior": 0.0015
+    },
+    {
+      "canonical": "C",
+      "aliases": [
+        "C key",
+        "letter C"
+      ],
+      "prior": 0.0031
+    },
+    {
+      "canonical": "D",
+      "aliases": [
+        "D key",
+        "letter D"
+      ],
+      "prior": 0.0046
+    },
+    {
+      "canonical": "E",
+      "aliases": [
+        "E key",
+        "letter E"
+      ],
+      "prior": 0.0062
+    },
+    {
+      "canonical": "F",
+      "aliases": [
+        "F key",
+        "letter F"
+      ],
+      "prior": 0.0046
+    },
+    {
+      "canonical": "G",
+      "aliases": [
+        "G key",
+        "letter G"
+      ],
+      "prior": 0.0015
+    },
+    {
+      "canonical": "H",
+      "aliases": [
+        "H key",
+        "letter H"
+      ],
+      "prior": 0.0031
+    },
+    {
+      "canonical": "I",
+      "aliases": [
+        "I key",
+        "letter I"
+      ],
+      "prior": 0.0015
+    },
+    {
+      "canonical": "J",
+      "aliases": [
+        "J key",
+        "letter J"
+      ],
+      "prior": 0.0015
+    },
+    {
+      "canonical": "K",
+      "aliases": [
+        "K key",
+        "letter K"
+      ],
+      "prior": 0.0031
+    },
+    {
+      "canonical": "L",
+      "aliases": [
+        "L key",
+        "letter L"
+      ],
+      "prior": 0.0015
+    },
+    {
+      "canonical": "M",
+      "aliases": [
+        "M key",
+        "letter M"
+      ],
+      "prior": 0.0015
+    },
+    {
+      "canonical": "N",
+      "aliases": [
+        "N key",
+        "letter N"
+      ],
+      "prior": 0.0015
+    },
+    {
+      "canonical": "O",
+      "aliases": [
+        "O key",
+        "letter O"
+      ],
+      "prior": 0.0015
+    },
+    {
+      "canonical": "P",
+      "aliases": [
+        "P key",
+        "letter P"
+      ],
+      "prior": 0.0015
+    },
+    {
+      "canonical": "Q",
+      "aliases": [
+        "Q key",
+        "letter Q"
+      ],
+      "prior": 0.0062
+    },
+    {
+      "canonical": "R",
+      "aliases": [
+        "R key",
+        "letter R"
+      ],
+      "prior": 0.0015
+    },
+    {
+      "canonical": "S",
+      "aliases": [
+        "S key",
+        "letter S"
+      ],
+      "prior": 0.0046
+    },
+    {
+      "canonical": "T",
+      "aliases": [
+        "T key",
+        "letter T"
+      ],
+      "prior": 0.0015
+    },
+    {
+      "canonical": "U",
+      "aliases": [
+        "U key",
+        "letter U"
+      ],
+      "prior": 0.0015
+    },
+    {
+      "canonical": "V",
+      "aliases": [
+        "V key",
+        "letter V"
+      ],
+      "prior": 0.0015
+    },
+    {
+      "canonical": "W",
+      "aliases": [
+        "W key",
+        "letter W"
+      ],
+      "prior": 0.0092
+    },
+    {
+      "canonical": "X",
+      "aliases": [
+        "X key",
+        "letter X"
+      ],
+      "prior": 0.0039
+    },
+    {
+      "canonical": "Y",
+      "aliases": [
+        "Y key",
+        "letter Y"
+      ],
+      "prior": 0.0015
+    },
+    {
+      "canonical": "Z",
+      "aliases": [
+        "Z key",
+        "letter Z",
+        "zed",
+        "zee"
+      ],
+      "prior": 0.0039
+    },
+    {
+      "canonical": "0",
+      "aliases": [
+        "zero",
+        "0 key",
+        "number 0",
+        "numpad 0",
+        "zero key"
+      ],
+      "prior": 0.0008
+    },
+    {
+      "canonical": "1",
+      "aliases": [
+        "one",
+        "1 key",
+        "number 1",
+        "numpad 1",
+        "one key"
+      ],
+      "prior": 0.0031
+    },
+    {
+      "canonical": "2",
+      "aliases": [
+        "two",
+        "2 key",
+        "number 2",
+        "numpad 2",
+        "two key"
+      ],
+      "prior": 0.0008
+    },
+    {
+      "canonical": "3",
+      "aliases": [
+        "three",
+        "3 key",
+        "number 3",
+        "numpad 3",
+        "three key"
+      ],
+      "prior": 0.0008
+    },
+    {
+      "canonical": "4",
+      "aliases": [
+        "four",
+        "4 key",
+        "number 4",
+        "numpad 4",
+        "four key"
+      ],
+      "prior": 0.0008
+    },
+    {
+      "canonical": "5",
+      "aliases": [
+        "five",
+        "5 key",
+        "number 5",
+        "numpad 5",
+        "five key"
+      ],
+      "prior": 0.0008
+    },
+    {
+      "canonical": "6",
+      "aliases": [
+        "six",
+        "6 key",
+        "number 6",
+        "numpad 6",
+        "six key"
+      ],
+      "prior": 0.0008
+    },
+    {
+      "canonical": "7",
+      "aliases": [
+        "seven",
+        "7 key",
+        "number 7",
+        "numpad 7",
+        "seven key"
+      ],
+      "prior": 0.0008
+    },
+    {
+      "canonical": "8",
+      "aliases": [
+        "eight",
+        "8 key",
+        "number 8",
+        "numpad 8",
+        "eight key"
+      ],
+      "prior": 0.0008
+    },
+    {
+      "canonical": "9",
+      "aliases": [
+        "nine",
+        "9 key",
+        "number 9",
+        "numpad 9",
+        "nine key"
+      ],
+      "prior": 0.0008
+    },
+    {
+      "canonical": "F1",
+      "aliases": [
+        "function 1",
+        "F1 key"
+      ],
+      "prior": 0.0116
+    },
+    {
+      "canonical": "F2",
+      "aliases": [
+        "function 2",
+        "F2 key"
+      ],
+      "prior": 0.0015
+    },
+    {
+      "canonical": "F3",
+      "aliases": [
+        "function 3",
+        "F3 key"
+      ],
+      "prior": 0.0015
+    },
+    {
+      "canonical": "F4",
+      "aliases": [
+        "function 4",
+        "F4 key"
+      ],
+      "prior": 0.0062
+    },
+    {
+      "canonical": "F5",
+      "aliases": [
+        "function 5",
+        "F5 key"
+      ],
+      "prior": 0.0116
+    },
+    {
+      "canonical": "F6",
+      "aliases": [
+        "function 6",
+        "F6 key"
+      ],
+      "prior": 0.0015
+    },
+    {
+      "canonical": "F7",
+      "aliases": [
+        "function 7",
+        "F7 key"
+      ],
+      "prior": 0.0015
+    },
+    {
+      "canonical": "F8",
+      "aliases": [
+        "function 8",
+        "F8 key"
+      ],
+      "prior": 0.0015
+    },
+    {
+      "canonical": "F9",
+      "aliases": [
+        "function 9",
+        "F9 key"
+      ],
+      "prior": 0.0015
+    },
+    {
+      "canonical": "F10",
+      "aliases": [
+        "function 10",
+        "F10 key"
+      ],
+      "prior": 0.0015
+    },
+    {
+      "canonical": "F11",
+      "aliases": [
+        "function 11",
+        "F11 key"
+      ],
+      "prior": 0.0046
+    },
+    {
+      "canonical": "F12",
+      "aliases": [
+        "function 12",
+        "F12 key"
+      ],
+      "prior": 0.0154
+    },
+    {
+      "canonical": "F13",
+      "aliases": [
+        "function 13",
+        "F13 key"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "F14",
+      "aliases": [
+        "function 14",
+        "F14 key"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "F15",
+      "aliases": [
+        "function 15",
+        "F15 key"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "F16",
+      "aliases": [
+        "function 16",
+        "F16 key"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "F17",
+      "aliases": [
+        "function 17",
+        "F17 key"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "F18",
+      "aliases": [
+        "function 18",
+        "F18 key"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "F19",
+      "aliases": [
+        "function 19",
+        "F19 key"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "F20",
+      "aliases": [
+        "function 20",
+        "F20 key"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "F21",
+      "aliases": [
+        "function 21",
+        "F21 key"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "F22",
+      "aliases": [
+        "function 22",
+        "F22 key"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "F23",
+      "aliases": [
+        "function 23",
+        "F23 key"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "F24",
+      "aliases": [
+        "function 24",
+        "F24 key"
+      ],
+      "prior": 0.0004
+    }
+  ],
+  "pearl": "Scroll Lock",
+  "sources": [
+    "Wikipedia: Computer keyboard",
+    "USB HID Usage Tables: Keyboard/Keypad page"
+  ],
+  "funFact": "QWERTY comes from typewriters of the 1870s, long before keyboards had an Escape key.",
+  "retired": true
+}

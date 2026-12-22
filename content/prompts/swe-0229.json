@@ -1,0 +1,700 @@
+{
+  "id": "swe-0229",
+  "text": "Name an AI tool that helps you code",
+  "category": "data-ai",
+  "difficulty": "easy",
+  "answerKind": "ai-coding-tool",
+  "validationRules": "An AI assistant, agent, editor, app builder or chatbot that people use to write, fix or review code, current or discontinued.",
+  "forbidden": [
+    "ai",
+    "coding",
+    "code",
+    "chatbot",
+    "ide"
+  ],
+  "seedAnswers": [
+    {
+      "canonical": "ChatGPT",
+      "aliases": [
+        "gpt",
+        "openai",
+        "gpt 5"
+      ],
+      "prior": 0.1634
+    },
+    {
+      "canonical": "Claude",
+      "aliases": [
+        "claude ai",
+        "anthropic",
+        "claude opus",
+        "claude sonnet",
+        "opus",
+        "sonnet",
+        "fable"
+      ],
+      "prior": 0.118
+    },
+    {
+      "canonical": "Claude Code",
+      "aliases": [
+        "claude cli"
+      ],
+      "prior": 0.1543
+    },
+    {
+      "canonical": "GitHub Copilot",
+      "aliases": [
+        "copilot",
+        "vs code copilot",
+        "microsoft copilot"
+      ],
+      "prior": 0.1361
+    },
+    {
+      "canonical": "Cursor",
+      "aliases": [
+        "cursor ai",
+        "cursor ide",
+        "anysphere",
+        "cursor cli"
+      ],
+      "prior": 0.1089
+    },
+    {
+      "canonical": "Gemini",
+      "aliases": [
+        "google gemini",
+        "gemini cli",
+        "gemini code assist"
+      ],
+      "prior": 0.0454
+    },
+    {
+      "canonical": "Codex",
+      "aliases": [
+        "openai codex",
+        "codex cli",
+        "chatgpt codex"
+      ],
+      "prior": 0.0363
+    },
+    {
+      "canonical": "Replit",
+      "aliases": [
+        "replit agent",
+        "replit ai",
+        "ghostwriter"
+      ],
+      "prior": 0.0136
+    },
+    {
+      "canonical": "Windsurf",
+      "aliases": [
+        "codeium"
+      ],
+      "prior": 0.0109
+    },
+    {
+      "canonical": "DeepSeek",
+      "aliases": [
+        "deepseek coder"
+      ],
+      "prior": 0.0091
+    },
+    {
+      "canonical": "Lovable",
+      "aliases": [
+        "lovable.dev",
+        "loveable"
+      ],
+      "prior": 0.0091
+    },
+    {
+      "canonical": "Google Antigravity",
+      "aliases": [
+        "antigravity",
+        "antigravity cli"
+      ],
+      "prior": 0.0073
+    },
+    {
+      "canonical": "v0",
+      "aliases": [
+        "vercel v0",
+        "v0.dev"
+      ],
+      "prior": 0.0055
+    },
+    {
+      "canonical": "Grok",
+      "aliases": [
+        "grok build",
+        "grok code"
+      ],
+      "prior": 0.0055
+    },
+    {
+      "canonical": "Devin",
+      "aliases": [
+        "cognition",
+        "devin ai",
+        "devin desktop"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Bolt",
+      "aliases": [
+        "bolt.new",
+        "stackblitz"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "OpenCode",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Kiro",
+      "aliases": [
+        "aws kiro",
+        "amazon kiro"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Amazon Q Developer",
+      "aliases": [
+        "amazon q",
+        "codewhisperer",
+        "amazon codewhisperer"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "JetBrains AI Assistant",
+      "aliases": [
+        "jetbrains ai",
+        "junie",
+        "jetbrains junie"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Tabnine",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Cline",
+      "aliases": [
+        "claude dev"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Roo Code",
+      "aliases": [
+        "roo"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Kilo Code",
+      "aliases": [
+        "kilo"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Sourcegraph Cody",
+      "aliases": [
+        "cody",
+        "sourcegraph",
+        "amp",
+        "sourcegraph amp"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Perplexity",
+      "aliases": [
+        "perplexity ai"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Jules",
+      "aliases": [
+        "google jules"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Qwen Code",
+      "aliases": [
+        "qwen",
+        "qwen coder"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Kimi",
+      "aliases": [
+        "kimi code",
+        "kimi k2",
+        "kimi k3"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "GLM",
+      "aliases": [
+        "z.ai",
+        "zcode",
+        "glm code"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Llama",
+      "aliases": [
+        "code llama",
+        "meta llama",
+        "meta ai"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Mistral",
+      "aliases": [
+        "codestral",
+        "devstral",
+        "mistral vibe",
+        "le chat"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Hugging Face",
+      "aliases": [
+        "starcoder"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Google AI Studio",
+      "aliases": [
+        "ai studio"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Google Colab",
+      "aliases": [
+        "colab ai",
+        "colab"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Stack Overflow AI",
+      "aliases": [
+        "overflowai"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "OpenClaw",
+      "aliases": [
+        "clawdbot",
+        "moltbot"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Aider",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Continue",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Zed",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Trae",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Warp",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Droid",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Goose",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Crush",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Augment Code",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Qodo",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "CodeRabbit",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Bugbot",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Greptile",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Graphite",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Snyk",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Supermaven",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Kite",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Phind",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Blackbox AI",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "AskCodi",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "CodeGPT",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Pieces",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Poolside",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Magic",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Mutable AI",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Sweep",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "OpenHands",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "SWE-agent",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Devika",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "GPT Engineer",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "AutoGPT",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "MetaGPT",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Factory",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Cosine Genie",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Ollama",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "LM Studio",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Tabby",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Void",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "PearAI",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Base44",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Emergent",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Rork",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Manus",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Figma Make",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Google Stitch",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Firebase Studio",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Opal",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Canva Code",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Builder.io",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Tempo",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Anima",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Softr",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Wix AI",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Framer AI",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "IntelliCode",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Visual Studio IntelliCode",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Xcode Predictive Code Completion",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "GitLab Duo",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Khanmigo",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "DataLab",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Codacy",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "DeepCode",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "AlphaCode",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "AlphaEvolve",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "PolyCoder",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "InCoder",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Minimax",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Pi",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Conductor",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Superset",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Copilot Workspace",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "GitHub Spark",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Vim Copilot",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "CopilotKit",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Wolfram Alpha",
+      "aliases": [],
+      "prior": 0.0005
+    }
+  ],
+  "pearl": "Kite",
+  "sources": [
+    "https://pinggy.io/blog/best_ai_tools_for_coding/",
+    "https://resources.rework.com/tools/ai-tools/best-ai-coding-tools-2026"
+  ],
+  "funFact": "Kite offered AI code completion in 2016. It shut down in 2022, just as everyone started wanting it.",
+  "track": "ai"
+}

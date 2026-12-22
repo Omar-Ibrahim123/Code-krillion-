@@ -1,0 +1,423 @@
+{
+  "id": "swe-0089",
+  "text": "Name a graph algorithm",
+  "category": "algorithms",
+  "difficulty": "hard",
+  "answerKind": "algorithm",
+  "validationRules": "A named algorithm that operates on graphs: traversal, shortest paths, spanning trees, flows, matching, connectivity, coloring, ranking or community detection. Data structures (adjacency list) and problem names without an algorithm (TSP) do not count.",
+  "forbidden": [
+    "graph",
+    "algorithm",
+    "search"
+  ],
+  "seedAnswers": [
+    {
+      "canonical": "Dijkstra's algorithm",
+      "aliases": [
+        "Dijkstra",
+        "Dijkstras"
+      ],
+      "prior": 0.25
+    },
+    {
+      "canonical": "Breadth-first search",
+      "aliases": [
+        "BFS",
+        "breadth first"
+      ],
+      "prior": 0.12
+    },
+    {
+      "canonical": "Depth-first search",
+      "aliases": [
+        "DFS",
+        "depth first"
+      ],
+      "prior": 0.1
+    },
+    {
+      "canonical": "A*",
+      "aliases": [
+        "A star",
+        "A* search"
+      ],
+      "prior": 0.06
+    },
+    {
+      "canonical": "Bellman-Ford algorithm",
+      "aliases": [
+        "Bellman-Ford"
+      ],
+      "prior": 0.05
+    },
+    {
+      "canonical": "Floyd-Warshall algorithm",
+      "aliases": [
+        "Floyd-Warshall",
+        "Floyd's algorithm",
+        "Roy-Warshall"
+      ],
+      "prior": 0.04
+    },
+    {
+      "canonical": "Kruskal's algorithm",
+      "aliases": [
+        "Kruskal",
+        "Kruskals"
+      ],
+      "prior": 0.05
+    },
+    {
+      "canonical": "Prim's algorithm",
+      "aliases": [
+        "Prim",
+        "Prims",
+        "Jarník's algorithm",
+        "Prim-Jarník"
+      ],
+      "prior": 0.04
+    },
+    {
+      "canonical": "Topological sort",
+      "aliases": [
+        "topological sorting",
+        "toposort",
+        "topsort"
+      ],
+      "prior": 0.04
+    },
+    {
+      "canonical": "Kahn's algorithm",
+      "aliases": [
+        "Kahn"
+      ],
+      "prior": 0.0023
+    },
+    {
+      "canonical": "Tarjan's strongly connected components algorithm",
+      "aliases": [
+        "Tarjan",
+        "Tarjan's algorithm",
+        "Tarjan's SCC"
+      ],
+      "prior": 0.01
+    },
+    {
+      "canonical": "Kosaraju's algorithm",
+      "aliases": [
+        "Kosaraju",
+        "Kosaraju-Sharir"
+      ],
+      "prior": 0.006
+    },
+    {
+      "canonical": "Johnson's algorithm",
+      "aliases": [
+        "Johnson"
+      ],
+      "prior": 0.0023
+    },
+    {
+      "canonical": "Ford-Fulkerson algorithm",
+      "aliases": [
+        "Ford-Fulkerson"
+      ],
+      "prior": 0.01
+    },
+    {
+      "canonical": "Edmonds-Karp algorithm",
+      "aliases": [
+        "Edmonds-Karp"
+      ],
+      "prior": 0.0023
+    },
+    {
+      "canonical": "Dinic's algorithm",
+      "aliases": [
+        "Dinic",
+        "Dinitz's algorithm"
+      ],
+      "prior": 0.0023
+    },
+    {
+      "canonical": "Push-relabel algorithm",
+      "aliases": [
+        "push-relabel",
+        "preflow-push",
+        "Goldberg-Tarjan"
+      ],
+      "prior": 0.0023
+    },
+    {
+      "canonical": "Hopcroft-Karp algorithm",
+      "aliases": [
+        "Hopcroft-Karp"
+      ],
+      "prior": 0.0023
+    },
+    {
+      "canonical": "Hungarian algorithm",
+      "aliases": [
+        "Kuhn-Munkres",
+        "Munkres"
+      ],
+      "prior": 0.0023
+    },
+    {
+      "canonical": "Borůvka's algorithm",
+      "aliases": [
+        "Boruvka",
+        "Borůvka",
+        "Sollin's algorithm"
+      ],
+      "prior": 0.0023
+    },
+    {
+      "canonical": "Reverse-delete algorithm",
+      "aliases": [
+        "reverse delete"
+      ],
+      "prior": 0.0023
+    },
+    {
+      "canonical": "PageRank",
+      "aliases": [],
+      "prior": 0.01
+    },
+    {
+      "canonical": "HITS algorithm",
+      "aliases": [
+        "HITS",
+        "hubs and authorities"
+      ],
+      "prior": 0.0023
+    },
+    {
+      "canonical": "Bidirectional search",
+      "aliases": [
+        "bidirectional BFS"
+      ],
+      "prior": 0.0023
+    },
+    {
+      "canonical": "Iterative deepening depth-first search",
+      "aliases": [
+        "IDDFS",
+        "iterative deepening"
+      ],
+      "prior": 0.0023
+    },
+    {
+      "canonical": "IDA*",
+      "aliases": [
+        "iterative deepening A*"
+      ],
+      "prior": 0.0023
+    },
+    {
+      "canonical": "D*",
+      "aliases": [
+        "D* Lite"
+      ],
+      "prior": 0.0023
+    },
+    {
+      "canonical": "Jump point search",
+      "aliases": [
+        "JPS"
+      ],
+      "prior": 0.0023
+    },
+    {
+      "canonical": "Christofides algorithm",
+      "aliases": [
+        "Christofides",
+        "Christofides-Serdyukov"
+      ],
+      "prior": 0.0023
+    },
+    {
+      "canonical": "Held-Karp algorithm",
+      "aliases": [
+        "Held-Karp"
+      ],
+      "prior": 0.0023
+    },
+    {
+      "canonical": "Fleury's algorithm",
+      "aliases": [
+        "Fleury"
+      ],
+      "prior": 0.0023
+    },
+    {
+      "canonical": "Hierholzer's algorithm",
+      "aliases": [
+        "Hierholzer"
+      ],
+      "prior": 0.0023
+    },
+    {
+      "canonical": "Edmonds' blossom algorithm",
+      "aliases": [
+        "blossom algorithm",
+        "Edmonds' matching algorithm"
+      ],
+      "prior": 0.0023
+    },
+    {
+      "canonical": "Chu-Liu/Edmonds algorithm",
+      "aliases": [
+        "Edmonds' algorithm",
+        "Chu-Liu Edmonds"
+      ],
+      "prior": 0.0023
+    },
+    {
+      "canonical": "Stoer-Wagner algorithm",
+      "aliases": [
+        "Stoer-Wagner"
+      ],
+      "prior": 0.0023
+    },
+    {
+      "canonical": "Karger's algorithm",
+      "aliases": [
+        "Karger",
+        "Karger's min cut"
+      ],
+      "prior": 0.0023
+    },
+    {
+      "canonical": "Girvan-Newman algorithm",
+      "aliases": [
+        "Girvan-Newman"
+      ],
+      "prior": 0.0023
+    },
+    {
+      "canonical": "Louvain method",
+      "aliases": [
+        "Louvain"
+      ],
+      "prior": 0.0023
+    },
+    {
+      "canonical": "Leiden algorithm",
+      "aliases": [
+        "Leiden"
+      ],
+      "prior": 0.0023
+    },
+    {
+      "canonical": "Label propagation algorithm",
+      "aliases": [
+        "label propagation"
+      ],
+      "prior": 0.0023
+    },
+    {
+      "canonical": "Bron-Kerbosch algorithm",
+      "aliases": [
+        "Bron-Kerbosch"
+      ],
+      "prior": 0.0023
+    },
+    {
+      "canonical": "Welsh-Powell algorithm",
+      "aliases": [
+        "Welsh-Powell"
+      ],
+      "prior": 0.0023
+    },
+    {
+      "canonical": "DSatur",
+      "aliases": [],
+      "prior": 0.0023
+    },
+    {
+      "canonical": "Greedy coloring",
+      "aliases": [
+        "greedy graph coloring"
+      ],
+      "prior": 0.0023
+    },
+    {
+      "canonical": "Brandes' algorithm",
+      "aliases": [
+        "Brandes"
+      ],
+      "prior": 0.0023
+    },
+    {
+      "canonical": "Yen's algorithm",
+      "aliases": [
+        "Yen's k shortest paths"
+      ],
+      "prior": 0.0023
+    },
+    {
+      "canonical": "Shortest Path Faster Algorithm",
+      "aliases": [
+        "SPFA"
+      ],
+      "prior": 0.0023
+    },
+    {
+      "canonical": "Dial's algorithm",
+      "aliases": [
+        "Dial"
+      ],
+      "prior": 0.0023
+    },
+    {
+      "canonical": "Seidel's algorithm",
+      "aliases": [],
+      "prior": 0.0023
+    },
+    {
+      "canonical": "Suurballe's algorithm",
+      "aliases": [
+        "Suurballe"
+      ],
+      "prior": 0.0023
+    },
+    {
+      "canonical": "Tarjan's off-line lowest common ancestors algorithm",
+      "aliases": [
+        "Tarjan's LCA"
+      ],
+      "prior": 0.0023
+    },
+    {
+      "canonical": "Gale-Shapley algorithm",
+      "aliases": [
+        "Gale-Shapley",
+        "stable marriage algorithm",
+        "deferred acceptance"
+      ],
+      "prior": 0.0023
+    },
+    {
+      "canonical": "Hopcroft-Tarjan planarity test",
+      "aliases": [
+        "planarity testing"
+      ],
+      "prior": 0.0023
+    },
+    {
+      "canonical": "Lengauer-Tarjan algorithm",
+      "aliases": [
+        "dominator tree algorithm"
+      ],
+      "prior": 0.0023
+    }
+  ],
+  "pearl": "Karger's algorithm",
+  "sources": [
+    "Wikipedia: List of algorithms#Graph algorithms",
+    "CLRS: Introduction to Algorithms"
+  ],
+  "funFact": "Dijkstra said he designed his shortest-path algorithm in about twenty minutes at a café in Amsterdam, without pencil and paper.",
+  "track": "dsa"
+}

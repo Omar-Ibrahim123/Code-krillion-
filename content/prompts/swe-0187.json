@@ -1,0 +1,878 @@
+{
+  "id": "swe-0187",
+  "text": "Name a TCP congestion control algorithm",
+  "category": "networking",
+  "difficulty": "hard",
+  "answerKind": "algorithm",
+  "validationRules": "A named TCP congestion control algorithm or variant, a component phase of TCP congestion control (slow start, fast recovery), or a congestion controller widely used beside TCP. Queue management schemes that work with it are also accepted.",
+  "forbidden": [
+    "tcp",
+    "congestion control",
+    "congestion",
+    "algorithm",
+    "udp"
+  ],
+  "seedAnswers": [
+    {
+      "canonical": "CUBIC",
+      "aliases": [
+        "TCP CUBIC",
+        "cubic tcp"
+      ],
+      "prior": 0.2102
+    },
+    {
+      "canonical": "BBR",
+      "aliases": [
+        "TCP BBR",
+        "BBRv1",
+        "bottleneck bandwidth and round-trip propagation time",
+        "google bbr"
+      ],
+      "prior": 0.1338
+    },
+    {
+      "canonical": "Reno",
+      "aliases": [
+        "TCP Reno"
+      ],
+      "prior": 0.1433
+    },
+    {
+      "canonical": "Tahoe",
+      "aliases": [
+        "TCP Tahoe"
+      ],
+      "prior": 0.0764
+    },
+    {
+      "canonical": "Slow start",
+      "aliases": [],
+      "prior": 0.086
+    },
+    {
+      "canonical": "Vegas",
+      "aliases": [
+        "TCP Vegas"
+      ],
+      "prior": 0.0478
+    },
+    {
+      "canonical": "New Reno",
+      "aliases": [
+        "TCP New Reno"
+      ],
+      "prior": 0.0382
+    },
+    {
+      "canonical": "AIMD",
+      "aliases": [
+        "additive increase multiplicative decrease",
+        "congestion avoidance"
+      ],
+      "prior": 0.0287
+    },
+    {
+      "canonical": "Fast retransmit",
+      "aliases": [
+        "fast retransmission"
+      ],
+      "prior": 0.0143
+    },
+    {
+      "canonical": "Fast recovery",
+      "aliases": [],
+      "prior": 0.0115
+    },
+    {
+      "canonical": "BIC",
+      "aliases": [
+        "TCP BIC",
+        "binary increase congestion control",
+        "BIC-TCP"
+      ],
+      "prior": 0.0096
+    },
+    {
+      "canonical": "Westwood",
+      "aliases": [
+        "TCP Westwood"
+      ],
+      "prior": 0.0076
+    },
+    {
+      "canonical": "DCTCP",
+      "aliases": [
+        "data center TCP"
+      ],
+      "prior": 0.0076
+    },
+    {
+      "canonical": "Hybla",
+      "aliases": [
+        "TCP Hybla"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Veno",
+      "aliases": [
+        "TCP Veno"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Illinois",
+      "aliases": [
+        "TCP Illinois"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "HTCP",
+      "aliases": [
+        "hamilton tcp"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Compound TCP",
+      "aliases": [
+        "CTCP",
+        "compound"
+      ],
+      "prior": 0.0048
+    },
+    {
+      "canonical": "HighSpeed TCP",
+      "aliases": [
+        "HSTCP",
+        "highspeed"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Scalable TCP",
+      "aliases": [
+        "STCP",
+        "scalable",
+        "kelly"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "YeAH",
+      "aliases": [
+        "YeAH-TCP",
+        "yet another highspeed TCP",
+        "TCP YeAH"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Low Priority TCP",
+      "aliases": [
+        "TCP-LP",
+        "LP",
+        "low priority"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "CDG",
+      "aliases": [
+        "CAIA delay gradient"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "NV",
+      "aliases": [
+        "TCP-NV",
+        "New Vegas",
+        "TCP New Vegas"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "FAST TCP",
+      "aliases": [
+        "FAST"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "BBRv2",
+      "aliases": [
+        "BBR2"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "BBRv3",
+      "aliases": [
+        "BBR3"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "PCC",
+      "aliases": [
+        "performance-oriented congestion control",
+        "PCC Allegro",
+        "allegro"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "PCC Vivace",
+      "aliases": [
+        "vivace"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "PCC Proteus",
+      "aliases": [
+        "proteus"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Copa",
+      "aliases": [
+        "COPA congestion control"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "LEDBAT",
+      "aliases": [
+        "low extra delay background transport",
+        "uTP"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "TIMELY",
+      "aliases": [
+        "TCP timely"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Swift",
+      "aliases": [
+        "google swift"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "HPCC",
+      "aliases": [
+        "high precision congestion control"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "DCQCN",
+      "aliases": [
+        "data center quantized congestion notification"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "D2TCP",
+      "aliases": [
+        "deadline-aware data center TCP"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "D3",
+      "aliases": [
+        "deadline driven delivery"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "L2DCT",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "ICTCP",
+      "aliases": [
+        "incast congestion control for TCP"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "TCP Prague",
+      "aliases": [
+        "Prague",
+        "L4S"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "DUAL",
+      "aliases": [
+        "TCP DUAL",
+        "tri-s"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "TCP SACK",
+      "aliases": [
+        "SACK",
+        "selective acknowledgement",
+        "selective acknowledgment",
+        "SACK TCP",
+        "Sack1"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "FACK",
+      "aliases": [
+        "forward acknowledgment",
+        "TCP FACK",
+        "forward acknowledgement"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Proportional Rate Reduction",
+      "aliases": [
+        "PRR"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Rate halving",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "HyStart",
+      "aliases": [
+        "hybrid slow start",
+        "hystart plus plus"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Limited slow start",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Quick-Start",
+      "aliases": [
+        "TCP quickstart"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Jump start",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "RACK",
+      "aliases": [
+        "RACK-TLP",
+        "recent acknowledgment",
+        "TLP",
+        "tail loss probe"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "F-RTO",
+      "aliases": [
+        "forward RTO recovery",
+        "eifel",
+        "eifel algorithm"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Limited transmit",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Explicit Congestion Notification",
+      "aliases": [
+        "ECN",
+        "AccECN",
+        "accurate ECN"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "XCP",
+      "aliases": [
+        "explicit control protocol"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "RCP",
+      "aliases": [
+        "rate control protocol"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "VCP",
+      "aliases": [
+        "variable-structure congestion control protocol"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "TFRC",
+      "aliases": [
+        "TCP-friendly rate control"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "TEAR",
+      "aliases": [
+        "TCP emulation at receivers"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "RAP",
+      "aliases": [
+        "rate adaptation protocol"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "CAIA-Hamilton Delay",
+      "aliases": [
+        "CHD",
+        "caia hamilton"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Hamilton Delay",
+      "aliases": [
+        "HD",
+        "hamilton delay based"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Remy",
+      "aliases": [
+        "remycc",
+        "TCP ex machina"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Sprout",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Verus",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Indigo",
+      "aliases": [
+        "pantheon indigo"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Orca",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Aurora",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Nimbus",
+      "aliases": [
+        "nimbus congestion control"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "C2TCP",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Sage",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Elastic-TCP",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Agile-SD",
+      "aliases": [
+        "agile SD TCP"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "NATCP",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "TCP Africa",
+      "aliases": [
+        "Africa",
+        "adaptive and fair rapid increase rule"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "TCP Libra",
+      "aliases": [
+        "Libra"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "TCP Fusion",
+      "aliases": [
+        "Fusion"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "TCP Real",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "TCP Nice",
+      "aliases": [
+        "Nice"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "TCP Jersey",
+      "aliases": [
+        "Jersey",
+        "new jersey"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "TCP Peach",
+      "aliases": [
+        "Peach"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "TCP Santa Cruz",
+      "aliases": [
+        "santa cruz"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "TCP Vegas-A",
+      "aliases": [
+        "Vegas-A"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "TCP Casablanca",
+      "aliases": [
+        "casablanca"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "TCP CUBIC-FIT",
+      "aliases": [
+        "cubic fit",
+        "tcp-fit"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "TCP Probing",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "TCP Noordwijk",
+      "aliases": [
+        "noordwijk"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "TCP Cherry",
+      "aliases": [
+        "cherry"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "TCP Pacing",
+      "aliases": [
+        "pacing",
+        "packet pacing"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "TCP-AP",
+      "aliases": [
+        "adaptive pacing"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Freeze-TCP",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "UDT",
+      "aliases": [
+        "UDP-based data transfer",
+        "DAIMD"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "ABC",
+      "aliases": [
+        "accel-brake control"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "ABE",
+      "aliases": [
+        "alternative backoff with ECN",
+        "alternative backoff"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "LIA",
+      "aliases": [
+        "linked increases algorithm",
+        "coupled",
+        "MPTCP coupled",
+        "linked increase algorithm"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "OLIA",
+      "aliases": [
+        "opportunistic linked increases algorithm",
+        "opportunistic linked increases"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "BALIA",
+      "aliases": [
+        "balanced linked adaptation",
+        "balanced linked adaptation algorithm"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "wVegas",
+      "aliases": [
+        "weighted vegas",
+        "weighted VegasTCP"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "MPCC",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "GCC",
+      "aliases": [
+        "google congestion control"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "SCReAM",
+      "aliases": [
+        "self-clocked rate adaptation for multimedia"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "NADA",
+      "aliases": [
+        "network-assisted dynamic adaptation"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "CoDel",
+      "aliases": [
+        "controlled delay",
+        "fq_codel",
+        "fair queuing controlled delay"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "RED",
+      "aliases": [
+        "random early detection",
+        "random early drop",
+        "WRED",
+        "weighted random early detection"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "PIE",
+      "aliases": [
+        "proportional integral controller enhanced",
+        "DualPI2",
+        "PI2"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "CAKE",
+      "aliases": [
+        "sch_cake",
+        "common applications kept enhanced"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "TCP Muzha",
+      "aliases": [
+        "muzha"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "CTCP Lite",
+      "aliases": [
+        "TCP Lite",
+        "lite"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "AIAD",
+      "aliases": [
+        "additive increase additive decrease"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "MIMD",
+      "aliases": [
+        "multiplicative increase multiplicative decrease"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Binomial congestion control",
+      "aliases": [
+        "IIAD",
+        "SQRT",
+        "binomial"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "GAIMD",
+      "aliases": [
+        "general AIMD",
+        "generalized AIMD"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "EBCC",
+      "aliases": [
+        "equation-based congestion control"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "DCCP CCID 2",
+      "aliases": [
+        "CCID 2",
+        "TCP-like congestion control"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Homa",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "pFabric",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "ExpressPass",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "PowerTCP",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "NewCwv",
+      "aliases": [
+        "congestion window validation",
+        "CWV"
+      ],
+      "prior": 0.0005
+    }
+  ],
+  "pearl": "Vegas",
+  "sources": [
+    "Wikipedia: TCP congestion control",
+    "Linux kernel: net/ipv4/tcp_*.c",
+    "RFC 5681",
+    "RFC 9438 (CUBIC)"
+  ],
+  "funFact": "Van Jacobson and Michael Karels published the paper behind slow start in 1988, after a series of internet congestion collapses.",
+  "retired": true
+}

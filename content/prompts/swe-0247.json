@@ -1,0 +1,934 @@
+{
+  "id": "swe-0247",
+  "text": "Name something that works like a stack: last in, first out",
+  "category": "cs-basics",
+  "difficulty": "medium",
+  "answerKind": "lifo-thing",
+  "validationRules": "Anything, in real life or in software, where the last thing added is the first one taken off, or that is normally built with a stack.",
+  "forbidden": [
+    "stack",
+    "lifo",
+    "queue",
+    "array",
+    "list"
+  ],
+  "seedAnswers": [
+    {
+      "canonical": "Plates",
+      "aliases": [
+        "stack of plates",
+        "pile of plates",
+        "dishes",
+        "dirty dishes",
+        "plate stack",
+        "stacking plates",
+        "dinner plates",
+        "pile of dishes",
+        "bowls",
+        "dirty plates",
+        "pile of dirty dishes",
+        "plates at a buffet"
+      ],
+      "prior": 0.258
+    },
+    {
+      "canonical": "Undo",
+      "aliases": [
+        "undo in word",
+        "undo in a text editor",
+        "undo function",
+        "photoshop history",
+        "ctrl z",
+        "undo button",
+        "undo history",
+        "undo redo",
+        "undo feature",
+        "control z",
+        "redo"
+      ],
+      "prior": 0.1197
+    },
+    {
+      "canonical": "Pancakes",
+      "aliases": [
+        "stack of pancakes",
+        "pancake",
+        "pancake stack"
+      ],
+      "prior": 0.0737
+    },
+    {
+      "canonical": "Books",
+      "aliases": [
+        "pile of books",
+        "stack of books",
+        "book pile",
+        "book stack"
+      ],
+      "prior": 0.0829
+    },
+    {
+      "canonical": "Browser back button",
+      "aliases": [
+        "back button",
+        "browser history",
+        "browser",
+        "back",
+        "web history",
+        "web browser",
+        "browser tabs",
+        "web browser history",
+        "history",
+        "tabs"
+      ],
+      "prior": 0.0737
+    },
+    {
+      "canonical": "Call stack",
+      "aliases": [
+        "function calls",
+        "recursion",
+        "recursive functions",
+        "program stack",
+        "functions",
+        "function call",
+        "recursive calls",
+        "stack memory",
+        "stack frames",
+        "function call stack",
+        "nested functions"
+      ],
+      "prior": 0.0829
+    },
+    {
+      "canonical": "Pringles",
+      "aliases": [
+        "pringles can",
+        "chips",
+        "tube of pringles",
+        "can of pringles",
+        "tennis balls",
+        "tube of tennis balls",
+        "tennis ball can"
+      ],
+      "prior": 0.0368
+    },
+    {
+      "canonical": "Laundry",
+      "aliases": [
+        "pile of clothes",
+        "clothes",
+        "pile of laundry",
+        "folded clothes",
+        "clothes pile",
+        "laundry basket",
+        "laundry pile",
+        "hamper",
+        "dirty laundry",
+        "t shirts"
+      ],
+      "prior": 0.0276
+    },
+    {
+      "canonical": "Elevator",
+      "aliases": [
+        "lift",
+        "crowded elevator",
+        "people in an elevator",
+        "a full elevator"
+      ],
+      "prior": 0.0184
+    },
+    {
+      "canonical": "Papers",
+      "aliases": [
+        "stack of papers",
+        "pile of papers",
+        "paper",
+        "in tray",
+        "paper tray",
+        "inbox tray",
+        "paper pile",
+        "stack of paper",
+        "printer paper",
+        "documents",
+        "printer tray"
+      ],
+      "prior": 0.0276
+    },
+    {
+      "canonical": "Cards",
+      "aliases": [
+        "deck of cards",
+        "pile of cards",
+        "discard pile",
+        "magic the gathering",
+        "playing cards",
+        "uno",
+        "card deck",
+        "card pile",
+        "magic the gathering stack",
+        "mtg stack",
+        "cards deck"
+      ],
+      "prior": 0.0184
+    },
+    {
+      "canonical": "Coins",
+      "aliases": [
+        "stack of coins",
+        "coin stack",
+        "coin roll",
+        "poker chips",
+        "pile of coins",
+        "money",
+        "stack of cash",
+        "stack of money",
+        "coin holder"
+      ],
+      "prior": 0.0139
+    },
+    {
+      "canonical": "Cups",
+      "aliases": [
+        "stack of cups",
+        "stacking cups",
+        "paper cups",
+        "stacked cups",
+        "solo cups",
+        "cup stack"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Boxes",
+      "aliases": [
+        "stack of boxes",
+        "moving boxes",
+        "pile of boxes",
+        "stacked boxes",
+        "crates",
+        "box stack",
+        "packing a box",
+        "box"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Pez dispenser",
+      "aliases": [
+        "pez",
+        "candy dispenser",
+        "pez candy"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Gun magazine",
+      "aliases": [
+        "magazine",
+        "bullets",
+        "gun clip",
+        "ammo",
+        "gun",
+        "bullet magazine",
+        "bullets in a magazine",
+        "ammo clip",
+        "clip",
+        "ammunition"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Chairs",
+      "aliases": [
+        "stack of chairs",
+        "stackable chairs",
+        "stacked chairs",
+        "folding chairs"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Shopping carts",
+      "aliases": [
+        "shopping trolleys",
+        "carts",
+        "shopping cart",
+        "trolley",
+        "shopping trolley",
+        "shopping baskets"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Bracket matching",
+      "aliases": [
+        "matching brackets",
+        "parentheses",
+        "balanced parentheses",
+        "valid parentheses",
+        "matching parentheses",
+        "parentheses matching",
+        "brackets",
+        "bracket checker",
+        "html tags",
+        "nested tags",
+        "xml tags"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Depth-first search",
+      "aliases": [
+        "dfs",
+        "backtracking",
+        "maze solving",
+        "maze"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Tower of Hanoi",
+      "aliases": [
+        "towers of hanoi",
+        "hanoi",
+        "ring stacker",
+        "stacking rings",
+        "ring toy"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Calculator",
+      "aliases": [
+        "postfix",
+        "reverse polish notation",
+        "expression evaluation",
+        "rpn",
+        "postfix evaluation",
+        "evaluating expressions",
+        "infix to postfix",
+        "shunting yard",
+        "hp calculator"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Bangles",
+      "aliases": [
+        "bracelets",
+        "rings on a finger",
+        "rings",
+        "bracelet"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Cars in a narrow driveway",
+      "aliases": [
+        "driveway",
+        "parking in a driveway",
+        "cars in a driveway",
+        "narrow driveway",
+        "cars parked in a driveway",
+        "parked cars",
+        "car park",
+        "tandem parking",
+        "dead end street"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Packed truck or suitcase",
+      "aliases": [
+        "moving truck",
+        "loading a truck",
+        "truck loading",
+        "trunk",
+        "car trunk",
+        "suitcase",
+        "delivery truck",
+        "packing a suitcase",
+        "shipping container",
+        "backpack",
+        "packing a truck",
+        "unloading a truck",
+        "luggage",
+        "bag",
+        "moving van",
+        "truck"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Crowded bus or plane",
+      "aliases": [
+        "bus",
+        "crowded bus",
+        "plane",
+        "airplane",
+        "boarding a plane",
+        "airplane exit",
+        "people on a bus",
+        "train",
+        "airplane boarding",
+        "back of a bus",
+        "subway",
+        "getting off a plane",
+        "packed bus"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Notifications",
+      "aliases": [
+        "messages",
+        "emails",
+        "email inbox",
+        "text messages",
+        "email",
+        "phone notifications",
+        "news feed",
+        "missed calls",
+        "inbox",
+        "feed",
+        "instagram feed",
+        "chat messages"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Trays",
+      "aliases": [
+        "cafeteria trays",
+        "food trays",
+        "cafeteria tray",
+        "stack of trays",
+        "lunch trays"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Lego",
+      "aliases": [
+        "legos",
+        "lego tower",
+        "lego bricks",
+        "lego blocks"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Block tower",
+      "aliases": [
+        "blocks",
+        "building blocks",
+        "jenga",
+        "tower",
+        "bricks",
+        "jenga tower",
+        "stacking blocks"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Hay",
+      "aliases": [
+        "haystack",
+        "bale of hay",
+        "hay bales"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Clothes you wear",
+      "aliases": [
+        "getting dressed",
+        "layers of clothes",
+        "shoes and socks",
+        "socks and shoes",
+        "layers",
+        "jackets",
+        "putting on clothes",
+        "coats",
+        "clothing layers",
+        "wearing layers",
+        "coat",
+        "clothes layers",
+        "socks then shoes"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Layoffs",
+      "aliases": [
+        "last hired first fired",
+        "jobs",
+        "firing people",
+        "company layoffs",
+        "seniority",
+        "hiring and firing"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Android screens",
+      "aliases": [
+        "app navigation",
+        "navigation stack",
+        "app screens",
+        "activity stack",
+        "back stack",
+        "phone apps",
+        "open apps",
+        "alt tab",
+        "recent apps",
+        "activities",
+        "windows",
+        "popups",
+        "app switcher",
+        "open windows"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Trash can",
+      "aliases": [
+        "garbage",
+        "bin",
+        "trash",
+        "garbage can",
+        "rubbish bin",
+        "recycling bin",
+        "garbage bin",
+        "trash bag",
+        "rubbish"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "CDs",
+      "aliases": [
+        "cd spindle",
+        "dvds",
+        "stack of cds",
+        "cd stack",
+        "vinyl records",
+        "records",
+        "cd",
+        "stack of dvds",
+        "games"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Pizza boxes",
+      "aliases": [
+        "pizza",
+        "pizza box",
+        "donuts",
+        "sandwich",
+        "burger",
+        "burgers",
+        "cookies",
+        "waffles",
+        "toast",
+        "cookie jar",
+        "bread",
+        "sandwiches",
+        "food",
+        "ice cream",
+        "ice cream scoops"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Fridge",
+      "aliases": [
+        "milk",
+        "supermarket shelf",
+        "grocery shelf",
+        "freezer",
+        "vending machine",
+        "food in the fridge",
+        "shelf",
+        "freezer food",
+        "cupboard",
+        "back of the fridge",
+        "stored food",
+        "warehouse shelf"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Stack Overflow",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Git stash",
+      "aliases": [
+        "stash",
+        "git",
+        "git commits",
+        "commits",
+        "version control",
+        "git reset"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Text editor",
+      "aliases": [
+        "word",
+        "typing",
+        "google docs",
+        "photoshop",
+        "ms word",
+        "vim",
+        "microsoft word",
+        "notepad",
+        "backspace",
+        "typing and deleting",
+        "photoshop layers",
+        "the backspace key"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Nested dolls",
+      "aliases": [
+        "russian dolls",
+        "matryoshka",
+        "matryoshka dolls",
+        "russian doll",
+        "nesting dolls"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Interrupts",
+      "aliases": [
+        "interrupt handling",
+        "context switch",
+        "interrupt",
+        "tasks",
+        "interruptions",
+        "multitasking",
+        "nested interrupts",
+        "to do list"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Test tube",
+      "aliases": [
+        "test tubes",
+        "tube",
+        "bottle",
+        "jar",
+        "tennis ball tube",
+        "narrow tube"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Inventory accounting",
+      "aliases": [
+        "lifo accounting",
+        "accounting",
+        "inventory",
+        "lifo inventory"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Java virtual machine",
+      "aliases": [
+        "jvm",
+        "forth",
+        "python interpreter",
+        "webassembly",
+        "bytecode",
+        "virtual machine",
+        "compiler",
+        "cpython",
+        "bytecode interpreter",
+        "interpreter",
+        "parser"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Train in a dead-end siding",
+      "aliases": [
+        "train siding",
+        "dead end railway",
+        "train cars",
+        "rail yard",
+        "railway siding",
+        "railroad siding",
+        "train yard"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Pile of leaves",
+      "aliases": [
+        "leaves",
+        "pile",
+        "wood pile",
+        "logs",
+        "firewood",
+        "pile of stuff",
+        "log pile",
+        "rocks",
+        "pile of wood",
+        "stones",
+        "snow",
+        "sand",
+        "dirt",
+        "pile of rocks",
+        "landfill"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Tyres",
+      "aliases": [
+        "tires",
+        "stack of tires",
+        "tire stack",
+        "stack of tyres"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Mattresses",
+      "aliases": [
+        "pillows",
+        "blankets",
+        "cushions",
+        "towels",
+        "pile of pillows",
+        "stack of towels",
+        "pile of blankets",
+        "towel stack"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Sticky notes",
+      "aliases": [
+        "post its",
+        "notepad paper",
+        "post it notes",
+        "tissue box",
+        "tissues",
+        "notebook",
+        "calendar pages",
+        "sticky note pad",
+        "napkins",
+        "post it",
+        "paper towels"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Spike file",
+      "aliases": [
+        "receipt spike",
+        "receipts",
+        "restaurant orders",
+        "order spike",
+        "restaurant receipts"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Money clip",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Cartridge belt",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Curling stones",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Kebab",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Sushi plates",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Geological layers",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Tree rings",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Archaeology dig",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Clipboard history",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Pop-up ads",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Exception handling",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Scope in a programming language",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Story within a story",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Conversation tangents",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Side quests",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Baggage hold",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Ferry loading",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Firefighter turnout gear",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Surfboards",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Skis on a rack",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Kayaks",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Submarine sandwiches",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Toilet roll holder",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Bathroom towels",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Toy car in a tube",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Sword in a scabbard",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Lasagne",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Paint layers",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Wallpaper",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Onion",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Inception dreams",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Solitaire columns",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Water sort puzzle",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Ball sort puzzle",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Hat stack",
+      "aliases": [
+        "hats",
+        "stack of hats"
+      ],
+      "prior": 0.0005
+    }
+  ],
+  "pearl": "Train in a dead-end siding",
+  "sources": [
+    "Written from general knowledge; not checked against a source list"
+  ],
+  "funFact": "Undo in your text editor is a stack of everything you have done. Redo is a second stack.",
+  "track": "dsa"
+}

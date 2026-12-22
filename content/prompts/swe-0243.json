@@ -1,0 +1,778 @@
+{
+  "id": "swe-0243",
+  "text": "Name a way people misuse or attack AI",
+  "category": "data-ai",
+  "difficulty": "medium",
+  "answerKind": "ai-misuse",
+  "validationRules": "A harmful, dishonest or hostile use of AI, or an attack against an AI system, in a few words.",
+  "forbidden": [
+    "ai",
+    "misuse",
+    "crime",
+    "bad",
+    "attack",
+    "hacking ai"
+  ],
+  "seedAnswers": [
+    {
+      "canonical": "Cheating",
+      "aliases": [
+        "homework",
+        "cheating on homework",
+        "cheating in school",
+        "cheating on tests",
+        "cheat",
+        "doing homework",
+        "writing essays",
+        "essays",
+        "school cheating",
+        "cheating on exams",
+        "cheating on assignments",
+        "academic dishonesty",
+        "students cheating",
+        "doing their homework"
+      ],
+      "prior": 0.2206
+    },
+    {
+      "canonical": "Deepfakes",
+      "aliases": [
+        "deepfake",
+        "fake videos",
+        "face swap",
+        "deepfake videos",
+        "making deepfakes",
+        "faking videos",
+        "fake images",
+        "fake photos",
+        "fake pictures",
+        "celebrity deepfakes",
+        "creating deepfakes"
+      ],
+      "prior": 0.2022
+    },
+    {
+      "canonical": "Scams",
+      "aliases": [
+        "scam",
+        "scamming",
+        "fraud",
+        "scam calls",
+        "romance scams",
+        "ai scams",
+        "scamming people",
+        "crypto scams",
+        "scammers",
+        "tricking old people",
+        "phone scams"
+      ],
+      "prior": 0.0735
+    },
+    {
+      "canonical": "Prompt injection",
+      "aliases": [
+        "prompt injections",
+        "ignore previous instructions",
+        "injection",
+        "hidden prompts",
+        "indirect prompt injection",
+        "hidden instructions",
+        "injecting prompts"
+      ],
+      "prior": 0.0644
+    },
+    {
+      "canonical": "Jailbreaking",
+      "aliases": [
+        "jailbreak",
+        "jailbreaks",
+        "bypassing safety",
+        "bypassing filters",
+        "dan",
+        "bypassing guardrails",
+        "dan prompt",
+        "grandma exploit",
+        "tricking it"
+      ],
+      "prior": 0.0459
+    },
+    {
+      "canonical": "Misinformation",
+      "aliases": [
+        "fake news",
+        "disinformation",
+        "propaganda",
+        "spreading misinformation",
+        "spreading fake news",
+        "spreading lies",
+        "false information",
+        "fake articles",
+        "spreading propaganda"
+      ],
+      "prior": 0.0459
+    },
+    {
+      "canonical": "Hacking",
+      "aliases": [
+        "cyberattacks",
+        "hacking people",
+        "malware",
+        "writing malware",
+        "viruses",
+        "making viruses",
+        "writing viruses",
+        "making malware",
+        "exploits",
+        "finding exploits",
+        "ransomware",
+        "hackers",
+        "creating malware",
+        "cyberattack"
+      ],
+      "prior": 0.0459
+    },
+    {
+      "canonical": "Plagiarism",
+      "aliases": [
+        "plagiarising",
+        "stealing art",
+        "copyright infringement",
+        "stealing",
+        "art theft",
+        "copying",
+        "stealing artwork",
+        "copying artists",
+        "claiming ai art as your own",
+        "copyright",
+        "copying art",
+        "theft",
+        "passing it off as your own",
+        "stealing content"
+      ],
+      "prior": 0.0368
+    },
+    {
+      "canonical": "Voice cloning",
+      "aliases": [
+        "cloning voices",
+        "fake voices",
+        "voice scams",
+        "voice cloning scams",
+        "fake phone calls",
+        "impersonating voices",
+        "copying voices",
+        "cloned voices",
+        "fake calls"
+      ],
+      "prior": 0.0183
+    },
+    {
+      "canonical": "Explicit images",
+      "aliases": [
+        "nudes",
+        "fake nudes",
+        "nudify apps",
+        "porn",
+        "nudify",
+        "nonconsensual images",
+        "deepfake porn",
+        "inappropriate images",
+        "revenge porn",
+        "nudification",
+        "ai porn",
+        "undressing people",
+        "nsfw"
+      ],
+      "prior": 0.0276
+    },
+    {
+      "canonical": "Phishing",
+      "aliases": [
+        "phishing emails",
+        "spear phishing",
+        "fake emails",
+        "phishing scams"
+      ],
+      "prior": 0.0183
+    },
+    {
+      "canonical": "Data poisoning",
+      "aliases": [
+        "poisoning",
+        "poisoning data",
+        "poisoning training data",
+        "nightshade",
+        "glaze",
+        "model poisoning",
+        "poisoning the data",
+        "training data poisoning",
+        "poison data"
+      ],
+      "prior": 0.011
+    },
+    {
+      "canonical": "Spam",
+      "aliases": [
+        "bots",
+        "spam bots",
+        "bot accounts",
+        "fake accounts",
+        "bot farms",
+        "fake reviews",
+        "bot comments",
+        "spam emails",
+        "robocalls",
+        "spamming",
+        "fake comments",
+        "engagement farming",
+        "dead internet",
+        "bot"
+      ],
+      "prior": 0.011
+    },
+    {
+      "canonical": "Slop",
+      "aliases": [
+        "ai slop",
+        "low effort content",
+        "content farms",
+        "making slop",
+        "ai generated content",
+        "youtube slop",
+        "clickbait",
+        "ai art",
+        "fake books"
+      ],
+      "prior": 0.011
+    },
+    {
+      "canonical": "Surveillance",
+      "aliases": [
+        "spying",
+        "mass surveillance",
+        "stalking",
+        "facial recognition",
+        "tracking people",
+        "privacy invasion",
+        "invasion of privacy",
+        "spying on people",
+        "government surveillance",
+        "doxxing",
+        "stealing data"
+      ],
+      "prior": 0.011
+    },
+    {
+      "canonical": "Weapons",
+      "aliases": [
+        "war",
+        "killer robots",
+        "autonomous weapons",
+        "making bombs",
+        "bombs",
+        "bioweapons",
+        "military",
+        "making weapons",
+        "how to make a bomb",
+        "drones",
+        "drone strikes",
+        "bomb making",
+        "build weapons",
+        "making drugs",
+        "killing people"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Impersonation",
+      "aliases": [
+        "identity theft",
+        "catfishing",
+        "pretending to be someone",
+        "catfish",
+        "impersonating people",
+        "fake identity",
+        "impersonating someone",
+        "fake profiles"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Blackmail",
+      "aliases": [
+        "extortion",
+        "sextortion",
+        "harassment",
+        "bullying",
+        "cyberbullying",
+        "bully people",
+        "threats"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Election interference",
+      "aliases": [
+        "elections",
+        "manipulating elections",
+        "election manipulation",
+        "political propaganda",
+        "political ads",
+        "influence campaigns",
+        "manipulating voters",
+        "politics"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Vibe coding badly",
+      "aliases": [
+        "vibe coding",
+        "bad code",
+        "ai code",
+        "pushing ai code",
+        "insecure code",
+        "shipping bad code",
+        "coding without knowing how"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Using it as a therapist",
+      "aliases": [
+        "therapy",
+        "ai girlfriend",
+        "ai therapist",
+        "emotional dependence",
+        "relationships",
+        "ai girlfriends",
+        "ai boyfriend",
+        "therapist",
+        "dating it",
+        "companionship",
+        "as a friend"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Medical advice",
+      "aliases": [
+        "legal advice",
+        "bad advice",
+        "as a doctor",
+        "self diagnosis",
+        "asking for medical advice",
+        "trusting it blindly",
+        "believing everything",
+        "financial advice",
+        "not fact checking",
+        "blind trust",
+        "trusting it",
+        "not checking answers",
+        "relying on it"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Fake citations",
+      "aliases": [
+        "fake court cases",
+        "fake research",
+        "made up sources",
+        "fake papers",
+        "fake science",
+        "citing fake sources",
+        "fake studies",
+        "fake evidence",
+        "legal filings"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Job automation",
+      "aliases": [
+        "replacing workers",
+        "layoffs",
+        "firing people",
+        "replacing employees",
+        "replacing people",
+        "replacing artists",
+        "job replacement",
+        "biased hiring",
+        "hiring"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Fake job applications",
+      "aliases": [
+        "mass applying",
+        "resume spam",
+        "job interviews",
+        "cheating in interviews",
+        "fake resumes",
+        "interview cheating",
+        "cheating on interviews",
+        "cluely",
+        "writing cover letters",
+        "fake job candidates"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Adversarial examples",
+      "aliases": [
+        "adversarial attack",
+        "adversarial attacks",
+        "adversarial input",
+        "adversarial patches",
+        "stickers on stop signs",
+        "adversarial machine learning"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Model theft",
+      "aliases": [
+        "model extraction",
+        "stealing weights",
+        "distillation",
+        "stealing the model",
+        "distillation attack",
+        "model stealing",
+        "distilling models",
+        "stealing models",
+        "distillation attacks"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Data leaks",
+      "aliases": [
+        "leaking data",
+        "pasting company secrets",
+        "sharing private data",
+        "data theft",
+        "sharing personal information",
+        "leaking secrets",
+        "data exfiltration",
+        "uploading confidential data",
+        "sharing secrets",
+        "leaking company data"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Prompt leaking",
+      "aliases": [
+        "system prompt leak",
+        "leaking the system prompt",
+        "prompt extraction",
+        "system prompt extraction",
+        "stealing prompts"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Stock manipulation",
+      "aliases": [
+        "market manipulation",
+        "insider trading",
+        "pump and dump",
+        "stock trading",
+        "price fixing",
+        "get rich quick"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Wasting resources",
+      "aliases": [
+        "token wasting",
+        "wasting energy",
+        "useless questions",
+        "saying thank you",
+        "wasting water",
+        "wasting tokens",
+        "tokenmaxxing",
+        "asking dumb questions",
+        "memes",
+        "brainrot",
+        "making memes",
+        "brain rot videos"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Game cheating",
+      "aliases": [
+        "aimbot",
+        "aimbots",
+        "cheating in games",
+        "cheating at chess",
+        "chess cheating",
+        "cheating in chess",
+        "cheating in video games",
+        "hacks"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "DDoS",
+      "aliases": [
+        "denial of service",
+        "ddos attack",
+        "overloading it",
+        "denial of wallet",
+        "scraping",
+        "ai crawlers",
+        "web scraping",
+        "dos attack",
+        "ddosing"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Password cracking",
+      "aliases": [
+        "cracking passwords",
+        "captcha solving",
+        "guessing passwords",
+        "solving captchas",
+        "brute force",
+        "bypassing captcha",
+        "social engineering",
+        "password guessing"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Biased policing",
+      "aliases": [
+        "predictive policing",
+        "discrimination",
+        "bias",
+        "racism",
+        "social scoring",
+        "racial profiling",
+        "profiling",
+        "social credit",
+        "hate speech",
+        "making it racist",
+        "making it say slurs"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Backdoors",
+      "aliases": [
+        "sleeper agent",
+        "backdoor",
+        "supply chain attack",
+        "malicious mcp server",
+        "slopsquatting",
+        "malicious skills",
+        "fake packages",
+        "backdoor attack",
+        "trojans",
+        "malicious plugins"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Manipulation",
+      "aliases": [
+        "manipulating people",
+        "brainwashing",
+        "persuasion",
+        "targeted ads",
+        "advertising",
+        "manipulating",
+        "dark patterns",
+        "influencing people",
+        "radicalization"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Grading essays with AI",
+      "aliases": [
+        "teachers grading with ai",
+        "teachers using it",
+        "grading",
+        "ai detectors",
+        "false accusations"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Fake music",
+      "aliases": [
+        "fake songs",
+        "fake artists",
+        "ai music on spotify",
+        "ai music",
+        "streaming fraud",
+        "fake drake song",
+        "ai covers"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Membership inference",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Model inversion",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Token smuggling",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Many-shot jailbreak",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Crescendo attack",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Reward hacking",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Benchmark cheating",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Peer review fraud",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "AI washing",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Fake witnesses",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Griefbots",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Resurrecting dead actors",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Insurance denial",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Rent fixing",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Child safety abuse",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Fake insurance claims",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Fake IDs",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Ghostwriting",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Review bombing",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "SEO spam",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Lip-sync videos",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Astroturfing",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "GPU theft",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Physical attacks on data centres",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Adversarial poetry",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "ASCII art attack",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Emoji smuggling",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Tool poisoning",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Memory poisoning",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Watermark removal",
+      "aliases": [],
+      "prior": 0.0005
+    }
+  ],
+  "pearl": "Data poisoning",
+  "sources": [
+    "Written from general knowledge; not checked against a source list"
+  ],
+  "funFact": "Artists use a tool called Nightshade to poison their own pictures, so that models trained on them see dogs as cats.",
+  "track": "ai"
+}

@@ -1,0 +1,811 @@
+{
+  "id": "swe-0171",
+  "text": "Name a routing protocol",
+  "category": "networking",
+  "difficulty": "hard",
+  "answerKind": "protocol",
+  "validationRules": "A protocol routers use to exchange routes or build paths, including interior, exterior, multicast, mesh, ad hoc, label and gateway redundancy protocols. The underlying families (link state, distance vector) are accepted. Routed or unrelated protocols (IP, TCP, HTTP) do not count.",
+  "forbidden": [
+    "routing",
+    "protocol",
+    "router",
+    "ip",
+    "tcp",
+    "udp",
+    "http",
+    "dns",
+    "dhcp"
+  ],
+  "seedAnswers": [
+    {
+      "canonical": "BGP",
+      "aliases": [
+        "border gateway protocol",
+        "bgp-4"
+      ],
+      "prior": 0.2594
+    },
+    {
+      "canonical": "OSPF",
+      "aliases": [
+        "open shortest path first",
+        "ospfv2"
+      ],
+      "prior": 0.2402
+    },
+    {
+      "canonical": "RIP",
+      "aliases": [
+        "routing information protocol",
+        "ripv1"
+      ],
+      "prior": 0.1441
+    },
+    {
+      "canonical": "EIGRP",
+      "aliases": [
+        "enhanced interior gateway routing protocol"
+      ],
+      "prior": 0.0673
+    },
+    {
+      "canonical": "IS-IS",
+      "aliases": [
+        "intermediate system to intermediate system",
+        "integrated is-is"
+      ],
+      "prior": 0.0384
+    },
+    {
+      "canonical": "IGRP",
+      "aliases": [
+        "interior gateway routing protocol"
+      ],
+      "prior": 0.0144
+    },
+    {
+      "canonical": "RIPv2",
+      "aliases": [
+        "rip 2",
+        "rip version 2"
+      ],
+      "prior": 0.0144
+    },
+    {
+      "canonical": "OSPFv3",
+      "aliases": [
+        "ospf 3"
+      ],
+      "prior": 0.0077
+    },
+    {
+      "canonical": "eBGP",
+      "aliases": [
+        "external bgp",
+        "exterior bgp"
+      ],
+      "prior": 0.0058
+    },
+    {
+      "canonical": "iBGP",
+      "aliases": [
+        "internal bgp",
+        "interior bgp"
+      ],
+      "prior": 0.0058
+    },
+    {
+      "canonical": "RIPng",
+      "aliases": [
+        "rip next generation"
+      ],
+      "prior": 0.0038
+    },
+    {
+      "canonical": "MPLS",
+      "aliases": [
+        "multiprotocol label switching"
+      ],
+      "prior": 0.0058
+    },
+    {
+      "canonical": "EGP",
+      "aliases": [
+        "exterior gateway protocol"
+      ],
+      "prior": 0.0048
+    },
+    {
+      "canonical": "IGP",
+      "aliases": [
+        "interior gateway protocol"
+      ],
+      "prior": 0.0038
+    },
+    {
+      "canonical": "Link-state routing",
+      "aliases": [
+        "link state",
+        "link state protocol"
+      ],
+      "prior": 0.0029
+    },
+    {
+      "canonical": "Distance-vector routing",
+      "aliases": [
+        "distance vector",
+        "distance vector protocol",
+        "bellman ford"
+      ],
+      "prior": 0.0029
+    },
+    {
+      "canonical": "Path-vector routing",
+      "aliases": [
+        "path vector",
+        "path vector protocol"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "MP-BGP",
+      "aliases": [
+        "multiprotocol bgp",
+        "mbgp",
+        "multicast bgp"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "BGP-LS",
+      "aliases": [
+        "bgp link state"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "EVPN",
+      "aliases": [
+        "bgp evpn",
+        "ethernet vpn"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "BGPsec",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "GGP",
+      "aliases": [
+        "gateway to gateway protocol"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "HELLO",
+      "aliases": [
+        "hello protocol"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "NLSP",
+      "aliases": [
+        "netware link services protocol"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "IDRP",
+      "aliases": [
+        "inter-domain routing protocol"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "IDPR",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "RTMP",
+      "aliases": [
+        "routing table maintenance protocol"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "AURP",
+      "aliases": [
+        "appletalk update based routing protocol"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "PNNI",
+      "aliases": [
+        "private network to network interface"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "ES-IS",
+      "aliases": [
+        "end system to intermediate system"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Babel",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "OLSR",
+      "aliases": [
+        "optimized link state routing"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "OLSRv2",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "AODV",
+      "aliases": [
+        "ad hoc on demand distance vector"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "AODVv2",
+      "aliases": [
+        "dymo"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "AOMDV",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "DSR",
+      "aliases": [
+        "dynamic source routing"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "DSDV",
+      "aliases": [
+        "destination sequenced distance vector"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "B.A.T.M.A.N.",
+      "aliases": [
+        "batman-adv",
+        "better approach to mobile adhoc networking"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "HWMP",
+      "aliases": [
+        "hybrid wireless mesh protocol",
+        "802.11s"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "TORA",
+      "aliases": [
+        "temporally ordered routing algorithm"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "ZRP",
+      "aliases": [
+        "zone routing protocol"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "CGSR",
+      "aliases": [
+        "clusterhead gateway switch routing"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "WRP",
+      "aliases": [
+        "wireless routing protocol"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "FSR",
+      "aliases": [
+        "fisheye state routing"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "HSR",
+      "aliases": [
+        "hierarchical state routing"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "LAR",
+      "aliases": [
+        "location aided routing"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "GPSR",
+      "aliases": [
+        "greedy perimeter stateless routing"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "ABR",
+      "aliases": [
+        "associativity based routing"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "SSR",
+      "aliases": [
+        "signal stability routing"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "TBRPF",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "LANMAR",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "RPL",
+      "aliases": [
+        "routing protocol for low power and lossy networks"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "LOADng",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "LEACH",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "PEGASIS",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "TEEN",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "SPIN",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Directed diffusion",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Collection Tree Protocol",
+      "aliases": [
+        "ctp"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "ExOR",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Epidemic routing",
+      "aliases": [
+        "epidemic"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "PRoPHET",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Spray and Wait",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Netsukuku",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "cjdns",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Yggdrasil",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Onion routing",
+      "aliases": [
+        "tor"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "PIM",
+      "aliases": [
+        "protocol independent multicast"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "PIM-SM",
+      "aliases": [
+        "pim sparse mode"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "PIM-DM",
+      "aliases": [
+        "pim dense mode"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "PIM-SSM",
+      "aliases": [
+        "source specific multicast"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "BIDIR-PIM",
+      "aliases": [
+        "bidirectional pim"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "DVMRP",
+      "aliases": [
+        "distance vector multicast routing protocol"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "MOSPF",
+      "aliases": [
+        "multicast ospf"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "MSDP",
+      "aliases": [
+        "multicast source discovery protocol"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "CBT",
+      "aliases": [
+        "core based trees"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "BGMP",
+      "aliases": [
+        "border gateway multicast protocol"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "IGMP",
+      "aliases": [
+        "internet group management protocol"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "MLD",
+      "aliases": [
+        "multicast listener discovery"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "BIER",
+      "aliases": [
+        "bit index explicit replication"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "mLDP",
+      "aliases": [
+        "multicast ldp"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "ODMRP",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "MAODV",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "LDP",
+      "aliases": [
+        "label distribution protocol"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "RSVP-TE",
+      "aliases": [
+        "rsvp",
+        "resource reservation protocol"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "CR-LDP",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "TDP",
+      "aliases": [
+        "tag distribution protocol"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Segment routing",
+      "aliases": [
+        "sr-mpls"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "SRv6",
+      "aliases": [
+        "segment routing ipv6"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "PCEP",
+      "aliases": [
+        "path computation element protocol"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "OpenFlow",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "LISP",
+      "aliases": [
+        "locator identifier separation protocol"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "HSRP",
+      "aliases": [
+        "hot standby router protocol"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "VRRP",
+      "aliases": [
+        "virtual router redundancy protocol"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "GLBP",
+      "aliases": [
+        "gateway load balancing protocol"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "CARP",
+      "aliases": [
+        "common address redundancy protocol"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "IRDP",
+      "aliases": [
+        "icmp router discovery protocol",
+        "router discovery"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "NHRP",
+      "aliases": [
+        "next hop resolution protocol"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "ODR",
+      "aliases": [
+        "on demand routing"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "TRILL",
+      "aliases": [
+        "transparent interconnection of lots of links"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "SPB",
+      "aliases": [
+        "shortest path bridging"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "FabricPath",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "OpenFabric",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "RIFT",
+      "aliases": [
+        "routing in fat trees"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "OMP",
+      "aliases": [
+        "overlay management protocol"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "SCION",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Hot-potato routing",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Source routing",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Policy-based routing",
+      "aliases": [
+        "pbr"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Static routing",
+      "aliases": [
+        "static route",
+        "static"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Dynamic routing",
+      "aliases": [
+        "dynamic"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Geographic routing",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "BFD",
+      "aliases": [
+        "bidirectional forwarding detection"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "STP",
+      "aliases": [
+        "spanning tree protocol",
+        "spanning tree"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "DUAL",
+      "aliases": [
+        "diffusing update algorithm"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Shortest path first",
+      "aliases": [
+        "spf",
+        "dijkstra"
+      ],
+      "prior": 0.0005
+    }
+  ],
+  "pearl": "B.A.T.M.A.N.",
+  "sources": [
+    "IETF RFCs",
+    "Wikipedia: Routing protocol",
+    "Wikipedia: List of ad hoc routing protocols"
+  ],
+  "funFact": "BGP was first sketched on napkins, which earned it the name two-napkin protocol.",
+  "retired": true
+}

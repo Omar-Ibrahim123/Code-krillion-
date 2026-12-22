@@ -1,0 +1,407 @@
+{
+  "id": "swe-0098",
+  "text": "Name a Unix signal",
+  "category": "systems",
+  "difficulty": "medium",
+  "answerKind": "signal",
+  "validationRules": "A POSIX or Unix signal by name, with or without the SIG prefix, or by its Linux x86 number (9 = SIGKILL). BSD-only and real-time signal names (SIGINFO, SIGRTMIN) count. Numbers outside 1 to 31 and shell exit codes do not.",
+  "forbidden": [
+    "signal",
+    "sig",
+    "kill",
+    "interrupt"
+  ],
+  "seedAnswers": [
+    {
+      "canonical": "SIGHUP",
+      "aliases": [
+        "HUP",
+        "signal 1",
+        "kill -1",
+        "1",
+        "hangup"
+      ],
+      "prior": 0.06
+    },
+    {
+      "canonical": "SIGINT",
+      "aliases": [
+        "INT",
+        "signal 2",
+        "kill -2",
+        "2",
+        "interrupt signal",
+        "Ctrl+C"
+      ],
+      "prior": 0.12
+    },
+    {
+      "canonical": "SIGQUIT",
+      "aliases": [
+        "QUIT",
+        "signal 3",
+        "kill -3",
+        "3",
+        "Ctrl+backslash"
+      ],
+      "prior": 0.015
+    },
+    {
+      "canonical": "SIGILL",
+      "aliases": [
+        "ILL",
+        "signal 4",
+        "kill -4",
+        "4",
+        "illegal instruction"
+      ],
+      "prior": 0.003
+    },
+    {
+      "canonical": "SIGTRAP",
+      "aliases": [
+        "TRAP",
+        "signal 5",
+        "kill -5",
+        "5",
+        "trace trap"
+      ],
+      "prior": 0.003
+    },
+    {
+      "canonical": "SIGABRT",
+      "aliases": [
+        "ABRT",
+        "signal 6",
+        "kill -6",
+        "6",
+        "SIGIOT",
+        "IOT",
+        "abort"
+      ],
+      "prior": 0.015
+    },
+    {
+      "canonical": "SIGBUS",
+      "aliases": [
+        "BUS",
+        "signal 7",
+        "kill -7",
+        "7",
+        "bus error"
+      ],
+      "prior": 0.005
+    },
+    {
+      "canonical": "SIGFPE",
+      "aliases": [
+        "FPE",
+        "signal 8",
+        "kill -8",
+        "8",
+        "floating point exception"
+      ],
+      "prior": 0.005
+    },
+    {
+      "canonical": "SIGKILL",
+      "aliases": [
+        "KILL",
+        "signal 9",
+        "kill -9",
+        "9"
+      ],
+      "prior": 0.22
+    },
+    {
+      "canonical": "SIGUSR1",
+      "aliases": [
+        "USR1",
+        "signal 10",
+        "kill -10",
+        "10"
+      ],
+      "prior": 0.02
+    },
+    {
+      "canonical": "SIGSEGV",
+      "aliases": [
+        "SEGV",
+        "signal 11",
+        "kill -11",
+        "11",
+        "segfault",
+        "segmentation fault",
+        "segmentation violation"
+      ],
+      "prior": 0.07
+    },
+    {
+      "canonical": "SIGUSR2",
+      "aliases": [
+        "USR2",
+        "signal 12",
+        "kill -12",
+        "12"
+      ],
+      "prior": 0.003
+    },
+    {
+      "canonical": "SIGPIPE",
+      "aliases": [
+        "PIPE",
+        "signal 13",
+        "kill -13",
+        "13",
+        "broken pipe"
+      ],
+      "prior": 0.02
+    },
+    {
+      "canonical": "SIGALRM",
+      "aliases": [
+        "ALRM",
+        "signal 14",
+        "kill -14",
+        "14",
+        "SIGALARM",
+        "alarm"
+      ],
+      "prior": 0.008
+    },
+    {
+      "canonical": "SIGTERM",
+      "aliases": [
+        "TERM",
+        "signal 15",
+        "kill -15",
+        "15",
+        "terminate"
+      ],
+      "prior": 0.16
+    },
+    {
+      "canonical": "SIGSTKFLT",
+      "aliases": [
+        "STKFLT",
+        "signal 16",
+        "kill -16",
+        "16",
+        "stack fault"
+      ],
+      "prior": 0.003
+    },
+    {
+      "canonical": "SIGCHLD",
+      "aliases": [
+        "CHLD",
+        "signal 17",
+        "kill -17",
+        "17",
+        "SIGCLD",
+        "CLD"
+      ],
+      "prior": 0.02
+    },
+    {
+      "canonical": "SIGCONT",
+      "aliases": [
+        "CONT",
+        "signal 18",
+        "kill -18",
+        "18",
+        "continue"
+      ],
+      "prior": 0.01
+    },
+    {
+      "canonical": "SIGSTOP",
+      "aliases": [
+        "STOP",
+        "signal 19",
+        "kill -19",
+        "19"
+      ],
+      "prior": 0.03
+    },
+    {
+      "canonical": "SIGTSTP",
+      "aliases": [
+        "TSTP",
+        "signal 20",
+        "kill -20",
+        "20",
+        "Ctrl+Z",
+        "terminal stop"
+      ],
+      "prior": 0.008
+    },
+    {
+      "canonical": "SIGTTIN",
+      "aliases": [
+        "TTIN",
+        "signal 21",
+        "kill -21",
+        "21"
+      ],
+      "prior": 0.003
+    },
+    {
+      "canonical": "SIGTTOU",
+      "aliases": [
+        "TTOU",
+        "signal 22",
+        "kill -22",
+        "22"
+      ],
+      "prior": 0.003
+    },
+    {
+      "canonical": "SIGURG",
+      "aliases": [
+        "URG",
+        "signal 23",
+        "kill -23",
+        "23",
+        "urgent"
+      ],
+      "prior": 0.003
+    },
+    {
+      "canonical": "SIGXCPU",
+      "aliases": [
+        "XCPU",
+        "signal 24",
+        "kill -24",
+        "24"
+      ],
+      "prior": 0.003
+    },
+    {
+      "canonical": "SIGXFSZ",
+      "aliases": [
+        "XFSZ",
+        "signal 25",
+        "kill -25",
+        "25"
+      ],
+      "prior": 0.003
+    },
+    {
+      "canonical": "SIGVTALRM",
+      "aliases": [
+        "VTALRM",
+        "signal 26",
+        "kill -26",
+        "26"
+      ],
+      "prior": 0.003
+    },
+    {
+      "canonical": "SIGPROF",
+      "aliases": [
+        "PROF",
+        "signal 27",
+        "kill -27",
+        "27"
+      ],
+      "prior": 0.003
+    },
+    {
+      "canonical": "SIGWINCH",
+      "aliases": [
+        "WINCH",
+        "signal 28",
+        "kill -28",
+        "28",
+        "window change"
+      ],
+      "prior": 0.004
+    },
+    {
+      "canonical": "SIGIO",
+      "aliases": [
+        "IO",
+        "signal 29",
+        "kill -29",
+        "29",
+        "SIGPOLL",
+        "POLL"
+      ],
+      "prior": 0.003
+    },
+    {
+      "canonical": "SIGPWR",
+      "aliases": [
+        "PWR",
+        "signal 30",
+        "kill -30",
+        "30",
+        "power failure"
+      ],
+      "prior": 0.003
+    },
+    {
+      "canonical": "SIGSYS",
+      "aliases": [
+        "SYS",
+        "signal 31",
+        "kill -31",
+        "31",
+        "SIGUNUSED",
+        "bad system call"
+      ],
+      "prior": 0.003
+    },
+    {
+      "canonical": "SIGEMT",
+      "aliases": [
+        "EMT",
+        "emulator trap"
+      ],
+      "prior": 0.003
+    },
+    {
+      "canonical": "SIGINFO",
+      "aliases": [
+        "INFO"
+      ],
+      "prior": 0.003
+    },
+    {
+      "canonical": "SIGLOST",
+      "aliases": [
+        "LOST"
+      ],
+      "prior": 0.003
+    },
+    {
+      "canonical": "SIGTHR",
+      "aliases": [
+        "THR"
+      ],
+      "prior": 0.003
+    },
+    {
+      "canonical": "SIGRTMIN",
+      "aliases": [
+        "RTMIN"
+      ],
+      "prior": 0.003
+    },
+    {
+      "canonical": "SIGRTMAX",
+      "aliases": [
+        "RTMAX"
+      ],
+      "prior": 0.003
+    }
+  ],
+  "pearl": "SIGWINCH",
+  "sources": [
+    "signal(7) Linux manual page",
+    "POSIX.1-2017 <signal.h>"
+  ],
+  "funFact": "SIGWINCH tells a program its terminal window changed size, which is how vim knows to redraw.",
+  "retired": true
+}

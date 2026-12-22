@@ -1,0 +1,356 @@
+{
+  "id": "swe-0014",
+  "text": "Name a JavaScript array method",
+  "category": "languages",
+  "difficulty": "hard",
+  "answerKind": "js-array-method",
+  "validationRules": "A method on Array.prototype or a static Array method from the ECMAScript standard. Properties like length and methods from libraries (lodash) do not count.",
+  "forbidden": [
+    "array",
+    "method",
+    "function",
+    "javascript",
+    "array method"
+  ],
+  "seedAnswers": [
+    {
+      "canonical": "map",
+      "aliases": [
+        "Array.prototype.map",
+        "arr.map"
+      ],
+      "prior": 0.1879
+    },
+    {
+      "canonical": "filter",
+      "aliases": [
+        "Array.prototype.filter",
+        "arr.filter"
+      ],
+      "prior": 0.1409
+    },
+    {
+      "canonical": "reduce",
+      "aliases": [
+        "Array.prototype.reduce",
+        "arr.reduce"
+      ],
+      "prior": 0.1127
+    },
+    {
+      "canonical": "forEach",
+      "aliases": [
+        "Array.prototype.forEach",
+        "arr.forEach"
+      ],
+      "prior": 0.0939
+    },
+    {
+      "canonical": "push",
+      "aliases": [
+        "Array.prototype.push",
+        "arr.push"
+      ],
+      "prior": 0.0751
+    },
+    {
+      "canonical": "pop",
+      "aliases": [
+        "Array.prototype.pop",
+        "arr.pop"
+      ],
+      "prior": 0.0376
+    },
+    {
+      "canonical": "shift",
+      "aliases": [
+        "Array.prototype.shift",
+        "arr.shift"
+      ],
+      "prior": 0.0141
+    },
+    {
+      "canonical": "unshift",
+      "aliases": [
+        "Array.prototype.unshift",
+        "arr.unshift"
+      ],
+      "prior": 0.0094
+    },
+    {
+      "canonical": "slice",
+      "aliases": [
+        "Array.prototype.slice",
+        "arr.slice"
+      ],
+      "prior": 0.0188
+    },
+    {
+      "canonical": "splice",
+      "aliases": [
+        "Array.prototype.splice",
+        "arr.splice"
+      ],
+      "prior": 0.0188
+    },
+    {
+      "canonical": "concat",
+      "aliases": [
+        "Array.prototype.concat",
+        "arr.concat"
+      ],
+      "prior": 0.0094
+    },
+    {
+      "canonical": "join",
+      "aliases": [
+        "Array.prototype.join",
+        "arr.join"
+      ],
+      "prior": 0.0094
+    },
+    {
+      "canonical": "indexOf",
+      "aliases": [
+        "Array.prototype.indexOf",
+        "arr.indexOf"
+      ],
+      "prior": 0.0094
+    },
+    {
+      "canonical": "lastIndexOf",
+      "aliases": [
+        "Array.prototype.lastIndexOf",
+        "arr.lastIndexOf"
+      ],
+      "prior": 0.0019
+    },
+    {
+      "canonical": "includes",
+      "aliases": [
+        "Array.prototype.includes",
+        "arr.includes"
+      ],
+      "prior": 0.0141
+    },
+    {
+      "canonical": "find",
+      "aliases": [
+        "Array.prototype.find",
+        "arr.find"
+      ],
+      "prior": 0.0188
+    },
+    {
+      "canonical": "findIndex",
+      "aliases": [
+        "Array.prototype.findIndex",
+        "arr.findIndex"
+      ],
+      "prior": 0.0056
+    },
+    {
+      "canonical": "findLast",
+      "aliases": [
+        "Array.prototype.findLast",
+        "arr.findLast"
+      ],
+      "prior": 0.001
+    },
+    {
+      "canonical": "findLastIndex",
+      "aliases": [
+        "Array.prototype.findLastIndex",
+        "arr.findLastIndex"
+      ],
+      "prior": 0.001
+    },
+    {
+      "canonical": "some",
+      "aliases": [
+        "Array.prototype.some",
+        "arr.some"
+      ],
+      "prior": 0.0094
+    },
+    {
+      "canonical": "every",
+      "aliases": [
+        "Array.prototype.every",
+        "arr.every"
+      ],
+      "prior": 0.0075
+    },
+    {
+      "canonical": "sort",
+      "aliases": [
+        "Array.prototype.sort",
+        "arr.sort"
+      ],
+      "prior": 0.0188
+    },
+    {
+      "canonical": "reverse",
+      "aliases": [
+        "Array.prototype.reverse",
+        "arr.reverse"
+      ],
+      "prior": 0.0056
+    },
+    {
+      "canonical": "flat",
+      "aliases": [
+        "Array.prototype.flat",
+        "arr.flat"
+      ],
+      "prior": 0.0038
+    },
+    {
+      "canonical": "flatMap",
+      "aliases": [
+        "Array.prototype.flatMap",
+        "arr.flatMap"
+      ],
+      "prior": 0.0038
+    },
+    {
+      "canonical": "fill",
+      "aliases": [
+        "Array.prototype.fill",
+        "arr.fill"
+      ],
+      "prior": 0.0019
+    },
+    {
+      "canonical": "keys",
+      "aliases": [
+        "Array.prototype.keys",
+        "arr.keys"
+      ],
+      "prior": 0.001
+    },
+    {
+      "canonical": "values",
+      "aliases": [
+        "Array.prototype.values",
+        "arr.values"
+      ],
+      "prior": 0.001
+    },
+    {
+      "canonical": "entries",
+      "aliases": [
+        "Array.prototype.entries",
+        "arr.entries"
+      ],
+      "prior": 0.0019
+    },
+    {
+      "canonical": "at",
+      "aliases": [
+        "Array.prototype.at",
+        "arr.at"
+      ],
+      "prior": 0.0019
+    },
+    {
+      "canonical": "copyWithin",
+      "aliases": [
+        "Array.prototype.copyWithin",
+        "arr.copyWithin"
+      ],
+      "prior": 0.001
+    },
+    {
+      "canonical": "reduceRight",
+      "aliases": [
+        "Array.prototype.reduceRight",
+        "arr.reduceRight"
+      ],
+      "prior": 0.001
+    },
+    {
+      "canonical": "toString",
+      "aliases": [
+        "Array.prototype.toString",
+        "arr.toString"
+      ],
+      "prior": 0.001
+    },
+    {
+      "canonical": "toLocaleString",
+      "aliases": [
+        "Array.prototype.toLocaleString",
+        "arr.toLocaleString"
+      ],
+      "prior": 0.001
+    },
+    {
+      "canonical": "toSorted",
+      "aliases": [
+        "Array.prototype.toSorted",
+        "arr.toSorted"
+      ],
+      "prior": 0.001
+    },
+    {
+      "canonical": "toReversed",
+      "aliases": [
+        "Array.prototype.toReversed",
+        "arr.toReversed"
+      ],
+      "prior": 0.001
+    },
+    {
+      "canonical": "toSpliced",
+      "aliases": [
+        "Array.prototype.toSpliced",
+        "arr.toSpliced"
+      ],
+      "prior": 0.001
+    },
+    {
+      "canonical": "with",
+      "aliases": [
+        "Array.prototype.with",
+        "arr.with"
+      ],
+      "prior": 0.001
+    },
+    {
+      "canonical": "Array.from",
+      "aliases": [
+        "from"
+      ],
+      "prior": 0.0056
+    },
+    {
+      "canonical": "Array.of",
+      "aliases": [
+        "of"
+      ],
+      "prior": 0.001
+    },
+    {
+      "canonical": "Array.isArray",
+      "aliases": [
+        "isArray"
+      ],
+      "prior": 0.0038
+    },
+    {
+      "canonical": "Array.fromAsync",
+      "aliases": [
+        "fromAsync"
+      ],
+      "prior": 0.001
+    }
+  ],
+  "pearl": "copyWithin",
+  "sources": [
+    "MDN: Array",
+    "ECMA-262"
+  ],
+  "funFact": "sort() compares elements as strings by default, so [10, 9, 1].sort() gives [1, 10, 9].",
+  "retired": true
+}

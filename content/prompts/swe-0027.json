@@ -1,0 +1,414 @@
+{
+  "id": "swe-0027",
+  "text": "Name a Java keyword",
+  "category": "languages",
+  "difficulty": "medium",
+  "answerKind": "keyword",
+  "validationRules": "A reserved or contextual keyword in the Java Language Specification, including the reserved literals true, false and null and the unused goto and const. Class names such as String and method names such as main do not count.",
+  "forbidden": [
+    "keyword",
+    "java",
+    "string",
+    "main",
+    "system",
+    "println"
+  ],
+  "seedAnswers": [
+    {
+      "canonical": "public",
+      "aliases": [],
+      "prior": 0.1615
+    },
+    {
+      "canonical": "class",
+      "aliases": [],
+      "prior": 0.114
+    },
+    {
+      "canonical": "static",
+      "aliases": [],
+      "prior": 0.095
+    },
+    {
+      "canonical": "void",
+      "aliases": [],
+      "prior": 0.0665
+    },
+    {
+      "canonical": "private",
+      "aliases": [],
+      "prior": 0.0665
+    },
+    {
+      "canonical": "int",
+      "aliases": [
+        "integer"
+      ],
+      "prior": 0.0474
+    },
+    {
+      "canonical": "final",
+      "aliases": [],
+      "prior": 0.0474
+    },
+    {
+      "canonical": "new",
+      "aliases": [],
+      "prior": 0.0285
+    },
+    {
+      "canonical": "if",
+      "aliases": [
+        "if statement"
+      ],
+      "prior": 0.0285
+    },
+    {
+      "canonical": "return",
+      "aliases": [],
+      "prior": 0.0237
+    },
+    {
+      "canonical": "for",
+      "aliases": [
+        "for loop"
+      ],
+      "prior": 0.0237
+    },
+    {
+      "canonical": "while",
+      "aliases": [
+        "while loop"
+      ],
+      "prior": 0.019
+    },
+    {
+      "canonical": "abstract",
+      "aliases": [],
+      "prior": 0.0142
+    },
+    {
+      "canonical": "extends",
+      "aliases": [
+        "extend"
+      ],
+      "prior": 0.0114
+    },
+    {
+      "canonical": "import",
+      "aliases": [],
+      "prior": 0.0142
+    },
+    {
+      "canonical": "interface",
+      "aliases": [],
+      "prior": 0.0114
+    },
+    {
+      "canonical": "this",
+      "aliases": [],
+      "prior": 0.0095
+    },
+    {
+      "canonical": "protected",
+      "aliases": [],
+      "prior": 0.0095
+    },
+    {
+      "canonical": "boolean",
+      "aliases": [
+        "bool"
+      ],
+      "prior": 0.0076
+    },
+    {
+      "canonical": "try",
+      "aliases": [],
+      "prior": 0.0076
+    },
+    {
+      "canonical": "null",
+      "aliases": [],
+      "prior": 0.0047
+    },
+    {
+      "canonical": "implements",
+      "aliases": [
+        "implement"
+      ],
+      "prior": 0.0057
+    },
+    {
+      "canonical": "super",
+      "aliases": [],
+      "prior": 0.0047
+    },
+    {
+      "canonical": "catch",
+      "aliases": [],
+      "prior": 0.0038
+    },
+    {
+      "canonical": "else",
+      "aliases": [
+        "else if"
+      ],
+      "prior": 0.0038
+    },
+    {
+      "canonical": "true",
+      "aliases": [],
+      "prior": 0.0038
+    },
+    {
+      "canonical": "false",
+      "aliases": [],
+      "prior": 0.0029
+    },
+    {
+      "canonical": "package",
+      "aliases": [],
+      "prior": 0.0047
+    },
+    {
+      "canonical": "switch",
+      "aliases": [
+        "switch case"
+      ],
+      "prior": 0.0047
+    },
+    {
+      "canonical": "var",
+      "aliases": [],
+      "prior": 0.0038
+    },
+    {
+      "canonical": "break",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "case",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "continue",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "default",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "do",
+      "aliases": [
+        "do while"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "double",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "enum",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "finally",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "float",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "long",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "short",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "byte",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "char",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "throw",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "throws",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "instanceof",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "synchronized",
+      "aliases": [
+        "synchronised",
+        "synchronize"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "volatile",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "transient",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "native",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "strictfp",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "assert",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "const",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "goto",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "underscore",
+      "aliases": [
+        "single underscore"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "record",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "sealed",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "permits",
+      "aliases": [
+        "permit"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "non-sealed",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "yield",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "when",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "module",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "open",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "opens",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "requires",
+      "aliases": [
+        "require"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "exports",
+      "aliases": [
+        "export"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "uses",
+      "aliases": [
+        "use"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "provides",
+      "aliases": [
+        "provide"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "to",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "with",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "transitive",
+      "aliases": [],
+      "prior": 0.0005
+    }
+  ],
+  "pearl": "goto",
+  "sources": [
+    "Java Language Specification, section 3.9: Keywords"
+  ],
+  "funFact": "goto and const are reserved words in Java, and neither one does anything.",
+  "retired": true
+}

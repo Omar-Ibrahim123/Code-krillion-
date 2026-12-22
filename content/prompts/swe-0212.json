@@ -1,0 +1,923 @@
+{
+  "id": "swe-0212",
+  "text": "Name something that goes wrong in code",
+  "category": "practice",
+  "difficulty": "easy",
+  "answerKind": "bug-type",
+  "validationRules": "A kind of bug, error, failure or common mistake that programmers run into, named generally or by the error message or exception name.",
+  "forbidden": [
+    "bug",
+    "error",
+    "code",
+    "it breaks",
+    "mistake"
+  ],
+  "seedAnswers": [
+    {
+      "canonical": "Syntax error",
+      "aliases": [
+        "syntax"
+      ],
+      "prior": 0.1229
+    },
+    {
+      "canonical": "Null pointer",
+      "aliases": [
+        "null pointer exception",
+        "npe",
+        "null reference",
+        "nullreferenceexception",
+        "null",
+        "null dereference",
+        "none type error"
+      ],
+      "prior": 0.104
+    },
+    {
+      "canonical": "Infinite loop",
+      "aliases": [
+        "endless loop",
+        "never ending loop",
+        "while true"
+      ],
+      "prior": 0.104
+    },
+    {
+      "canonical": "Missing semicolon",
+      "aliases": [
+        "semicolon",
+        "forgot a semicolon",
+        "forgetting a semicolon",
+        "no semicolon"
+      ],
+      "prior": 0.0851
+    },
+    {
+      "canonical": "Off-by-one error",
+      "aliases": [
+        "off by one",
+        "off by 1",
+        "fencepost error",
+        "off by one bug",
+        "obo"
+      ],
+      "prior": 0.0567
+    },
+    {
+      "canonical": "Segmentation fault",
+      "aliases": [
+        "segfault",
+        "sigsegv",
+        "core dump",
+        "segmentation error"
+      ],
+      "prior": 0.0567
+    },
+    {
+      "canonical": "Memory leak",
+      "aliases": [
+        "leak",
+        "leaking memory",
+        "memory leaks"
+      ],
+      "prior": 0.0567
+    },
+    {
+      "canonical": "Stack overflow",
+      "aliases": [
+        "stackoverflowerror",
+        "infinite recursion",
+        "maximum call stack size exceeded",
+        "recursion error",
+        "no base case"
+      ],
+      "prior": 0.0473
+    },
+    {
+      "canonical": "Typo",
+      "aliases": [
+        "typos",
+        "spelling mistake",
+        "misspelled variable",
+        "misspelling",
+        "misspelled name"
+      ],
+      "prior": 0.0378
+    },
+    {
+      "canonical": "Index out of bounds",
+      "aliases": [
+        "index out of range",
+        "out of bounds",
+        "indexerror",
+        "array out of bounds",
+        "arrayindexoutofboundsexception"
+      ],
+      "prior": 0.0378
+    },
+    {
+      "canonical": "Runtime error",
+      "aliases": [
+        "runtime exception"
+      ],
+      "prior": 0.0284
+    },
+    {
+      "canonical": "Type error",
+      "aliases": [
+        "wrong type",
+        "type mismatch",
+        "wrong data type"
+      ],
+      "prior": 0.0236
+    },
+    {
+      "canonical": "Race condition",
+      "aliases": [
+        "data race",
+        "race conditions"
+      ],
+      "prior": 0.0189
+    },
+    {
+      "canonical": "Compile error",
+      "aliases": [
+        "compiler error",
+        "compilation error",
+        "wont compile",
+        "doesnt compile",
+        "build error"
+      ],
+      "prior": 0.0142
+    },
+    {
+      "canonical": "Merge conflict",
+      "aliases": [
+        "git conflict",
+        "merge conflicts",
+        "conflicts"
+      ],
+      "prior": 0.0113
+    },
+    {
+      "canonical": "Logic error",
+      "aliases": [
+        "logical error",
+        "wrong logic"
+      ],
+      "prior": 0.0142
+    },
+    {
+      "canonical": "Deadlock",
+      "aliases": [
+        "livelock"
+      ],
+      "prior": 0.0095
+    },
+    {
+      "canonical": "Undefined variable",
+      "aliases": [
+        "undefined",
+        "undeclared variable",
+        "nameerror",
+        "referenceerror",
+        "not defined",
+        "variable not defined",
+        "undefined is not a function",
+        "is not defined"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Uninitialized variable",
+      "aliases": [
+        "uninitialised variable",
+        "variable not initialized"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Buffer overflow",
+      "aliases": [
+        "buffer overrun",
+        "stack smashing",
+        "heap overflow"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Integer overflow",
+      "aliases": [
+        "overflow",
+        "int overflow",
+        "underflow",
+        "integer underflow",
+        "arithmetic overflow"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Division by zero",
+      "aliases": [
+        "divide by zero",
+        "zerodivisionerror",
+        "dividing by zero",
+        "divide by 0",
+        "arithmeticexception"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Indentation error",
+      "aliases": [
+        "wrong indentation",
+        "bad indentation",
+        "tabs vs spaces",
+        "indentation",
+        "taberror"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Missing bracket",
+      "aliases": [
+        "missing brace",
+        "missing parenthesis",
+        "unmatched bracket",
+        "unclosed bracket",
+        "missing curly brace",
+        "brackets",
+        "missing parentheses",
+        "mismatched brackets"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Floating-point error",
+      "aliases": [
+        "rounding error",
+        "floating point precision",
+        "0.1 + 0.2",
+        "precision error",
+        "floating point"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Out of memory",
+      "aliases": [
+        "outofmemoryerror",
+        "oom",
+        "memoryerror",
+        "ran out of memory"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Dependency conflict",
+      "aliases": [
+        "dependency hell",
+        "version conflict",
+        "dependency error",
+        "dll hell",
+        "package conflict",
+        "version mismatch",
+        "dependencies"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Module not found",
+      "aliases": [
+        "import error",
+        "modulenotfounderror",
+        "missing import",
+        "missing dependency",
+        "missing module",
+        "missing package"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Timeout",
+      "aliases": [
+        "timed out",
+        "timeouts",
+        "request timeout"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Unhandled exception",
+      "aliases": [
+        "uncaught exception",
+        "exception",
+        "uncaught error",
+        "exceptions",
+        "unhandled error",
+        "unhandled promise rejection"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Assignment instead of comparison",
+      "aliases": [
+        "= instead of ==",
+        "single equals",
+        "using = instead of ==",
+        "one equals sign"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Key error",
+      "aliases": [
+        "missing key",
+        "key not found"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "File not found",
+      "aliases": [
+        "filenotfounderror",
+        "wrong path",
+        "wrong file path",
+        "no such file",
+        "missing file",
+        "enoent"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Permission denied",
+      "aliases": [
+        "permission error",
+        "access denied",
+        "permissions"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Hard-coded value",
+      "aliases": [
+        "hardcoding",
+        "magic number",
+        "hard coded values",
+        "hardcoded secret",
+        "leaked api key"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Works on my machine",
+      "aliases": [
+        "environment mismatch",
+        "it works on my machine",
+        "wrong environment",
+        "config error",
+        "configuration error",
+        "misconfiguration"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Spaghetti code",
+      "aliases": [
+        "messy code",
+        "tech debt",
+        "technical debt",
+        "unreadable code"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Dangling pointer",
+      "aliases": [
+        "use after free",
+        "wild pointer",
+        "double free"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Edge case",
+      "aliases": [
+        "unhandled edge case",
+        "missed edge case",
+        "corner case",
+        "edge cases"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "CORS error",
+      "aliases": [
+        "cors",
+        "cors policy"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "404",
+      "aliases": [
+        "404 error",
+        "not found",
+        "broken link",
+        "404 not found",
+        "dead link"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "500 error",
+      "aliases": [
+        "internal server error",
+        "500",
+        "server error"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Crash",
+      "aliases": [
+        "it crashes",
+        "program crashes",
+        "app crash",
+        "crashing",
+        "blue screen",
+        "bsod",
+        "kernel panic"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Memory corruption",
+      "aliases": [
+        "heap corruption"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "SQL injection",
+      "aliases": [
+        "injection",
+        "xss",
+        "security hole",
+        "vulnerability",
+        "security vulnerability"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Performance problem",
+      "aliases": [
+        "slow code",
+        "too slow",
+        "time limit exceeded",
+        "tle",
+        "inefficient",
+        "o(n^2)",
+        "slow performance",
+        "lag",
+        "n+1 query",
+        "bottleneck"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Encoding error",
+      "aliases": [
+        "unicode error",
+        "unicodedecodeerror",
+        "mojibake",
+        "encoding",
+        "utf 8 error",
+        "character encoding"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Time zone bug",
+      "aliases": [
+        "timezone",
+        "time zones",
+        "date bug",
+        "daylight saving",
+        "dst",
+        "leap year",
+        "leap year bug"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Cache bug",
+      "aliases": [
+        "stale cache",
+        "cache invalidation",
+        "caching",
+        "cache issue"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Heisenbug",
+      "aliases": [
+        "heisenbugs",
+        "disappearing bug"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Flaky test",
+      "aliases": [
+        "flaky tests",
+        "failing test",
+        "test failure",
+        "tests fail",
+        "failed test",
+        "test fails",
+        "assertion error"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Regression",
+      "aliases": [
+        "regression bug",
+        "broke something else"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Scope error",
+      "aliases": [
+        "variable scope",
+        "scoping",
+        "wrong scope",
+        "variable shadowing",
+        "shadowing",
+        "scope"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Value error",
+      "aliases": [
+        "invalid input",
+        "bad input",
+        "invalid argument",
+        "illegalargumentexception",
+        "numberformatexception",
+        "unvalidated input",
+        "wrong input"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Class cast exception",
+      "aliases": [
+        "bad cast",
+        "casting error",
+        "invalid cast"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Linker error",
+      "aliases": [
+        "undefined reference",
+        "unresolved external symbol",
+        "linking error",
+        "link error"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Uncommitted work",
+      "aliases": [
+        "lost code",
+        "forgot to commit",
+        "pushed to main",
+        "deleted the database",
+        "lost work",
+        "dropped the production database"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "NaN",
+      "aliases": [
+        "not a number",
+        "nan error"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Network error",
+      "aliases": [
+        "connection error",
+        "connection refused",
+        "econnrefused",
+        "network failure",
+        "server down",
+        "dns",
+        "lost connection",
+        "its always dns"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Copy-paste error",
+      "aliases": [
+        "copy paste",
+        "copy paste bug",
+        "copied code",
+        "copy and paste error",
+        "copying from stack overflow"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Wrong return value",
+      "aliases": [
+        "missing return",
+        "forgot return",
+        "no return",
+        "missing return statement",
+        "returning the wrong thing",
+        "wrong output",
+        "incorrect output"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Unreachable code",
+      "aliases": [
+        "dead code",
+        "unused code",
+        "unused variable"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "AI hallucination",
+      "aliases": [
+        "hallucination",
+        "ai slop",
+        "hallucinated package",
+        "vibe coding",
+        "ai code",
+        "hallucinated code"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Wrong operator",
+      "aliases": [
+        "operator precedence",
+        "order of operations",
+        "precedence error",
+        "wrong comparison"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Pass by reference mistake",
+      "aliases": [
+        "shallow copy",
+        "mutating",
+        "aliasing",
+        "unwanted mutation",
+        "mutable default argument",
+        "mutation",
+        "side effects"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Attribute error",
+      "aliases": [
+        "no such method",
+        "method not found",
+        "undefined method",
+        "nosuchmethoderror"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Concurrency bug",
+      "aliases": [
+        "threading issue",
+        "concurrency",
+        "thread safety",
+        "multithreading",
+        "threads",
+        "async bug",
+        "forgot await",
+        "missing await",
+        "forgetting await"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "JSON parse error",
+      "aliases": [
+        "unexpected token",
+        "json error",
+        "parse error",
+        "parsing error",
+        "invalid json",
+        "unexpected end of file",
+        "unexpected eof"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Mandelbug",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Bohrbug",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Schrödinbug",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Hindenbug",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Broken build",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Resource leak",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Priority inversion",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Thrashing",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Starvation",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Undefined behavior",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Bus error",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Illegal instruction",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Memory fragmentation",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Year 2038 problem",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Y2K",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Bit rot",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Breaking change",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Deprecated function",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Missing comma",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Missing quote",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Case sensitivity",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Line endings",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Zombie process",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Port already in use",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Rate limit",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Disk full",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Callback hell",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Circular dependency",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Concurrent modification",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Iterator invalidation",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Overfitting",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Slicing error",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Endianness bug",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Feature creep",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Bad regex",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Wrong branch",
+      "aliases": [],
+      "prior": 0.0005
+    }
+  ],
+  "pearl": "Heisenbug",
+  "sources": [
+    "Written from general knowledge; not checked against a source list"
+  ],
+  "funFact": "A heisenbug disappears the moment you try to look at it.",
+  "track": "tech"
+}

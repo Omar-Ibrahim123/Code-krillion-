@@ -1,0 +1,739 @@
+{
+  "id": "swe-0020",
+  "text": "Name a type of cyberattack",
+  "category": "security",
+  "difficulty": "easy",
+  "answerKind": "attack",
+  "validationRules": "A recognized category or named technique of cyberattack or exploit: web, network, social engineering, cryptographic, hardware or AI-specific. Malware families, security tools and vague words (hack, virus) do not count.",
+  "forbidden": [
+    "attack",
+    "cyberattack",
+    "hack",
+    "hacking",
+    "exploit",
+    "hacker"
+  ],
+  "seedAnswers": [
+    {
+      "canonical": "Phishing",
+      "aliases": [],
+      "prior": 0.1914
+    },
+    {
+      "canonical": "DDoS",
+      "aliases": [
+        "distributed denial of service",
+        "ddos attack"
+      ],
+      "prior": 0.1148
+    },
+    {
+      "canonical": "Denial of service",
+      "aliases": [
+        "dos",
+        "dos attack"
+      ],
+      "prior": 0.0191
+    },
+    {
+      "canonical": "SQL injection",
+      "aliases": [
+        "sqli",
+        "sql injection attack"
+      ],
+      "prior": 0.1148
+    },
+    {
+      "canonical": "Cross-site scripting",
+      "aliases": [
+        "xss"
+      ],
+      "prior": 0.0766
+    },
+    {
+      "canonical": "Man-in-the-middle",
+      "aliases": [
+        "mitm",
+        "on-path attack",
+        "adversary-in-the-middle",
+        "man in the middle attack"
+      ],
+      "prior": 0.0478
+    },
+    {
+      "canonical": "Brute-force attack",
+      "aliases": [
+        "brute force"
+      ],
+      "prior": 0.0287
+    },
+    {
+      "canonical": "Ransomware",
+      "aliases": [],
+      "prior": 0.0144
+    },
+    {
+      "canonical": "Social engineering",
+      "aliases": [],
+      "prior": 0.0191
+    },
+    {
+      "canonical": "Spear phishing",
+      "aliases": [],
+      "prior": 0.0096
+    },
+    {
+      "canonical": "Whaling",
+      "aliases": [],
+      "prior": 0.0029
+    },
+    {
+      "canonical": "Vishing",
+      "aliases": [
+        "voice phishing"
+      ],
+      "prior": 0.0029
+    },
+    {
+      "canonical": "Smishing",
+      "aliases": [
+        "sms phishing"
+      ],
+      "prior": 0.0029
+    },
+    {
+      "canonical": "Cross-site request forgery",
+      "aliases": [
+        "csrf",
+        "xsrf"
+      ],
+      "prior": 0.0287
+    },
+    {
+      "canonical": "Clickjacking",
+      "aliases": [
+        "ui redressing"
+      ],
+      "prior": 0.0077
+    },
+    {
+      "canonical": "Session hijacking",
+      "aliases": [
+        "cookie hijacking"
+      ],
+      "prior": 0.0077
+    },
+    {
+      "canonical": "Credential stuffing",
+      "aliases": [],
+      "prior": 0.0077
+    },
+    {
+      "canonical": "Password spraying",
+      "aliases": [],
+      "prior": 0.0029
+    },
+    {
+      "canonical": "Dictionary attack",
+      "aliases": [],
+      "prior": 0.0048
+    },
+    {
+      "canonical": "Rainbow table attack",
+      "aliases": [
+        "rainbow table"
+      ],
+      "prior": 0.0038
+    },
+    {
+      "canonical": "Replay attack",
+      "aliases": [],
+      "prior": 0.0048
+    },
+    {
+      "canonical": "Buffer overflow",
+      "aliases": [
+        "stack buffer overflow",
+        "stack smashing"
+      ],
+      "prior": 0.0191
+    },
+    {
+      "canonical": "Heap overflow",
+      "aliases": [],
+      "prior": 0.001
+    },
+    {
+      "canonical": "Integer overflow",
+      "aliases": [],
+      "prior": 0.001
+    },
+    {
+      "canonical": "Format string attack",
+      "aliases": [],
+      "prior": 0.001
+    },
+    {
+      "canonical": "Use-after-free",
+      "aliases": [],
+      "prior": 0.001
+    },
+    {
+      "canonical": "Return-oriented programming",
+      "aliases": [
+        "rop"
+      ],
+      "prior": 0.001
+    },
+    {
+      "canonical": "Zero-day exploit",
+      "aliases": [
+        "zero-day",
+        "0-day"
+      ],
+      "prior": 0.0096
+    },
+    {
+      "canonical": "Supply chain attack",
+      "aliases": [],
+      "prior": 0.0077
+    },
+    {
+      "canonical": "Watering hole attack",
+      "aliases": [],
+      "prior": 0.0019
+    },
+    {
+      "canonical": "Drive-by download",
+      "aliases": [],
+      "prior": 0.0019
+    },
+    {
+      "canonical": "Typosquatting",
+      "aliases": [],
+      "prior": 0.0019
+    },
+    {
+      "canonical": "Dependency confusion",
+      "aliases": [],
+      "prior": 0.001
+    },
+    {
+      "canonical": "DNS spoofing",
+      "aliases": [
+        "dns cache poisoning",
+        "dns poisoning"
+      ],
+      "prior": 0.0048
+    },
+    {
+      "canonical": "ARP spoofing",
+      "aliases": [
+        "arp poisoning"
+      ],
+      "prior": 0.0038
+    },
+    {
+      "canonical": "IP spoofing",
+      "aliases": [],
+      "prior": 0.0029
+    },
+    {
+      "canonical": "Email spoofing",
+      "aliases": [],
+      "prior": 0.0019
+    },
+    {
+      "canonical": "MAC flooding",
+      "aliases": [],
+      "prior": 0.001
+    },
+    {
+      "canonical": "Evil twin",
+      "aliases": [],
+      "prior": 0.001
+    },
+    {
+      "canonical": "Wardriving",
+      "aliases": [],
+      "prior": 0.001
+    },
+    {
+      "canonical": "Bluejacking",
+      "aliases": [],
+      "prior": 0.001
+    },
+    {
+      "canonical": "Bluesnarfing",
+      "aliases": [],
+      "prior": 0.001
+    },
+    {
+      "canonical": "SYN flood",
+      "aliases": [],
+      "prior": 0.0038
+    },
+    {
+      "canonical": "Ping of death",
+      "aliases": [],
+      "prior": 0.0019
+    },
+    {
+      "canonical": "Smurf attack",
+      "aliases": [],
+      "prior": 0.001
+    },
+    {
+      "canonical": "Slowloris",
+      "aliases": [],
+      "prior": 0.001
+    },
+    {
+      "canonical": "Teardrop attack",
+      "aliases": [],
+      "prior": 0.001
+    },
+    {
+      "canonical": "Amplification attack",
+      "aliases": [
+        "dns amplification",
+        "ntp amplification",
+        "reflection attack"
+      ],
+      "prior": 0.001
+    },
+    {
+      "canonical": "Cryptojacking",
+      "aliases": [],
+      "prior": 0.001
+    },
+    {
+      "canonical": "Keylogging",
+      "aliases": [
+        "keystroke logging"
+      ],
+      "prior": 0.0019
+    },
+    {
+      "canonical": "Shoulder surfing",
+      "aliases": [],
+      "prior": 0.001
+    },
+    {
+      "canonical": "Tailgating",
+      "aliases": [
+        "piggybacking"
+      ],
+      "prior": 0.001
+    },
+    {
+      "canonical": "Dumpster diving",
+      "aliases": [],
+      "prior": 0.001
+    },
+    {
+      "canonical": "Baiting",
+      "aliases": [],
+      "prior": 0.001
+    },
+    {
+      "canonical": "Pretexting",
+      "aliases": [],
+      "prior": 0.001
+    },
+    {
+      "canonical": "Quid pro quo attack",
+      "aliases": [],
+      "prior": 0.001
+    },
+    {
+      "canonical": "SIM swapping",
+      "aliases": [
+        "sim swap"
+      ],
+      "prior": 0.0019
+    },
+    {
+      "canonical": "Juice jacking",
+      "aliases": [],
+      "prior": 0.001
+    },
+    {
+      "canonical": "Side-channel attack",
+      "aliases": [],
+      "prior": 0.0029
+    },
+    {
+      "canonical": "Timing attack",
+      "aliases": [],
+      "prior": 0.001
+    },
+    {
+      "canonical": "Spectre",
+      "aliases": [],
+      "prior": 0.001
+    },
+    {
+      "canonical": "Meltdown",
+      "aliases": [],
+      "prior": 0.001
+    },
+    {
+      "canonical": "Rowhammer",
+      "aliases": [],
+      "prior": 0.001
+    },
+    {
+      "canonical": "Cold boot attack",
+      "aliases": [],
+      "prior": 0.001
+    },
+    {
+      "canonical": "Evil maid attack",
+      "aliases": [],
+      "prior": 0.001
+    },
+    {
+      "canonical": "Privilege escalation",
+      "aliases": [],
+      "prior": 0.0038
+    },
+    {
+      "canonical": "Directory traversal",
+      "aliases": [
+        "path traversal"
+      ],
+      "prior": 0.0029
+    },
+    {
+      "canonical": "Remote code execution",
+      "aliases": [
+        "rce"
+      ],
+      "prior": 0.0029
+    },
+    {
+      "canonical": "Command injection",
+      "aliases": [
+        "os command injection",
+        "shell injection"
+      ],
+      "prior": 0.0029
+    },
+    {
+      "canonical": "Code injection",
+      "aliases": [],
+      "prior": 0.001
+    },
+    {
+      "canonical": "LDAP injection",
+      "aliases": [],
+      "prior": 0.001
+    },
+    {
+      "canonical": "XML external entity",
+      "aliases": [
+        "xxe"
+      ],
+      "prior": 0.001
+    },
+    {
+      "canonical": "Server-side request forgery",
+      "aliases": [
+        "ssrf"
+      ],
+      "prior": 0.0019
+    },
+    {
+      "canonical": "Insecure deserialization",
+      "aliases": [],
+      "prior": 0.001
+    },
+    {
+      "canonical": "Prototype pollution",
+      "aliases": [],
+      "prior": 0.001
+    },
+    {
+      "canonical": "HTTP request smuggling",
+      "aliases": [],
+      "prior": 0.001
+    },
+    {
+      "canonical": "HTTP response splitting",
+      "aliases": [],
+      "prior": 0.001
+    },
+    {
+      "canonical": "Open redirect",
+      "aliases": [],
+      "prior": 0.001
+    },
+    {
+      "canonical": "Web cache poisoning",
+      "aliases": [
+        "cache poisoning"
+      ],
+      "prior": 0.001
+    },
+    {
+      "canonical": "Session fixation",
+      "aliases": [],
+      "prior": 0.001
+    },
+    {
+      "canonical": "Business email compromise",
+      "aliases": [
+        "bec"
+      ],
+      "prior": 0.001
+    },
+    {
+      "canonical": "Prompt injection",
+      "aliases": [],
+      "prior": 0.0029
+    },
+    {
+      "canonical": "Data poisoning",
+      "aliases": [],
+      "prior": 0.001
+    },
+    {
+      "canonical": "BGP hijacking",
+      "aliases": [],
+      "prior": 0.001
+    },
+    {
+      "canonical": "DNS tunneling",
+      "aliases": [],
+      "prior": 0.001
+    },
+    {
+      "canonical": "Domain hijacking",
+      "aliases": [],
+      "prior": 0.001
+    },
+    {
+      "canonical": "Pass-the-hash",
+      "aliases": [],
+      "prior": 0.001
+    },
+    {
+      "canonical": "Pass-the-ticket",
+      "aliases": [],
+      "prior": 0.001
+    },
+    {
+      "canonical": "Golden ticket attack",
+      "aliases": [],
+      "prior": 0.001
+    },
+    {
+      "canonical": "Kerberoasting",
+      "aliases": [],
+      "prior": 0.001
+    },
+    {
+      "canonical": "Birthday attack",
+      "aliases": [],
+      "prior": 0.001
+    },
+    {
+      "canonical": "Padding oracle attack",
+      "aliases": [],
+      "prior": 0.001
+    },
+    {
+      "canonical": "Downgrade attack",
+      "aliases": [],
+      "prior": 0.001
+    },
+    {
+      "canonical": "Length extension attack",
+      "aliases": [],
+      "prior": 0.001
+    },
+    {
+      "canonical": "Known-plaintext attack",
+      "aliases": [],
+      "prior": 0.001
+    },
+    {
+      "canonical": "Chosen-plaintext attack",
+      "aliases": [],
+      "prior": 0.001
+    },
+    {
+      "canonical": "Collision attack",
+      "aliases": [],
+      "prior": 0.001
+    },
+    {
+      "canonical": "Sybil attack",
+      "aliases": [],
+      "prior": 0.001
+    },
+    {
+      "canonical": "51% attack",
+      "aliases": [
+        "majority attack"
+      ],
+      "prior": 0.001
+    },
+    {
+      "canonical": "Insider threat",
+      "aliases": [],
+      "prior": 0.001
+    },
+    {
+      "canonical": "Advanced persistent threat",
+      "aliases": [
+        "apt"
+      ],
+      "prior": 0.001
+    },
+    {
+      "canonical": "Living off the land",
+      "aliases": [],
+      "prior": 0.001
+    },
+    {
+      "canonical": "Malvertising",
+      "aliases": [],
+      "prior": 0.001
+    },
+    {
+      "canonical": "Tabnabbing",
+      "aliases": [],
+      "prior": 0.001
+    },
+    {
+      "canonical": "Formjacking",
+      "aliases": [
+        "magecart"
+      ],
+      "prior": 0.001
+    },
+    {
+      "canonical": "Zip bomb",
+      "aliases": [
+        "decompression bomb"
+      ],
+      "prior": 0.001
+    },
+    {
+      "canonical": "Billion laughs attack",
+      "aliases": [
+        "billion laughs",
+        "xml bomb"
+      ],
+      "prior": 0.001
+    },
+    {
+      "canonical": "ReDoS",
+      "aliases": [
+        "regular expression denial of service"
+      ],
+      "prior": 0.001
+    },
+    {
+      "canonical": "Hash flooding",
+      "aliases": [
+        "hash dos"
+      ],
+      "prior": 0.001
+    },
+    {
+      "canonical": "Fork bomb",
+      "aliases": [],
+      "prior": 0.001
+    },
+    {
+      "canonical": "TOCTOU",
+      "aliases": [
+        "time-of-check to time-of-use",
+        "race condition attack"
+      ],
+      "prior": 0.001
+    },
+    {
+      "canonical": "Pharming",
+      "aliases": [],
+      "prior": 0.001
+    },
+    {
+      "canonical": "Spoofing",
+      "aliases": [],
+      "prior": 0.001
+    },
+    {
+      "canonical": "Eavesdropping",
+      "aliases": [
+        "sniffing",
+        "packet sniffing"
+      ],
+      "prior": 0.0019
+    },
+    {
+      "canonical": "Deauthentication attack",
+      "aliases": [
+        "deauth"
+      ],
+      "prior": 0.001
+    },
+    {
+      "canonical": "Model inversion attack",
+      "aliases": [],
+      "prior": 0.001
+    },
+    {
+      "canonical": "Jailbreaking",
+      "aliases": [],
+      "prior": 0.001
+    },
+    {
+      "canonical": "Account takeover",
+      "aliases": [
+        "ato"
+      ],
+      "prior": 0.001
+    },
+    {
+      "canonical": "Credential harvesting",
+      "aliases": [],
+      "prior": 0.001
+    },
+    {
+      "canonical": "Card skimming",
+      "aliases": [
+        "skimming"
+      ],
+      "prior": 0.001
+    },
+    {
+      "canonical": "Island hopping",
+      "aliases": [],
+      "prior": 0.001
+    },
+    {
+      "canonical": "Fault injection",
+      "aliases": [
+        "glitching"
+      ],
+      "prior": 0.001
+    },
+    {
+      "canonical": "Heartbleed",
+      "aliases": [],
+      "prior": 0.001
+    }
+  ],
+  "pearl": "Billion laughs attack",
+  "sources": [
+    "OWASP",
+    "MITRE ATT&CK",
+    "Wikipedia: Cyberattack"
+  ],
+  "funFact": "A billion laughs payload is under a kilobyte of XML that expands to about three gigabytes.",
+  "track": "tech"
+}

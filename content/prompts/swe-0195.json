@@ -1,0 +1,1872 @@
+{
+  "id": "swe-0195",
+  "text": "Name a home computer from the 1970s or 1980s",
+  "category": "history",
+  "difficulty": "hard",
+  "answerKind": "computer",
+  "validationRules": "A personal or home computer model or family first sold between 1970 and 1989, including kits and business micros commonly bought by individuals. Pure game consoles, minicomputers and mainframes do not count.",
+  "forbidden": [
+    "computer",
+    "home computer",
+    "pc",
+    "laptop",
+    "desktop",
+    "microcomputer"
+  ],
+  "seedAnswers": [
+    {
+      "canonical": "Commodore 64",
+      "aliases": [
+        "C64",
+        "commodore",
+        "CBM 64",
+        "commodore c64"
+      ],
+      "prior": 0.2051
+    },
+    {
+      "canonical": "Apple II",
+      "aliases": [
+        "apple 2",
+        "apple ][",
+        "apple two"
+      ],
+      "prior": 0.1111
+    },
+    {
+      "canonical": "ZX Spectrum",
+      "aliases": [
+        "spectrum",
+        "sinclair spectrum",
+        "speccy",
+        "sinclair zx spectrum",
+        "spectrum 48k",
+        "timex sinclair 2068",
+        "zx spectrum 128"
+      ],
+      "prior": 0.0855
+    },
+    {
+      "canonical": "Macintosh",
+      "aliases": [
+        "apple macintosh",
+        "mac",
+        "macintosh 128k",
+        "original macintosh",
+        "macintosh 512k",
+        "mac 128k"
+      ],
+      "prior": 0.0513
+    },
+    {
+      "canonical": "Amiga",
+      "aliases": [
+        "commodore amiga",
+        "amiga 1000",
+        "A1000"
+      ],
+      "prior": 0.0513
+    },
+    {
+      "canonical": "IBM PC",
+      "aliases": [
+        "IBM 5150",
+        "IBM personal computer",
+        "IBM",
+        "ibm pc 5150",
+        "model 5150"
+      ],
+      "prior": 0.0513
+    },
+    {
+      "canonical": "TRS-80",
+      "aliases": [
+        "TRS-80 model I",
+        "tandy trs-80",
+        "trash 80",
+        "radio shack trs-80",
+        "tandy",
+        "radio shack",
+        "trs80 model 1"
+      ],
+      "prior": 0.0299
+    },
+    {
+      "canonical": "Apple I",
+      "aliases": [
+        "apple 1",
+        "apple one"
+      ],
+      "prior": 0.0213
+    },
+    {
+      "canonical": "BBC Micro",
+      "aliases": [
+        "BBC",
+        "BBC microcomputer",
+        "acorn bbc micro",
+        "bbc model b",
+        "bbc b",
+        "beeb"
+      ],
+      "prior": 0.0171
+    },
+    {
+      "canonical": "Atari 800",
+      "aliases": [
+        "atari 400",
+        "atari",
+        "atari 400/800",
+        "atari 8-bit",
+        "atari 8 bit family"
+      ],
+      "prior": 0.0213
+    },
+    {
+      "canonical": "Altair 8800",
+      "aliases": [
+        "altair",
+        "MITS altair",
+        "mits altair 8800"
+      ],
+      "prior": 0.0171
+    },
+    {
+      "canonical": "Commodore PET",
+      "aliases": [
+        "PET",
+        "PET 2001",
+        "CBM PET"
+      ],
+      "prior": 0.0103
+    },
+    {
+      "canonical": "VIC-20",
+      "aliases": [
+        "commodore vic-20",
+        "VC-20",
+        "VIC-1001"
+      ],
+      "prior": 0.0171
+    },
+    {
+      "canonical": "ZX81",
+      "aliases": [
+        "sinclair zx81"
+      ],
+      "prior": 0.0103
+    },
+    {
+      "canonical": "Atari ST",
+      "aliases": [
+        "atari 520ST",
+        "520ST",
+        "1040ST",
+        "atari 1040ST"
+      ],
+      "prior": 0.0103
+    },
+    {
+      "canonical": "Amstrad CPC",
+      "aliases": [
+        "amstrad cpc 464",
+        "CPC 464",
+        "amstrad",
+        "amstrad cpc 6128",
+        "cpc 6128",
+        "cpc 664",
+        "schneider cpc"
+      ],
+      "prior": 0.0103
+    },
+    {
+      "canonical": "TI-99/4A",
+      "aliases": [
+        "texas instruments ti-99",
+        "TI-99",
+        "TI-99/4"
+      ],
+      "prior": 0.0086
+    },
+    {
+      "canonical": "MSX",
+      "aliases": [
+        "msx computer"
+      ],
+      "prior": 0.0068
+    },
+    {
+      "canonical": "ZX80",
+      "aliases": [
+        "sinclair zx80"
+      ],
+      "prior": 0.0051
+    },
+    {
+      "canonical": "Apple IIe",
+      "aliases": [
+        "apple 2e",
+        "apple //e"
+      ],
+      "prior": 0.0051
+    },
+    {
+      "canonical": "Apple IIGS",
+      "aliases": [
+        "apple 2gs",
+        "IIGS"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Apple IIc",
+      "aliases": [
+        "apple 2c",
+        "apple iic plus",
+        "apple //c"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Apple II Plus",
+      "aliases": [
+        "apple 2 plus",
+        "apple ii europlus"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Apple III",
+      "aliases": [
+        "apple 3"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Apple Lisa",
+      "aliases": [
+        "lisa",
+        "macintosh xl"
+      ],
+      "prior": 0.0068
+    },
+    {
+      "canonical": "Macintosh Plus",
+      "aliases": [
+        "mac plus"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Macintosh SE",
+      "aliases": [
+        "mac se",
+        "macintosh se/30",
+        "mac se/30",
+        "se/30"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Macintosh II",
+      "aliases": [
+        "mac ii",
+        "macintosh iix",
+        "macintosh iicx",
+        "macintosh iici",
+        "mac 2"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Macintosh Portable",
+      "aliases": [
+        "mac portable"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Commodore 128",
+      "aliases": [
+        "C128",
+        "c128d"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Commodore 16",
+      "aliases": [
+        "C16",
+        "commodore 116"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Commodore Plus/4",
+      "aliases": [
+        "plus/4"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Commodore SX-64",
+      "aliases": [
+        "SX-64",
+        "executive 64"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Amiga 500",
+      "aliases": [
+        "A500",
+        "commodore amiga 500"
+      ],
+      "prior": 0.0086
+    },
+    {
+      "canonical": "Amiga 2000",
+      "aliases": [
+        "A2000",
+        "amiga 2500",
+        "amiga 1500"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Commodore KIM-1",
+      "aliases": [
+        "KIM-1",
+        "MOS kim-1"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Commodore CBM-II",
+      "aliases": [
+        "cbm ii",
+        "commodore b128",
+        "cbm 610"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Commodore PC-10",
+      "aliases": [
+        "commodore pc"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Atari 600XL",
+      "aliases": [
+        "600XL"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Atari 800XL",
+      "aliases": [
+        "800XL",
+        "atari xl"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Atari 1200XL",
+      "aliases": [
+        "1200XL"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Atari 65XE",
+      "aliases": [
+        "65XE",
+        "atari xe"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Atari 130XE",
+      "aliases": [
+        "130XE"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Atari Mega ST",
+      "aliases": [
+        "mega st",
+        "atari STE",
+        "atari 1040ste"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Atari Portfolio",
+      "aliases": [
+        "portfolio"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Atari TT030",
+      "aliases": [
+        "atari TT"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "IBM PC XT",
+      "aliases": [
+        "PC XT",
+        "XT",
+        "ibm xt",
+        "ibm 5160"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "IBM PC AT",
+      "aliases": [
+        "PC AT",
+        "ibm at",
+        "ibm 5170"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "IBM PCjr",
+      "aliases": [
+        "PCjr",
+        "pc junior",
+        "peanut"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "IBM PS/2",
+      "aliases": [
+        "PS/2",
+        "personal system/2"
+      ],
+      "prior": 0.0042
+    },
+    {
+      "canonical": "IBM 5100",
+      "aliases": [
+        "ibm 5110",
+        "ibm 5120"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "IBM PC Convertible",
+      "aliases": [
+        "ibm convertible",
+        "ibm 5140"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "IBM Portable PC",
+      "aliases": [
+        "ibm 5155"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Compaq Portable",
+      "aliases": [
+        "compaq"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Compaq Deskpro",
+      "aliases": [
+        "deskpro",
+        "deskpro 386"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Compaq Portable II",
+      "aliases": [
+        "compaq portable 386"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Tandy 1000",
+      "aliases": [
+        "tandy 1000 sx",
+        "tandy 1000 ex"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Tandy 2000",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "TRS-80 Color Computer",
+      "aliases": [
+        "CoCo",
+        "color computer",
+        "tandy color computer",
+        "coco 2",
+        "coco 3",
+        "trs-80 coco"
+      ],
+      "prior": 0.0051
+    },
+    {
+      "canonical": "TRS-80 Model II",
+      "aliases": [
+        "trs-80 model 2",
+        "model 12",
+        "model 16"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "TRS-80 Model III",
+      "aliases": [
+        "trs-80 model 3"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "TRS-80 Model 4",
+      "aliases": [
+        "model 4",
+        "trs-80 model 4p"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "TRS-80 Model 100",
+      "aliases": [
+        "model 100",
+        "tandy 100",
+        "tandy 102",
+        "tandy 200"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "TRS-80 MC-10",
+      "aliases": [
+        "mc-10"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "TRS-80 Pocket Computer",
+      "aliases": [
+        "pc-1",
+        "pocket computer"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Dragon 32",
+      "aliases": [
+        "dragon",
+        "dragon 64",
+        "dragon data"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Acorn Electron",
+      "aliases": [
+        "electron"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Acorn Atom",
+      "aliases": [
+        "atom"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Acorn Archimedes",
+      "aliases": [
+        "archimedes",
+        "archie",
+        "a3000",
+        "bbc a3000",
+        "acorn a310"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Acorn System 1",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "BBC Master",
+      "aliases": [
+        "bbc master 128"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Sinclair QL",
+      "aliases": [
+        "QL",
+        "quantum leap"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Sinclair MK14",
+      "aliases": [
+        "mk14"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Timex Sinclair 1000",
+      "aliases": [
+        "TS1000",
+        "timex 1000",
+        "timex sinclair 1500"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Cambridge Z88",
+      "aliases": [
+        "z88"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Jupiter Ace",
+      "aliases": [
+        "ace",
+        "cantab"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Oric-1",
+      "aliases": [
+        "oric",
+        "tangerine oric"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Oric Atmos",
+      "aliases": [
+        "atmos"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Tangerine Microtan 65",
+      "aliases": [
+        "microtan",
+        "microtan 65"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Camputers Lynx",
+      "aliases": [
+        "lynx"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Memotech MTX",
+      "aliases": [
+        "mtx512",
+        "mtx500",
+        "memotech"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Enterprise 64",
+      "aliases": [
+        "enterprise 128",
+        "elan enterprise",
+        "enterprise"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Grundy NewBrain",
+      "aliases": [
+        "newbrain"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "SAM Coupé",
+      "aliases": [
+        "sam coupe",
+        "mgt sam coupe"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Tatung Einstein",
+      "aliases": [
+        "einstein"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Amstrad PCW",
+      "aliases": [
+        "pcw 8256",
+        "pcw 8512",
+        "amstrad pcw 8256",
+        "joyce"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Amstrad PC1512",
+      "aliases": [
+        "pc1512",
+        "pc1640",
+        "amstrad pc1640"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Research Machines 380Z",
+      "aliases": [
+        "rml 380z",
+        "380z"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Research Machines 480Z",
+      "aliases": [
+        "link 480z",
+        "480z"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "RM Nimbus",
+      "aliases": [
+        "nimbus"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Nascom 1",
+      "aliases": [
+        "nascom",
+        "nascom 2"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "UK101",
+      "aliases": [
+        "compukit uk101",
+        "compukit"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Transam Triton",
+      "aliases": [
+        "triton"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Exidy Sorcerer",
+      "aliases": [
+        "sorcerer"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Coleco Adam",
+      "aliases": [
+        "adam",
+        "colecovision adam"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Mattel Aquarius",
+      "aliases": [
+        "aquarius"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Mattel Intellivision ECS",
+      "aliases": [
+        "intellivision computer",
+        "entertainment computer system"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Ohio Scientific Challenger",
+      "aliases": [
+        "ohio scientific",
+        "superboard ii",
+        "challenger 1p",
+        "osi challenger",
+        "superboard"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Osborne 1",
+      "aliases": [
+        "osborne"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Osborne Executive",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Kaypro II",
+      "aliases": [
+        "kaypro",
+        "kaypro 10",
+        "kaypro 2",
+        "kaypro 4"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "IMSAI 8080",
+      "aliases": [
+        "imsai"
+      ],
+      "prior": 0.0034
+    },
+    {
+      "canonical": "SOL-20",
+      "aliases": [
+        "processor technology sol-20",
+        "sol"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Cromemco Z-1",
+      "aliases": [
+        "cromemco",
+        "cromemco system three",
+        "z-2"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "North Star Horizon",
+      "aliases": [
+        "northstar"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Vector Graphic",
+      "aliases": [
+        "vector 1"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "SWTPC 6800",
+      "aliases": [
+        "swtpc"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "COSMAC ELF",
+      "aliases": [
+        "elf",
+        "cosmac"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "COSMAC VIP",
+      "aliases": [
+        "rca vip"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Mark-8",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "SCELBI",
+      "aliases": [
+        "scelbi 8h"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Micral",
+      "aliases": [
+        "micral n",
+        "r2e micral"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "MCM/70",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Datapoint 2200",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Intertec Superbrain",
+      "aliases": [
+        "superbrain"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Heathkit H8",
+      "aliases": [
+        "heathkit",
+        "h8"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Heathkit H89",
+      "aliases": [
+        "h89",
+        "zenith z-89",
+        "z-89"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Zenith Z-100",
+      "aliases": [
+        "z-100",
+        "heathkit h100"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Interact Home Computer",
+      "aliases": [
+        "interact model one"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Compucolor II",
+      "aliases": [
+        "compucolor"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "APF Imagination Machine",
+      "aliases": [
+        "imagination machine"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Bally Astrocade",
+      "aliases": [
+        "bally computer system",
+        "bally basic"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Spectravideo SV-318",
+      "aliases": [
+        "sv-318",
+        "spectravideo",
+        "svi-318"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Spectravideo SV-328",
+      "aliases": [
+        "sv-328",
+        "svi-328",
+        "svi-728"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Franklin Ace",
+      "aliases": [
+        "franklin ace 1000",
+        "franklin ace 1200",
+        "franklin"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Laser 128",
+      "aliases": [
+        "vtech laser 128"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "VTech Laser 200",
+      "aliases": [
+        "vz200",
+        "laser 200",
+        "dick smith vz200",
+        "laser 210",
+        "vz300"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Microbee",
+      "aliases": [
+        "applied technology microbee"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Dick Smith System 80",
+      "aliases": [
+        "system 80",
+        "video genie",
+        "eaca video genie",
+        "pmc-80"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Dick Smith Super-80",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Sord M5",
+      "aliases": [
+        "m5",
+        "cgl m5"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Sharp MZ-80K",
+      "aliases": [
+        "mz-80k",
+        "mz-80",
+        "sharp mz",
+        "sharp mz-80"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Sharp MZ-700",
+      "aliases": [
+        "mz-700"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Sharp X1",
+      "aliases": [
+        "x1"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Sharp X68000",
+      "aliases": [
+        "x68000",
+        "x68k"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "NEC PC-8801",
+      "aliases": [
+        "pc-8801",
+        "pc-88"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "NEC PC-8001",
+      "aliases": [
+        "pc-8001"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "NEC PC-6001",
+      "aliases": [
+        "pc-6001",
+        "nec trek"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "NEC PC-9801",
+      "aliases": [
+        "pc-9801",
+        "pc-98"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "NEC TK-80",
+      "aliases": [
+        "tk-80"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "NEC PC-8201",
+      "aliases": [
+        "pc-8201a"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Fujitsu FM-7",
+      "aliases": [
+        "fm-7"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Fujitsu FM-8",
+      "aliases": [
+        "fm-8"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Fujitsu FM Towns",
+      "aliases": [
+        "fm towns"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Fujitsu Micro 16s",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Hitachi Basic Master",
+      "aliases": [
+        "basic master"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Casio FP-1100",
+      "aliases": [
+        "fp-1100"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Casio PV-2000",
+      "aliases": [
+        "pv-2000",
+        "casio mx-10"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Sega SC-3000",
+      "aliases": [
+        "sc-3000"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Nintendo Family BASIC",
+      "aliases": [
+        "family basic"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Tomy Tutor",
+      "aliases": [
+        "pyuta",
+        "tomy pyuta"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Panasonic JR-200",
+      "aliases": [
+        "jr-200"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Sony SMC-70",
+      "aliases": [
+        "smc-70",
+        "smc-777"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Sony HitBit",
+      "aliases": [
+        "hitbit",
+        "hb-75"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Yamaha CX5M",
+      "aliases": [
+        "cx5m"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Epson HX-20",
+      "aliases": [
+        "hx-20"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Epson QX-10",
+      "aliases": [
+        "qx-10",
+        "px-8",
+        "epson px-8"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Philips P2000",
+      "aliases": [
+        "p2000",
+        "p2000t"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Philips VG-8020",
+      "aliases": [
+        "vg-8020",
+        "philips vg5000",
+        "vg5000"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Philips Videopac G7000",
+      "aliases": [
+        "odyssey 2",
+        "magnavox odyssey 2"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Thomson TO7",
+      "aliases": [
+        "to7",
+        "thomson to7/70",
+        "to7/70"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Thomson MO5",
+      "aliases": [
+        "mo5",
+        "thomson mo6"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Thomson TO8",
+      "aliases": [
+        "to8",
+        "to9"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Matra Alice",
+      "aliases": [
+        "alice",
+        "alice 32"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Exelvision EXL 100",
+      "aliases": [
+        "exl 100",
+        "exelvision"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Hector",
+      "aliases": [
+        "micronique hector",
+        "victor lambda"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Olivetti M20",
+      "aliases": [
+        "m20"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Olivetti M24",
+      "aliases": [
+        "m24",
+        "at&t 6300"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Olivetti Prodest PC 128",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Olivetti Programma P6060",
+      "aliases": [
+        "p6060"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Triumph-Adler Alphatronic",
+      "aliases": [
+        "alphatronic",
+        "alphatronic pc"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Robotron KC 85",
+      "aliases": [
+        "kc 85",
+        "kc 85/3",
+        "kc85/4"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Robotron KC 87",
+      "aliases": [
+        "z9001",
+        "kc 87",
+        "robotron z9001"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Robotron Z1013",
+      "aliases": [
+        "z1013"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Luxor ABC 80",
+      "aliases": [
+        "abc 80"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Luxor ABC 800",
+      "aliases": [
+        "abc 800"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Compis",
+      "aliases": [
+        "tele-nova compis"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Tiki 100",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Galaksija",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Orao",
+      "aliases": [
+        "pel orao"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Iskra Delta Partner",
+      "aliases": [
+        "partner"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Pravetz",
+      "aliases": [
+        "pravetz 82",
+        "pravetz 8d",
+        "imko"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Didaktik",
+      "aliases": [
+        "didaktik gama",
+        "didaktik m"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "PMD 85",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "IQ 151",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Elwro 800 Junior",
+      "aliases": [
+        "elwro 800"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Meritum",
+      "aliases": [
+        "meritum i"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Videoton TVC",
+      "aliases": [
+        "tvc",
+        "tv computer"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Primo",
+      "aliases": [
+        "microkey primo"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "HT-1080Z",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Elektronika BK",
+      "aliases": [
+        "bk-0010",
+        "bk",
+        "elektronika bk-0010",
+        "bk-0011"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Agat",
+      "aliases": [
+        "agat computer"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Vector-06C",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Radio-86RK",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Micro-80",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Pentagon",
+      "aliases": [
+        "pentagon 128",
+        "scorpion"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Corvette",
+      "aliases": [
+        "korvet"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "TK90X",
+      "aliases": [
+        "microdigital tk90x",
+        "tk85",
+        "tk95",
+        "tk82c"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "CP-400",
+      "aliases": [
+        "prologica cp-400",
+        "cp-500"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Expert",
+      "aliases": [
+        "gradiente expert"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Xerox 820",
+      "aliases": [
+        "820"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Xerox Alto",
+      "aliases": [
+        "alto"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Xerox Star",
+      "aliases": [
+        "star",
+        "xerox 8010"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "DEC Rainbow 100",
+      "aliases": [
+        "rainbow 100",
+        "dec rainbow",
+        "rainbow"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "DEC Professional",
+      "aliases": [
+        "dec pro 350"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "DECmate",
+      "aliases": [
+        "decmate ii"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Heathkit H11",
+      "aliases": [
+        "h11"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "HP-85",
+      "aliases": [
+        "hp series 80",
+        "hp-86"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "HP-150",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "HP 110",
+      "aliases": [
+        "hp portable"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "HP 9830",
+      "aliases": [
+        "hp 9800"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Texas Instruments Professional Computer",
+      "aliases": [
+        "ti pc"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Wang 2200",
+      "aliases": [
+        "wang",
+        "wang pc"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Sirius 1",
+      "aliases": [
+        "victor 9000",
+        "victor sirius 1",
+        "act sirius"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Apricot PC",
+      "aliases": [
+        "act apricot",
+        "apricot",
+        "apricot f1",
+        "apricot portable"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Grid Compass",
+      "aliases": [
+        "grid",
+        "grid compass 1101"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "NeXT Computer",
+      "aliases": [
+        "next",
+        "next cube"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Toshiba T1100",
+      "aliases": [
+        "t1100"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Toshiba Pasopia",
+      "aliases": [
+        "pasopia",
+        "toshiba pasopia iq"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Sanyo MBC-550",
+      "aliases": [
+        "mbc-550",
+        "sanyo mbc-555"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Eagle PC",
+      "aliases": [
+        "eagle"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Columbia Data Products MPC 1600",
+      "aliases": [
+        "mpc 1600",
+        "columbia data products"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Leading Edge Model D",
+      "aliases": [
+        "leading edge",
+        "model d"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Hyperion",
+      "aliases": [
+        "dynalogic hyperion"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Zenith Z-171",
+      "aliases": [
+        "zenith supersport"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Psion Organiser",
+      "aliases": [
+        "psion",
+        "psion organiser ii"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Rockwell AIM-65",
+      "aliases": [
+        "aim-65"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Synertek SYM-1",
+      "aliases": [
+        "sym-1"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Elektor Junior Computer",
+      "aliases": [
+        "junior computer"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "BigBoard",
+      "aliases": [
+        "ferguson big board"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Ampro Little Board",
+      "aliases": [
+        "ampro"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Tano Dragon",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Aster CT-80",
+      "aliases": [
+        "ct-80"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Bondwell-2",
+      "aliases": [
+        "bondwell",
+        "bondwell 12"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Canon Cat",
+      "aliases": [
+        "cat",
+        "canon cat raskin"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Canon X-07",
+      "aliases": [
+        "x-07",
+        "canon v-20"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Sinclair PC200",
+      "aliases": [
+        "pc200"
+      ],
+      "prior": 0.0005
+    }
+  ],
+  "pearl": "Jupiter Ace",
+  "sources": [
+    "Wikipedia: List of home computers",
+    "Wikipedia: Home computer"
+  ],
+  "funFact": "The Commodore 64 took its name from its 64 kilobytes of RAM.",
+  "retired": true
+}

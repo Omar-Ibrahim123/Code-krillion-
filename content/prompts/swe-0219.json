@@ -1,0 +1,995 @@
+{
+  "id": "swe-0219",
+  "text": "Name a maths function you can call in code",
+  "category": "algorithms",
+  "difficulty": "easy",
+  "answerKind": "math-function",
+  "validationRules": "A named mathematical function found in the standard library or a common maths library of a mainstream language (Python math or numpy, JavaScript Math, Java Math, C math.h). Constants such as pi and operators such as + do not count.",
+  "forbidden": [
+    "math",
+    "function",
+    "maths",
+    "pi",
+    "plus",
+    "minus"
+  ],
+  "seedAnswers": [
+    {
+      "canonical": "sqrt",
+      "aliases": [
+        "square root",
+        "math.sqrt"
+      ],
+      "prior": 0.1455
+    },
+    {
+      "canonical": "abs",
+      "aliases": [
+        "absolute value",
+        "absolute",
+        "math.abs",
+        "fabs"
+      ],
+      "prior": 0.0808
+    },
+    {
+      "canonical": "pow",
+      "aliases": [
+        "power",
+        "math.pow",
+        "exponent",
+        "exponentiation"
+      ],
+      "prior": 0.0808
+    },
+    {
+      "canonical": "sin",
+      "aliases": [
+        "sine",
+        "math.sin"
+      ],
+      "prior": 0.0646
+    },
+    {
+      "canonical": "max",
+      "aliases": [
+        "maximum",
+        "math.max"
+      ],
+      "prior": 0.0566
+    },
+    {
+      "canonical": "round",
+      "aliases": [
+        "math.round",
+        "rounding"
+      ],
+      "prior": 0.0566
+    },
+    {
+      "canonical": "floor",
+      "aliases": [
+        "math.floor",
+        "round down"
+      ],
+      "prior": 0.0566
+    },
+    {
+      "canonical": "cos",
+      "aliases": [
+        "cosine",
+        "math.cos"
+      ],
+      "prior": 0.0404
+    },
+    {
+      "canonical": "random",
+      "aliases": [
+        "rand",
+        "math.random",
+        "randint",
+        "random number",
+        "randrange",
+        "randn"
+      ],
+      "prior": 0.0485
+    },
+    {
+      "canonical": "min",
+      "aliases": [
+        "minimum",
+        "math.min"
+      ],
+      "prior": 0.0323
+    },
+    {
+      "canonical": "log",
+      "aliases": [
+        "logarithm",
+        "math.log",
+        "ln",
+        "natural log"
+      ],
+      "prior": 0.0323
+    },
+    {
+      "canonical": "ceil",
+      "aliases": [
+        "ceiling",
+        "math.ceil",
+        "round up"
+      ],
+      "prior": 0.0283
+    },
+    {
+      "canonical": "tan",
+      "aliases": [
+        "tangent",
+        "math.tan"
+      ],
+      "prior": 0.0202
+    },
+    {
+      "canonical": "sum",
+      "aliases": [
+        "add",
+        "addition",
+        "fsum",
+        "sumprecise",
+        "reduceadd"
+      ],
+      "prior": 0.0243
+    },
+    {
+      "canonical": "mod",
+      "aliases": [
+        "modulo",
+        "modulus",
+        "fmod",
+        "remainder",
+        "floormod"
+      ],
+      "prior": 0.0121
+    },
+    {
+      "canonical": "factorial",
+      "aliases": [
+        "fact",
+        "math.factorial"
+      ],
+      "prior": 0.0097
+    },
+    {
+      "canonical": "exp",
+      "aliases": [
+        "e^x",
+        "exponential",
+        "math.exp"
+      ],
+      "prior": 0.0097
+    },
+    {
+      "canonical": "gcd",
+      "aliases": [
+        "greatest common divisor",
+        "gcf"
+      ],
+      "prior": 0.0065
+    },
+    {
+      "canonical": "average",
+      "aliases": [
+        "mean",
+        "avg",
+        "numpy.mean",
+        "np.mean"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "hypot",
+      "aliases": [
+        "hypotenuse"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "lcm",
+      "aliases": [
+        "least common multiple",
+        "lowest common multiple"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "asin",
+      "aliases": [
+        "arcsin",
+        "arc sine",
+        "inverse sine"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "acos",
+      "aliases": [
+        "arccos",
+        "arc cosine",
+        "inverse cosine"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "atan",
+      "aliases": [
+        "arctan",
+        "arc tangent",
+        "inverse tangent"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "atan2",
+      "aliases": [
+        "arctan2"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "cbrt",
+      "aliases": [
+        "cube root"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "trunc",
+      "aliases": [
+        "truncate",
+        "math.trunc",
+        "fix"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "sign",
+      "aliases": [
+        "signum",
+        "copysign sign",
+        "sgn"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "log10",
+      "aliases": [
+        "common log"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "log2",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "log1p",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "divmod",
+      "aliases": [
+        "divrem"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "median",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "mode",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "std",
+      "aliases": [
+        "standard deviation",
+        "stdev",
+        "stddev",
+        "pstdev"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "var",
+      "aliases": [
+        "variance",
+        "pvariance"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "dot",
+      "aliases": [
+        "dot product",
+        "matmul",
+        "multiply matrices",
+        "matrix multiplication",
+        "inner"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "cross",
+      "aliases": [
+        "cross product"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "det",
+      "aliases": [
+        "determinant"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "prod",
+      "aliases": [
+        "product",
+        "multiply"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "isnan",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "isinf",
+      "aliases": [
+        "isinfinity"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "isfinite",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "isqrt",
+      "aliases": [
+        "integer square root"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "comb",
+      "aliases": [
+        "combinations",
+        "choose",
+        "ncr",
+        "binomial"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "perm",
+      "aliases": [
+        "permutations",
+        "npr"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "radians",
+      "aliases": [
+        "toradians",
+        "deg2rad",
+        "degrees to radians"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "degrees",
+      "aliases": [
+        "todegrees",
+        "rad2deg",
+        "radians to degrees"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "clamp",
+      "aliases": [
+        "clip",
+        "constrain"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "lerp",
+      "aliases": [
+        "linear interpolation",
+        "interp",
+        "interpolate",
+        "mix"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "isprime",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "diff",
+      "aliases": [
+        "derivative",
+        "gradient"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "integrate",
+      "aliases": [
+        "integral",
+        "quad",
+        "trapz"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "norm",
+      "aliases": [
+        "magnitude",
+        "distance",
+        "dist",
+        "length"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "inv",
+      "aliases": [
+        "inverse",
+        "inverse matrix"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "eig",
+      "aliases": [
+        "eigenvalues",
+        "eigenvalue",
+        "eigenvectors",
+        "eig values"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "sinh",
+      "aliases": [
+        "hyperbolic sine"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "cosh",
+      "aliases": [
+        "hyperbolic cosine"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "tanh",
+      "aliases": [
+        "hyperbolic tangent"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "sigmoid",
+      "aliases": [
+        "logistic"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "relu",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "fibonacci",
+      "aliases": [
+        "fib"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "convolve",
+      "aliases": [
+        "convolution"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "fft",
+      "aliases": [
+        "fast fourier transform",
+        "fourier transform"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "cumsum",
+      "aliases": [
+        "cumulative sum"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "asinh",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "acosh",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "atanh",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "copysign",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "nextafter",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "ulp",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "frexp",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "ldexp",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "modf",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "fma",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "erf",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "erfc",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "gamma",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "lgamma",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "expm1",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "exp2",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "fround",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "imul",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "clz32",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "rint",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "nearbyint",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "logb",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "scalbn",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "fdim",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "fmax",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "fmin",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "cumprod",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "linspace",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "arange",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "percentile",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "quantile",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "histogram",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "cov",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "corrcoef",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "argmax",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "argmin",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "argsort",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "transpose",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "svd",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "qr",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "cholesky",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "solve",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "lstsq",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "trace",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "kron",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "outer",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "eye",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "polyfit",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "polyval",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "roots",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "softmax",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "sec",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "csc",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "cot",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "sinc",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "sincos",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "sinpi",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "heaviside",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "nroot",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "totient",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "conj",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "real",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "imag",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "angle",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "phase",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "cis",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "polar",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "rect",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "absExact",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "addExact",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "multiplyExact",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "floorDiv",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "negateExact",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "toIntExact",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "abs2",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "square",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "reciprocal",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "popcount",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "bit_length",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "bitwise_and",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "xor",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "smoothstep",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "step",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "fract",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "map",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "norminv",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "betainc",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "bessel",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "zeta",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "logsumexp",
+      "aliases": [],
+      "prior": 0.0005
+    }
+  ],
+  "pearl": "hypot",
+  "sources": [
+    "Written from general knowledge; not checked against a source list"
+  ],
+  "funFact": "JavaScript Math.max() with nothing in it returns negative infinity.",
+  "track": "dsa"
+}

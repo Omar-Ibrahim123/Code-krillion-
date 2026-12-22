@@ -1,0 +1,800 @@
+{
+  "id": "swe-0234",
+  "text": "Name something AI can do with text, images or sound",
+  "category": "data-ai",
+  "difficulty": "medium",
+  "answerKind": "ai-task",
+  "validationRules": "A task or ability of AI systems applied to language, pictures, video or audio, such as those studied in NLP, computer vision or speech.",
+  "forbidden": [
+    "ai",
+    "everything",
+    "anything"
+  ],
+  "seedAnswers": [
+    {
+      "canonical": "Generate",
+      "aliases": [
+        "create",
+        "make",
+        "generate images",
+        "image generation",
+        "make images",
+        "text to image",
+        "draw",
+        "make art",
+        "create images",
+        "generation",
+        "generate pictures",
+        "draw pictures",
+        "ai art"
+      ],
+      "prior": 0.1618
+    },
+    {
+      "canonical": "Summarize",
+      "aliases": [
+        "summarise",
+        "summary",
+        "summarization",
+        "summarisation",
+        "summarize text",
+        "tldr",
+        "summarizing"
+      ],
+      "prior": 0.1169
+    },
+    {
+      "canonical": "Translate",
+      "aliases": [
+        "translation",
+        "machine translation",
+        "translate languages",
+        "language translation",
+        "translating"
+      ],
+      "prior": 0.1079
+    },
+    {
+      "canonical": "Transcribe",
+      "aliases": [
+        "speech to text",
+        "speech recognition",
+        "transcription",
+        "voice recognition",
+        "captions",
+        "subtitles",
+        "stt",
+        "dictation",
+        "transcribing"
+      ],
+      "prior": 0.063
+    },
+    {
+      "canonical": "Edit photos",
+      "aliases": [
+        "photo editing",
+        "edit",
+        "edit images",
+        "edit pictures",
+        "image editing",
+        "photoshop",
+        "inpainting",
+        "retouch"
+      ],
+      "prior": 0.0449
+    },
+    {
+      "canonical": "Recognize faces",
+      "aliases": [
+        "face recognition",
+        "facial recognition",
+        "identify people",
+        "face detection",
+        "detect faces",
+        "recognise faces"
+      ],
+      "prior": 0.0449
+    },
+    {
+      "canonical": "Write",
+      "aliases": [
+        "write essays",
+        "text generation",
+        "generate text",
+        "writing",
+        "write stories",
+        "essays",
+        "write an essay",
+        "write text",
+        "write emails",
+        "storytelling"
+      ],
+      "prior": 0.063
+    },
+    {
+      "canonical": "Image recognition",
+      "aliases": [
+        "image classification",
+        "classify images",
+        "identify images",
+        "recognize images",
+        "classification",
+        "classify",
+        "recognise images",
+        "recognize",
+        "identify objects",
+        "recognition",
+        "describe images",
+        "identify"
+      ],
+      "prior": 0.0449
+    },
+    {
+      "canonical": "Make music",
+      "aliases": [
+        "music generation",
+        "generate music",
+        "music",
+        "create music",
+        "write songs",
+        "songs",
+        "write music",
+        "compose music",
+        "make songs",
+        "sing"
+      ],
+      "prior": 0.0359
+    },
+    {
+      "canonical": "Make videos",
+      "aliases": [
+        "video generation",
+        "generate video",
+        "generate videos",
+        "text to video",
+        "create videos",
+        "video",
+        "make video",
+        "animate",
+        "animation"
+      ],
+      "prior": 0.0359
+    },
+    {
+      "canonical": "Object detection",
+      "aliases": [
+        "detect objects",
+        "finding objects",
+        "detect",
+        "object recognition",
+        "detection"
+      ],
+      "prior": 0.018
+    },
+    {
+      "canonical": "Answer questions",
+      "aliases": [
+        "question answering",
+        "chat",
+        "q&a",
+        "conversation",
+        "have a conversation",
+        "talk",
+        "chatbot",
+        "respond",
+        "explain",
+        "explaining"
+      ],
+      "prior": 0.027
+    },
+    {
+      "canonical": "Read text from images",
+      "aliases": [
+        "ocr",
+        "optical character recognition",
+        "read handwriting",
+        "extract text",
+        "handwriting recognition",
+        "text recognition",
+        "read",
+        "scan documents",
+        "read text",
+        "image to text"
+      ],
+      "prior": 0.018
+    },
+    {
+      "canonical": "Text to speech",
+      "aliases": [
+        "tts",
+        "read aloud",
+        "speak",
+        "generate voices",
+        "voice generation",
+        "speech synthesis",
+        "voiceover",
+        "read out loud",
+        "generate speech"
+      ],
+      "prior": 0.018
+    },
+    {
+      "canonical": "Voice cloning",
+      "aliases": [
+        "clone voices",
+        "copy voices",
+        "mimic voices",
+        "voice changer",
+        "copy a voice",
+        "voice changing",
+        "imitate voices",
+        "clone your voice",
+        "voice conversion"
+      ],
+      "prior": 0.0107
+    },
+    {
+      "canonical": "Deepfake",
+      "aliases": [
+        "deepfakes",
+        "face swap",
+        "make deepfakes",
+        "fake videos"
+      ],
+      "prior": 0.018
+    },
+    {
+      "canonical": "Write code",
+      "aliases": [
+        "code",
+        "coding",
+        "code generation",
+        "generate code",
+        "programming",
+        "debug code",
+        "debug",
+        "fix code"
+      ],
+      "prior": 0.0107
+    },
+    {
+      "canonical": "Fix grammar",
+      "aliases": [
+        "grammar correction",
+        "proofread",
+        "spell check",
+        "correct grammar",
+        "autocorrect",
+        "grammar check",
+        "correct spelling",
+        "proofreading",
+        "spelling"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Sentiment analysis",
+      "aliases": [
+        "detect emotion",
+        "detect sentiment",
+        "emotion detection",
+        "detect emotions",
+        "detect sarcasm",
+        "emotion recognition",
+        "read emotions",
+        "sarcasm detection"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Upscale",
+      "aliases": [
+        "upscaling",
+        "enhance",
+        "super resolution",
+        "enhance images",
+        "increase resolution",
+        "image upscaling",
+        "sharpen",
+        "improve quality",
+        "dlss"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Remove background",
+      "aliases": [
+        "background removal",
+        "remove objects",
+        "erase objects",
+        "object removal",
+        "background remover",
+        "remove backgrounds",
+        "blur background",
+        "magic eraser"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Remove noise",
+      "aliases": [
+        "noise cancellation",
+        "denoise",
+        "noise reduction",
+        "noise removal",
+        "clean audio",
+        "clean up audio",
+        "enhance audio",
+        "noise suppression"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Rewrite",
+      "aliases": [
+        "paraphrase",
+        "reword",
+        "rephrase",
+        "paraphrasing",
+        "change tone",
+        "rewording",
+        "edit text",
+        "improve writing",
+        "simplify",
+        "humanize"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Colourise",
+      "aliases": [
+        "colorize",
+        "colorize photos",
+        "colorization",
+        "colourize",
+        "restore old photos",
+        "photo restoration",
+        "colour black and white photos",
+        "restore photos"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Style transfer",
+      "aliases": [
+        "change style",
+        "ghibli style",
+        "ghibli",
+        "cartoonify",
+        "turn photos into cartoons",
+        "change the style",
+        "filters",
+        "make cartoons"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Search",
+      "aliases": [
+        "semantic search",
+        "image search",
+        "reverse image search",
+        "find information",
+        "search for images",
+        "search images",
+        "retrieval"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Detect spam",
+      "aliases": [
+        "spam detection",
+        "spam filtering",
+        "filter spam"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Autocomplete",
+      "aliases": [
+        "predict the next word",
+        "predictive text",
+        "text prediction",
+        "next word prediction",
+        "predict text",
+        "predict",
+        "complete sentences"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Segmentation",
+      "aliases": [
+        "image segmentation",
+        "semantic segmentation",
+        "segment images"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Caption images",
+      "aliases": [
+        "image captioning",
+        "alt text",
+        "describe a picture",
+        "describe a photo",
+        "generate captions"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Song identification",
+      "aliases": [
+        "identify songs",
+        "shazam",
+        "music recognition",
+        "recognize songs",
+        "identify music"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Separate vocals",
+      "aliases": [
+        "stem separation",
+        "isolate vocals",
+        "remove vocals",
+        "split stems",
+        "vocal removal",
+        "vocal isolation",
+        "extract vocals",
+        "source separation"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Identify a speaker",
+      "aliases": [
+        "speaker recognition",
+        "speaker identification",
+        "voice id",
+        "speaker diarization",
+        "diarization",
+        "identify voices",
+        "voice authentication"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Pose estimation",
+      "aliases": [
+        "motion capture",
+        "track movement",
+        "body tracking",
+        "hand tracking",
+        "motion tracking",
+        "eye tracking",
+        "track objects",
+        "object tracking",
+        "gesture recognition",
+        "tracking"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Analyse",
+      "aliases": [
+        "analyze",
+        "analysis",
+        "analyze text",
+        "analyze images",
+        "analyze data",
+        "data analysis",
+        "compare",
+        "process",
+        "interpret",
+        "understand"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Extract information",
+      "aliases": [
+        "named entity recognition",
+        "ner",
+        "data extraction",
+        "keyword extraction",
+        "extract data",
+        "information extraction",
+        "extract keywords",
+        "tokenize",
+        "parse",
+        "text mining",
+        "tagging"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Moderate content",
+      "aliases": [
+        "content moderation",
+        "detect hate speech",
+        "filter content",
+        "detect nsfw",
+        "flag content",
+        "toxicity detection",
+        "censor"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Medical imaging",
+      "aliases": [
+        "diagnose diseases",
+        "read x rays",
+        "detect cancer",
+        "find tumours",
+        "diagnose",
+        "detect tumors",
+        "medical diagnosis"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Detect AI writing",
+      "aliases": [
+        "detect plagiarism",
+        "ai detection",
+        "plagiarism check",
+        "detect ai",
+        "detect deepfakes",
+        "plagiarism detection",
+        "detect fakes"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Geolocation",
+      "aliases": [
+        "guess location",
+        "geoguessr",
+        "geoguess",
+        "find where a photo was taken"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Lip reading",
+      "aliases": [
+        "read lips"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Lip sync",
+      "aliases": [
+        "dubbing",
+        "dub",
+        "dub videos",
+        "dub movies"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Make 3D models",
+      "aliases": [
+        "3d models",
+        "3d reconstruction",
+        "depth estimation",
+        "image to 3d",
+        "generate 3d models",
+        "text to 3d"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Compress",
+      "aliases": [
+        "compression",
+        "image compression"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Combine",
+      "aliases": [
+        "combine images",
+        "merge",
+        "merge images",
+        "mix",
+        "remix",
+        "remix songs"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Turn into an image",
+      "aliases": [
+        "convert",
+        "convert text to image",
+        "convert text to speech",
+        "convert speech to text",
+        "change format",
+        "transform"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Transliterate",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Topic modelling",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Language identification",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Sign language recognition",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Sound effects",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Colour grading",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Slow motion",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Outpainting",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Steganography",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Forensics",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Authorship attribution",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Tab transcription",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Chord recognition",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Bird call identification",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Plant identification",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Barcode reading",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Age estimation",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Crowd counting",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Anomaly detection",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Beat matching",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Poetry",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Jokes",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Flashcards",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Quiz making",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Role play",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Memes",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Logo design",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Sentence completion",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Relighting",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Autotune",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Watermarking",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Ancient text restoration",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Number plate reading",
+      "aliases": [],
+      "prior": 0.0005
+    }
+  ],
+  "pearl": "Lip reading",
+  "sources": [
+    "Written from general knowledge; not checked against a source list"
+  ],
+  "funFact": "DeepMind's 2016 lip reader watched thousands of hours of BBC programmes and then beat a professional.",
+  "track": "ai"
+}

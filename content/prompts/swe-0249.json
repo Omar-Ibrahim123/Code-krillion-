@@ -1,0 +1,837 @@
+{
+  "id": "swe-0249",
+  "text": "Name a problem or idea you can solve with recursion",
+  "category": "algorithms",
+  "difficulty": "medium",
+  "answerKind": "recursive-thing",
+  "validationRules": "A problem, algorithm, structure or picture that is naturally solved, defined or drawn with recursion.",
+  "forbidden": [
+    "recursion",
+    "loop",
+    "function",
+    "recursive function"
+  ],
+  "seedAnswers": [
+    {
+      "canonical": "Fibonacci",
+      "aliases": [
+        "fibonacci sequence",
+        "fib",
+        "fibonnaci",
+        "fibonacci numbers",
+        "fibonacci series",
+        "nth fibonacci",
+        "fibonachi",
+        "fibbonacci"
+      ],
+      "prior": 0.2936
+    },
+    {
+      "canonical": "Factorial",
+      "aliases": [
+        "factorials",
+        "n!",
+        "computing factorial",
+        "factorial of a number"
+      ],
+      "prior": 0.2046
+    },
+    {
+      "canonical": "Tower of Hanoi",
+      "aliases": [
+        "towers of hanoi",
+        "hanoi",
+        "hanoi tower"
+      ],
+      "prior": 0.0712
+    },
+    {
+      "canonical": "Tree traversal",
+      "aliases": [
+        "binary tree",
+        "binary trees",
+        "traversing a tree",
+        "trees",
+        "tree",
+        "inorder traversal",
+        "tree search",
+        "binary tree traversal",
+        "preorder traversal",
+        "postorder traversal",
+        "traverse a tree",
+        "walking a tree",
+        "tree problems",
+        "tree depth",
+        "height of a tree",
+        "max depth of a tree",
+        "invert a binary tree",
+        "binary search tree",
+        "binary tree depth"
+      ],
+      "prior": 0.0623
+    },
+    {
+      "canonical": "Merge sort",
+      "aliases": [
+        "sorting",
+        "sort",
+        "sorting algorithms"
+      ],
+      "prior": 0.0444
+    },
+    {
+      "canonical": "Quicksort",
+      "aliases": [],
+      "prior": 0.0178
+    },
+    {
+      "canonical": "Binary search",
+      "aliases": [
+        "search",
+        "searching"
+      ],
+      "prior": 0.0267
+    },
+    {
+      "canonical": "Depth-first search",
+      "aliases": [
+        "dfs",
+        "graph traversal",
+        "graph search",
+        "graphs",
+        "depth first",
+        "flood fill",
+        "number of islands"
+      ],
+      "prior": 0.0267
+    },
+    {
+      "canonical": "Maze solving",
+      "aliases": [
+        "maze",
+        "solve a maze",
+        "mazes",
+        "maze solver",
+        "path finding",
+        "maze generation",
+        "shortest path"
+      ],
+      "prior": 0.0178
+    },
+    {
+      "canonical": "Fractals",
+      "aliases": [
+        "fractal",
+        "mandelbrot set",
+        "mandelbrot",
+        "koch snowflake",
+        "drawing a fractal",
+        "fractal tree",
+        "koch curve",
+        "dragon curve",
+        "drawing fractals"
+      ],
+      "prior": 0.0178
+    },
+    {
+      "canonical": "Reverse a string",
+      "aliases": [
+        "string reversal",
+        "reverse string",
+        "reversing a string",
+        "reverse a list",
+        "reverse a word"
+      ],
+      "prior": 0.0133
+    },
+    {
+      "canonical": "Palindrome",
+      "aliases": [
+        "palindrome check",
+        "palindromes",
+        "check palindrome",
+        "is palindrome",
+        "palindrome checker"
+      ],
+      "prior": 0.0106
+    },
+    {
+      "canonical": "Permutations",
+      "aliases": [
+        "combinations",
+        "generate permutations",
+        "subsets",
+        "power set",
+        "all permutations",
+        "combinatorics",
+        "generating permutations",
+        "generating subsets",
+        "all subsets",
+        "combination sum",
+        "anagrams"
+      ],
+      "prior": 0.0106
+    },
+    {
+      "canonical": "Sum of a list",
+      "aliases": [
+        "sum",
+        "sum of an array",
+        "adding numbers",
+        "sum an array",
+        "add numbers",
+        "array sum",
+        "sum of numbers",
+        "sum of digits",
+        "digit sum",
+        "sum 1 to n",
+        "addition",
+        "triangular numbers",
+        "summation",
+        "sum of n numbers",
+        "sum of natural numbers"
+      ],
+      "prior": 0.0133
+    },
+    {
+      "canonical": "Exponents",
+      "aliases": [
+        "power of a number",
+        "powers of a number",
+        "raise to a power",
+        "power",
+        "pow",
+        "exponentiation",
+        "powers",
+        "fast exponentiation",
+        "exponent",
+        "power function",
+        "calculate power",
+        "exponential",
+        "powers of 2"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Greatest common divisor",
+      "aliases": [
+        "gcd",
+        "euclidean algorithm",
+        "euclids algorithm",
+        "greatest common factor"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Sudoku",
+      "aliases": [
+        "sudoku solver",
+        "solve sudoku",
+        "solving sudoku",
+        "crossword",
+        "puzzles",
+        "puzzle"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "N-Queens",
+      "aliases": [
+        "eight queens",
+        "8 queens",
+        "queens",
+        "n-queens problem"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Climbing stairs",
+      "aliases": [
+        "stairs",
+        "staircase",
+        "climb stairs",
+        "stair climbing",
+        "stairs problem"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Coin change",
+      "aliases": [
+        "coins",
+        "making change",
+        "change making",
+        "coin problem",
+        "rod cutting"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Sierpinski triangle",
+      "aliases": [
+        "sierpinski",
+        "triangles",
+        "triangle",
+        "sierpinski carpet"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "File system search",
+      "aliases": [
+        "folders",
+        "directories",
+        "listing files",
+        "file system",
+        "searching folders",
+        "directory traversal",
+        "find a file",
+        "file search",
+        "folder structure",
+        "folder size",
+        "list all files",
+        "files",
+        "traversing directories",
+        "nested folders",
+        "walk a directory",
+        "directory listing"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Linked list reversal",
+      "aliases": [
+        "reverse a linked list",
+        "linked list",
+        "reverse linked list",
+        "linked list traversal",
+        "linked lists",
+        "traverse a linked list",
+        "merge linked lists"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Ackermann function",
+      "aliases": [
+        "ackermann",
+        "ackerman function"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Knapsack",
+      "aliases": [
+        "knapsack problem",
+        "0/1 knapsack",
+        "subset sum",
+        "dynamic programming",
+        "dp",
+        "travelling salesman",
+        "traveling salesman"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Counting down",
+      "aliases": [
+        "countdown",
+        "counting",
+        "print numbers",
+        "count",
+        "print 1 to n",
+        "printing numbers",
+        "count to 10",
+        "counting numbers",
+        "counting up"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Parsing",
+      "aliases": [
+        "expression evaluation",
+        "parser",
+        "json parsing",
+        "calculator",
+        "evaluating expressions",
+        "parse json",
+        "compiler",
+        "recursive descent parser",
+        "recursive descent",
+        "parsing json",
+        "html parsing",
+        "math expressions",
+        "nested brackets"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Minimax",
+      "aliases": [
+        "chess",
+        "tic tac toe",
+        "chess engine",
+        "game ai",
+        "minimax algorithm",
+        "game tree",
+        "chess moves"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Matryoshka dolls",
+      "aliases": [
+        "russian dolls",
+        "nested dolls",
+        "russian doll",
+        "nesting dolls",
+        "matryoshka",
+        "nested boxes",
+        "inception",
+        "mirrors facing each other",
+        "droste effect",
+        "mirror",
+        "infinite mirror",
+        "mirrors",
+        "two mirrors"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Flatten a nested list",
+      "aliases": [
+        "flatten list",
+        "nested lists",
+        "flatten array",
+        "flatten",
+        "flatten a list",
+        "nested list",
+        "flatten nested array",
+        "nested arrays",
+        "deep copy",
+        "nested json",
+        "nested loops"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Minesweeper",
+      "aliases": [
+        "paint bucket",
+        "flood",
+        "paint bucket tool",
+        "reveal squares in minesweeper",
+        "bucket fill"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Pascal's triangle",
+      "aliases": [
+        "binomial coefficients",
+        "binomial coefficient",
+        "pascal triangle"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Divide and conquer",
+      "aliases": [
+        "backtracking",
+        "divide & conquer",
+        "brute force",
+        "divide and conquer algorithms",
+        "strassen",
+        "strassens algorithm"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Collatz conjecture",
+      "aliases": [
+        "collatz",
+        "3n+1",
+        "collatz sequence",
+        "hailstone sequence",
+        "3x+1"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Generate parentheses",
+      "aliases": [
+        "balanced parentheses",
+        "valid parentheses",
+        "parentheses"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Longest common subsequence",
+      "aliases": [
+        "lcs",
+        "edit distance",
+        "longest increasing subsequence",
+        "levenshtein distance",
+        "string matching",
+        "longest common substring",
+        "word break",
+        "regex matching"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Binary conversion",
+      "aliases": [
+        "decimal to binary",
+        "convert to binary",
+        "binary",
+        "binary numbers",
+        "converting to binary",
+        "base conversion",
+        "int to binary"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Knight's tour",
+      "aliases": [
+        "knight tour",
+        "word search"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Prime factorization",
+      "aliases": [
+        "prime factorisation",
+        "prime numbers",
+        "primes",
+        "factors",
+        "check prime",
+        "is prime",
+        "prime check"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Multiplication",
+      "aliases": [
+        "multiply",
+        "division",
+        "divide",
+        "modulo",
+        "multiplying",
+        "matrix multiplication",
+        "karatsuba"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Family tree",
+      "aliases": [
+        "ancestors",
+        "comments section",
+        "reddit comments",
+        "threaded comments",
+        "nested comments",
+        "comment threads",
+        "org chart",
+        "comment tree",
+        "genealogy"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Finding the max",
+      "aliases": [
+        "find max",
+        "max",
+        "largest number",
+        "find the largest number",
+        "maximum",
+        "find maximum",
+        "min",
+        "find the minimum",
+        "find the biggest number"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Infinite loop",
+      "aliases": [
+        "stack overflow",
+        "infinite recursion",
+        "while loop"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Hash tree",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Catalan numbers",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Josephus problem",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Hilbert curve",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Ruler sequence",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Gray code",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Huffman coding",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Quickselect",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Pancake flipping",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Same tree",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Lowest common ancestor",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Serialise a tree",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Topological sort",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Tiling problem",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Wildcard matching",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Letter combinations",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Web crawler",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Spanning tree",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Cantor set",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Barnsley fern",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Hofstadter sequence",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "McCarthy 91",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Tak function",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Partition numbers",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Stirling numbers",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Fast Fourier transform",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Ray tracing",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Quadtree",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Space filling curve",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "L-system",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Recursive acronyms",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Quine",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Mutual recursion",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Even or odd",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "String length",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Simplify an equation",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Symbolic differentiation",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Unification",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Type inference",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Dependency resolution",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "DNS lookup",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Bubble sort",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Insertion sort",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Closest pair of points",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Convex hull",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Median of medians",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Paper folding",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Matchstick puzzle",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Rat in a maze",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Water jug problem",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "House robber",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Unique paths",
+      "aliases": [],
+      "prior": 0.0005
+    }
+  ],
+  "pearl": "Ackermann function",
+  "sources": [
+    "Written from general knowledge; not checked against a source list"
+  ],
+  "funFact": "Search Google for \"recursion\" and it asks: did you mean recursion?",
+  "track": "dsa"
+}

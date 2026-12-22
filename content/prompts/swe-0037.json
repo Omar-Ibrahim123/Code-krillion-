@@ -1,0 +1,1792 @@
+{
+  "id": "swe-0037",
+  "text": "Name a company that makes computer chips",
+  "category": "systems",
+  "difficulty": "medium",
+  "answerKind": "company",
+  "validationRules": "A company, past or present, that designs or manufactures semiconductors: CPUs, GPUs, memory, microcontrollers, networking or AI chips. Firms that design chips for their own products (Apple, Google) count, as do foundries. Product names count as their maker.",
+  "forbidden": [
+    "company",
+    "chip",
+    "chips",
+    "cpu",
+    "gpu",
+    "semiconductor",
+    "silicon valley",
+    "pringles",
+    "lays"
+  ],
+  "seedAnswers": [
+    {
+      "canonical": "Intel",
+      "aliases": [
+        "intel corporation",
+        "pentium",
+        "xeon",
+        "intel foundry"
+      ],
+      "prior": 0.2095
+    },
+    {
+      "canonical": "NVIDIA",
+      "aliases": [
+        "nvda",
+        "nvidia corporation",
+        "geforce"
+      ],
+      "prior": 0.1746
+    },
+    {
+      "canonical": "AMD",
+      "aliases": [
+        "advanced micro devices",
+        "ryzen",
+        "radeon",
+        "amd ryzen"
+      ],
+      "prior": 0.1397
+    },
+    {
+      "canonical": "TSMC",
+      "aliases": [
+        "taiwan semiconductor",
+        "taiwan semiconductor manufacturing company",
+        "taiwan semiconductor manufacturing"
+      ],
+      "prior": 0.0698
+    },
+    {
+      "canonical": "Apple",
+      "aliases": [
+        "apple silicon",
+        "m1"
+      ],
+      "prior": 0.0349
+    },
+    {
+      "canonical": "Qualcomm",
+      "aliases": [
+        "snapdragon"
+      ],
+      "prior": 0.0349
+    },
+    {
+      "canonical": "Samsung",
+      "aliases": [
+        "samsung electronics",
+        "exynos",
+        "samsung foundry",
+        "samsung semiconductor"
+      ],
+      "prior": 0.0262
+    },
+    {
+      "canonical": "Arm",
+      "aliases": [
+        "arm holdings",
+        "arm ltd"
+      ],
+      "prior": 0.0175
+    },
+    {
+      "canonical": "Broadcom",
+      "aliases": [
+        "broadcom inc",
+        "avago"
+      ],
+      "prior": 0.0105
+    },
+    {
+      "canonical": "Micron",
+      "aliases": [
+        "micron technology",
+        "crucial"
+      ],
+      "prior": 0.0087
+    },
+    {
+      "canonical": "Texas Instruments",
+      "aliases": [
+        "ti"
+      ],
+      "prior": 0.0087
+    },
+    {
+      "canonical": "IBM",
+      "aliases": [
+        "international business machines"
+      ],
+      "prior": 0.0087
+    },
+    {
+      "canonical": "Google",
+      "aliases": [
+        "tpu",
+        "google tpu",
+        "alphabet",
+        "tensor"
+      ],
+      "prior": 0.0044
+    },
+    {
+      "canonical": "MediaTek",
+      "aliases": [
+        "dimensity"
+      ],
+      "prior": 0.0044
+    },
+    {
+      "canonical": "Amazon",
+      "aliases": [
+        "aws",
+        "annapurna labs",
+        "graviton",
+        "annapurna",
+        "trainium"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Microsoft",
+      "aliases": [
+        "maia",
+        "cobalt",
+        "azure cobalt"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Meta",
+      "aliases": [
+        "mtia",
+        "facebook"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Tesla",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "OpenAI",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Huawei",
+      "aliases": [
+        "hisilicon",
+        "kirin"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Oracle",
+      "aliases": [
+        "sparc"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Sun Microsystems",
+      "aliases": [
+        "sun"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Hewlett-Packard",
+      "aliases": [
+        "hp",
+        "pa risc"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Digital Equipment Corporation",
+      "aliases": [
+        "dec",
+        "digital equipment",
+        "digital"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Fujitsu",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "NEC",
+      "aliases": [
+        "nec corporation"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Hitachi",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Toshiba",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Kioxia",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "SK Hynix",
+      "aliases": [
+        "hynix",
+        "sk hynix inc",
+        "hyundai electronics"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Western Digital",
+      "aliases": [
+        "wd"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "SanDisk",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Seagate",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Sony",
+      "aliases": [
+        "sony semiconductor"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Panasonic",
+      "aliases": [
+        "matsushita"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Sharp",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Sanyo",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Mitsubishi",
+      "aliases": [
+        "mitsubishi electric"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Rohm",
+      "aliases": [
+        "rohm semiconductor"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Renesas",
+      "aliases": [
+        "renesas electronics"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Elpida",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Rapidus",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Socionext",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Seiko Epson",
+      "aliases": [
+        "epson",
+        "seiko"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "STMicroelectronics",
+      "aliases": [
+        "st",
+        "stmicro",
+        "stm",
+        "stm32"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "SGS-Thomson",
+      "aliases": [
+        "sgs",
+        "thomson"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "NXP",
+      "aliases": [
+        "nxp semiconductors"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Philips",
+      "aliases": [
+        "philips semiconductors"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Freescale",
+      "aliases": [
+        "freescale semiconductor"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Motorola",
+      "aliases": [
+        "motorola semiconductor"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Infineon",
+      "aliases": [
+        "infineon technologies"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Siemens",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Qimonda",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Bosch",
+      "aliases": [
+        "robert bosch"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Nexperia",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "ams Osram",
+      "aliases": [
+        "ams",
+        "osram"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "X-FAB",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Nordic Semiconductor",
+      "aliases": [
+        "nordic"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Dialog Semiconductor",
+      "aliases": [
+        "dialog"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Imagination Technologies",
+      "aliases": [
+        "imagination",
+        "powervr"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Graphcore",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "XMOS",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Inmos",
+      "aliases": [
+        "transputer"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Acorn",
+      "aliases": [
+        "acorn computers"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Ferranti",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Plessey",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Mullard",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Pragmatic",
+      "aliases": [
+        "pragmatic semiconductor"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Alphawave",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "GlobalFoundries",
+      "aliases": [
+        "globalfoundaries",
+        "gf"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "UMC",
+      "aliases": [
+        "united microelectronics",
+        "united microelectronics corporation"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "SMIC",
+      "aliases": [
+        "semiconductor manufacturing international"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Hua Hong",
+      "aliases": [
+        "hua hong semiconductor",
+        "hhgrace"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "PSMC",
+      "aliases": [
+        "powerchip"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Vanguard International Semiconductor",
+      "aliases": [
+        "vis",
+        "vanguard"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Tower Semiconductor",
+      "aliases": [
+        "tower",
+        "towerjazz"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "SkyWater",
+      "aliases": [
+        "skywater technology"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Nanya",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Winbond",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Macronix",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Realtek",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "VIA Technologies",
+      "aliases": [
+        "via"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Novatek",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Silicon Motion",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Phison",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "ASPEED",
+      "aliases": [
+        "aspeed technology"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Himax",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "ELAN",
+      "aliases": [
+        "elan microelectronics"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Nuvoton",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Holtek",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "SiS",
+      "aliases": [
+        "silicon integrated systems"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "ULi",
+      "aliases": [
+        "ali corporation",
+        "acer laboratories"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "ASMedia",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Rockchip",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Allwinner",
+      "aliases": [
+        "allwinner technology"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Amlogic",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Unisoc",
+      "aliases": [
+        "spreadtrum"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Loongson",
+      "aliases": [
+        "godson"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Zhaoxin",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Hygon",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Phytium",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "YMTC",
+      "aliases": [
+        "yangtze memory",
+        "yangtze memory technologies"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "CXMT",
+      "aliases": [
+        "changxin memory",
+        "changxin"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Cambricon",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Biren",
+      "aliases": [
+        "biren technology"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Moore Threads",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Horizon Robotics",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "MetaX",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Enflame",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Iluvatar CoreX",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Kunlunxin",
+      "aliases": [
+        "baidu",
+        "kunlun"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "T-Head",
+      "aliases": [
+        "alibaba",
+        "pingtouge"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "GigaDevice",
+      "aliases": [
+        "gd32"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Espressif",
+      "aliases": [
+        "esp32",
+        "esp8266",
+        "espressif systems"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "WCH",
+      "aliases": [
+        "nanjing qinheng",
+        "qinheng"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Goodix",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Will Semiconductor",
+      "aliases": [
+        "omnivision",
+        "willsemi"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Bitmain",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Canaan",
+      "aliases": [
+        "canaan creative",
+        "kendryte"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "MicroBT",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Xiaomi",
+      "aliases": [
+        "xring"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Oppo",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "SiFive",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Marvell",
+      "aliases": [
+        "marvell technology"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Cavium",
+      "aliases": [
+        "thunderx"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Inphi",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Analog Devices",
+      "aliases": [
+        "adi",
+        "analog"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Maxim Integrated",
+      "aliases": [
+        "maxim"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Linear Technology",
+      "aliases": [
+        "linear tech"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Microchip",
+      "aliases": [
+        "microchip technology",
+        "pic"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Atmel",
+      "aliases": [
+        "avr"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Microsemi",
+      "aliases": [
+        "actel"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Lattice",
+      "aliases": [
+        "lattice semiconductor"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Xilinx",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Altera",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Achronix",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Efinix",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Gowin",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "QuickLogic",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Cypress",
+      "aliases": [
+        "cypress semiconductor"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Spansion",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Silicon Labs",
+      "aliases": [
+        "silicon laboratories"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "onsemi",
+      "aliases": [
+        "on semiconductor"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Skyworks",
+      "aliases": [
+        "skyworks solutions"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Qorvo",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "RF Micro Devices",
+      "aliases": [
+        "rfmd"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "TriQuint",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Cirrus Logic",
+      "aliases": [
+        "cirrus"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Synaptics",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Semtech",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Ambarella",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Rambus",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Credo",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Astera Labs",
+      "aliases": [
+        "astera"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "MaxLinear",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Macom",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Monolithic Power Systems",
+      "aliases": [
+        "mps",
+        "monolithic power"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Power Integrations",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Vishay",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Diodes Incorporated",
+      "aliases": [
+        "diodes"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Wolfspeed",
+      "aliases": [
+        "cree"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Navitas",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "IDT",
+      "aliases": [
+        "integrated device technology"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "LSI",
+      "aliases": [
+        "lsi logic"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Agere",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Lucent",
+      "aliases": [
+        "lucent technologies"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "AT&T",
+      "aliases": [
+        "bell labs",
+        "western electric"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Conexant",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Rockwell",
+      "aliases": [
+        "rockwell semiconductor"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "National Semiconductor",
+      "aliases": [
+        "national",
+        "natsemi"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Fairchild",
+      "aliases": [
+        "fairchild semiconductor"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Shockley Semiconductor",
+      "aliases": [
+        "shockley"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Signetics",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Intersil",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Harris",
+      "aliases": [
+        "harris semiconductor"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "RCA",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Raytheon",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Hughes",
+      "aliases": [
+        "hughes aircraft"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "BAE Systems",
+      "aliases": [
+        "bae"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Honeywell",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Zilog",
+      "aliases": [
+        "z80"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "MOS Technology",
+      "aliases": [
+        "mos",
+        "commodore",
+        "commodore semiconductor group",
+        "6502",
+        "csg"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Western Design Center",
+      "aliases": [
+        "wdc"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Mostek",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Cyrix",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Transmeta",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "NexGen",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Centaur Technology",
+      "aliases": [
+        "centaur",
+        "idt centaur"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Rise Technology",
+      "aliases": [
+        "rise"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Chips and Technologies",
+      "aliases": [
+        "chips technologies"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "MIPS",
+      "aliases": [
+        "mips technologies",
+        "mips computer systems"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Silicon Graphics",
+      "aliases": [
+        "sgi"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Cray",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "P.A. Semi",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Intergraph",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Weitek",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "ATI",
+      "aliases": [
+        "ati technologies"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "3dfx",
+      "aliases": [
+        "3dfx interactive",
+        "voodoo"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "S3 Graphics",
+      "aliases": [
+        "s3"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Matrox",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Number Nine",
+      "aliases": [
+        "number 9"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Tseng Labs",
+      "aliases": [
+        "tseng"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Trident",
+      "aliases": [
+        "trident microsystems"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Rendition",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "NeoMagic",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Ageia",
+      "aliases": [
+        "physx"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Creative",
+      "aliases": [
+        "creative labs",
+        "e mu",
+        "ensoniq",
+        "creative technology"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Yamaha",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "ESS",
+      "aliases": [
+        "ess technology"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Ricoh",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Oki",
+      "aliases": [
+        "oki electric"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Nintendo",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Sega",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Cerebras",
+      "aliases": [
+        "cerebras systems"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Groq",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "SambaNova",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Tenstorrent",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Etched",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "d-Matrix",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Hailo",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Mythic",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Habana",
+      "aliases": [
+        "habana labs",
+        "gaudi"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Nervana",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Movidius",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Mobileye",
+      "aliases": [
+        "mobile eye"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Lightmatter",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Lightelligence",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Celestial AI",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Ayar Labs",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Rebellions",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "FuriosaAI",
+      "aliases": [
+        "furiosa"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Sapeon",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "DeepX",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Kneron",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Axelera",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "SiPearl",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Blaize",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Syntiant",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "GreenWaves",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Esperanto",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Untether AI",
+      "aliases": [
+        "untether"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "MatX",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Rivos",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Ventana",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Condor Computing",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Andes",
+      "aliases": [
+        "andes technology"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Akeana",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Codasip",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Ampere",
+      "aliases": [
+        "ampere computing"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Nuvia",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Calxeda",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Applied Micro",
+      "aliases": [
+        "amcc"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Fungible",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Pensando",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Mellanox",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Netronome",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Barefoot Networks",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Innovium",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Tilera",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "EZchip",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Ceva",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "ISSI",
+      "aliases": [
+        "integrated silicon solution"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Alliance Semiconductor",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Everspin",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Crossbar",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Raspberry Pi",
+      "aliases": [
+        "rp2040",
+        "raspberry pi ltd",
+        "rp2350"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Parallax",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Adapteva",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "D-Wave",
+      "aliases": [
+        "d wave systems"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Rigetti",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "IonQ",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "PsiQuantum",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Ericsson",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Nokia",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Cisco",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Tata Electronics",
+      "aliases": [
+        "tata"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Mindgrove",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "SCL",
+      "aliases": [
+        "semi conductor laboratory"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Mikron",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Baikal Electronics",
+      "aliases": [
+        "baikal"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "MCST",
+      "aliases": [
+        "elbrus"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Angstrem",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "VEB Mikroelektronik",
+      "aliases": [
+        "zmd",
+        "robotron",
+        "kombinat mikroelektronik"
+      ],
+      "prior": 0.0004
+    }
+  ],
+  "pearl": "Zilog",
+  "sources": [
+    "Wikipedia: List of semiconductor fabrication plants",
+    "Wikipedia: Semiconductor industry"
+  ],
+  "funFact": "AMD and Intel were both founded by people who left Fairchild Semiconductor.",
+  "track": "tech"
+}

@@ -1,0 +1,499 @@
+{
+  "id": "swe-0106",
+  "text": "Name a DNS record type",
+  "category": "networking",
+  "difficulty": "medium",
+  "answerKind": "dns-record",
+  "validationRules": "A DNS resource record type or query pseudo-type registered with IANA (A, MX, SRV, DNSKEY, AXFR), current or obsolete. Provider-only pseudo-records (ALIAS, ANAME) and generic words (record, zone) do not count.",
+  "forbidden": [
+    "dns",
+    "record",
+    "zone",
+    "domain"
+  ],
+  "seedAnswers": [
+    {
+      "canonical": "A",
+      "aliases": [
+        "address record",
+        "IPv4 address record",
+        "A record"
+      ],
+      "prior": 0.2
+    },
+    {
+      "canonical": "CNAME",
+      "aliases": [
+        "canonical name",
+        "CNAME record"
+      ],
+      "prior": 0.16
+    },
+    {
+      "canonical": "MX",
+      "aliases": [
+        "mail exchange",
+        "mail exchanger",
+        "MX record"
+      ],
+      "prior": 0.1
+    },
+    {
+      "canonical": "AAAA",
+      "aliases": [
+        "quad A",
+        "IPv6 address record",
+        "AAAA record"
+      ],
+      "prior": 0.09
+    },
+    {
+      "canonical": "TXT",
+      "aliases": [
+        "text record",
+        "TXT record"
+      ],
+      "prior": 0.08
+    },
+    {
+      "canonical": "NS",
+      "aliases": [
+        "name server",
+        "NS record"
+      ],
+      "prior": 0.05
+    },
+    {
+      "canonical": "SOA",
+      "aliases": [
+        "start of authority",
+        "SOA record"
+      ],
+      "prior": 0.03
+    },
+    {
+      "canonical": "PTR",
+      "aliases": [
+        "pointer",
+        "pointer record",
+        "reverse DNS record",
+        "PTR record"
+      ],
+      "prior": 0.03
+    },
+    {
+      "canonical": "SRV",
+      "aliases": [
+        "service record",
+        "service locator",
+        "SRV record"
+      ],
+      "prior": 0.025
+    },
+    {
+      "canonical": "CAA",
+      "aliases": [
+        "certification authority authorization",
+        "CAA record"
+      ],
+      "prior": 0.01
+    },
+    {
+      "canonical": "SPF",
+      "aliases": [
+        "sender policy framework",
+        "SPF record"
+      ],
+      "prior": 0.008
+    },
+    {
+      "canonical": "DNSKEY",
+      "aliases": [
+        "DNSKEY record"
+      ],
+      "prior": 0.004
+    },
+    {
+      "canonical": "DS",
+      "aliases": [
+        "delegation signer",
+        "DS record"
+      ],
+      "prior": 0.003
+    },
+    {
+      "canonical": "HTTPS",
+      "aliases": [
+        "HTTPS record"
+      ],
+      "prior": 0.003
+    },
+    {
+      "canonical": "RRSIG",
+      "aliases": [
+        "RRSIG record"
+      ],
+      "prior": 0.0017
+    },
+    {
+      "canonical": "NSEC",
+      "aliases": [
+        "NSEC record"
+      ],
+      "prior": 0.0017
+    },
+    {
+      "canonical": "NSEC3",
+      "aliases": [
+        "NSEC3 record"
+      ],
+      "prior": 0.0017
+    },
+    {
+      "canonical": "NSEC3PARAM",
+      "aliases": [
+        "NSEC3PARAM record"
+      ],
+      "prior": 0.0017
+    },
+    {
+      "canonical": "CDS",
+      "aliases": [
+        "CDS record"
+      ],
+      "prior": 0.0017
+    },
+    {
+      "canonical": "CDNSKEY",
+      "aliases": [
+        "CDNSKEY record"
+      ],
+      "prior": 0.0017
+    },
+    {
+      "canonical": "TLSA",
+      "aliases": [
+        "DANE",
+        "TLSA record"
+      ],
+      "prior": 0.0017
+    },
+    {
+      "canonical": "SSHFP",
+      "aliases": [
+        "SSHFP record"
+      ],
+      "prior": 0.0017
+    },
+    {
+      "canonical": "NAPTR",
+      "aliases": [
+        "NAPTR record"
+      ],
+      "prior": 0.0017
+    },
+    {
+      "canonical": "HINFO",
+      "aliases": [
+        "host information",
+        "HINFO record"
+      ],
+      "prior": 0.0017
+    },
+    {
+      "canonical": "LOC",
+      "aliases": [
+        "location",
+        "LOC record"
+      ],
+      "prior": 0.0017
+    },
+    {
+      "canonical": "DNAME",
+      "aliases": [
+        "DNAME record"
+      ],
+      "prior": 0.0017
+    },
+    {
+      "canonical": "SVCB",
+      "aliases": [
+        "service binding",
+        "SVCB record"
+      ],
+      "prior": 0.0017
+    },
+    {
+      "canonical": "CERT",
+      "aliases": [
+        "CERT record"
+      ],
+      "prior": 0.0017
+    },
+    {
+      "canonical": "DHCID",
+      "aliases": [
+        "DHCID record"
+      ],
+      "prior": 0.0017
+    },
+    {
+      "canonical": "IPSECKEY",
+      "aliases": [
+        "IPSECKEY record"
+      ],
+      "prior": 0.0017
+    },
+    {
+      "canonical": "KEY",
+      "aliases": [
+        "KEY record"
+      ],
+      "prior": 0.0017
+    },
+    {
+      "canonical": "SIG",
+      "aliases": [
+        "SIG record"
+      ],
+      "prior": 0.0017
+    },
+    {
+      "canonical": "NXT",
+      "aliases": [
+        "NXT record"
+      ],
+      "prior": 0.0017
+    },
+    {
+      "canonical": "AFSDB",
+      "aliases": [
+        "AFSDB record"
+      ],
+      "prior": 0.0017
+    },
+    {
+      "canonical": "RP",
+      "aliases": [
+        "responsible person",
+        "RP record"
+      ],
+      "prior": 0.0017
+    },
+    {
+      "canonical": "URI",
+      "aliases": [
+        "URI record"
+      ],
+      "prior": 0.0017
+    },
+    {
+      "canonical": "OPENPGPKEY",
+      "aliases": [
+        "OPENPGPKEY record"
+      ],
+      "prior": 0.0017
+    },
+    {
+      "canonical": "SMIMEA",
+      "aliases": [
+        "SMIMEA record"
+      ],
+      "prior": 0.0017
+    },
+    {
+      "canonical": "ZONEMD",
+      "aliases": [
+        "ZONEMD record"
+      ],
+      "prior": 0.0017
+    },
+    {
+      "canonical": "CSYNC",
+      "aliases": [
+        "CSYNC record"
+      ],
+      "prior": 0.0017
+    },
+    {
+      "canonical": "TKEY",
+      "aliases": [
+        "TKEY record"
+      ],
+      "prior": 0.0017
+    },
+    {
+      "canonical": "TSIG",
+      "aliases": [
+        "TSIG record"
+      ],
+      "prior": 0.0017
+    },
+    {
+      "canonical": "AXFR",
+      "aliases": [
+        "zone transfer",
+        "AXFR record"
+      ],
+      "prior": 0.0017
+    },
+    {
+      "canonical": "IXFR",
+      "aliases": [
+        "incremental zone transfer",
+        "IXFR record"
+      ],
+      "prior": 0.0017
+    },
+    {
+      "canonical": "OPT",
+      "aliases": [
+        "EDNS",
+        "OPT record"
+      ],
+      "prior": 0.0017
+    },
+    {
+      "canonical": "ANY",
+      "aliases": [
+        "ANY record"
+      ],
+      "prior": 0.0017
+    },
+    {
+      "canonical": "A6",
+      "aliases": [
+        "A6 record"
+      ],
+      "prior": 0.0017
+    },
+    {
+      "canonical": "WKS",
+      "aliases": [
+        "well known services",
+        "WKS record"
+      ],
+      "prior": 0.0017
+    },
+    {
+      "canonical": "MB",
+      "aliases": [
+        "MB record"
+      ],
+      "prior": 0.0017
+    },
+    {
+      "canonical": "MG",
+      "aliases": [
+        "MG record"
+      ],
+      "prior": 0.0017
+    },
+    {
+      "canonical": "MR",
+      "aliases": [
+        "MR record"
+      ],
+      "prior": 0.0017
+    },
+    {
+      "canonical": "MINFO",
+      "aliases": [
+        "MINFO record"
+      ],
+      "prior": 0.0017
+    },
+    {
+      "canonical": "NULL",
+      "aliases": [
+        "NULL record"
+      ],
+      "prior": 0.0017
+    },
+    {
+      "canonical": "X25",
+      "aliases": [
+        "X25 record"
+      ],
+      "prior": 0.0017
+    },
+    {
+      "canonical": "ISDN",
+      "aliases": [
+        "ISDN record"
+      ],
+      "prior": 0.0017
+    },
+    {
+      "canonical": "RT",
+      "aliases": [
+        "RT record"
+      ],
+      "prior": 0.0017
+    },
+    {
+      "canonical": "NSAP",
+      "aliases": [
+        "NSAP record"
+      ],
+      "prior": 0.0017
+    },
+    {
+      "canonical": "MD",
+      "aliases": [
+        "MD record"
+      ],
+      "prior": 0.0017
+    },
+    {
+      "canonical": "MF",
+      "aliases": [
+        "MF record"
+      ],
+      "prior": 0.0017
+    },
+    {
+      "canonical": "APL",
+      "aliases": [
+        "APL record"
+      ],
+      "prior": 0.0017
+    },
+    {
+      "canonical": "HIP",
+      "aliases": [
+        "HIP record"
+      ],
+      "prior": 0.0017
+    },
+    {
+      "canonical": "KX",
+      "aliases": [
+        "KX record"
+      ],
+      "prior": 0.0017
+    },
+    {
+      "canonical": "EUI48",
+      "aliases": [
+        "EUI48 record"
+      ],
+      "prior": 0.0017
+    },
+    {
+      "canonical": "EUI64",
+      "aliases": [
+        "EUI64 record"
+      ],
+      "prior": 0.0017
+    }
+  ],
+  "pearl": "LOC",
+  "sources": [
+    "IANA: DNS Parameters, Resource Record (RR) TYPEs",
+    "RFC 1035",
+    "RFC 1876"
+  ],
+  "funFact": "LOC records, from RFC 1876, store a host's latitude, longitude and altitude in DNS.",
+  "retired": true
+}

@@ -1,0 +1,1126 @@
+{
+  "id": "swe-0193",
+  "text": "Name a CSS pseudo-class or pseudo-element",
+  "category": "web",
+  "difficulty": "hard",
+  "answerKind": "css-selector",
+  "validationRules": "A pseudo-class or pseudo-element from a CSS specification, or a vendor-prefixed one shipped by a browser. Colons and arguments are optional. Properties, at-rules and combinators do not count.",
+  "forbidden": [
+    "css",
+    "pseudo-class",
+    "pseudo-element",
+    "pseudo",
+    "selector",
+    "class",
+    "id"
+  ],
+  "seedAnswers": [
+    {
+      "canonical": ":hover",
+      "aliases": [
+        "on hover",
+        "a:hover"
+      ],
+      "prior": 0.2161
+    },
+    {
+      "canonical": "::before",
+      "aliases": [],
+      "prior": 0.1171
+    },
+    {
+      "canonical": "::after",
+      "aliases": [],
+      "prior": 0.09
+    },
+    {
+      "canonical": ":nth-child()",
+      "aliases": [
+        ":nth-child(n)",
+        "nth child of",
+        "nth-child(odd)",
+        "nth-child(even)",
+        "nth-child(2)",
+        "nth-child(2n)",
+        "nth child 1"
+      ],
+      "prior": 0.072
+    },
+    {
+      "canonical": ":focus",
+      "aliases": [
+        "focused"
+      ],
+      "prior": 0.0541
+    },
+    {
+      "canonical": ":active",
+      "aliases": [],
+      "prior": 0.045
+    },
+    {
+      "canonical": ":first-child",
+      "aliases": [],
+      "prior": 0.036
+    },
+    {
+      "canonical": ":last-child",
+      "aliases": [],
+      "prior": 0.0225
+    },
+    {
+      "canonical": ":visited",
+      "aliases": [],
+      "prior": 0.0225
+    },
+    {
+      "canonical": ":not()",
+      "aliases": [],
+      "prior": 0.018
+    },
+    {
+      "canonical": ":has()",
+      "aliases": [],
+      "prior": 0.0162
+    },
+    {
+      "canonical": ":root",
+      "aliases": [],
+      "prior": 0.0135
+    },
+    {
+      "canonical": "::placeholder",
+      "aliases": [],
+      "prior": 0.0108
+    },
+    {
+      "canonical": ":checked",
+      "aliases": [],
+      "prior": 0.009
+    },
+    {
+      "canonical": ":disabled",
+      "aliases": [],
+      "prior": 0.009
+    },
+    {
+      "canonical": "::selection",
+      "aliases": [],
+      "prior": 0.0072
+    },
+    {
+      "canonical": ":focus-visible",
+      "aliases": [],
+      "prior": 0.0063
+    },
+    {
+      "canonical": ":focus-within",
+      "aliases": [],
+      "prior": 0.0054
+    },
+    {
+      "canonical": "::first-letter",
+      "aliases": [],
+      "prior": 0.0063
+    },
+    {
+      "canonical": "::first-line",
+      "aliases": [],
+      "prior": 0.0054
+    },
+    {
+      "canonical": ":link",
+      "aliases": [],
+      "prior": 0.0054
+    },
+    {
+      "canonical": ":is()",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": ":where()",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": ":nth-of-type()",
+      "aliases": [
+        "nth-of-type(n)",
+        "nth-of-type(2)"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": ":nth-last-child()",
+      "aliases": [
+        "nth-last-child(n)"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": ":nth-last-of-type()",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": ":nth-col()",
+      "aliases": [
+        "nth-column"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": ":nth-last-col()",
+      "aliases": [
+        "nth-last-column"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": ":first-of-type",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": ":last-of-type",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": ":only-child",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": ":only-of-type",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": ":empty",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": ":enabled",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": ":required",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": ":optional",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": ":valid",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": ":invalid",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": ":user-valid",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": ":user-invalid",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": ":in-range",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": ":out-of-range",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": ":read-only",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": ":read-write",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": ":default",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": ":indeterminate",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": ":placeholder-shown",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": ":autofill",
+      "aliases": [
+        ":-webkit-autofill"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": ":blank",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": ":target",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": ":target-within",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": ":target-current",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": ":target-before",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": ":target-after",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": ":any-link",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": ":local-link",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": ":scope",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": ":lang()",
+      "aliases": [
+        "lang(en)"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": ":dir()",
+      "aliases": [
+        "dir(rtl)",
+        "dir(ltr)"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": ":host",
+      "aliases": [
+        ":host(selector)",
+        "host function"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": ":host-context()",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": ":has-slotted",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": ":state()",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": ":defined",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": ":fullscreen",
+      "aliases": [
+        ":-webkit-full-screen",
+        ":-moz-full-screen"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": ":modal",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": ":open",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": ":popover-open",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": ":picture-in-picture",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": ":playing",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": ":paused",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": ":seeking",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": ":buffering",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": ":stalled",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": ":muted",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": ":volume-locked",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": ":current",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": ":past",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": ":future",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": ":heading",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": ":active-view-transition",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": ":active-view-transition-type()",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": ":interest-source",
+      "aliases": [
+        ":interest-invoker"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": ":interest-target",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": ":first",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": ":left",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": ":right",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": ":matches()",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": ":-webkit-any()",
+      "aliases": [
+        "any",
+        "moz-any"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": ":xr-overlay",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "::marker",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "::backdrop",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "::cue",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "::cue-region",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "::part()",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "::slotted()",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "::file-selector-button",
+      "aliases": [
+        "::-webkit-file-upload-button",
+        "file selector"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "::spelling-error",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "::grammar-error",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "::target-text",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "::highlight()",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "::search-text",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "::details-content",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "::checkmark",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "::picker()",
+      "aliases": [
+        "picker(select)"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "::picker-icon",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "::scroll-marker",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "::scroll-marker-group",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "::scroll-button()",
+      "aliases": [
+        "scroll-button(left)"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "::column",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "::view-transition",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "::view-transition-group()",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "::view-transition-group-children()",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "::view-transition-image-pair()",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "::view-transition-old()",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "::view-transition-new()",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "::slider-thumb",
+      "aliases": [
+        "::-webkit-slider-thumb",
+        "::-moz-range-thumb",
+        "range thumb"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "::slider-track",
+      "aliases": [
+        "::-webkit-slider-runnable-track",
+        "::-moz-range-track",
+        "slider-runnable-track",
+        "range track"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "::slider-fill",
+      "aliases": [
+        "::-moz-range-progress",
+        "range-progress"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "::color-swatch",
+      "aliases": [
+        "::-webkit-color-swatch",
+        "::-moz-color-swatch"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "::prefix",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "::postfix",
+      "aliases": [
+        "suffix"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "::content",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "::shadow",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "::-webkit-scrollbar",
+      "aliases": [
+        "scrollbar"
+      ],
+      "prior": 0.0054
+    },
+    {
+      "canonical": "::-webkit-scrollbar-thumb",
+      "aliases": [
+        "scrollbar-thumb"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "::-webkit-scrollbar-track",
+      "aliases": [
+        "scrollbar-track"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "::-webkit-scrollbar-track-piece",
+      "aliases": [
+        "scrollbar-track-piece"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "::-webkit-scrollbar-button",
+      "aliases": [
+        "scrollbar-button"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "::-webkit-scrollbar-corner",
+      "aliases": [
+        "scrollbar-corner"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "::-webkit-resizer",
+      "aliases": [
+        "resizer"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "::-webkit-input-placeholder",
+      "aliases": [
+        "::-moz-placeholder",
+        ":-ms-input-placeholder",
+        "input-placeholder"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "::-webkit-inner-spin-button",
+      "aliases": [
+        "inner-spin-button"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "::-webkit-outer-spin-button",
+      "aliases": [
+        "outer-spin-button"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "::-webkit-search-cancel-button",
+      "aliases": [
+        "search-cancel-button"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "::-webkit-search-results-button",
+      "aliases": [
+        "search-results-button"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "::-webkit-search-decoration",
+      "aliases": [
+        "search-decoration"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "::-webkit-calendar-picker-indicator",
+      "aliases": [
+        "calendar-picker-indicator"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "::-webkit-details-marker",
+      "aliases": [
+        "details-marker"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "::-webkit-progress-bar",
+      "aliases": [
+        "progress-bar",
+        "::-moz-progress-bar"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "::-webkit-progress-value",
+      "aliases": [
+        "progress-value"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "::-webkit-progress-inner-element",
+      "aliases": [
+        "progress-inner-element"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "::-webkit-meter-bar",
+      "aliases": [
+        "meter-bar"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "::-webkit-meter-optimum-value",
+      "aliases": [
+        "meter-optimum-value"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "::-webkit-meter-suboptimum-value",
+      "aliases": [
+        "meter-suboptimum-value"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "::-webkit-meter-even-less-good-value",
+      "aliases": [
+        "meter-even-less-good-value"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "::-webkit-meter-inner-element",
+      "aliases": [
+        "meter-inner-element"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "::-webkit-color-swatch-wrapper",
+      "aliases": [
+        "color-swatch-wrapper"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "::-webkit-datetime-edit",
+      "aliases": [
+        "datetime-edit"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "::-webkit-datetime-edit-fields-wrapper",
+      "aliases": [
+        "datetime-edit-fields-wrapper"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "::-webkit-date-and-time-value",
+      "aliases": [
+        "date-and-time-value"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "::-webkit-clear-button",
+      "aliases": [
+        "clear-button",
+        "::-ms-clear"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "::-ms-reveal",
+      "aliases": [
+        "reveal"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "::-ms-expand",
+      "aliases": [
+        "expand"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "::-ms-check",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "::-ms-value",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "::-ms-track",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "::-ms-thumb",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "::-ms-tooltip",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "::-ms-fill",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "::-ms-fill-lower",
+      "aliases": [
+        "fill-lower"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "::-ms-fill-upper",
+      "aliases": [
+        "fill-upper"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "::-ms-browse",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "::-moz-focus-inner",
+      "aliases": [
+        "focus-inner"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "::-moz-focus-outer",
+      "aliases": [
+        "focus-outer"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "::-moz-list-bullet",
+      "aliases": [
+        "list-bullet"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "::-moz-list-number",
+      "aliases": [
+        "list-number"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "::-webkit-media-controls",
+      "aliases": [
+        "media-controls"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": ":-moz-focusring",
+      "aliases": [
+        "focusring"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": ":-moz-ui-invalid",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": ":-moz-ui-valid",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": ":-moz-broken",
+      "aliases": [
+        "broken"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": ":-moz-loading",
+      "aliases": [
+        "loading"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": ":-moz-drag-over",
+      "aliases": [
+        "drag-over"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": ":-moz-first-node",
+      "aliases": [
+        "first-node"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": ":-moz-last-node",
+      "aliases": [
+        "last-node"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": ":-moz-only-whitespace",
+      "aliases": [
+        "only-whitespace"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": ":-moz-window-inactive",
+      "aliases": [
+        "window-inactive"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": ":horizontal",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": ":vertical",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": ":increment",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": ":decrement",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": ":single-button",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": ":double-button",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": ":no-button",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": ":corner-present",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": ":start",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": ":end",
+      "aliases": [],
+      "prior": 0.0005
+    }
+  ],
+  "pearl": "::grammar-error",
+  "sources": [
+    "MDN: Pseudo-classes",
+    "MDN: Pseudo-elements",
+    "W3C Selectors Level 4",
+    "W3C CSS Pseudo-Elements Level 4"
+  ],
+  "funFact": "The double colon for pseudo-elements arrived with CSS3; CSS1 and CSS2 used a single colon for both kinds.",
+  "retired": true
+}

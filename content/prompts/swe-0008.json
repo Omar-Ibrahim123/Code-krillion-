@@ -1,0 +1,1015 @@
+{
+  "id": "swe-0008",
+  "text": "Name a CSS property",
+  "category": "web",
+  "difficulty": "medium",
+  "answerKind": "css-property",
+  "validationRules": "A property defined in a CSS specification or widely supported by browsers (including logical and shorthand properties). Values, selectors, units and at-rules do not count.",
+  "forbidden": [
+    "css",
+    "property",
+    "style",
+    "css property"
+  ],
+  "seedAnswers": [
+    {
+      "canonical": "color",
+      "aliases": [],
+      "prior": 0.1308
+    },
+    {
+      "canonical": "background",
+      "aliases": [],
+      "prior": 0.0409
+    },
+    {
+      "canonical": "background-color",
+      "aliases": [],
+      "prior": 0.0572
+    },
+    {
+      "canonical": "background-image",
+      "aliases": [],
+      "prior": 0.0041
+    },
+    {
+      "canonical": "background-position",
+      "aliases": [],
+      "prior": 0.0016
+    },
+    {
+      "canonical": "background-size",
+      "aliases": [],
+      "prior": 0.0025
+    },
+    {
+      "canonical": "background-repeat",
+      "aliases": [],
+      "prior": 0.001
+    },
+    {
+      "canonical": "background-attachment",
+      "aliases": [],
+      "prior": 0.001
+    },
+    {
+      "canonical": "background-clip",
+      "aliases": [],
+      "prior": 0.001
+    },
+    {
+      "canonical": "background-origin",
+      "aliases": [],
+      "prior": 0.001
+    },
+    {
+      "canonical": "background-blend-mode",
+      "aliases": [],
+      "prior": 0.001
+    },
+    {
+      "canonical": "border",
+      "aliases": [],
+      "prior": 0.0327
+    },
+    {
+      "canonical": "border-top",
+      "aliases": [],
+      "prior": 0.0016
+    },
+    {
+      "canonical": "border-right",
+      "aliases": [],
+      "prior": 0.001
+    },
+    {
+      "canonical": "border-bottom",
+      "aliases": [],
+      "prior": 0.0025
+    },
+    {
+      "canonical": "border-left",
+      "aliases": [],
+      "prior": 0.001
+    },
+    {
+      "canonical": "border-width",
+      "aliases": [],
+      "prior": 0.0016
+    },
+    {
+      "canonical": "border-style",
+      "aliases": [],
+      "prior": 0.001
+    },
+    {
+      "canonical": "border-color",
+      "aliases": [],
+      "prior": 0.0016
+    },
+    {
+      "canonical": "border-radius",
+      "aliases": [],
+      "prior": 0.0245
+    },
+    {
+      "canonical": "border-collapse",
+      "aliases": [],
+      "prior": 0.001
+    },
+    {
+      "canonical": "border-spacing",
+      "aliases": [],
+      "prior": 0.001
+    },
+    {
+      "canonical": "border-image",
+      "aliases": [],
+      "prior": 0.001
+    },
+    {
+      "canonical": "outline",
+      "aliases": [],
+      "prior": 0.0025
+    },
+    {
+      "canonical": "outline-offset",
+      "aliases": [],
+      "prior": 0.001
+    },
+    {
+      "canonical": "margin",
+      "aliases": [],
+      "prior": 0.0572
+    },
+    {
+      "canonical": "margin-top",
+      "aliases": [],
+      "prior": 0.0049
+    },
+    {
+      "canonical": "margin-right",
+      "aliases": [],
+      "prior": 0.001
+    },
+    {
+      "canonical": "margin-bottom",
+      "aliases": [],
+      "prior": 0.0025
+    },
+    {
+      "canonical": "margin-left",
+      "aliases": [],
+      "prior": 0.0025
+    },
+    {
+      "canonical": "padding",
+      "aliases": [],
+      "prior": 0.049
+    },
+    {
+      "canonical": "padding-top",
+      "aliases": [],
+      "prior": 0.0016
+    },
+    {
+      "canonical": "padding-right",
+      "aliases": [],
+      "prior": 0.001
+    },
+    {
+      "canonical": "padding-bottom",
+      "aliases": [],
+      "prior": 0.001
+    },
+    {
+      "canonical": "padding-left",
+      "aliases": [],
+      "prior": 0.0016
+    },
+    {
+      "canonical": "width",
+      "aliases": [],
+      "prior": 0.0327
+    },
+    {
+      "canonical": "height",
+      "aliases": [],
+      "prior": 0.0204
+    },
+    {
+      "canonical": "min-width",
+      "aliases": [],
+      "prior": 0.0016
+    },
+    {
+      "canonical": "max-width",
+      "aliases": [],
+      "prior": 0.0033
+    },
+    {
+      "canonical": "min-height",
+      "aliases": [],
+      "prior": 0.001
+    },
+    {
+      "canonical": "max-height",
+      "aliases": [],
+      "prior": 0.001
+    },
+    {
+      "canonical": "display",
+      "aliases": [],
+      "prior": 0.0736
+    },
+    {
+      "canonical": "position",
+      "aliases": [],
+      "prior": 0.0163
+    },
+    {
+      "canonical": "top",
+      "aliases": [],
+      "prior": 0.0016
+    },
+    {
+      "canonical": "right",
+      "aliases": [],
+      "prior": 0.001
+    },
+    {
+      "canonical": "bottom",
+      "aliases": [],
+      "prior": 0.001
+    },
+    {
+      "canonical": "left",
+      "aliases": [],
+      "prior": 0.001
+    },
+    {
+      "canonical": "inset",
+      "aliases": [],
+      "prior": 0.001
+    },
+    {
+      "canonical": "z-index",
+      "aliases": [],
+      "prior": 0.0123
+    },
+    {
+      "canonical": "float",
+      "aliases": [],
+      "prior": 0.0065
+    },
+    {
+      "canonical": "clear",
+      "aliases": [],
+      "prior": 0.001
+    },
+    {
+      "canonical": "overflow",
+      "aliases": [],
+      "prior": 0.0033
+    },
+    {
+      "canonical": "overflow-x",
+      "aliases": [],
+      "prior": 0.001
+    },
+    {
+      "canonical": "overflow-y",
+      "aliases": [],
+      "prior": 0.001
+    },
+    {
+      "canonical": "visibility",
+      "aliases": [],
+      "prior": 0.0016
+    },
+    {
+      "canonical": "opacity",
+      "aliases": [],
+      "prior": 0.0049
+    },
+    {
+      "canonical": "box-sizing",
+      "aliases": [],
+      "prior": 0.0025
+    },
+    {
+      "canonical": "box-shadow",
+      "aliases": [],
+      "prior": 0.0041
+    },
+    {
+      "canonical": "font",
+      "aliases": [],
+      "prior": 0.0033
+    },
+    {
+      "canonical": "font-family",
+      "aliases": [],
+      "prior": 0.0082
+    },
+    {
+      "canonical": "font-size",
+      "aliases": [],
+      "prior": 0.0286
+    },
+    {
+      "canonical": "font-weight",
+      "aliases": [],
+      "prior": 0.0123
+    },
+    {
+      "canonical": "font-style",
+      "aliases": [],
+      "prior": 0.0016
+    },
+    {
+      "canonical": "font-variant",
+      "aliases": [],
+      "prior": 0.001
+    },
+    {
+      "canonical": "line-height",
+      "aliases": [],
+      "prior": 0.0033
+    },
+    {
+      "canonical": "letter-spacing",
+      "aliases": [],
+      "prior": 0.001
+    },
+    {
+      "canonical": "word-spacing",
+      "aliases": [],
+      "prior": 0.001
+    },
+    {
+      "canonical": "text-align",
+      "aliases": [],
+      "prior": 0.0163
+    },
+    {
+      "canonical": "text-decoration",
+      "aliases": [],
+      "prior": 0.0041
+    },
+    {
+      "canonical": "text-transform",
+      "aliases": [],
+      "prior": 0.001
+    },
+    {
+      "canonical": "text-indent",
+      "aliases": [],
+      "prior": 0.001
+    },
+    {
+      "canonical": "text-shadow",
+      "aliases": [],
+      "prior": 0.001
+    },
+    {
+      "canonical": "text-overflow",
+      "aliases": [],
+      "prior": 0.001
+    },
+    {
+      "canonical": "white-space",
+      "aliases": [],
+      "prior": 0.001
+    },
+    {
+      "canonical": "word-break",
+      "aliases": [],
+      "prior": 0.001
+    },
+    {
+      "canonical": "overflow-wrap",
+      "aliases": [
+        "word-wrap"
+      ],
+      "prior": 0.001
+    },
+    {
+      "canonical": "vertical-align",
+      "aliases": [],
+      "prior": 0.0016
+    },
+    {
+      "canonical": "direction",
+      "aliases": [],
+      "prior": 0.001
+    },
+    {
+      "canonical": "writing-mode",
+      "aliases": [],
+      "prior": 0.001
+    },
+    {
+      "canonical": "list-style",
+      "aliases": [],
+      "prior": 0.001
+    },
+    {
+      "canonical": "list-style-type",
+      "aliases": [],
+      "prior": 0.001
+    },
+    {
+      "canonical": "cursor",
+      "aliases": [],
+      "prior": 0.0033
+    },
+    {
+      "canonical": "pointer-events",
+      "aliases": [],
+      "prior": 0.001
+    },
+    {
+      "canonical": "user-select",
+      "aliases": [],
+      "prior": 0.001
+    },
+    {
+      "canonical": "content",
+      "aliases": [],
+      "prior": 0.001
+    },
+    {
+      "canonical": "quotes",
+      "aliases": [],
+      "prior": 0.001
+    },
+    {
+      "canonical": "counter-reset",
+      "aliases": [],
+      "prior": 0.001
+    },
+    {
+      "canonical": "counter-increment",
+      "aliases": [],
+      "prior": 0.001
+    },
+    {
+      "canonical": "flex",
+      "aliases": [],
+      "prior": 0.0098
+    },
+    {
+      "canonical": "flex-direction",
+      "aliases": [],
+      "prior": 0.0049
+    },
+    {
+      "canonical": "flex-wrap",
+      "aliases": [],
+      "prior": 0.001
+    },
+    {
+      "canonical": "flex-flow",
+      "aliases": [],
+      "prior": 0.001
+    },
+    {
+      "canonical": "flex-grow",
+      "aliases": [],
+      "prior": 0.001
+    },
+    {
+      "canonical": "flex-shrink",
+      "aliases": [],
+      "prior": 0.001
+    },
+    {
+      "canonical": "flex-basis",
+      "aliases": [],
+      "prior": 0.001
+    },
+    {
+      "canonical": "justify-content",
+      "aliases": [],
+      "prior": 0.0098
+    },
+    {
+      "canonical": "justify-items",
+      "aliases": [],
+      "prior": 0.001
+    },
+    {
+      "canonical": "justify-self",
+      "aliases": [],
+      "prior": 0.001
+    },
+    {
+      "canonical": "align-items",
+      "aliases": [],
+      "prior": 0.0065
+    },
+    {
+      "canonical": "align-content",
+      "aliases": [],
+      "prior": 0.001
+    },
+    {
+      "canonical": "align-self",
+      "aliases": [],
+      "prior": 0.001
+    },
+    {
+      "canonical": "order",
+      "aliases": [],
+      "prior": 0.001
+    },
+    {
+      "canonical": "gap",
+      "aliases": [
+        "grid-gap"
+      ],
+      "prior": 0.0025
+    },
+    {
+      "canonical": "row-gap",
+      "aliases": [
+        "grid-row-gap"
+      ],
+      "prior": 0.001
+    },
+    {
+      "canonical": "column-gap",
+      "aliases": [
+        "grid-column-gap"
+      ],
+      "prior": 0.001
+    },
+    {
+      "canonical": "grid",
+      "aliases": [],
+      "prior": 0.0016
+    },
+    {
+      "canonical": "grid-template",
+      "aliases": [],
+      "prior": 0.001
+    },
+    {
+      "canonical": "grid-template-columns",
+      "aliases": [],
+      "prior": 0.0025
+    },
+    {
+      "canonical": "grid-template-rows",
+      "aliases": [],
+      "prior": 0.001
+    },
+    {
+      "canonical": "grid-template-areas",
+      "aliases": [],
+      "prior": 0.001
+    },
+    {
+      "canonical": "grid-area",
+      "aliases": [],
+      "prior": 0.001
+    },
+    {
+      "canonical": "grid-column",
+      "aliases": [],
+      "prior": 0.001
+    },
+    {
+      "canonical": "grid-row",
+      "aliases": [],
+      "prior": 0.001
+    },
+    {
+      "canonical": "grid-auto-flow",
+      "aliases": [],
+      "prior": 0.001
+    },
+    {
+      "canonical": "grid-auto-columns",
+      "aliases": [],
+      "prior": 0.001
+    },
+    {
+      "canonical": "grid-auto-rows",
+      "aliases": [],
+      "prior": 0.001
+    },
+    {
+      "canonical": "place-items",
+      "aliases": [],
+      "prior": 0.001
+    },
+    {
+      "canonical": "place-content",
+      "aliases": [],
+      "prior": 0.001
+    },
+    {
+      "canonical": "place-self",
+      "aliases": [],
+      "prior": 0.001
+    },
+    {
+      "canonical": "transform",
+      "aliases": [],
+      "prior": 0.0033
+    },
+    {
+      "canonical": "transform-origin",
+      "aliases": [],
+      "prior": 0.001
+    },
+    {
+      "canonical": "transform-style",
+      "aliases": [],
+      "prior": 0.001
+    },
+    {
+      "canonical": "perspective",
+      "aliases": [],
+      "prior": 0.001
+    },
+    {
+      "canonical": "backface-visibility",
+      "aliases": [],
+      "prior": 0.001
+    },
+    {
+      "canonical": "transition",
+      "aliases": [],
+      "prior": 0.0041
+    },
+    {
+      "canonical": "transition-property",
+      "aliases": [],
+      "prior": 0.001
+    },
+    {
+      "canonical": "transition-duration",
+      "aliases": [],
+      "prior": 0.001
+    },
+    {
+      "canonical": "transition-timing-function",
+      "aliases": [],
+      "prior": 0.001
+    },
+    {
+      "canonical": "transition-delay",
+      "aliases": [],
+      "prior": 0.001
+    },
+    {
+      "canonical": "animation",
+      "aliases": [],
+      "prior": 0.0025
+    },
+    {
+      "canonical": "animation-name",
+      "aliases": [],
+      "prior": 0.001
+    },
+    {
+      "canonical": "animation-duration",
+      "aliases": [],
+      "prior": 0.001
+    },
+    {
+      "canonical": "animation-delay",
+      "aliases": [],
+      "prior": 0.001
+    },
+    {
+      "canonical": "animation-iteration-count",
+      "aliases": [],
+      "prior": 0.001
+    },
+    {
+      "canonical": "animation-fill-mode",
+      "aliases": [],
+      "prior": 0.001
+    },
+    {
+      "canonical": "animation-timing-function",
+      "aliases": [],
+      "prior": 0.001
+    },
+    {
+      "canonical": "animation-direction",
+      "aliases": [],
+      "prior": 0.001
+    },
+    {
+      "canonical": "animation-play-state",
+      "aliases": [],
+      "prior": 0.001
+    },
+    {
+      "canonical": "filter",
+      "aliases": [],
+      "prior": 0.001
+    },
+    {
+      "canonical": "backdrop-filter",
+      "aliases": [],
+      "prior": 0.001
+    },
+    {
+      "canonical": "mix-blend-mode",
+      "aliases": [],
+      "prior": 0.001
+    },
+    {
+      "canonical": "isolation",
+      "aliases": [],
+      "prior": 0.001
+    },
+    {
+      "canonical": "clip-path",
+      "aliases": [],
+      "prior": 0.001
+    },
+    {
+      "canonical": "mask",
+      "aliases": [],
+      "prior": 0.001
+    },
+    {
+      "canonical": "mask-image",
+      "aliases": [],
+      "prior": 0.001
+    },
+    {
+      "canonical": "object-fit",
+      "aliases": [],
+      "prior": 0.001
+    },
+    {
+      "canonical": "object-position",
+      "aliases": [],
+      "prior": 0.001
+    },
+    {
+      "canonical": "aspect-ratio",
+      "aliases": [],
+      "prior": 0.001
+    },
+    {
+      "canonical": "resize",
+      "aliases": [],
+      "prior": 0.001
+    },
+    {
+      "canonical": "scroll-behavior",
+      "aliases": [],
+      "prior": 0.001
+    },
+    {
+      "canonical": "scroll-snap-type",
+      "aliases": [],
+      "prior": 0.001
+    },
+    {
+      "canonical": "scroll-snap-align",
+      "aliases": [],
+      "prior": 0.001
+    },
+    {
+      "canonical": "scroll-margin",
+      "aliases": [],
+      "prior": 0.001
+    },
+    {
+      "canonical": "scroll-padding",
+      "aliases": [],
+      "prior": 0.001
+    },
+    {
+      "canonical": "overscroll-behavior",
+      "aliases": [],
+      "prior": 0.001
+    },
+    {
+      "canonical": "will-change",
+      "aliases": [],
+      "prior": 0.001
+    },
+    {
+      "canonical": "contain",
+      "aliases": [],
+      "prior": 0.001
+    },
+    {
+      "canonical": "container-type",
+      "aliases": [],
+      "prior": 0.001
+    },
+    {
+      "canonical": "container",
+      "aliases": [],
+      "prior": 0.001
+    },
+    {
+      "canonical": "content-visibility",
+      "aliases": [],
+      "prior": 0.001
+    },
+    {
+      "canonical": "columns",
+      "aliases": [],
+      "prior": 0.001
+    },
+    {
+      "canonical": "column-count",
+      "aliases": [],
+      "prior": 0.001
+    },
+    {
+      "canonical": "column-width",
+      "aliases": [],
+      "prior": 0.001
+    },
+    {
+      "canonical": "column-rule",
+      "aliases": [],
+      "prior": 0.001
+    },
+    {
+      "canonical": "table-layout",
+      "aliases": [],
+      "prior": 0.001
+    },
+    {
+      "canonical": "caret-color",
+      "aliases": [],
+      "prior": 0.001
+    },
+    {
+      "canonical": "accent-color",
+      "aliases": [],
+      "prior": 0.001
+    },
+    {
+      "canonical": "appearance",
+      "aliases": [
+        "-webkit-appearance"
+      ],
+      "prior": 0.001
+    },
+    {
+      "canonical": "color-scheme",
+      "aliases": [],
+      "prior": 0.001
+    },
+    {
+      "canonical": "tab-size",
+      "aliases": [],
+      "prior": 0.001
+    },
+    {
+      "canonical": "hyphens",
+      "aliases": [],
+      "prior": 0.001
+    },
+    {
+      "canonical": "text-wrap",
+      "aliases": [],
+      "prior": 0.001
+    },
+    {
+      "canonical": "font-feature-settings",
+      "aliases": [],
+      "prior": 0.001
+    },
+    {
+      "canonical": "font-variation-settings",
+      "aliases": [],
+      "prior": 0.001
+    },
+    {
+      "canonical": "all",
+      "aliases": [],
+      "prior": 0.001
+    },
+    {
+      "canonical": "clip",
+      "aliases": [],
+      "prior": 0.001
+    },
+    {
+      "canonical": "zoom",
+      "aliases": [],
+      "prior": 0.001
+    },
+    {
+      "canonical": "touch-action",
+      "aliases": [],
+      "prior": 0.001
+    },
+    {
+      "canonical": "text-underline-offset",
+      "aliases": [],
+      "prior": 0.001
+    },
+    {
+      "canonical": "text-decoration-color",
+      "aliases": [],
+      "prior": 0.001
+    },
+    {
+      "canonical": "text-decoration-line",
+      "aliases": [],
+      "prior": 0.001
+    },
+    {
+      "canonical": "text-decoration-style",
+      "aliases": [],
+      "prior": 0.001
+    },
+    {
+      "canonical": "text-decoration-thickness",
+      "aliases": [],
+      "prior": 0.001
+    },
+    {
+      "canonical": "inline-size",
+      "aliases": [],
+      "prior": 0.001
+    },
+    {
+      "canonical": "margin-inline",
+      "aliases": [],
+      "prior": 0.001
+    },
+    {
+      "canonical": "margin-block",
+      "aliases": [],
+      "prior": 0.001
+    },
+    {
+      "canonical": "padding-inline",
+      "aliases": [],
+      "prior": 0.001
+    },
+    {
+      "canonical": "padding-block",
+      "aliases": [],
+      "prior": 0.001
+    },
+    {
+      "canonical": "image-rendering",
+      "aliases": [],
+      "prior": 0.001
+    },
+    {
+      "canonical": "shape-outside",
+      "aliases": [],
+      "prior": 0.001
+    },
+    {
+      "canonical": "scrollbar-width",
+      "aliases": [],
+      "prior": 0.001
+    },
+    {
+      "canonical": "scrollbar-color",
+      "aliases": [],
+      "prior": 0.001
+    },
+    {
+      "canonical": "scrollbar-gutter",
+      "aliases": [],
+      "prior": 0.001
+    },
+    {
+      "canonical": "line-clamp",
+      "aliases": [
+        "-webkit-line-clamp"
+      ],
+      "prior": 0.001
+    },
+    {
+      "canonical": "list-style-position",
+      "aliases": [],
+      "prior": 0.001
+    },
+    {
+      "canonical": "break-inside",
+      "aliases": [],
+      "prior": 0.001
+    }
+  ],
+  "pearl": "backface-visibility",
+  "sources": [
+    "MDN: CSS reference",
+    "W3C: CSS Snapshot"
+  ],
+  "funFact": "z-index only works on positioned or flex and grid items, which is the root of most stacking bugs.",
+  "retired": true
+}

@@ -1,0 +1,830 @@
+{
+  "id": "swe-0213",
+  "text": "Name something you study in computer science",
+  "category": "cs-basics",
+  "difficulty": "easy",
+  "answerKind": "cs-topic",
+  "validationRules": "A subject, course, field or major topic taught in a computer science degree, including the maths courses usually required for one.",
+  "forbidden": [
+    "computer science",
+    "computers",
+    "cs",
+    "class"
+  ],
+  "seedAnswers": [
+    {
+      "canonical": "Algorithms",
+      "aliases": [
+        "algorithm",
+        "algorithm design",
+        "analysis of algorithms",
+        "algorithms and data structures",
+        "dsa"
+      ],
+      "prior": 0.1941
+    },
+    {
+      "canonical": "Data structures",
+      "aliases": [
+        "data structure",
+        "data structures and algorithms",
+        "arrays",
+        "linked lists"
+      ],
+      "prior": 0.1553
+    },
+    {
+      "canonical": "Programming",
+      "aliases": [
+        "coding",
+        "computer programming",
+        "intro to programming",
+        "introduction to programming",
+        "software",
+        "intro to computer science",
+        "python",
+        "java"
+      ],
+      "prior": 0.0679
+    },
+    {
+      "canonical": "Operating systems",
+      "aliases": [
+        "operating system",
+        "os",
+        "oses"
+      ],
+      "prior": 0.0582
+    },
+    {
+      "canonical": "Artificial intelligence",
+      "aliases": [
+        "ai",
+        "intro to ai"
+      ],
+      "prior": 0.0679
+    },
+    {
+      "canonical": "Machine learning",
+      "aliases": [
+        "ml",
+        "deep learning",
+        "neural networks",
+        "neural network"
+      ],
+      "prior": 0.0582
+    },
+    {
+      "canonical": "Databases",
+      "aliases": [
+        "database",
+        "database systems",
+        "sql",
+        "dbms",
+        "relational databases"
+      ],
+      "prior": 0.0437
+    },
+    {
+      "canonical": "Discrete mathematics",
+      "aliases": [
+        "discrete math",
+        "discrete maths",
+        "discrete",
+        "discrete structures"
+      ],
+      "prior": 0.0291
+    },
+    {
+      "canonical": "Calculus",
+      "aliases": [
+        "calc",
+        "calculus 1",
+        "calc 1",
+        "calc 2"
+      ],
+      "prior": 0.0194
+    },
+    {
+      "canonical": "Linear algebra",
+      "aliases": [
+        "lin alg",
+        "matrices",
+        "vectors"
+      ],
+      "prior": 0.0194
+    },
+    {
+      "canonical": "Computer networks",
+      "aliases": [
+        "networking",
+        "networks",
+        "computer networking",
+        "network"
+      ],
+      "prior": 0.0243
+    },
+    {
+      "canonical": "Cybersecurity",
+      "aliases": [
+        "security",
+        "computer security",
+        "information security",
+        "network security"
+      ],
+      "prior": 0.0243
+    },
+    {
+      "canonical": "Object-oriented programming",
+      "aliases": [
+        "oop",
+        "object oriented",
+        "oop design",
+        "classes"
+      ],
+      "prior": 0.0194
+    },
+    {
+      "canonical": "Software engineering",
+      "aliases": [
+        "software development",
+        "software design",
+        "software dev"
+      ],
+      "prior": 0.0146
+    },
+    {
+      "canonical": "Computer architecture",
+      "aliases": [
+        "architecture",
+        "computer organization",
+        "computer organisation",
+        "hardware",
+        "cpu design"
+      ],
+      "prior": 0.0116
+    },
+    {
+      "canonical": "Compilers",
+      "aliases": [
+        "compiler",
+        "compiler design",
+        "compiler construction",
+        "parsing"
+      ],
+      "prior": 0.0097
+    },
+    {
+      "canonical": "Mathematics",
+      "aliases": [
+        "math",
+        "maths"
+      ],
+      "prior": 0.0097
+    },
+    {
+      "canonical": "Statistics",
+      "aliases": [
+        "stats",
+        "probability and statistics"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Probability",
+      "aliases": [
+        "probability theory"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Theory of computation",
+      "aliases": [
+        "computation theory",
+        "theoretical computer science",
+        "toc",
+        "computability",
+        "models of computation",
+        "computability theory"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Automata",
+      "aliases": [
+        "finite automata",
+        "automata theory",
+        "finite state machines",
+        "dfa",
+        "state machines"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Complexity theory",
+      "aliases": [
+        "computational complexity",
+        "time complexity",
+        "big o",
+        "big o notation",
+        "p vs np",
+        "space complexity",
+        "np completeness",
+        "big oh"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Computer graphics",
+      "aliases": [
+        "graphics",
+        "3d graphics",
+        "rendering"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Cryptography",
+      "aliases": [
+        "crypto",
+        "encryption"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Web development",
+      "aliases": [
+        "web dev",
+        "web design",
+        "web programming",
+        "html",
+        "frontend",
+        "full stack"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Human-computer interaction",
+      "aliases": [
+        "hci",
+        "ux",
+        "user experience",
+        "user interface design",
+        "ui design",
+        "ux design"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Recursion",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Sorting algorithms",
+      "aliases": [
+        "sorting",
+        "sort algorithms",
+        "quicksort",
+        "merge sort"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Graph theory",
+      "aliases": [
+        "graphs",
+        "graph algorithms"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Logic",
+      "aliases": [
+        "boolean logic",
+        "boolean algebra",
+        "propositional logic",
+        "formal logic",
+        "mathematical logic",
+        "predicate logic"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Digital logic",
+      "aliases": [
+        "logic gates",
+        "digital circuits",
+        "digital design",
+        "digital electronics",
+        "logic design",
+        "circuits"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Assembly language",
+      "aliases": [
+        "assembly",
+        "assembly programming",
+        "mips",
+        "x86",
+        "low level programming",
+        "machine code"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Binary",
+      "aliases": [
+        "binary numbers",
+        "number systems",
+        "hexadecimal",
+        "binary arithmetic",
+        "bits"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Data science",
+      "aliases": [
+        "data analysis",
+        "data analytics",
+        "big data"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Natural language processing",
+      "aliases": [
+        "nlp",
+        "computational linguistics",
+        "language models",
+        "llms"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Computer vision",
+      "aliases": [
+        "image processing",
+        "vision"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Robotics",
+      "aliases": [
+        "robots"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Distributed systems",
+      "aliases": [
+        "distributed computing",
+        "cloud computing",
+        "cloud"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Parallel computing",
+      "aliases": [
+        "parallel programming",
+        "concurrency",
+        "multithreading",
+        "concurrent programming",
+        "threads"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Functional programming",
+      "aliases": [
+        "haskell",
+        "fp"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Programming languages",
+      "aliases": [
+        "programming language theory",
+        "type theory",
+        "language design"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Game development",
+      "aliases": [
+        "game design",
+        "game dev",
+        "games"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Mobile development",
+      "aliases": [
+        "app development",
+        "mobile apps",
+        "mobile app development",
+        "ios development",
+        "android development"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Data mining",
+      "aliases": [
+        "information retrieval",
+        "search engines"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Embedded systems",
+      "aliases": [
+        "embedded",
+        "microcontrollers",
+        "iot",
+        "internet of things"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Quantum computing",
+      "aliases": [
+        "quantum"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Numerical analysis",
+      "aliases": [
+        "numerical methods",
+        "numerical computation",
+        "scientific computing"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Ethics",
+      "aliases": [
+        "computer ethics",
+        "tech ethics",
+        "ethics in computing"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Dynamic programming",
+      "aliases": [
+        "dp"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Lambda calculus",
+      "aliases": [
+        "lambda"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Systems programming",
+      "aliases": [
+        "c programming",
+        "systems",
+        "c",
+        "unix",
+        "linux"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Turing machines",
+      "aliases": [
+        "turing machine",
+        "halting problem",
+        "decidability"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Formal languages",
+      "aliases": [
+        "formal languages and automata",
+        "context free grammars",
+        "grammars",
+        "regular expressions",
+        "regular languages",
+        "regex"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Trees",
+      "aliases": [
+        "binary trees",
+        "binary search trees",
+        "tree"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Hashing",
+      "aliases": [
+        "hash tables",
+        "hash maps",
+        "hash functions"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Pointers",
+      "aliases": [
+        "memory management",
+        "memory",
+        "memory allocation"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Physics",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Combinatorics",
+      "aliases": [
+        "counting"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Number theory",
+      "aliases": [
+        "modular arithmetic"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Set theory",
+      "aliases": [
+        "sets"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Proofs",
+      "aliases": [
+        "proof by induction",
+        "induction",
+        "mathematical proofs"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Bioinformatics",
+      "aliases": [
+        "computational biology"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Software testing",
+      "aliases": [
+        "testing",
+        "unit testing",
+        "qa"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Version control",
+      "aliases": [
+        "git"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Reinforcement learning",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Information theory",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Game theory",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Optimization",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Formal verification",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Computational geometry",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Signal processing",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Differential equations",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Multivariable calculus",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Abstract algebra",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Category theory",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Queueing theory",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Simulation",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Virtual reality",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Digital forensics",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Ethical hacking",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Blockchain",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Design patterns",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Requirements engineering",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Project management",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "DevOps",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "System design",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Concurrency control",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Semantics",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Computer music",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Randomized algorithms",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Approximation algorithms",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Greedy algorithms",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Computational neuroscience",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Knowledge representation",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Expert systems",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Data visualization",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "High performance computing",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "GPU programming",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Real-time systems",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Wireless networks",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Data compression",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Coding theory",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "History of computing",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Accessibility",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Technical writing",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Capstone project",
+      "aliases": [],
+      "prior": 0.0005
+    }
+  ],
+  "pearl": "Lambda calculus",
+  "sources": [
+    "Written from general knowledge; not checked against a source list"
+  ],
+  "funFact": "Computer science is older than the computer: Alonzo Church published lambda calculus in the 1930s.",
+  "track": "dsa"
+}
