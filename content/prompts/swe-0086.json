@@ -452,5 +452,6 @@
     "Wikipedia: Software testing",
     "ISTQB Glossary"
   ],
-  "funFact": "Metamorphic testing checks relations between outputs, such as sin(x) equalling sin(π − x), when no exact oracle exists."
+  "funFact": "Metamorphic testing checks relations between outputs, such as sin(x) equalling sin(π − x), when no exact oracle exists.",
+  "retired": true
 }

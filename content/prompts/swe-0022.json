@@ -2973,5 +2973,6 @@
   "sources": [
     "Wikipedia: List of filename extensions"
   ],
-  "funFact": "A .docx file is a zip archive full of XML."
+  "funFact": "A .docx file is a zip archive full of XML.",
+  "retired": true
 }

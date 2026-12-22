@@ -523,5 +523,6 @@
     "State of JS survey",
     "Wikipedia: Comparison of JavaScript-based web frameworks"
   ],
-  "funFact": "jQuery still ships on a large share of the web, long after its obituaries were written."
+  "funFact": "jQuery still ships on a large share of the web, long after its obituaries were written.",
+  "track": "tech"
 }

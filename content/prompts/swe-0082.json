@@ -1453,5 +1453,6 @@
     "WAI-ARIA Authoring Practices Guide",
     "Material Design component documentation"
   ],
-  "funFact": "The hamburger icon was drawn by Norm Cox for the Xerox Star, released in 1981."
+  "funFact": "The hamburger icon was drawn by Norm Cox for the Xerox Star, released in 1981.",
+  "retired": true
 }

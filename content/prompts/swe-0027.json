@@ -409,5 +409,6 @@
   "sources": [
     "Java Language Specification, section 3.9: Keywords"
   ],
-  "funFact": "goto and const are reserved words in Java, and neither one does anything."
+  "funFact": "goto and const are reserved words in Java, and neither one does anything.",
+  "retired": true
 }

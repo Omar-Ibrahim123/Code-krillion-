@@ -1289,5 +1289,6 @@
     "Agile Manifesto",
     "Agile Alliance glossary"
   ],
-  "funFact": "The Agile Manifesto was written by 17 people at a ski resort in Utah in 2001."
+  "funFact": "The Agile Manifesto was written by 17 people at a ski resort in Utah in 2001.",
+  "retired": true
 }

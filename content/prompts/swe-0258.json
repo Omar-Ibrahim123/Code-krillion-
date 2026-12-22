@@ -1,0 +1,2080 @@
+{
+  "id": "swe-0258",
+  "text": "Name a tech product that flopped",
+  "category": "history",
+  "difficulty": "hard",
+  "answerKind": "tech-flop",
+  "validationRules": "A gadget, app, service, website, console or piece of software that launched publicly and is widely considered a commercial failure or was quickly abandoned.",
+  "forbidden": [
+    "tech",
+    "product",
+    "phone",
+    "app",
+    "website",
+    "gadget",
+    "apple",
+    "microsoft"
+  ],
+  "seedAnswers": [
+    {
+      "canonical": "Google Glass",
+      "aliases": [
+        "glass",
+        "google glasses",
+        "smart glasses"
+      ],
+      "prior": 0.1412
+    },
+    {
+      "canonical": "Apple Vision Pro",
+      "aliases": [
+        "vision pro",
+        "apple vision",
+        "apple headset"
+      ],
+      "prior": 0.0785
+    },
+    {
+      "canonical": "Metaverse",
+      "aliases": [
+        "horizon worlds",
+        "meta horizon worlds",
+        "meta horizon",
+        "facebook metaverse"
+      ],
+      "prior": 0.0549
+    },
+    {
+      "canonical": "Google Plus",
+      "aliases": [
+        "google+",
+        "g+"
+      ],
+      "prior": 0.0392
+    },
+    {
+      "canonical": "Google Stadia",
+      "aliases": [
+        "stadia"
+      ],
+      "prior": 0.0392
+    },
+    {
+      "canonical": "Windows Phone",
+      "aliases": [
+        "microsoft phone",
+        "windows mobile",
+        "lumia",
+        "nokia lumia",
+        "windows phone os",
+        "nokia"
+      ],
+      "prior": 0.0392
+    },
+    {
+      "canonical": "Wii U",
+      "aliases": [
+        "nintendo wii u"
+      ],
+      "prior": 0.0392
+    },
+    {
+      "canonical": "Zune",
+      "aliases": [
+        "microsoft zune"
+      ],
+      "prior": 0.0314
+    },
+    {
+      "canonical": "Humane AI Pin",
+      "aliases": [
+        "ai pin",
+        "humane",
+        "humane pin"
+      ],
+      "prior": 0.0314
+    },
+    {
+      "canonical": "Samsung Galaxy Note 7",
+      "aliases": [
+        "galaxy note 7",
+        "note 7",
+        "samsung note 7",
+        "exploding phone",
+        "samsung note",
+        "exploding samsung phone"
+      ],
+      "prior": 0.0314
+    },
+    {
+      "canonical": "Rabbit R1",
+      "aliases": [
+        "rabbit",
+        "r1",
+        "rabbit ai"
+      ],
+      "prior": 0.0235
+    },
+    {
+      "canonical": "Virtual Boy",
+      "aliases": [
+        "nintendo virtual boy"
+      ],
+      "prior": 0.0235
+    },
+    {
+      "canonical": "Amazon Fire Phone",
+      "aliases": [
+        "fire phone",
+        "amazon phone"
+      ],
+      "prior": 0.0157
+    },
+    {
+      "canonical": "Quibi",
+      "aliases": [],
+      "prior": 0.0157
+    },
+    {
+      "canonical": "Theranos",
+      "aliases": [
+        "theranos edison",
+        "edison"
+      ],
+      "prior": 0.0157
+    },
+    {
+      "canonical": "Cybertruck",
+      "aliases": [
+        "tesla cybertruck"
+      ],
+      "prior": 0.0235
+    },
+    {
+      "canonical": "Windows Vista",
+      "aliases": [
+        "vista"
+      ],
+      "prior": 0.0157
+    },
+    {
+      "canonical": "Windows 8",
+      "aliases": [
+        "windows 8.1"
+      ],
+      "prior": 0.0078
+    },
+    {
+      "canonical": "Windows ME",
+      "aliases": [
+        "windows millennium",
+        "windows millennium edition"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Windows RT",
+      "aliases": [
+        "surface rt"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Windows 11",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "3D TV",
+      "aliases": [
+        "3d tvs",
+        "3d television",
+        "3d glasses"
+      ],
+      "prior": 0.0118
+    },
+    {
+      "canonical": "Curved TV",
+      "aliases": [
+        "curved tvs"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "NFTs",
+      "aliases": [
+        "nft",
+        "bored ape yacht club",
+        "bored apes",
+        "reddit nfts",
+        "cryptopunks"
+      ],
+      "prior": 0.0118
+    },
+    {
+      "canonical": "Juicero",
+      "aliases": [
+        "juicer",
+        "juicero press"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "iPhone Air",
+      "aliases": [
+        "air iphone"
+      ],
+      "prior": 0.0032
+    },
+    {
+      "canonical": "iPhone Mini",
+      "aliases": [
+        "iphone 12 mini",
+        "iphone 13 mini"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "iPhone 5c",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "iPhone 16e",
+      "aliases": [
+        "iphone 16 plus",
+        "iphone plus"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "AirPower",
+      "aliases": [
+        "apple airpower"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Apple Newton",
+      "aliases": [
+        "newton",
+        "messagepad"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Apple Maps",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Ping",
+      "aliases": [
+        "itunes ping",
+        "apple ping"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "MobileMe",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Apple Lisa",
+      "aliases": [
+        "lisa"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Apple III",
+      "aliases": [
+        "apple 3"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Apple Pippin",
+      "aliases": [
+        "pippin"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Power Mac G4 Cube",
+      "aliases": [
+        "g4 cube"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Trash can Mac Pro",
+      "aliases": [
+        "trash can mac"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Butterfly keyboard",
+      "aliases": [
+        "macbook butterfly keyboard",
+        "butterfly keys"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Touch Bar",
+      "aliases": [
+        "macbook touch bar"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "HomePod",
+      "aliases": [
+        "homepod mini"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Kinect",
+      "aliases": [
+        "xbox kinect"
+      ],
+      "prior": 0.004
+    },
+    {
+      "canonical": "Xbox One",
+      "aliases": [
+        "xbox"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Microsoft Kin",
+      "aliases": [
+        "kin",
+        "microsoft kin phone"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Cortana",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Clippy",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Microsoft Bob",
+      "aliases": [
+        "bob"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Microsoft Tay",
+      "aliases": [
+        "tay"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Windows Recall",
+      "aliases": [
+        "recall",
+        "microsoft recall"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Microsoft Copilot",
+      "aliases": [
+        "copilot",
+        "copilot+ pc"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Internet Explorer",
+      "aliases": [
+        "ie"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Microsoft Edge",
+      "aliases": [
+        "edge"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Bing",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Surface Duo",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Microsoft Band",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Microsoft Surface",
+      "aliases": [
+        "surface"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Mixer",
+      "aliases": [
+        "microsoft mixer"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Groove Music",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Skype",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Google Wave",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Google Buzz",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Google Allo",
+      "aliases": [
+        "allo"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Google Hangouts",
+      "aliases": [
+        "hangouts"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Google Duo",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Inbox by Gmail",
+      "aliases": [
+        "google inbox",
+        "inbox"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Google Reader",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Nexus Q",
+      "aliases": [
+        "google nexus q"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Google Cardboard",
+      "aliases": [
+        "cardboard"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Google Daydream",
+      "aliases": [
+        "daydream"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Project Ara",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Google Clips",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Pixelbook",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Pixel Slate",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Project Loon",
+      "aliases": [
+        "google loon",
+        "loon"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Google TV",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Bard",
+      "aliases": [
+        "google bard"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Galactica",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Meta AI",
+      "aliases": [
+        "meta ai personas"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Llama 4",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Sora",
+      "aliases": [
+        "openai sora",
+        "sora app",
+        "sora 2"
+      ],
+      "prior": 0.0047
+    },
+    {
+      "canonical": "GPT-4.5",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "GPT-5",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "GPT Store",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "ChatGPT plugins",
+      "aliases": [
+        "plugins"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Ouya",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Dreamcast",
+      "aliases": [
+        "sega dreamcast"
+      ],
+      "prior": 0.0032
+    },
+    {
+      "canonical": "Sega Saturn",
+      "aliases": [
+        "saturn"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Sega 32X",
+      "aliases": [
+        "32x"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Sega CD",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Game Gear",
+      "aliases": [
+        "sega game gear"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Atari Jaguar",
+      "aliases": [
+        "jaguar"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Atari Lynx",
+      "aliases": [
+        "lynx"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Atari VCS",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Atari 5200",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "N-Gage",
+      "aliases": [
+        "nokia n-gage"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "PlayStation Vita",
+      "aliases": [
+        "ps vita",
+        "vita"
+      ],
+      "prior": 0.0032
+    },
+    {
+      "canonical": "PSP Go",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "PlayStation Move",
+      "aliases": [
+        "ps move"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "PlayStation TV",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "PlayStation VR2",
+      "aliases": [
+        "psvr2",
+        "psvr"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Concord",
+      "aliases": [],
+      "prior": 0.0047
+    },
+    {
+      "canonical": "Anthem",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "E.T. (Atari game)",
+      "aliases": [
+        "e.t.",
+        "et atari",
+        "et game",
+        "et video game",
+        "e.t. the extra-terrestrial"
+      ],
+      "prior": 0.0032
+    },
+    {
+      "canonical": "Cyberpunk 2077",
+      "aliases": [
+        "cyberpunk"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "No Man's Sky",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Suicide Squad: Kill the Justice League",
+      "aliases": [
+        "suicide squad"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Highguard",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Marathon",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Redfall",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Steam Machine",
+      "aliases": [
+        "steam machines",
+        "valve steam machine"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Steam Controller",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Steam Link",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Artifact",
+      "aliases": [
+        "valve artifact"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "HD DVD",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Betamax",
+      "aliases": [
+        "sony betamax"
+      ],
+      "prior": 0.004
+    },
+    {
+      "canonical": "LaserDisc",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "MiniDisc",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Digital Audio Tape",
+      "aliases": [
+        "dat"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "UMD",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Zip drive",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Video CD",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "CED videodisc",
+      "aliases": [
+        "capacitance electronic disc"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Segway",
+      "aliases": [
+        "segway pt"
+      ],
+      "prior": 0.0047
+    },
+    {
+      "canonical": "Hoverboard",
+      "aliases": [
+        "hoverboards"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Sinclair C5",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Onewheel",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Hyperloop",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "The Boring Company tunnels",
+      "aliases": [
+        "boring company"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Tesla Roadster",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Tesla Optimus",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Tesla Solar Roof",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Tesla Robotaxi",
+      "aliases": [
+        "robotaxi"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Apple Car",
+      "aliases": [
+        "project titan",
+        "apple car project"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Fisker Ocean",
+      "aliases": [
+        "fisker",
+        "fisker karma"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Nikola",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Lordstown",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Faraday Future",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Canoo",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Friend pendant",
+      "aliases": [
+        "friend",
+        "friend necklace",
+        "ai necklace",
+        "friend ai",
+        "friend ai necklace",
+        "friend.com"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Bee",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Spotify Car Thing",
+      "aliases": [
+        "car thing",
+        "spotify car"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Snapchat Spectacles",
+      "aliases": [
+        "spectacles",
+        "snap spectacles",
+        "snapchat glasses"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Snap Pixy",
+      "aliases": [
+        "snapchat drone",
+        "pixy"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Facebook Phone",
+      "aliases": [
+        "htc first",
+        "facebook home"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Facebook Portal",
+      "aliases": [
+        "meta portal",
+        "portal"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Facebook Libra",
+      "aliases": [
+        "libra",
+        "diem"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Facebook Dating",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Facebook Lasso",
+      "aliases": [
+        "lasso"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Facebook Poke",
+      "aliases": [
+        "poke"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Oculus",
+      "aliases": [
+        "oculus go",
+        "oculus rift",
+        "oculus quest",
+        "meta quest"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Threads",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Meta Ray-Bans",
+      "aliases": [
+        "meta glasses",
+        "ray ban meta",
+        "meta ray ban display",
+        "meta smart glasses"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Magic Leap",
+      "aliases": [
+        "magic leap one"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "HoloLens",
+      "aliases": [
+        "microsoft hololens"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Vine",
+      "aliases": [],
+      "prior": 0.0032
+    },
+    {
+      "canonical": "Twitter Fleets",
+      "aliases": [
+        "fleets"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Twitter Blue",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Periscope",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "X",
+      "aliases": [
+        "twitter",
+        "x money"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Clubhouse",
+      "aliases": [],
+      "prior": 0.0023
+    },
+    {
+      "canonical": "BeReal",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Truth Social",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Parler",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Peach",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Lemon8",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Hive Social",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Yik Yak",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Path",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Ello",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Mastodon",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Airchat",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Friendster",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Myspace",
+      "aliases": [],
+      "prior": 0.004
+    },
+    {
+      "canonical": "Orkut",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Bebo",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Yahoo",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Digg",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "GeoCities",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "AOL",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Vero",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "FTX",
+      "aliases": [
+        "ftx exchange"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "BitConnect",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Terra Luna",
+      "aliases": [
+        "luna"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "SafeMoon",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Hawk Tuah coin",
+      "aliases": [
+        "hawk coin"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Celsius",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Petro",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Squid Game coin",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "MoviePass",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "CNN+",
+      "aliases": [
+        "cnn plus"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "go90",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Qwikster",
+      "aliases": [
+        "quikster"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Pets.com",
+      "aliases": [
+        "pets dot com"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Webvan",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Boo.com",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Kozmo",
+      "aliases": [
+        "kozmo.com"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "eToys",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Flooz",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "BlackBerry",
+      "aliases": [
+        "blackberry phone",
+        "blackberry 10",
+        "blackberry passport",
+        "blackberry priv"
+      ],
+      "prior": 0.0047
+    },
+    {
+      "canonical": "BlackBerry PlayBook",
+      "aliases": [
+        "playbook",
+        "blackberry tablet"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "BlackBerry Storm",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Essential Phone",
+      "aliases": [
+        "essential ph-1"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Red Hydrogen One",
+      "aliases": [
+        "red hydrogen",
+        "phone with 3d screen"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "HP TouchPad",
+      "aliases": [
+        "touchpad",
+        "hp touchpad tablet"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Palm Pre",
+      "aliases": [
+        "palm",
+        "webos"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Motorola Xoom",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Samsung Galaxy Fold",
+      "aliases": [
+        "galaxy fold"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Samsung Galaxy Gear",
+      "aliases": [
+        "galaxy gear",
+        "samsung gear"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "LG Wing",
+      "aliases": [
+        "lg phone",
+        "lg phones"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "LG G5",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "GoPro Karma",
+      "aliases": [
+        "karma",
+        "gopro drone"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Lily drone",
+      "aliases": [
+        "lily"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Amazon Prime Air",
+      "aliases": [
+        "prime air",
+        "amazon delivery drones"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Amazon Dash Button",
+      "aliases": [
+        "dash button",
+        "amazon dash"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Amazon Echo Look",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Amazon Halo",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Amazon Astro",
+      "aliases": [
+        "amazon astro robot"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Amazon Go",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Amazon Luna",
+      "aliases": [
+        "luna controller"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Crucible",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Amazon Spark",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Amazon Local",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Jibo",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Anki Vector",
+      "aliases": [
+        "anki",
+        "vector"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Cozmo",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Pepper",
+      "aliases": [
+        "pepper robot"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "ASIMO",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "AIBO",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Kuri",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Moxie",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Smart fridge",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Smart toaster",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Smell-O-Vision",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "iSmell",
+      "aliases": [
+        "digiscents ismell"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Power Glove",
+      "aliases": [
+        "nintendo power glove"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Wii Vitality Sensor",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "R.O.B.",
+      "aliases": [
+        "rob the robot"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Nintendo Labo",
+      "aliases": [
+        "labo"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Intel Arc",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Intel Optane",
+      "aliases": [
+        "optane"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Itanium",
+      "aliases": [
+        "intel itanium"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Pentium 4",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "AMD Bulldozer",
+      "aliases": [
+        "bulldozer"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Larrabee",
+      "aliases": [
+        "intel larrabee"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "RTX 4080 12GB",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Radeon VII",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "SLI",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Cuil",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Ask Jeeves",
+      "aliases": [
+        "ask.com"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Neeva",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "AltaVista",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Bing Chat",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "IBM PCjr",
+      "aliases": [
+        "pcjr"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "OS/2",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "IBM Watson Health",
+      "aliases": [
+        "ibm watson",
+        "watson",
+        "watson health"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Ubuntu Touch",
+      "aliases": [
+        "ubuntu phone"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Ubuntu Edge",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Firefox OS",
+      "aliases": [
+        "firefox phone"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Tizen",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Symbian",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Pebble",
+      "aliases": [
+        "pebble watch"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Jawbone Up",
+      "aliases": [
+        "jawbone"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Fitbit",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Coin card",
+      "aliases": [
+        "coin"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Moto 360",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Puls",
+      "aliases": [
+        "will.i.am puls"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Nike FuelBand",
+      "aliases": [
+        "fuelband"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "WebTV",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Rocket eBook",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Microsoft SPOT watch",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Kodi box",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "TiVo Stream",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Boxee Box",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Flip Video",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "CueCat",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Iridium phone",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Gizmondo",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Philips CD-i",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "3DO",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Tapwave Zodiac",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Evercade VS",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Intellivision Amico",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Google Lively",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "PlayStation Home",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Color app",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Turntable.fm",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Secret",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Yo",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Meerkat",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Vessel",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Jet.com",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Fab.com",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Katerra",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Better Place",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Solyndra",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Aereo",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Rdio",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Beats Music",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Yahoo Screen",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Microsoft Encarta Online",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Lotus Jazz",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Ashton-Tate dBASE IV",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Osborne Executive",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "TRS-80 Model II",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Commodore Plus/4",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Atari Falcon",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "NeXT Computer",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "BeBox",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Sony Rolly",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Sony eVilla",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Twitter Peek",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Motorola Rokr E1",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Nokia Ozo",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Lytro",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Narrative Clip",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Coolest Cooler",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Skully helmet",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Zano drone",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Central Standard Timing watch",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Pono player",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Tidal HiFi Plus",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Bodega vending",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Nest Secure",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Revolv hub",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Wink hub",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Essential Home",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Otto smart lock",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "June Oven",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Kohler smart toilet",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Peloton Tread",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Mirror",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Hapifork",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Bird scooters",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "WeWork",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Metaverse real estate",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Decentraland",
+      "aliases": [],
+      "prior": 0.0004
+    }
+  ],
+  "pearl": "Juicero",
+  "sources": [
+    "https://bgr.com/2190205/tech-gadgets-failed-arrival",
+    "https://www.slashgear.com/2180439/worst-tech-gadgets-we-have-seen/",
+    "Written from general knowledge; not checked against a source list"
+  ],
+  "funFact": "Juicero sold a 400 dollar juice press. Then reporters found you could squeeze the bags by hand.",
+  "track": "tech"
+}

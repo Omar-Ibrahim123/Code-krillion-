@@ -2,7 +2,7 @@
   "id": "swe-0030",
   "text": "Name a relational database",
   "category": "databases",
-  "difficulty": "medium",
+  "difficulty": "hard",
   "answerKind": "relational-database",
   "validationRules": "A relational (SQL) database management system, past or present, including managed cloud versions, distributed SQL systems and SQL data warehouses. Document, key-value and graph stores do not count.",
   "forbidden": [
@@ -1139,5 +1139,6 @@
     "Wikipedia: List of relational database management systems",
     "DB-Engines ranking: Relational DBMS"
   ],
-  "funFact": "PostgreSQL gets its name from being the successor to Ingres."
+  "funFact": "PostgreSQL gets its name from being the successor to Ingres.",
+  "track": "tech"
 }

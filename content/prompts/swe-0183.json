@@ -2,7 +2,7 @@
   "id": "swe-0183",
   "text": "Name a compressed file format or compression algorithm",
   "category": "algorithms",
-  "difficulty": "hard",
+  "difficulty": "medium",
   "answerKind": "compression",
   "validationRules": "A named lossless or lossy compression algorithm, entropy coder, or a file format, codec or tool that is defined by its compression (ZIP, JPEG, MP3, H.264). Uncompressed containers (tar, WAV) and generic words do not count.",
   "forbidden": [
@@ -1685,5 +1685,6 @@
     "Wikipedia: List of codecs",
     "IETF RFC 1951 and RFC 8878"
   ],
-  "funFact": "David Huffman devised his code in 1951 for an MIT term paper that let him skip the final exam."
+  "funFact": "David Huffman devised his code in 1951 for an MIT term paper that let him skip the final exam.",
+  "track": "dsa"
 }

@@ -1626,5 +1626,6 @@
     "Wikipedia: Computer keyboard",
     "USB HID Usage Tables: Keyboard/Keypad page"
   ],
-  "funFact": "QWERTY comes from typewriters of the 1870s, long before keyboards had an Escape key."
+  "funFact": "QWERTY comes from typewriters of the 1870s, long before keyboards had an Escape key.",
+  "retired": true
 }

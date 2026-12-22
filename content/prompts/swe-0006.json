@@ -738,5 +738,6 @@
     "ISO/IEC 9075 SQL reserved words",
     "PostgreSQL docs: SQL Key Words"
   ],
-  "funFact": "SQL was first called SEQUEL, until a trademark dispute took the vowels away."
+  "funFact": "SQL was first called SEQUEL, until a trademark dispute took the vowels away.",
+  "retired": true
 }

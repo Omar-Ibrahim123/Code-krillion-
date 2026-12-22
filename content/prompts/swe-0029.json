@@ -23,7 +23,8 @@
         "gpt",
         "openai",
         "chat",
-        "chatgbt"
+        "chatgbt",
+        "chatgpt 5"
       ],
       "prior": 0.2415
     },
@@ -38,7 +39,10 @@
         "claude code",
         "claude 5",
         "claude instant",
-        "claude 1"
+        "claude 1",
+        "claude opus 5.6 max",
+        "claud",
+        "claude ai chatbot"
       ],
       "prior": 0.1521
     },
@@ -58,7 +62,15 @@
         "gemini 2.5 flash",
         "gemini nano",
         "gemini 3.1",
-        "gemini 3.1 pro"
+        "gemini 3.1 pro",
+        "gemini 4",
+        "gemini 3.5",
+        "gemini 3.8",
+        "gemini live",
+        "gemini omni",
+        "gemini helium",
+        "gemini titanium",
+        "gemini 3 flash"
       ],
       "prior": 0.1163
     },
@@ -71,7 +83,9 @@
         "grok 4",
         "grok 2",
         "grok 1",
-        "grok 4.1"
+        "grok 4.1",
+        "grok 5",
+        "grok 4.5"
       ],
       "prior": 0.0447
     },
@@ -93,7 +107,9 @@
         "deepseek v3",
         "deepseek ai",
         "deepseek v2",
-        "deepseek v4"
+        "deepseek v4",
+        "deepseek v4.1",
+        "deepseek v3.2"
       ],
       "prior": 0.0268
     },
@@ -134,7 +150,9 @@
         "mistral small",
         "mistral medium",
         "mistral nemo",
-        "ministral"
+        "ministral",
+        "mistral 5",
+        "mistral large 3"
       ],
       "prior": 0.0134
     },
@@ -177,7 +195,9 @@
         "qwen coder",
         "qwq",
         "qwen 3.5",
-        "tongyi"
+        "tongyi",
+        "qwen 4",
+        "qwen 3.8"
       ],
       "prior": 0.0054
     },
@@ -248,7 +268,11 @@
         "claude sonnet 5",
         "sonnet 5",
         "claude 3.5 sonnet",
-        "claude 3.7 sonnet"
+        "claude 3.7 sonnet",
+        "claude sonnet 5.5",
+        "sonnet 5.5",
+        "claude sonnet 5.6",
+        "sonnet 5.6"
       ],
       "prior": 0.0054
     },
@@ -263,14 +287,22 @@
         "claude haiku 4.5",
         "haiku 4.5",
         "claude 3 haiku",
-        "claude 3.5 haiku"
+        "claude 3.5 haiku",
+        "claude haiku 5",
+        "haiku 5",
+        "claude haiku 5.5",
+        "haiku 5.5"
       ],
       "prior": 0.0018
     },
     {
       "canonical": "Claude Fable",
       "aliases": [
-        "fable"
+        "fable",
+        "claude fable 5",
+        "fable 5",
+        "claude fable 5.2",
+        "fable 5.2"
       ],
       "prior": 0.0004
     },
@@ -278,7 +310,11 @@
       "canonical": "Claude Mythos",
       "aliases": [
         "mythos",
-        "mythos preview"
+        "mythos preview",
+        "claude mythos 5",
+        "mythos 5",
+        "claude mythos 5.2",
+        "mythos 5.2"
       ],
       "prior": 0.0004
     },
@@ -503,7 +539,9 @@
       "canonical": "Nano Banana",
       "aliases": [
         "gemini 2.5 flash image",
-        "nano banana pro"
+        "nano banana pro",
+        "nano banana 3",
+        "nano banana 2"
       ],
       "prior": 0.0004
     },
@@ -647,7 +685,10 @@
     },
     {
       "canonical": "Lyria",
-      "aliases": [],
+      "aliases": [
+        "lyria 4",
+        "lyria 3"
+      ],
       "prior": 0.0004
     },
     {
@@ -811,7 +852,9 @@
         "flux 1",
         "black forest labs",
         "flux 2",
-        "flux kontext"
+        "flux kontext",
+        "flux 3",
+        "flux 3.1"
       ],
       "prior": 0.0004
     },
@@ -868,7 +911,9 @@
     {
       "canonical": "Kling",
       "aliases": [
-        "kling ai"
+        "kling ai",
+        "kling 4.5",
+        "kling 3"
       ],
       "prior": 0.0004
     },
@@ -885,7 +930,9 @@
       "aliases": [
         "minimax m2",
         "minimax m1",
-        "minimax m2.5"
+        "minimax m2.5",
+        "minimax m4",
+        "minimax m3"
       ],
       "prior": 0.0004
     },
@@ -900,7 +947,10 @@
     },
     {
       "canonical": "Seedance",
-      "aliases": [],
+      "aliases": [
+        "seedance 2",
+        "seedance 2.6"
+      ],
       "prior": 0.0004
     },
     {
@@ -912,7 +962,9 @@
       "canonical": "HunyuanVideo",
       "aliases": [
         "hunyuan",
-        "tencent hunyuan"
+        "tencent hunyuan",
+        "hy3",
+        "hy4"
       ],
       "prior": 0.0004
     },
@@ -987,7 +1039,9 @@
         "kimi k2",
         "moonshot ai",
         "kimi k1.5",
-        "kimi k2.5"
+        "kimi k2.5",
+        "kimi k3",
+        "kimi k2.6"
       ],
       "prior": 0.0004
     },
@@ -1013,7 +1067,9 @@
         "z ai",
         "glm 5",
         "glm 4.6",
-        "glm 4.7"
+        "glm 4.7",
+        "glm 5.3",
+        "glm 5.2"
       ],
       "prior": 0.0004
     },
@@ -1285,7 +1341,8 @@
       "canonical": "MAI",
       "aliases": [
         "mai 1",
-        "mai 1 preview"
+        "mai 1 preview",
+        "mai 2"
       ],
       "prior": 0.0004
     },
@@ -1318,7 +1375,8 @@
       "canonical": "Nemotron",
       "aliases": [
         "nvidia nemotron",
-        "nemotron 3"
+        "nemotron 3",
+        "nemotron 3.5"
       ],
       "prior": 0.0004
     },
@@ -1349,7 +1407,8 @@
         "command",
         "cohere command",
         "command r plus",
-        "command a"
+        "command a",
+        "command a+"
       ],
       "prior": 0.0004
     },
@@ -2021,14 +2080,16 @@
       "canonical": "Step",
       "aliases": [
         "step 3",
-        "stepfun"
+        "stepfun",
+        "step 3.7"
       ],
       "prior": 0.0004
     },
     {
       "canonical": "MiMo",
       "aliases": [
-        "xiaomi mimo"
+        "xiaomi mimo",
+        "mimo v2.6"
       ],
       "prior": 0.0004
     },
@@ -2067,7 +2128,12 @@
     {
       "canonical": "Muse Spark",
       "aliases": [
-        "muse"
+        "muse",
+        "muse ember",
+        "muse glimmer",
+        "muse image",
+        "muse video",
+        "meta muse"
       ],
       "prior": 0.0004
     },
@@ -2086,12 +2152,89 @@
         "lfm2"
       ],
       "prior": 0.0004
+    },
+    {
+      "canonical": "GPT-6",
+      "aliases": [
+        "gpt 6 pro",
+        "gpt 6.1",
+        "gpt 6.2",
+        "gpt 6.2 cyber",
+        "gpt 6.3",
+        "gpt 6.3 astra",
+        "astra"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "GPT-Live",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "HappyWan",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Voxtral",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Ling",
+      "aliases": [
+        "ling 2.6"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Molmo",
+      "aliases": [
+        "molmo 3"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Amazon Ergo",
+      "aliases": [
+        "ergo"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Inkling",
+      "aliases": [
+        "inkling 2",
+        "thinking machines"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "INTELLECT",
+      "aliases": [
+        "intellect 4",
+        "intellect 3",
+        "intellect 2"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "OpenClaw",
+      "aliases": [
+        "clawdbot",
+        "moltbot"
+      ],
+      "prior": 0.0004
     }
   ],
   "pearl": "ELIZA",
   "sources": [
     "Wikipedia: List of large language models",
-    "Wikipedia: List of chatbots"
+    "Wikipedia: List of chatbots",
+    "https://llmgateway.io/timeline",
+    "https://beevr.ai/blog/ai-model-releases-december-2026"
   ],
-  "funFact": "ELIZA was running at MIT in 1966 and mostly turned your statements back into questions."
+  "funFact": "ELIZA was running at MIT in 1966 and mostly turned your statements back into questions.",
+  "track": "ai"
 }

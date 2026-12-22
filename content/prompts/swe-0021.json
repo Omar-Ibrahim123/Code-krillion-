@@ -901,5 +901,6 @@
     "ACM Turing Award laureates",
     "Computer History Museum"
   ],
-  "funFact": "Kathleen Booth wrote the first assembly language in 1947, for a machine she helped build."
+  "funFact": "Kathleen Booth wrote the first assembly language in 1947, for a machine she helped build.",
+  "track": "tech"
 }

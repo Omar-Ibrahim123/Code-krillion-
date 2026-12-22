@@ -1043,5 +1043,6 @@
   "sources": [
     "Written from general knowledge; not checked against a source list"
   ],
-  "funFact": "Gmail launched on April Fools Day in 2004, and plenty of people assumed it was a joke."
+  "funFact": "Gmail launched on April Fools Day in 2004, and plenty of people assumed it was a joke.",
+  "retired": true
 }

@@ -1211,5 +1211,6 @@
     "Wikipedia: List of transistorized computers",
     "Computer History Museum"
   ],
-  "funFact": "CSIRAC first ran in Sydney in 1949 and survives, largely intact, in a Melbourne museum."
+  "funFact": "CSIRAC first ran in Sydney in 1949 and survives, largely intact, in a Melbourne museum.",
+  "retired": true
 }

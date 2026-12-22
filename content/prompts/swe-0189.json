@@ -1240,5 +1240,6 @@
     "Wikipedia: Unix-like",
     "Éric Lévénez: Unix History"
   ],
-  "funFact": "Microsoft licensed Unix from AT&T and sold its own version, Xenix, from 1980."
+  "funFact": "Microsoft licensed Unix from AT&T and sold its own version, Xenix, from 1980.",
+  "retired": true
 }

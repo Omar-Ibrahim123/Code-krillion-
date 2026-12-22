@@ -47,6 +47,7 @@ function promptFile(id: string, slotText: string, difficulty: "easy" | "medium" 
     sources: [],
     funFact: "",
     retired: false,
+    track: "tech",
   };
 }
 const PROMPTS = [

@@ -407,5 +407,6 @@
     "Wikipedia: NoSQL",
     "DB-Engines ranking"
   ],
-  "funFact": "Mnesia ships with Erlang/OTP and runs in the same address space as the application that uses it."
+  "funFact": "Mnesia ships with Erlang/OTP and runs in the same address space as the application that uses it.",
+  "retired": true
 }

@@ -1031,5 +1031,6 @@
   "sources": [
     "Written from general knowledge; not checked against a source list"
   ],
-  "funFact": "The Trojan Room coffee pot at Cambridge went online in 1993, so a coffee machine beat almost everything to the web."
+  "funFact": "The Trojan Room coffee pot at Cambridge went online in 1993, so a coffee machine beat almost everything to the web.",
+  "retired": true
 }

@@ -2,7 +2,7 @@
   "id": "swe-0219",
   "text": "Name a maths function you can call in code",
   "category": "algorithms",
-  "difficulty": "medium",
+  "difficulty": "easy",
   "answerKind": "math-function",
   "validationRules": "A named mathematical function found in the standard library or a common maths library of a mainstream language (Python math or numpy, JavaScript Math, Java Math, C math.h). Constants such as pi and operators such as + do not count.",
   "forbidden": [
@@ -990,5 +990,6 @@
   "sources": [
     "Written from general knowledge; not checked against a source list"
   ],
-  "funFact": "JavaScript Math.max() with nothing in it returns negative infinity."
+  "funFact": "JavaScript Math.max() with nothing in it returns negative infinity.",
+  "track": "dsa"
 }

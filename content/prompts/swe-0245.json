@@ -1,0 +1,929 @@
+{
+  "id": "swe-0245",
+  "text": "Name something you can do to a string",
+  "category": "algorithms",
+  "difficulty": "easy",
+  "answerKind": "string-op",
+  "validationRules": "An operation, method, check or common exercise applied to a string of text in any common language.",
+  "forbidden": [
+    "string",
+    "text",
+    "code",
+    "char",
+    "tie it"
+  ],
+  "seedAnswers": [
+    {
+      "canonical": "Reverse",
+      "aliases": [
+        "flip",
+        "reversed",
+        "reverse it",
+        "backwards",
+        "reversing",
+        "flip it",
+        "backwards it"
+      ],
+      "prior": 0.1435
+    },
+    {
+      "canonical": "Concatenate",
+      "aliases": [
+        "concat",
+        "add",
+        "join",
+        "combine",
+        "append",
+        "plus",
+        "merge",
+        "concatenation",
+        "add strings",
+        "combine strings",
+        "strcat",
+        "add to it",
+        "concatinate",
+        "add another string",
+        "append another string",
+        "concatenate it",
+        "concat it",
+        "add it",
+        "join it",
+        "combine it",
+        "append it",
+        "plus it",
+        "merge it",
+        "strcat it",
+        "concatinate it"
+      ],
+      "prior": 0.2025
+    },
+    {
+      "canonical": "Split",
+      "aliases": [
+        "tokenize",
+        "explode",
+        "separate",
+        "split it",
+        "split into words",
+        "strtok",
+        "break up",
+        "parse words",
+        "tokenize it",
+        "explode it",
+        "separate it",
+        "strtok it"
+      ],
+      "prior": 0.1012
+    },
+    {
+      "canonical": "Print",
+      "aliases": [
+        "output",
+        "display",
+        "console.log",
+        "print it",
+        "cout",
+        "system.out.println",
+        "log",
+        "show",
+        "printf",
+        "output it",
+        "display it",
+        "cout it",
+        "log it",
+        "show it",
+        "printf it"
+      ],
+      "prior": 0.0759
+    },
+    {
+      "canonical": "Slice",
+      "aliases": [
+        "substring",
+        "substr",
+        "cut",
+        "splice",
+        "cut it",
+        "get a substring",
+        "slicing",
+        "slice it",
+        "substr it",
+        "splice it"
+      ],
+      "prior": 0.0675
+    },
+    {
+      "canonical": "Get the length",
+      "aliases": [
+        "length",
+        "len",
+        "size",
+        "count characters",
+        "strlen",
+        "find the length",
+        "get length",
+        "find length",
+        "check length",
+        "check the length",
+        "length it",
+        "len it",
+        "size it",
+        "strlen it"
+      ],
+      "prior": 0.0506
+    },
+    {
+      "canonical": "Uppercase",
+      "aliases": [
+        "to uppercase",
+        "upper",
+        "toupper",
+        "capitalize",
+        "capitalise",
+        "make uppercase",
+        "uppercase it",
+        "caps",
+        "make it uppercase",
+        "change case",
+        "upper it",
+        "toupper it",
+        "capitalize it",
+        "capitalise it",
+        "touppercase it",
+        "caps it"
+      ],
+      "prior": 0.0422
+    },
+    {
+      "canonical": "Lowercase",
+      "aliases": [
+        "to lowercase",
+        "lower",
+        "tolower",
+        "make lowercase",
+        "make it lowercase",
+        "casefold",
+        "lowercase it",
+        "lower it",
+        "tolower it",
+        "tolowercase it",
+        "casefold it"
+      ],
+      "prior": 0.0337
+    },
+    {
+      "canonical": "Replace",
+      "aliases": [
+        "substitute",
+        "find and replace",
+        "replace characters",
+        "replaceall",
+        "swap letters",
+        "edit",
+        "change",
+        "sub",
+        "modify",
+        "replace it",
+        "substitute it",
+        "replaceall it",
+        "edit it",
+        "change it",
+        "sub it",
+        "modify it"
+      ],
+      "prior": 0.0253
+    },
+    {
+      "canonical": "Index",
+      "aliases": [
+        "charat",
+        "get a character",
+        "access a character",
+        "indexing",
+        "indexof",
+        "get a letter",
+        "index it",
+        "access",
+        "charat it",
+        "indexof it",
+        "access it"
+      ],
+      "prior": 0.0169
+    },
+    {
+      "canonical": "Trim",
+      "aliases": [
+        "strip",
+        "remove spaces",
+        "remove whitespace",
+        "strip whitespace",
+        "rstrip",
+        "lstrip",
+        "trim whitespace",
+        "trim it",
+        "strip it",
+        "rstrip it",
+        "lstrip it"
+      ],
+      "prior": 0.0169
+    },
+    {
+      "canonical": "Format",
+      "aliases": [
+        "interpolate",
+        "f string",
+        "string formatting",
+        "template",
+        "interpolation",
+        "string interpolation",
+        "formatting",
+        "format it",
+        "interpolate it",
+        "template it"
+      ],
+      "prior": 0.0102
+    },
+    {
+      "canonical": "Convert to a number",
+      "aliases": [
+        "parse",
+        "parseint",
+        "cast",
+        "to int",
+        "int",
+        "cast to int",
+        "convert to int",
+        "atoi",
+        "typecast",
+        "convert",
+        "convert to integer",
+        "cast to integer",
+        "convert it",
+        "turn it into a number",
+        "parse it",
+        "parseint it",
+        "cast it",
+        "int it",
+        "atoi it",
+        "typecast it"
+      ],
+      "prior": 0.0169
+    },
+    {
+      "canonical": "Compare",
+      "aliases": [
+        "equals",
+        "check equality",
+        "compare strings",
+        "strcmp",
+        "compareto",
+        "check if equal",
+        "equality",
+        "compare it",
+        "equals it",
+        "strcmp it",
+        "compareto it",
+        "equality it"
+      ],
+      "prior": 0.0102
+    },
+    {
+      "canonical": "Search",
+      "aliases": [
+        "find",
+        "contains",
+        "includes",
+        "in",
+        "find a substring",
+        "search for a substring",
+        "find a letter",
+        "find a character",
+        "search it",
+        "find it",
+        "contains it",
+        "includes it"
+      ],
+      "prior": 0.0169
+    },
+    {
+      "canonical": "Loop through",
+      "aliases": [
+        "iterate",
+        "loop",
+        "iterate over characters",
+        "loop over",
+        "traverse",
+        "iterate through",
+        "loop through characters",
+        "for loop",
+        "iterate it",
+        "loop it",
+        "traverse it"
+      ],
+      "prior": 0.0102
+    },
+    {
+      "canonical": "Check if palindrome",
+      "aliases": [
+        "palindrome",
+        "palindrome check",
+        "check palindrome",
+        "check if its a palindrome",
+        "check for palindrome",
+        "palindrome it"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Count letters",
+      "aliases": [
+        "count",
+        "count vowels",
+        "count occurrences",
+        "letter frequency",
+        "character count",
+        "count words",
+        "word count",
+        "count the letters",
+        "find frequency",
+        "count characters in",
+        "count it"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Encrypt",
+      "aliases": [
+        "decrypt",
+        "caesar cipher",
+        "cipher",
+        "encryption",
+        "encrypt it",
+        "rot13",
+        "scramble",
+        "decrypt it",
+        "cipher it",
+        "scramble it"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Hash",
+      "aliases": [
+        "hash it",
+        "hashing",
+        "md5",
+        "sha256",
+        "get the hash"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Multiply",
+      "aliases": [
+        "repeat",
+        "repeat it",
+        "multiply by a number",
+        "duplicate",
+        "multiply it",
+        "duplicate it"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Remove a character",
+      "aliases": [
+        "delete",
+        "remove",
+        "remove characters",
+        "remove vowels",
+        "remove letters",
+        "pop",
+        "delete characters",
+        "remove punctuation",
+        "remove duplicates",
+        "erase",
+        "delete a character",
+        "clear",
+        "delete it",
+        "remove it",
+        "pop it",
+        "erase it",
+        "clear it"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Copy",
+      "aliases": [
+        "clone",
+        "strcpy",
+        "copy it",
+        "clone it",
+        "strcpy it"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Sort",
+      "aliases": [
+        "sort letters",
+        "sort characters",
+        "order",
+        "sort alphabetically",
+        "alphabetize",
+        "sort it",
+        "sort the letters",
+        "order it",
+        "alphabetize it"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Convert to a list",
+      "aliases": [
+        "to array",
+        "to char array",
+        "convert to array",
+        "make a list",
+        "list",
+        "turn into a list",
+        "convert to list",
+        "tochararray it",
+        "list it"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Regex match",
+      "aliases": [
+        "match",
+        "regex",
+        "regular expression",
+        "test",
+        "regex search",
+        "pattern match",
+        "pattern matching",
+        "findall",
+        "use regex",
+        "match it",
+        "regex it",
+        "test it",
+        "findall it"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Escape",
+      "aliases": [
+        "escape characters",
+        "url encode",
+        "sanitize",
+        "sanitise",
+        "html escape",
+        "escape it",
+        "sanitize it",
+        "sanitise it"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Encode",
+      "aliases": [
+        "decode",
+        "base64",
+        "utf-8 encode",
+        "encode it",
+        "encoding",
+        "base64 encode",
+        "convert to bytes",
+        "convert to binary",
+        "ascii",
+        "get ascii value",
+        "decode it",
+        "ascii it"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Check the start",
+      "aliases": [
+        "startswith",
+        "endswith",
+        "check prefix",
+        "prefix",
+        "check suffix",
+        "begins with",
+        "startswith it",
+        "endswith it",
+        "prefix it"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Check if empty",
+      "aliases": [
+        "is empty",
+        "is null",
+        "null check",
+        "empty",
+        "isempty it",
+        "empty it"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Check if numeric",
+      "aliases": [
+        "isdigit",
+        "is numeric",
+        "isalpha",
+        "is number",
+        "isalnum",
+        "check if number",
+        "validate",
+        "validation",
+        "isdigit it",
+        "isalpha it",
+        "isalnum it",
+        "validate it"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Anagram check",
+      "aliases": [
+        "anagram",
+        "check if anagram",
+        "check anagram",
+        "check for anagrams",
+        "is anagram",
+        "anagram it"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Pad",
+      "aliases": [
+        "padding",
+        "zfill",
+        "ljust",
+        "center",
+        "padstart",
+        "pad it",
+        "left pad",
+        "add spaces",
+        "add zeros",
+        "zfill it",
+        "ljust it",
+        "center it",
+        "padstart it",
+        "leftpad it"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Insert",
+      "aliases": [
+        "insert a character",
+        "prepend",
+        "insert characters",
+        "insert text",
+        "add a letter",
+        "add characters",
+        "insert it",
+        "prepend it"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Input",
+      "aliases": [
+        "read",
+        "read it",
+        "scan",
+        "take input",
+        "user input",
+        "get input",
+        "scanf",
+        "type it",
+        "enter",
+        "ask for input",
+        "read from user",
+        "input it",
+        "scan it",
+        "scanf it",
+        "enter it"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Assign to a variable",
+      "aliases": [
+        "store",
+        "store it",
+        "save",
+        "save it",
+        "declare",
+        "initialize",
+        "create",
+        "define",
+        "set",
+        "declare it",
+        "assign",
+        "assign it",
+        "create it",
+        "initialize it",
+        "define it",
+        "set it"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Return it",
+      "aliases": [
+        "pass to a function",
+        "return",
+        "pass it",
+        "pass as argument"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Title case",
+      "aliases": [
+        "title",
+        "camel case",
+        "snake case",
+        "to camel case",
+        "swapcase",
+        "convert to camel case",
+        "titlecase it",
+        "title it",
+        "swapcase it",
+        "camelcase it"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Compress",
+      "aliases": [
+        "compression",
+        "compress it"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Run-length encode",
+      "aliases": [
+        "run length encoding",
+        "rle",
+        "rle it"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Add a newline",
+      "aliases": [
+        "newline",
+        "add quotes",
+        "line break",
+        "quote",
+        "quote it",
+        "newline it"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Evaluate",
+      "aliases": [
+        "eval",
+        "execute",
+        "run",
+        "exec",
+        "run as code",
+        "evaluate it",
+        "eval it",
+        "execute it",
+        "run it",
+        "exec it"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Translate",
+      "aliases": [
+        "translation",
+        "summarize",
+        "spell check",
+        "autocorrect",
+        "translate it",
+        "summarize it",
+        "autocorrect it"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Permute",
+      "aliases": [
+        "permutations",
+        "find permutations",
+        "generate permutations",
+        "all permutations",
+        "subsequences",
+        "find substrings",
+        "permute it",
+        "permutations it",
+        "subsequences it"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Truncate",
+      "aliases": [
+        "shorten",
+        "ellipsis",
+        "cut off",
+        "abbreviate",
+        "truncate it",
+        "shorten it",
+        "ellipsis it",
+        "abbreviate it"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Wrap",
+      "aliases": [
+        "word wrap",
+        "text wrap",
+        "wrap text",
+        "indent",
+        "dedent",
+        "wrap it",
+        "indent it",
+        "dedent it"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Reverse the words",
+      "aliases": [
+        "reverse words",
+        "reverse word order"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Partition",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Localize",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Intern",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Diff",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Edit distance",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Longest common substring",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Rotate",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Unicode normalize",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Transliterate",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Slugify",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Pluralize",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "XOR",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Null-terminate",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Serialize",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Search with KMP",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Build a trie",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Find the first unique character",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Zip",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Map over characters",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Mask",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Randomize",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Count syllables",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Hex encode",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Compile",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Stringify",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Unescape",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Chunk",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Convert to date",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Free the memory",
+      "aliases": [],
+      "prior": 0.0005
+    }
+  ],
+  "pearl": "Run-length encode",
+  "sources": [
+    "Written from general knowledge; not checked against a source list"
+  ],
+  "funFact": "'racecar' reversed is 'racecar'. Checking that is the most asked string question there is.",
+  "track": "dsa"
+}

@@ -453,5 +453,6 @@
     "OSI: Approved Licenses",
     "GNU: Various Licenses and Comments about Them"
   ],
-  "funFact": "The JSON License says the software shall be used for Good, not Evil, so Debian and Fedora treat it as non-free."
+  "funFact": "The JSON License says the software shall be used for Good, not Evil, so Debian and Fedora treat it as non-free.",
+  "retired": true
 }

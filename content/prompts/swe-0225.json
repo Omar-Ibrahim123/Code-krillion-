@@ -1,0 +1,925 @@
+{
+  "id": "swe-0225",
+  "text": "Name a company that makes AI",
+  "category": "data-ai",
+  "difficulty": "easy",
+  "answerKind": "ai-company",
+  "validationRules": "A company or lab known for building AI models, AI products, AI chips or robots, including big tech companies with a major AI effort, current or absorbed.",
+  "forbidden": [
+    "ai",
+    "company",
+    "startup",
+    "tech company"
+  ],
+  "seedAnswers": [
+    {
+      "canonical": "OpenAI",
+      "aliases": [
+        "chatgpt"
+      ],
+      "prior": 0.251
+    },
+    {
+      "canonical": "Google",
+      "aliases": [
+        "google ai",
+        "alphabet",
+        "gemini"
+      ],
+      "prior": 0.1208
+    },
+    {
+      "canonical": "Anthropic",
+      "aliases": [
+        "claude",
+        "antropic"
+      ],
+      "prior": 0.1208
+    },
+    {
+      "canonical": "Meta",
+      "aliases": [
+        "facebook",
+        "meta ai",
+        "llama"
+      ],
+      "prior": 0.0558
+    },
+    {
+      "canonical": "Microsoft",
+      "aliases": [
+        "copilot",
+        "microsoft ai"
+      ],
+      "prior": 0.0558
+    },
+    {
+      "canonical": "NVIDIA",
+      "aliases": [
+        "nvidea"
+      ],
+      "prior": 0.0651
+    },
+    {
+      "canonical": "xAI",
+      "aliases": [
+        "grok",
+        "spacexai"
+      ],
+      "prior": 0.0279
+    },
+    {
+      "canonical": "DeepSeek",
+      "aliases": [],
+      "prior": 0.0279
+    },
+    {
+      "canonical": "Apple",
+      "aliases": [],
+      "prior": 0.0112
+    },
+    {
+      "canonical": "Amazon",
+      "aliases": [
+        "aws",
+        "amazon web services"
+      ],
+      "prior": 0.0112
+    },
+    {
+      "canonical": "Perplexity",
+      "aliases": [
+        "perplexity ai"
+      ],
+      "prior": 0.0139
+    },
+    {
+      "canonical": "Mistral AI",
+      "aliases": [
+        "mistral"
+      ],
+      "prior": 0.0112
+    },
+    {
+      "canonical": "DeepMind",
+      "aliases": [
+        "google deepmind"
+      ],
+      "prior": 0.0112
+    },
+    {
+      "canonical": "Tesla",
+      "aliases": [],
+      "prior": 0.0093
+    },
+    {
+      "canonical": "Midjourney",
+      "aliases": [],
+      "prior": 0.0074
+    },
+    {
+      "canonical": "IBM",
+      "aliases": [
+        "watson",
+        "ibm watson"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Hugging Face",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Cohere",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Scale AI",
+      "aliases": [
+        "scale"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Stability AI",
+      "aliases": [
+        "stability",
+        "stable diffusion"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Cursor",
+      "aliases": [
+        "anysphere"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "ElevenLabs",
+      "aliases": [
+        "11 labs"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Character.AI",
+      "aliases": [
+        "c.ai"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Boston Dynamics",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Alibaba",
+      "aliases": [
+        "qwen",
+        "alibaba cloud"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Moonshot AI",
+      "aliases": [
+        "moonshot",
+        "kimi"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Z.ai",
+      "aliases": [
+        "zhipu",
+        "zhipu ai",
+        "glm"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Thinking Machines Lab",
+      "aliases": [
+        "thinking machines"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Safe Superintelligence",
+      "aliases": [
+        "ssi"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Cognition",
+      "aliases": [
+        "devin",
+        "cognition ai"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Databricks",
+      "aliases": [
+        "mosaicml"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Black Forest Labs",
+      "aliases": [
+        "bfl",
+        "flux"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Figure",
+      "aliases": [
+        "figure ai"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "World Labs",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Reflection AI",
+      "aliases": [
+        "reflection"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Inflection AI",
+      "aliases": [
+        "inflection"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "AI21 Labs",
+      "aliases": [
+        "ai21"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Aleph Alpha",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Physical Intelligence",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Allen Institute for AI",
+      "aliases": [
+        "ai2",
+        "allen ai"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Palantir",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Waymo",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Runway",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Suno",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Udio",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Replit",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Lovable",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Harvey",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Sierra",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Glean",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Notion",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Grammarly",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Jasper",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Synthesia",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "HeyGen",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Luma AI",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Pika",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Cerebras",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Groq",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "SambaNova",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Graphcore",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Tenstorrent",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Etched",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "AMD",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Intel",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Qualcomm",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Samsung",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Huawei",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Baidu",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Tencent",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "ByteDance",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "MiniMax",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "StepFun",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "01.AI",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "SenseTime",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "iFlytek",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Xiaomi",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Naver",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Sakana AI",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Sarvam AI",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "G42",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Together AI",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Fireworks AI",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Baseten",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Modal",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Replicate",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "LangChain",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Pinecone",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Weights & Biases",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Wayve",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Waabi",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Nuro",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Zoox",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Cruise",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Aurora",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Applied Intuition",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Anduril",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Shield AI",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Helsing",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Skild AI",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Apptronik",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Agility Robotics",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Unitree",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "1X",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Neuralink",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Adept",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Imbue",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Magic",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Poolside",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Augment Code",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Sourcegraph",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Tabnine",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Mercor",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Surge AI",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Labelbox",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Snorkel AI",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "DataRobot",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "H2O.ai",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "C3.ai",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Clarifai",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "SoundHound",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Nuance",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Salesforce",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Oracle",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Adobe",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Canva",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Snowflake",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "ServiceNow",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "DeepL",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Abridge",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "OpenEvidence",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Recursion",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Isomorphic Labs",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Prime Intellect",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Nous Research",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Liquid AI",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "EleutherAI",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Zyphra",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Decagon",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Crusoe",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "CoreWeave",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Lambda",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Nscale",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Speechify",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Descript",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "AssemblyAI",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Deepgram",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Otter.ai",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Fireflies.ai",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "You.com",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Quora",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Reka AI",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Contextual AI",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Vectara",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Writer",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Copy.ai",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Gamma",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Genspark",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Manus",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Humane",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Rabbit",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Vicarious",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Numenta",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Element AI",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Symbolics",
+      "aliases": [],
+      "prior": 0.0005
+    }
+  ],
+  "pearl": "DeepMind",
+  "sources": [
+    "https://officechai.com/ai/most-valuable-ai-startups-nov-2026/",
+    "https://eqvista.com/top-ai-startups-by-valuation/"
+  ],
+  "funFact": "DeepMind was bought by Google in 2014, two years before AlphaGo beat Lee Sedol.",
+  "track": "ai"
+}

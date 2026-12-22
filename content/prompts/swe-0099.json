@@ -2,7 +2,7 @@
   "id": "swe-0099",
   "text": "Name a famous hack or data breach",
   "category": "security",
-  "difficulty": "medium",
+  "difficulty": "hard",
   "answerKind": "security-incident",
   "validationRules": "A specific, publicly documented hack, data breach, malware outbreak or cyberattack, named by its victim, its operation name or its malware. Widely reported vulnerabilities with their own name (Heartbleed, Log4Shell) are also accepted. Attack techniques such as phishing or SQL injection do not count.",
   "forbidden": [
@@ -2660,5 +2660,6 @@
     "Wikipedia: List of security hacking incidents",
     "Have I Been Pwned"
   ],
-  "funFact": "The Stuxnet worm targeted Siemens controllers running uranium centrifuges at Natanz in Iran."
+  "funFact": "The Stuxnet worm targeted Siemens controllers running uranium centrifuges at Natanz in Iran.",
+  "track": "tech"
 }

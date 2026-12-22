@@ -1171,5 +1171,6 @@
     "CoffeeScript wiki: List of languages that compile to JS",
     "Project documentation"
   ],
-  "funFact": "The first CoffeeScript compiler was written in Ruby, before CoffeeScript was used to compile itself."
+  "funFact": "The first CoffeeScript compiler was written in Ruby, before CoffeeScript was used to compile itself.",
+  "retired": true
 }

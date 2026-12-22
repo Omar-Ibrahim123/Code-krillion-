@@ -418,5 +418,6 @@
     "Wikipedia: List of algorithms#Graph algorithms",
     "CLRS: Introduction to Algorithms"
   ],
-  "funFact": "Dijkstra said he designed his shortest-path algorithm in about twenty minutes at a café in Amsterdam, without pencil and paper."
+  "funFact": "Dijkstra said he designed his shortest-path algorithm in about twenty minutes at a café in Amsterdam, without pencil and paper.",
+  "track": "dsa"
 }

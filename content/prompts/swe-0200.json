@@ -1085,5 +1085,6 @@
     "Wikipedia: List of software development philosophies",
     "Agile Manifesto"
   ],
-  "funFact": "The Agile Manifesto was signed by 17 people at a ski resort in Snowbird, Utah, in February 2001."
+  "funFact": "The Agile Manifesto was signed by 17 people at a ski resort in Snowbird, Utah, in February 2001.",
+  "retired": true
 }

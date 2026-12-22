@@ -1221,5 +1221,6 @@
     "AWS: Overview of Amazon Web Services",
     "Wikipedia: Timeline of Amazon Web Services"
   ],
-  "funFact": "AWS Snowmobile moved up to 100 petabytes per trip in a 45-foot shipping container pulled by a truck."
+  "funFact": "AWS Snowmobile moved up to 100 petabytes per trip in a 45-foot shipping container pulled by a truck.",
+  "retired": true
 }

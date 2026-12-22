@@ -949,5 +949,6 @@
     "Wikipedia: List of version-control software",
     "Wikipedia: Comparison of version-control software"
   ],
-  "funFact": "Linus Torvalds started Git in April 2005 after the free BitKeeper licence for Linux kernel developers was withdrawn."
+  "funFact": "Linus Torvalds started Git in April 2005 after the free BitKeeper licence for Linux kernel developers was withdrawn.",
+  "retired": true
 }

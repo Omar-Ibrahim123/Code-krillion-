@@ -1005,5 +1005,6 @@
   "sources": [
     "Written from general knowledge; not checked against a source list"
   ],
-  "funFact": "Clippy was officially called Clippit."
+  "funFact": "Clippy was officially called Clippit.",
+  "retired": true
 }

@@ -2,7 +2,7 @@
   "id": "swe-0119",
   "text": "Name a law of computing named after a person",
   "category": "history",
-  "difficulty": "medium",
+  "difficulty": "hard",
   "answerKind": "eponymous-law",
   "validationRules": "A law, principle, rule, razor, paradox, theorem, effect or conjecture named after a person (real or fictional) and well known in computing, software engineering, networking, usability or technology culture. General laws often quoted by developers (Murphy's, Parkinson's, Goodhart's) count. Laws without a person's name, such as the law of leaky abstractions, do not count.",
   "forbidden": [
@@ -1936,5 +1936,6 @@
     "Wikipedia: List of eponymous laws",
     "Laws of Software Engineering collections (hacker-laws on GitHub)"
   ],
-  "funFact": "Moore's 1965 paper predicted component counts doubling every year, and he revised it to every two years in 1975."
+  "funFact": "Moore's 1965 paper predicted component counts doubling every year, and he revised it to every two years in 1975.",
+  "track": "tech"
 }

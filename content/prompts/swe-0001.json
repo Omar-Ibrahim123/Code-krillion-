@@ -2,7 +2,7 @@
   "id": "swe-0001",
   "text": "Name a sorting algorithm",
   "category": "algorithms",
-  "difficulty": "medium",
+  "difficulty": "easy",
   "answerKind": "algorithm",
   "validationRules": "A named, recognized sorting algorithm or well-known variant. Joke algorithms with a recognized name (bogosort, sleep sort) count. Data structures and generic words do not.",
   "forbidden": [
@@ -16,70 +16,88 @@
       "canonical": "Quicksort",
       "aliases": [
         "qsort",
-        "partition-exchange sort"
+        "partition-exchange sort",
+        "quick"
       ],
       "prior": 0.2163
     },
     {
       "canonical": "Bubble sort",
       "aliases": [
-        "sinking sort"
+        "sinking sort",
+        "bubble"
       ],
       "prior": 0.1671
     },
     {
       "canonical": "Merge sort",
-      "aliases": [],
+      "aliases": [
+        "merge"
+      ],
       "prior": 0.1475
     },
     {
       "canonical": "Insertion sort",
       "aliases": [
-        "insert sort"
+        "insert sort",
+        "insertion",
+        "insert"
       ],
       "prior": 0.0688
     },
     {
       "canonical": "Selection sort",
-      "aliases": [],
+      "aliases": [
+        "selection",
+        "select"
+      ],
       "prior": 0.0492
     },
     {
       "canonical": "Heapsort",
-      "aliases": [],
+      "aliases": [
+        "heap"
+      ],
       "prior": 0.0492
     },
     {
       "canonical": "Timsort",
-      "aliases": [],
+      "aliases": [
+        "tim"
+      ],
       "prior": 0.0197
     },
     {
       "canonical": "Radix sort",
       "aliases": [
         "LSD radix sort",
-        "MSD radix sort"
+        "MSD radix sort",
+        "radix"
       ],
       "prior": 0.0246
     },
     {
       "canonical": "Counting sort",
       "aliases": [
-        "count sort"
+        "count sort",
+        "counting",
+        "count"
       ],
       "prior": 0.0147
     },
     {
       "canonical": "Bucket sort",
       "aliases": [
-        "bin sort"
+        "bin sort",
+        "bucket"
       ],
       "prior": 0.0147
     },
     {
       "canonical": "Shellsort",
       "aliases": [
-        "Shell's method"
+        "Shell's method",
+        "shell"
       ],
       "prior": 0.0098
     },
@@ -88,7 +106,8 @@
       "aliases": [
         "permutation sort",
         "monkey sort",
-        "shotgun sort"
+        "shotgun sort",
+        "bogo"
       ],
       "prior": 0.0197
     },
@@ -106,7 +125,8 @@
         "shaker sort",
         "bidirectional bubble sort",
         "ripple sort",
-        "shuttle sort"
+        "shuttle sort",
+        "cocktail"
       ],
       "prior": 0.0039
     },
@@ -144,7 +164,9 @@
     },
     {
       "canonical": "Sleep sort",
-      "aliases": [],
+      "aliases": [
+        "sleep"
+      ],
       "prior": 0.0029
     },
     {
@@ -289,7 +311,9 @@
     },
     {
       "canonical": "Stalin sort",
-      "aliases": [],
+      "aliases": [
+        "stalin"
+      ],
       "prior": 0.001
     },
     {
@@ -408,5 +432,6 @@
   "sources": [
     "Wikipedia: Sorting algorithm"
   ],
-  "funFact": "Sleep sort first appeared as an anonymous 4chan post in 2011."
+  "funFact": "Sleep sort first appeared as an anonymous 4chan post in 2011.",
+  "track": "dsa"
 }

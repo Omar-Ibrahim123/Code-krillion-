@@ -1,0 +1,2306 @@
+{
+  "id": "swe-0257",
+  "text": "Name an open-source project",
+  "category": "tools",
+  "difficulty": "hard",
+  "answerKind": "open-source-project",
+  "validationRules": "A piece of software, language, framework, library, tool, game or model whose source code is published under an open-source licence, or is widely called open source.",
+  "forbidden": [
+    "open source",
+    "github",
+    "code",
+    "project",
+    "windows",
+    "chatgpt"
+  ],
+  "seedAnswers": [
+    {
+      "canonical": "Linux",
+      "aliases": [
+        "linux kernel",
+        "gnu/linux"
+      ],
+      "prior": 0.2069
+    },
+    {
+      "canonical": "Firefox",
+      "aliases": [
+        "mozilla firefox",
+        "mozilla",
+        "gecko"
+      ],
+      "prior": 0.0613
+    },
+    {
+      "canonical": "Git",
+      "aliases": [],
+      "prior": 0.0383
+    },
+    {
+      "canonical": "VS Code",
+      "aliases": [
+        "visual studio code",
+        "code oss",
+        "vs codium"
+      ],
+      "prior": 0.0383
+    },
+    {
+      "canonical": "Python",
+      "aliases": [
+        "cpython"
+      ],
+      "prior": 0.0383
+    },
+    {
+      "canonical": "React",
+      "aliases": [
+        "react.js",
+        "react native"
+      ],
+      "prior": 0.0383
+    },
+    {
+      "canonical": "Blender",
+      "aliases": [],
+      "prior": 0.0383
+    },
+    {
+      "canonical": "VLC",
+      "aliases": [
+        "vlc media player"
+      ],
+      "prior": 0.023
+    },
+    {
+      "canonical": "Android",
+      "aliases": [
+        "aosp",
+        "android open source project"
+      ],
+      "prior": 0.0153
+    },
+    {
+      "canonical": "LineageOS",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "OBS Studio",
+      "aliases": [
+        "obs"
+      ],
+      "prior": 0.023
+    },
+    {
+      "canonical": "Chromium",
+      "aliases": [
+        "chrome",
+        "google chrome"
+      ],
+      "prior": 0.0153
+    },
+    {
+      "canonical": "V8",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Brave",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "LibreOffice",
+      "aliases": [],
+      "prior": 0.0138
+    },
+    {
+      "canonical": "OpenOffice",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "GIMP",
+      "aliases": [],
+      "prior": 0.0153
+    },
+    {
+      "canonical": "TensorFlow",
+      "aliases": [],
+      "prior": 0.0115
+    },
+    {
+      "canonical": "PyTorch",
+      "aliases": [],
+      "prior": 0.0115
+    },
+    {
+      "canonical": "Node.js",
+      "aliases": [
+        "node"
+      ],
+      "prior": 0.0115
+    },
+    {
+      "canonical": "Wikipedia",
+      "aliases": [
+        "mediawiki",
+        "wiki"
+      ],
+      "prior": 0.0092
+    },
+    {
+      "canonical": "Kubernetes",
+      "aliases": [
+        "k8s"
+      ],
+      "prior": 0.0076
+    },
+    {
+      "canonical": "Docker",
+      "aliases": [
+        "moby"
+      ],
+      "prior": 0.0076
+    },
+    {
+      "canonical": "Godot",
+      "aliases": [
+        "godot engine"
+      ],
+      "prior": 0.0092
+    },
+    {
+      "canonical": "Ubuntu",
+      "aliases": [],
+      "prior": 0.0115
+    },
+    {
+      "canonical": "Debian",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Fedora",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Arch Linux",
+      "aliases": [
+        "arch"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Linux Mint",
+      "aliases": [
+        "mint"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Red Hat",
+      "aliases": [
+        "rhel",
+        "red hat linux"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Kali Linux",
+      "aliases": [
+        "kali"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "NixOS",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Gentoo",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Alpine Linux",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "WordPress",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Llama",
+      "aliases": [
+        "meta llama"
+      ],
+      "prior": 0.0046
+    },
+    {
+      "canonical": "DeepSeek",
+      "aliases": [],
+      "prior": 0.0046
+    },
+    {
+      "canonical": "Stable Diffusion",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Qwen",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Ollama",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "llama.cpp",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Gemma",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Mistral",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "gpt-oss",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "LM Studio",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "ComfyUI",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Whisper",
+      "aliases": [
+        "openai whisper"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Kimi",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "OpenClaw",
+      "aliases": [
+        "clawdbot",
+        "moltbot"
+      ],
+      "prior": 0.0046
+    },
+    {
+      "canonical": "OpenCode",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Codex CLI",
+      "aliases": [
+        "codex"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Cline",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Aider",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Gemini CLI",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "LangChain",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Hermes Agent",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Goose",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Next.js",
+      "aliases": [
+        "next"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Flutter",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Vue",
+      "aliases": [
+        "vuejs"
+      ],
+      "prior": 0.0031
+    },
+    {
+      "canonical": "Nuxt",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Angular",
+      "aliases": [
+        "angularjs"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Svelte",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "SolidJS",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Preact",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Astro",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Bitcoin",
+      "aliases": [
+        "bitcoin core"
+      ],
+      "prior": 0.0031
+    },
+    {
+      "canonical": "Ethereum",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Dogecoin",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "PostgreSQL",
+      "aliases": [
+        "postgres"
+      ],
+      "prior": 0.0046
+    },
+    {
+      "canonical": "MySQL",
+      "aliases": [],
+      "prior": 0.0031
+    },
+    {
+      "canonical": "SQLite",
+      "aliases": [
+        "sql lite"
+      ],
+      "prior": 0.0031
+    },
+    {
+      "canonical": "MongoDB",
+      "aliases": [
+        "mongo"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Redis",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "MariaDB",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "DuckDB",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Valkey",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Apache HTTP Server",
+      "aliases": [
+        "apache",
+        "apache web server",
+        "httpd",
+        "apache foundation"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Nginx",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Caddy",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Vim",
+      "aliases": [
+        "vi"
+      ],
+      "prior": 0.0031
+    },
+    {
+      "canonical": "Neovim",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Emacs",
+      "aliases": [
+        "gnu emacs"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Nano",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Helix",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Zed",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Notepad++",
+      "aliases": [
+        "notepad plus plus"
+      ],
+      "prior": 0.0031
+    },
+    {
+      "canonical": "Atom",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Rust",
+      "aliases": [],
+      "prior": 0.0038
+    },
+    {
+      "canonical": "Go",
+      "aliases": [
+        "golang"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "TypeScript",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Swift",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Ruby",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "PHP",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Kotlin",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Java",
+      "aliases": [
+        "openjdk"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "C#",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Zig",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Julia",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Dart",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Haskell",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Scala",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Elixir",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Perl",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Lua",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "R",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "GCC",
+      "aliases": [
+        "gnu compiler",
+        "g++",
+        "gnu compiler collection"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "LLVM",
+      "aliases": [
+        "clang"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "GNU",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "glibc",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Bash",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "GDB",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Coreutils",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Zsh",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Fish",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Bootstrap",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Tailwind CSS",
+      "aliases": [
+        "tailwind"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "shadcn/ui",
+      "aliases": [
+        "shadcn"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "jQuery",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Material UI",
+      "aliases": [
+        "mui"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Three.js",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "D3.js",
+      "aliases": [
+        "d3"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Minetest",
+      "aliases": [
+        "luanti"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "SuperTux",
+      "aliases": [
+        "supertuxkart"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "osu!",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Doom",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Quake",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "0 A.D.",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Minecraft Forge",
+      "aliases": [
+        "minecraft mods",
+        "forge"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "The Battle for Wesnoth",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Veloren",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Tux Racer",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "OpenTTD",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Space Station 13",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Mindustry",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Cataclysm: Dark Days Ahead",
+      "aliases": [
+        "cataclysm dda"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Audacity",
+      "aliases": [],
+      "prior": 0.0038
+    },
+    {
+      "canonical": "Kdenlive",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Inkscape",
+      "aliases": [],
+      "prior": 0.0031
+    },
+    {
+      "canonical": "Krita",
+      "aliases": [],
+      "prior": 0.0031
+    },
+    {
+      "canonical": "HandBrake",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "FFmpeg",
+      "aliases": [],
+      "prior": 0.0031
+    },
+    {
+      "canonical": "Shotcut",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Darktable",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Ardour",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "LMMS",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "MuseScore",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "ImageMagick",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Bitwarden",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "KeePass",
+      "aliases": [
+        "keepassxc"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Signal",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Tor",
+      "aliases": [
+        "tor browser"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "OpenVPN",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "WireGuard",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "VeraCrypt",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Proton Mail",
+      "aliases": [
+        "proton vpn"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "OpenSSL",
+      "aliases": [
+        "heartbleed"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "OpenSSH",
+      "aliases": [
+        "ssh"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Log4j",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "curl",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Let's Encrypt",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "zlib",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "XZ Utils",
+      "aliases": [
+        "xz"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Arduino",
+      "aliases": [],
+      "prior": 0.0031
+    },
+    {
+      "canonical": "Raspberry Pi OS",
+      "aliases": [
+        "raspberry pi"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "RISC-V",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "ROS",
+      "aliases": [
+        "robot operating system"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "MicroPython",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "FreeRTOS",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "CircuitPython",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Flipper Zero",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "ESPHome",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Home Assistant",
+      "aliases": [],
+      "prior": 0.0031
+    },
+    {
+      "canonical": "Jellyfin",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Nextcloud",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Pi-hole",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Immich",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Kodi",
+      "aliases": [
+        "kodi media center"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "TrueNAS",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Paperless-ngx",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Sonarr",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "NumPy",
+      "aliases": [],
+      "prior": 0.0038
+    },
+    {
+      "canonical": "pandas",
+      "aliases": [],
+      "prior": 0.0038
+    },
+    {
+      "canonical": "scikit-learn",
+      "aliases": [
+        "sklearn"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Matplotlib",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Jupyter",
+      "aliases": [
+        "jupyter notebook"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Flask",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Django",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Requests",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "SciPy",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "OpenCV",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "FastAPI",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Hugging Face Transformers",
+      "aliases": [
+        "transformers",
+        "hugging face"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Pygame",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Keras",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Wine",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Proton",
+      "aliases": [
+        "steam proton"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "SteamOS",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "QEMU",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "VirtualBox",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Dolphin",
+      "aliases": [
+        "dolphin emulator"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "RetroArch",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Ryujinx",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Yuzu",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Citra",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "DOSBox",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "PPSSPP",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "PCSX2",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "RPCS3",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "MAME",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "npm",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Yarn",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Vite",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "webpack",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "ESLint",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Prettier",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Deno",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Express",
+      "aliases": [
+        "express.js"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "pnpm",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Babel",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Jest",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "esbuild",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Playwright",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Electron",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Homebrew",
+      "aliases": [
+        "brew"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Axios",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Lodash",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Jenkins",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Ansible",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Terraform",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "OpenTofu",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Grafana",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Prometheus",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Helm",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Elasticsearch",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Kafka",
+      "aliases": [
+        "apache kafka"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Hadoop",
+      "aliases": [
+        "apache hadoop"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Spark",
+      "aliases": [
+        "apache spark"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Airflow",
+      "aliases": [
+        "apache airflow"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Vagrant",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "RabbitMQ",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Puppet",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "uBlock Origin",
+      "aliases": [
+        "ublock",
+        "adblock",
+        "ad blocker",
+        "ublock origin lite",
+        "adblock plus",
+        "sponsorblock"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Thunderbird",
+      "aliases": [
+        "mozilla thunderbird"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Mastodon",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Bluesky",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Matrix",
+      "aliases": [
+        "element"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Discourse",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Reddit",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Lemmy",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Telegram",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Pixelfed",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Rocket.Chat",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Mattermost",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "FreeBSD",
+      "aliases": [
+        "bsd"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "OpenBSD",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "NetBSD",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Darwin",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "ReactOS",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "MINIX",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "TempleOS",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Haiku",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Plan 9",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "SerenityOS",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "left-pad",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "is-odd",
+      "aliases": [
+        "is-even"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "OpenStreetMap",
+      "aliases": [
+        "openstreetmaps"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "qBittorrent",
+      "aliases": [
+        "bittorrent client"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "7-Zip",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Transmission",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Deluge",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Calibre",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Anki",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Rufus",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "FileZilla",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "ShareX",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "PuTTY",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "WinSCP",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "balenaEtcher",
+      "aliases": [
+        "etcher"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "PowerToys",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "yt-dlp",
+      "aliases": [
+        "youtube-dl"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "GNOME",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "KDE Plasma",
+      "aliases": [
+        "kde"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Xfce",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Hyprland",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Wayland",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "X.Org",
+      "aliases": [
+        "x11"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "i3",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Sway",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "systemd",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "GTK",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Qt",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "PipeWire",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Cinnamon",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "FreeCAD",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "OpenSCAD",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "KiCad",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "OctoPrint",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Cura",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "PrusaSlicer",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "OrcaSlicer",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Marlin",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Klipper",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "OpenFOAM",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "QGIS",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Supabase",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "n8n",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Ghost",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Appwrite",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "PocketBase",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Strapi",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Directus",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Cal.com",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "PostHog",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Plausible",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Excalidraw",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Penpot",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "AppFlowy",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Logseq",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Zulip",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "AFFiNE",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Metabase",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Sentry",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Gitea",
+      "aliases": [
+        "forgejo"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "GitLab",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Rails",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Laravel",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Spring",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "ASP.NET Core",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Symfony",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Phoenix",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Ember",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Backbone",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Meteor",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "htmx",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Alpine.js",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Remix",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Gatsby",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Hugo",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Jekyll",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Eleventy",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Drupal",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Joomla",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Magento",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Moodle",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Odoo",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Mercurial",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Subversion",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "CVS",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "CMake",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Bazel",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Meson",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Ninja",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Gradle",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Maven",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "JUnit",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Selenium",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Cypress",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Wireshark",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Nmap",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Metasploit",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "John the Ripper",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Ghidra",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Snort",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Suricata",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "OpenCL",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Mesa",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Vulkan SDK",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "SDL",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Bevy",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "raylib",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Stockfish",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Leela Chess Zero",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Lichess",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Scratch",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "GNU Octave",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Maxima",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "SageMath",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "LaTeX",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Pandoc",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Asciidoctor",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Markdown",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "tmux",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "jq",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "ripgrep",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "fzf",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Oh My Zsh",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Starship",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Alacritty",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Ghostty",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Kitty",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "PyPI",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Conda",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "uv",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Ruff",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Black",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Folding@home",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "BOINC",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Mozilla Common Voice",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Open edX",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "freeCodeCamp",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Apollo 11 source code",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Bun",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "LAME",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "x264",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Opus",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Theora",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Xiph",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Icecast",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Asterisk",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "OpenWrt",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "pfSense",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "DD-WRT",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Tasmota",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "PX4",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "ArduPilot",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "OpenAI Gym",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "vLLM",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Unsloth",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "AutoGPT",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Open WebUI",
+      "aliases": [],
+      "prior": 0.0004
+    }
+  ],
+  "pearl": "left-pad",
+  "sources": [
+    "Written from general knowledge; not checked against a source list"
+  ],
+  "funFact": "In 2016 one developer deleted an 11-line package called left-pad from npm, and builds broke all over the internet.",
+  "track": "tech"
+}

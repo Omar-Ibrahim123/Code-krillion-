@@ -433,5 +433,6 @@
     "Wikipedia: List of data structures#Trees",
     "CLRS: Introduction to Algorithms"
   ],
-  "funFact": "A Fenwick tree stores prefix sums in a plain array and finds each parent by flipping the lowest set bit."
+  "funFact": "A Fenwick tree stores prefix sums in a plain array and finds each parent by flipping the lowest set bit.",
+  "track": "dsa"
 }

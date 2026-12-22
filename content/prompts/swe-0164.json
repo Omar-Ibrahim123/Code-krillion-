@@ -5145,5 +5145,6 @@
     "Intel 64 and IA-32 Architectures Software Developer Manual",
     "AMD64 Architecture Programmer Manual"
   ],
-  "funFact": "The one-byte NOP, 0x90, began as the encoding of XCHG AX, AX."
+  "funFact": "The one-byte NOP, 0x90, began as the encoding of XCHG AX, AX.",
+  "retired": true
 }

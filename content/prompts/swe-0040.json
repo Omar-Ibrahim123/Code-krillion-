@@ -1611,5 +1611,6 @@
     "Wikipedia: Computer port (hardware)",
     "Wikipedia: List of computer connectors"
   ],
-  "funFact": "A standard USB-C receptacle has 24 contacts, against 4 in the original USB-A."
+  "funFact": "A standard USB-C receptacle has 24 contacts, against 4 in the original USB-A.",
+  "retired": true
 }

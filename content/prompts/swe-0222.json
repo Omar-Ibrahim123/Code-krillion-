@@ -1319,5 +1319,6 @@
   "sources": [
     "Written from general knowledge; not checked against a source list"
   ],
-  "funFact": "The three-line menu icon was drawn by Norm Cox for the Xerox Star around 1981."
+  "funFact": "The three-line menu icon was drawn by Norm Cox for the Xerox Star around 1981.",
+  "retired": true
 }

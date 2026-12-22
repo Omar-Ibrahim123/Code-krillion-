@@ -1356,5 +1356,6 @@
     "IANA Service Name and Transport Protocol Port Number Registry",
     "Wikipedia: List of TCP and UDP port numbers"
   ],
-  "funFact": "Gopher, on port 70, briefly rivalled the web until the University of Minnesota floated licence fees for it in 1993."
+  "funFact": "Gopher, on port 70, briefly rivalled the web until the University of Minnesota floated licence fees for it in 1993.",
+  "retired": true
 }

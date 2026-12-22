@@ -2,7 +2,7 @@
   "id": "swe-0186",
   "text": "Name a logic gate or digital circuit part",
   "category": "systems",
-  "difficulty": "hard",
+  "difficulty": "medium",
   "answerKind": "digital-component",
   "validationRules": "A logic gate or a standard building block of digital hardware: combinational blocks, latches, flip-flops, registers, memory cells and the basic components they are made from. Whole products and software do not count.",
   "forbidden": [
@@ -1092,5 +1092,6 @@
     "Harris and Harris, Digital Design and Computer Architecture",
     "Texas Instruments 7400-series logic"
   ],
-  "funFact": "The Apollo Guidance Computer's logic was built almost entirely from three-input NOR gates."
+  "funFact": "The Apollo Guidance Computer's logic was built almost entirely from three-input NOR gates.",
+  "track": "dsa"
 }

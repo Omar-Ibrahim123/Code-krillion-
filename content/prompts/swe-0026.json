@@ -2,7 +2,7 @@
   "id": "swe-0026",
   "text": "Name a data type",
   "category": "cs-basics",
-  "difficulty": "medium",
+  "difficulty": "easy",
   "answerKind": "data-type",
   "validationRules": "A data type built into a programming language, database or its standard library, or a common abstract or composite type (list, map, tuple). Specific classes invented for one application do not count.",
   "forbidden": [
@@ -1132,5 +1132,6 @@
     "Wikipedia: Primitive data type",
     "PostgreSQL documentation: Data types"
   ],
-  "funFact": "In C, the only guarantee about char is that sizeof(char) is 1."
+  "funFact": "In C, the only guarantee about char is that sizeof(char) is 1.",
+  "track": "dsa"
 }

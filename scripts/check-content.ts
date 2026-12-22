@@ -1,16 +1,33 @@
 /**
  * Validate the prompt bank beyond the Zod schema: key collisions under the
- * normalizer, pearl present, per-difficulty and category coverage, and that
- * the schedule can always give 6 distinct categories.
+ * normalizer, pearl present, per-difficulty and track coverage, and that the
+ * schedule always gives 2 questions per track and never repeats one within 10 days.
  */
 import { readdirSync, readFileSync } from "node:fs";
 import { join } from "node:path";
-import { PromptFileSchema, type PromptFile } from "../src/contracts/prompt";
+import { PromptFileSchema, TRACKS, type PromptFile } from "../src/contracts/prompt";
 import { normalizeKey } from "../src/engine/normalize";
 import { addDays, utcDate } from "../src/game/day";
 import { scheduleForDate } from "../src/game/schedule";
 
 const dir = join(process.cwd(), "content", "prompts");
+/** Questions too alike to meet on one day. If one does, try another DECK_SALT in src/game/schedule.ts. */
+const LOOKALIKES: [string, string][] = [
+  ["swe-0029", "swe-0238"], // chatbots, downloadable models
+  ["swe-0206", "swe-0037"], // tech companies, chip companies
+  ["swe-0206", "swe-0025"],
+  ["swe-0226", "swe-0254"], // AI buzzwords, tech trends
+  ["swe-0251", "swe-0100"], // trees
+  ["swe-0250", "swe-0089"], // search and graph algorithms
+  ["swe-0249", "swe-0253"], // recursion, dynamic programming
+  ["swe-0246", "swe-0253"],
+  ["swe-0220", "swe-0253"],
+  ["swe-0105", "swe-0237"], // models, network types
+  ["swe-0037", "swe-0235"], // chip companies, AI hardware
+  ["swe-0232", "swe-0239"],
+  ["swe-0010", "swe-0257"],
+  ["swe-0035", "swe-0257"],
+];
 const errors: string[] = [];
 const warnings: string[] = [];
 const bank: PromptFile[] = [];
@@ -46,11 +63,12 @@ for (const f of readdirSync(dir).filter((x) => x.endsWith(".json")).sort()) {
 }
 
 const byDiff = { easy: 0, medium: 0, hard: 0 };
-const cats = new Map<string, number>();
+const cells = new Map<string, number>();
 for (const p of bank) {
   if (p.retired) continue;
   byDiff[p.difficulty]++;
-  cats.set(p.category, (cats.get(p.category) ?? 0) + 1);
+  const cell = `${p.track}/${p.difficulty}`;
+  cells.set(cell, (cells.get(cell) ?? 0) + 1);
 }
 const ids = new Set<string>();
 for (const p of bank) {
@@ -60,15 +78,23 @@ for (const p of bank) {
 
 if (bank.length >= 6) {
   const today = utcDate();
-  for (let d = 0; d < 90; d++) {
+  const lastSeen = new Map<string, number>();
+  for (let d = 0; d < 365; d++) {
     const date = addDays(today, d);
     const day = scheduleForDate(date, bank).map((id) => bank.find((b) => b.id === id)!);
-    if (new Set(day.map((x) => x.category)).size !== 6) warnings.push(`${date}: categories repeat`);
+    for (const t of TRACKS) if (day.filter((p) => p.track === t).length !== 2) errors.push(`${date}: not 2 questions for ${t}`);
+    const names = new Set(day.map((p) => p.id));
+    for (const [a, b] of LOOKALIKES) if (names.has(a) && names.has(b)) warnings.push(`${date}: ${a} and ${b} are too alike`);
+    for (const p of day) {
+      const gap = d - (lastSeen.get(p.id) ?? -Infinity);
+      if (gap < 10) errors.push(`${date}: ${p.id} repeats after ${gap} days`);
+      lastSeen.set(p.id, d);
+    }
   }
 }
 
 console.log(`prompts: ${bank.length}, ${bank.filter((p) => p.retired).length} retired (easy ${byDiff.easy}, medium ${byDiff.medium}, hard ${byDiff.hard})`);
-console.log(`categories: ${[...cats.entries()].map(([c, n]) => `${c} ${n}`).join(", ")}`);
+console.log(`tracks: ${[...cells.entries()].sort().map(([c, n]) => `${c} ${n}`).join(", ")}`);
 const sizes = bank.map((p) => p.seedAnswers.length).sort((a, b) => a - b);
 if (sizes.length) console.log(`seed answers: min ${sizes[0]}, median ${sizes[Math.floor(sizes.length / 2)]}, max ${sizes[sizes.length - 1]}`);
 for (const w of warnings.slice(0, 50)) console.warn("warn:", w);

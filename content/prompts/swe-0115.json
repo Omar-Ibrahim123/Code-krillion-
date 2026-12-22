@@ -1909,5 +1909,6 @@
     "Awesome CSS Frameworks (GitHub)",
     "npm package documentation"
   ],
-  "funFact": "Bootstrap began at Twitter as an internal tool called Twitter Blueprint."
+  "funFact": "Bootstrap began at Twitter as an internal tool called Twitter Blueprint.",
+  "retired": true
 }

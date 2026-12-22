@@ -546,5 +546,6 @@
     "RFC 9110",
     "RFC 2324"
   ],
-  "funFact": "451 is a nod to Fahrenheit 451, the temperature at which paper burns."
+  "funFact": "451 is a nod to Fahrenheit 451, the temperature at which paper burns.",
+  "track": "tech"
 }

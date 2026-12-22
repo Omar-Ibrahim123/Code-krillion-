@@ -3294,5 +3294,6 @@
     "Wikipedia: Comparison of computer viruses",
     "MITRE ATT&CK: Software"
   ],
-  "funFact": "The Morris worm of 1988 led to the first felony conviction under the US Computer Fraud and Abuse Act."
+  "funFact": "The Morris worm of 1988 led to the first felony conviction under the US Computer Fraud and Abuse Act.",
+  "retired": true
 }

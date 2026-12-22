@@ -570,5 +570,6 @@
     "Wikipedia: List of computer term etymologies",
     "Hedy project website"
   ],
-  "funFact": "Haskell, Brook and Curry are all programming languages, and all three names belonged to logician Haskell Brooks Curry."
+  "funFact": "Haskell, Brook and Curry are all programming languages, and all three names belonged to logician Haskell Brooks Curry.",
+  "retired": true
 }

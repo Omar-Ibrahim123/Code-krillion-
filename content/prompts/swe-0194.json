@@ -2065,5 +2065,6 @@
     "Wikipedia: List of programming language designers",
     "HOPL: History of Programming Languages"
   ],
-  "funFact": "Brendan Eich wrote the first version of JavaScript in ten days in May 1995."
+  "funFact": "Brendan Eich wrote the first version of JavaScript in ten days in May 1995.",
+  "retired": true
 }

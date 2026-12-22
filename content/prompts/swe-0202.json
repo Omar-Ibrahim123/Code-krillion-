@@ -721,5 +721,6 @@
   "sources": [
     "Written from general knowledge; not checked against a source list"
   ],
-  "funFact": "Quibi raised 1.75 billion dollars and shut down about six months after launch."
+  "funFact": "Quibi raised 1.75 billion dollars and shut down about six months after launch.",
+  "retired": true
 }

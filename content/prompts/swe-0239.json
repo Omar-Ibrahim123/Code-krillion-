@@ -1,0 +1,805 @@
+{
+  "id": "swe-0239",
+  "text": "Name a big moment in AI history",
+  "category": "data-ai",
+  "difficulty": "hard",
+  "answerKind": "ai-event",
+  "validationRules": "A real event, launch, paper, match or invention that is widely seen as a milestone or a scandal in the history of AI, described in a few words.",
+  "forbidden": [
+    "ai",
+    "history"
+  ],
+  "seedAnswers": [
+    {
+      "canonical": "ChatGPT launches",
+      "aliases": [
+        "chatgpt",
+        "chatgpt release",
+        "release of chatgpt",
+        "chatgpt launch",
+        "chatgpt being released",
+        "launch of chatgpt",
+        "chatgpt coming out",
+        "gpt 3.5",
+        "creation of chatgpt",
+        "chatgpt released"
+      ],
+      "prior": 0.3513
+    },
+    {
+      "canonical": "Deep Blue beats Kasparov",
+      "aliases": [
+        "deep blue",
+        "chess",
+        "kasparov",
+        "beating kasparov",
+        "deep blue chess",
+        "ai beats chess champion",
+        "beating chess grandmaster",
+        "deep blue beating kasparov",
+        "ai beating humans at chess",
+        "garry kasparov",
+        "ibm deep blue",
+        "chess computer",
+        "beating humans at chess"
+      ],
+      "prior": 0.1561
+    },
+    {
+      "canonical": "AlphaGo beats Lee Sedol",
+      "aliases": [
+        "alphago",
+        "go",
+        "lee sedol",
+        "move 37",
+        "ai beating go",
+        "alphago beating lee sedol",
+        "beating go champion",
+        "ai beats go champion"
+      ],
+      "prior": 0.0878
+    },
+    {
+      "canonical": "Turing test",
+      "aliases": [
+        "turing test invented",
+        "computing machinery and intelligence",
+        "alan turing",
+        "imitation game",
+        "turing"
+      ],
+      "prior": 0.0878
+    },
+    {
+      "canonical": "Attention Is All You Need",
+      "aliases": [
+        "attention paper",
+        "transformers",
+        "transformer",
+        "transformer paper",
+        "transformers paper",
+        "attention is all you need paper",
+        "transformer architecture",
+        "invention of transformers",
+        "invention of the transformer"
+      ],
+      "prior": 0.0488
+    },
+    {
+      "canonical": "GPT-3",
+      "aliases": [
+        "gpt 3 release"
+      ],
+      "prior": 0.0117
+    },
+    {
+      "canonical": "GPT-4",
+      "aliases": [
+        "gpt 4 release"
+      ],
+      "prior": 0.0117
+    },
+    {
+      "canonical": "AlexNet",
+      "aliases": [
+        "alexnet wins imagenet",
+        "imagenet",
+        "alexnet imagenet",
+        "imagenet competition",
+        "imagenet 2012"
+      ],
+      "prior": 0.0146
+    },
+    {
+      "canonical": "Watson wins Jeopardy",
+      "aliases": [
+        "watson",
+        "jeopardy",
+        "ibm watson",
+        "ibm watson jeopardy",
+        "watson jeopardy",
+        "ibm watson wins jeopardy"
+      ],
+      "prior": 0.0195
+    },
+    {
+      "canonical": "Dartmouth workshop",
+      "aliases": [
+        "dartmouth",
+        "dartmouth conference",
+        "term artificial intelligence coined",
+        "1956",
+        "the term ai being coined",
+        "dartmouth college",
+        "dartmouth summer research project"
+      ],
+      "prior": 0.0098
+    },
+    {
+      "canonical": "Perceptron",
+      "aliases": [
+        "first neural network",
+        "rosenblatt",
+        "mark i perceptron",
+        "invention of neural networks",
+        "invention of the perceptron",
+        "neural networks"
+      ],
+      "prior": 0.0117
+    },
+    {
+      "canonical": "AI winter",
+      "aliases": [
+        "first ai winter",
+        "ai winters",
+        "lighthill report",
+        "second ai winter"
+      ],
+      "prior": 0.0098
+    },
+    {
+      "canonical": "ELIZA",
+      "aliases": [
+        "eliza chatbot",
+        "first chatbot"
+      ],
+      "prior": 0.0098
+    },
+    {
+      "canonical": "AlphaFold",
+      "aliases": [
+        "protein folding",
+        "alphafold nobel prize",
+        "solving protein folding",
+        "alphafold 2"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Siri launches",
+      "aliases": [
+        "siri",
+        "siri release",
+        "launch of siri",
+        "alexa",
+        "voice assistants",
+        "alexa launch"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Sam Altman fired",
+      "aliases": [
+        "sam altman being fired",
+        "altman fired",
+        "openai board fires altman",
+        "sam altman firing",
+        "altman ousted",
+        "firing of sam altman",
+        "sam altman getting fired",
+        "openai board drama"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "DeepSeek R1",
+      "aliases": [
+        "deepseek",
+        "deepseek release",
+        "deepseek moment",
+        "deepseek launch",
+        "deepseek r1 release"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "DALL-E",
+      "aliases": [
+        "dall-e 2",
+        "stable diffusion",
+        "midjourney",
+        "ai art",
+        "ai image generation",
+        "stable diffusion release",
+        "image generation"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Self-driving cars",
+      "aliases": [
+        "waymo",
+        "self driving car",
+        "first self driving car",
+        "tesla autopilot",
+        "darpa grand challenge",
+        "robotaxis",
+        "stanley",
+        "autonomous cars",
+        "waymo launch"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "OpenAI founded",
+      "aliases": [
+        "founding of openai",
+        "openai",
+        "creation of openai",
+        "openai being founded",
+        "openai founding"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Anthropic founded",
+      "aliases": [
+        "claude",
+        "claude launch",
+        "anthropic",
+        "claude release",
+        "claude code",
+        "claude code launch",
+        "claude 3",
+        "release of claude"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Gemini launches",
+      "aliases": [
+        "gemini",
+        "bard",
+        "google bard",
+        "google gemini",
+        "gemini 3",
+        "gemini launch"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Nobel Prize for AI",
+      "aliases": [
+        "geoffrey hinton nobel prize",
+        "hinton nobel prize",
+        "nobel prize",
+        "hinton nobel",
+        "2024 nobel prize",
+        "nobel prize in physics"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Hinton leaves Google",
+      "aliases": [
+        "hinton quits google",
+        "geoffrey hinton quits",
+        "geoffrey hinton"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Tay goes rogue",
+      "aliases": [
+        "tay",
+        "microsoft tay",
+        "tay chatbot",
+        "tay tweets",
+        "racist chatbot",
+        "tay bot"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Backpropagation",
+      "aliases": [
+        "backprop",
+        "invention of backpropagation",
+        "backpropagation paper"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "GAN",
+      "aliases": [
+        "gans",
+        "invention of gans",
+        "generative adversarial networks",
+        "gan paper",
+        "stylegan"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Deepfakes",
+      "aliases": [
+        "deepfake",
+        "first deepfake",
+        "pope in a puffer jacket",
+        "balenciaga pope",
+        "will smith eating spaghetti",
+        "will smith spaghetti"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Libratus",
+      "aliases": [
+        "poker",
+        "libratus beats poker pros",
+        "pluribus",
+        "ai beats poker players"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "OpenAI Five",
+      "aliases": [
+        "dota",
+        "dota 2",
+        "openai five beats og",
+        "ai beats dota players",
+        "alphastar",
+        "starcraft",
+        "dota 2 bots"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Expert systems",
+      "aliases": [
+        "mycin",
+        "dendral",
+        "expert system",
+        "xcon",
+        "deep learning",
+        "machine learning"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "AI gold at the maths olympiad",
+      "aliases": [
+        "imo gold",
+        "imo gold medal",
+        "math olympiad",
+        "international math olympiad",
+        "math olympiad gold",
+        "imo"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "GPT-2",
+      "aliases": [
+        "gpt 1",
+        "first gpt",
+        "gpt"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "GPT-5",
+      "aliases": [
+        "gpt 5 launch",
+        "gpt-6",
+        "o1",
+        "o3",
+        "reasoning models"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Sora",
+      "aliases": [
+        "sora release",
+        "sora launch",
+        "veo 3",
+        "ai video",
+        "sora 2",
+        "ai videos",
+        "sora shut down"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Vibe coding",
+      "aliases": [
+        "vibe coding coined",
+        "karpathy vibe coding",
+        "cursor",
+        "ai agents",
+        "agentic ai",
+        "github copilot",
+        "github copilot launch"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Llama",
+      "aliases": [
+        "llama leak",
+        "llama release",
+        "meta llama",
+        "llama 1",
+        "llama leaked",
+        "open source ai"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "EU AI Act",
+      "aliases": [
+        "ai act",
+        "ai regulation"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Pause letter",
+      "aliases": [
+        "open letter",
+        "pause giant ai experiments",
+        "six month pause",
+        "ai pause letter",
+        "pause ai"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "New York Times sues OpenAI",
+      "aliases": [
+        "nyt lawsuit",
+        "copyright lawsuit",
+        "copyright lawsuits",
+        "new york times lawsuit",
+        "anthropic settlement",
+        "nyt sues openai"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Stargate",
+      "aliases": [
+        "stargate project",
+        "nvidia",
+        "nvidia trillion",
+        "nvidia 5 trillion",
+        "nvidia one trillion",
+        "ai boom",
+        "ai bubble",
+        "nvidia most valuable company"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Hollywood strikes",
+      "aliases": [
+        "writers strike",
+        "actors strike",
+        "hollywood writers strike",
+        "sag strike",
+        "wga strike"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Ghibli images",
+      "aliases": [
+        "studio ghibli",
+        "ghibli",
+        "ghibli trend",
+        "ghibli ai",
+        "ghiblification"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Google buys DeepMind",
+      "aliases": [
+        "deepmind",
+        "google deepmind",
+        "deepmind acquisition",
+        "deepmind founded"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Atari DQN",
+      "aliases": [
+        "atari",
+        "deepmind atari",
+        "ai plays atari",
+        "dqn",
+        "deep q learning",
+        "breakout"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "AI bots social network",
+      "aliases": [
+        "moltbook",
+        "openclaw",
+        "clawdbot",
+        "moltbot"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Glue on pizza",
+      "aliases": [
+        "google ai overviews",
+        "ai overviews",
+        "glue pizza",
+        "google ai overview",
+        "eat rocks",
+        "bing sydney",
+        "sydney",
+        "bing chat"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Unimate",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Shakey the robot",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "SHRDLU",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Logic Theorist",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Samuel's checkers program",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Chinook solves checkers",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "TD-Gammon",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "McCulloch-Pitts neuron",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "LISP invented",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Perceptrons book",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Deep belief networks",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "LSTM paper",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "LeNet reads cheques",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Cyc",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Fifth Generation project",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Japan's WABOT-1",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Stanford Cart",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Hopfield network",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "ALVINN",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Roomba",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Kinect",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Netflix Prize",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Google Brain cat",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Word2vec",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "ResNet",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "BERT",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "LaMDA sentience claim",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Eugene Goostman",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Three Laws of Robotics",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Mechanical Turk",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Sophia gets citizenship",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Uber self-driving crash",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Cambridge Analytica",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "COMPAS bias report",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Timnit Gebru fired",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Bletchley AI summit",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Galactica pulled",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Air Canada chatbot case",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Lawyer cites fake cases",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "AlphaGeometry",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "AlphaZero",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "MuZero",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Cicero",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Humane AI Pin",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Apple Intelligence",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Superalignment team dissolves",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Turing Award for deep learning",
+      "aliases": [],
+      "prior": 0.0005
+    }
+  ],
+  "pearl": "Dartmouth workshop",
+  "sources": [
+    "Written from general knowledge; not checked against a source list"
+  ],
+  "funFact": "The 1956 Dartmouth proposal hoped ten people could make a significant advance in AI over one summer.",
+  "track": "ai"
+}

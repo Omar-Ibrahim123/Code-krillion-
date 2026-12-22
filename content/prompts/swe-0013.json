@@ -650,5 +650,6 @@
     "DistroWatch",
     "Wikipedia: List of Linux distributions"
   ],
-  "funFact": "Slackware, first released in 1993, is the oldest Linux distribution still maintained."
+  "funFact": "Slackware, first released in 1993, is the oldest Linux distribution still maintained.",
+  "retired": true
 }

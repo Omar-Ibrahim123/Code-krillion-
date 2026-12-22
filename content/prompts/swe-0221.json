@@ -1037,5 +1037,6 @@
   "sources": [
     "Written from general knowledge; not checked against a source list"
   ],
-  "funFact": "Blender became free software in 2002 after fans raised 100,000 euros in seven weeks to buy it."
+  "funFact": "Blender became free software in 2002 after fans raised 100,000 euros in seven weeks to buy it.",
+  "retired": true
 }

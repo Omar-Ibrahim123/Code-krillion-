@@ -450,5 +450,6 @@
     "Python docs: Built-in Functions",
     "PEP 553"
   ],
-  "funFact": "breakpoint() arrived in Python 3.7 and simply calls sys.breakpointhook(), which you can replace."
+  "funFact": "breakpoint() arrived in Python 3.7 and simply calls sys.breakpointhook(), which you can replace.",
+  "retired": true
 }

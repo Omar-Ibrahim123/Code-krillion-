@@ -67,25 +67,38 @@ describe("share text", () => {
 });
 
 describe("schedule", () => {
-  const cats = ["a", "b", "c", "d", "e", "f", "g", "h"];
   const bank: SchedulablePrompt[] = [];
   let n = 0;
   for (const difficulty of ["easy", "medium", "hard"] as const)
-    for (let i = 0; i < 24; i++) bank.push({ id: `p${String(n++).padStart(3, "0")}`, category: cats[i % cats.length], difficulty });
+    for (const track of ["ai", "dsa", "tech"] as const)
+      for (let i = 0; i < 8; i++) bank.push({ id: `p${String(n++).padStart(3, "0")}`, track, difficulty });
 
-  it("is deterministic, 2 per difficulty in order, 6 distinct categories, no repeats within a cycle", () => {
-    const seen = new Set<string>();
-    for (let d = 0; d < 12; d++) {
+  it("gives 2 per difficulty in order and 2 per track, and keeps repeats at least 10 days apart", () => {
+    const last = new Map<string, number>();
+    const uses = new Map<string, number>();
+    for (let d = 0; d < 360; d++) {
       const date = addDays("2026-01-01", d);
       const ids = scheduleForDate(date, bank);
       expect(ids).toEqual(scheduleForDate(date, bank));
       const ps = ids.map((id) => bank.find((b) => b.id === id)!);
       expect(ps.map((p) => p.difficulty)).toEqual(["easy", "easy", "medium", "medium", "hard", "hard"]);
-      expect(new Set(ps.map((p) => p.category)).size).toBe(6);
+      expect(ps.map((p) => p.track).sort()).toEqual(["ai", "ai", "dsa", "dsa", "tech", "tech"]);
       for (const id of ids) {
-        expect(seen.has(id)).toBe(false);
-        seen.add(id);
+        expect(d - (last.get(id) ?? -Infinity)).toBeGreaterThanOrEqual(10);
+        last.set(id, d);
+        uses.set(id, (uses.get(id) ?? 0) + 1);
       }
+    }
+    expect(uses.size).toBe(72);
+    expect(new Set(uses.values())).toEqual(new Set([30]));
+  });
+
+  it("skips retired questions and falls back to difficulty when a track is empty", () => {
+    const small = bank.filter((p) => p.track !== "ai").map((p) => ({ ...p, retired: p.id === "p008" }));
+    for (let d = 0; d < 30; d++) {
+      const ids = scheduleForDate(addDays("2026-01-01", d), small);
+      expect(new Set(ids).size).toBe(6);
+      expect(ids).not.toContain("p008");
     }
   });
 });

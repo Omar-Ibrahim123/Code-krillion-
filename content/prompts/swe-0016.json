@@ -374,5 +374,6 @@
     "Gartner Magic Quadrant for Cloud Infrastructure",
     "Wikipedia: Cloud computing"
   ],
-  "funFact": "OpenStack began in 2010 as a joint project between Rackspace and NASA."
+  "funFact": "OpenStack began in 2010 as a joint project between Rackspace and NASA.",
+  "retired": true
 }

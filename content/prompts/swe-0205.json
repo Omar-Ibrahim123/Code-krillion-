@@ -723,5 +723,6 @@
   "sources": [
     "Written from general knowledge; not checked against a source list"
   ],
-  "funFact": "A dead CMOS battery is why an old PC thinks it is the day it was made."
+  "funFact": "A dead CMOS battery is why an old PC thinks it is the day it was made.",
+  "track": "tech"
 }

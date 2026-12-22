@@ -198,5 +198,6 @@
     "Wikipedia: Big O notation",
     "Wikipedia: Time complexity"
   ],
-  "funFact": "Union-find with path compression and union by rank runs in inverse-Ackermann amortized time, which is at most 4 for any input that fits in the universe."
+  "funFact": "Union-find with path compression and union by rank runs in inverse-Ackermann amortized time, which is at most 4 for any input that fits in the universe.",
+  "track": "dsa"
 }

@@ -945,5 +945,6 @@
     "GNU coreutils manual",
     "man7.org: Linux man pages"
   ],
-  "funFact": "tac is cat spelled backwards, and prints files last line first."
+  "funFact": "tac is cat spelled backwards, and prints files last line first.",
+  "track": "tech"
 }

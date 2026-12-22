@@ -20,6 +20,10 @@ export const CATEGORIES = [
 export const DifficultySchema = z.enum(["easy", "medium", "hard"]);
 export type Difficulty = z.infer<typeof DifficultySchema>;
 
+/** The three themes. Every day has two questions from each. */
+export const TRACKS = ["ai", "dsa", "tech"] as const;
+export type Track = (typeof TRACKS)[number];
+
 export const SeedAnswerSchema = z.object({
   canonical: z.string().min(1).max(80),
   aliases: z.array(z.string().min(1).max(80)).default([]),
@@ -32,6 +36,7 @@ export const PromptFileSchema = z
     text: z.string().min(5).max(120),
     category: z.enum(CATEGORIES),
     difficulty: DifficultySchema,
+    track: z.enum(TRACKS).default("tech"),
     answerKind: z.string().min(1),
     validationRules: z.string().min(10),
     forbidden: z.array(z.string()).default([]),

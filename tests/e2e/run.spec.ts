@@ -1,6 +1,6 @@
 import { expect, test, type Page } from "@playwright/test";
 import { getPromptFile, promptIdsForDate } from "../../src/content/bank";
-import { utcDate } from "../../src/game/day";
+import { addDays, utcDate } from "../../src/game/day";
 
 const prompts = () => promptIdsForDate(utcDate(new Date())).map((id) => getPromptFile(id)!);
 
@@ -64,7 +64,10 @@ test("no page scrolls sideways on a small phone", async ({ page }) => {
 });
 
 test("typos: small ones are fixed, big ones are offered and taken with Enter", async ({ page }) => {
-  await page.setExtraHTTPHeaders({ "x-game-now": "2026-12-24T12:00:00Z" }); // question 1: a programming language
+  let date = "2026-12-24";
+  while (promptIdsForDate(date)[0] !== "swe-0010") date = addDays(date, 1); // question 1: a programming language
+  const second = getPromptFile(promptIdsForDate(date)[1])!;
+  await page.setExtraHTTPHeaders({ "x-game-now": `${date}T12:00:00Z` });
   await begin(page);
   const input = page.getByTestId("dive-input");
   await expect(page.getByTestId("prompt-text")).toHaveText("Name a programming language");
@@ -75,8 +78,5 @@ test("typos: small ones are fixed, big ones are offered and taken with Enter", a
   if (process.env.SHOT) await page.screenshot({ path: process.env.SHOT });
   await input.press("Enter");
   await expect(page.getByTestId("depth-flash")).toContainText("Python");
-  await expect(page.getByTestId("prompt-text")).toContainText("prove who you are", { timeout: 6_000 });
-  await input.fill("pasword");
-  await input.press("Enter");
-  await expect(page.getByTestId("depth-flash")).toContainText("Password");
+  await expect(page.getByTestId("prompt-text")).toHaveText(second.text, { timeout: 6_000 });
 });

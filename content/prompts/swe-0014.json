@@ -351,5 +351,6 @@
     "MDN: Array",
     "ECMA-262"
   ],
-  "funFact": "sort() compares elements as strings by default, so [10, 9, 1].sort() gives [1, 10, 9]."
+  "funFact": "sort() compares elements as strings by default, so [10, 9, 1].sort() gives [1, 10, 9].",
+  "retired": true
 }

@@ -919,5 +919,6 @@
     "Wikipedia: List of programming languages",
     "TIOBE index"
   ],
-  "funFact": "APL needed its own keyboard because half of its operators are symbols no typewriter had."
+  "funFact": "APL needed its own keyboard because half of its operators are symbols no typewriter had.",
+  "track": "tech"
 }

@@ -1,6 +1,6 @@
 {
   "id": "swe-0168",
-  "text": "Name an NP-complete or NP-hard problem",
+  "text": "Name an NP-hard problem: easy to describe, too slow to solve perfectly",
   "category": "cs-basics",
   "difficulty": "hard",
   "answerKind": "problem",
@@ -1227,5 +1227,5 @@
     "Karp's 21 NP-complete problems"
   ],
   "funFact": "Minesweeper consistency was proved NP-complete by Richard Kaye in 2000.",
-  "retired": true
+  "track": "dsa"
 }

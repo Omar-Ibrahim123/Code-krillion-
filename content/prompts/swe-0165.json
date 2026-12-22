@@ -536,5 +536,6 @@
     "Wikipedia: List of software bugs",
     "Wikipedia: List of major Internet outages"
   ],
-  "funFact": "In 1982 the Vancouver Stock Exchange index lost about half its value in 22 months by truncating instead of rounding after every trade."
+  "funFact": "In 1982 the Vancouver Stock Exchange index lost about half its value in 22 months by truncating instead of rounding after every trade.",
+  "track": "tech"
 }

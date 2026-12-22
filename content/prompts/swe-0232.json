@@ -1,0 +1,883 @@
+{
+  "id": "swe-0232",
+  "text": "Name a game that AI has learned to play",
+  "category": "data-ai",
+  "difficulty": "medium",
+  "answerKind": "ai-game",
+  "validationRules": "A board, card, video or physical game that a computer program or AI is known to play, well or badly. Any real, published game with a known bot, engine or research agent counts.",
+  "forbidden": [
+    "game",
+    "video game",
+    "board game",
+    "video games",
+    "board games"
+  ],
+  "seedAnswers": [
+    {
+      "canonical": "Chess",
+      "aliases": [
+        "deep blue",
+        "stockfish"
+      ],
+      "prior": 0.3742
+    },
+    {
+      "canonical": "Go",
+      "aliases": [
+        "alphago",
+        "baduk",
+        "weiqi"
+      ],
+      "prior": 0.1123
+    },
+    {
+      "canonical": "Minecraft",
+      "aliases": [],
+      "prior": 0.0468
+    },
+    {
+      "canonical": "Tic-tac-toe",
+      "aliases": [
+        "noughts and crosses"
+      ],
+      "prior": 0.0468
+    },
+    {
+      "canonical": "Pokémon",
+      "aliases": [
+        "pokemon",
+        "pokemon red",
+        "pokemon blue",
+        "claude plays pokemon",
+        "pokemon showdown"
+      ],
+      "prior": 0.0281
+    },
+    {
+      "canonical": "Checkers",
+      "aliases": [
+        "draughts"
+      ],
+      "prior": 0.0281
+    },
+    {
+      "canonical": "Snake",
+      "aliases": [],
+      "prior": 0.0187
+    },
+    {
+      "canonical": "Pong",
+      "aliases": [],
+      "prior": 0.0187
+    },
+    {
+      "canonical": "Super Mario Bros.",
+      "aliases": [
+        "mario",
+        "super mario",
+        "mario bros",
+        "super mario world",
+        "marl/o"
+      ],
+      "prior": 0.0187
+    },
+    {
+      "canonical": "StarCraft II",
+      "aliases": [
+        "starcraft",
+        "starcraft 2",
+        "alphastar"
+      ],
+      "prior": 0.0234
+    },
+    {
+      "canonical": "Dota 2",
+      "aliases": [
+        "dota",
+        "openai five"
+      ],
+      "prior": 0.0234
+    },
+    {
+      "canonical": "Poker",
+      "aliases": [
+        "texas holdem",
+        "libratus",
+        "pluribus"
+      ],
+      "prior": 0.0234
+    },
+    {
+      "canonical": "League of Legends",
+      "aliases": [
+        "lol"
+      ],
+      "prior": 0.0075
+    },
+    {
+      "canonical": "Connect Four",
+      "aliases": [
+        "connect 4"
+      ],
+      "prior": 0.0112
+    },
+    {
+      "canonical": "Tetris",
+      "aliases": [],
+      "prior": 0.0094
+    },
+    {
+      "canonical": "Pac-Man",
+      "aliases": [
+        "ms pac man"
+      ],
+      "prior": 0.0094
+    },
+    {
+      "canonical": "Flappy Bird",
+      "aliases": [],
+      "prior": 0.0094
+    },
+    {
+      "canonical": "Jeopardy!",
+      "aliases": [
+        "ibm watson"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Breakout",
+      "aliases": [
+        "atari breakout",
+        "brick breaker"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Space Invaders",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Rock paper scissors",
+      "aliases": [
+        "rock paper scissors shoot"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Rubik's Cube",
+      "aliases": [
+        "rubiks",
+        "rubix cube",
+        "rubik cube"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Mario Kart",
+      "aliases": [
+        "mario kart 64"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Trackmania",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Gran Turismo",
+      "aliases": [
+        "gran turismo sport",
+        "gran turismo 7",
+        "gt sophy"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Rocket League",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Counter-Strike",
+      "aliases": [
+        "csgo",
+        "cs2"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Fortnite",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Roblox",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Valorant",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Call of Duty",
+      "aliases": [
+        "cod"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "FIFA",
+      "aliases": [
+        "ea fc",
+        "football",
+        "soccer",
+        "robocup",
+        "robot soccer"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Among Us",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Hide and seek",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Hangman",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Wordle",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Sudoku",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Minesweeper",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Solitaire",
+      "aliases": [
+        "klondike"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "2048",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Othello",
+      "aliases": [
+        "reversi"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Shogi",
+      "aliases": [
+        "japanese chess"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Xiangqi",
+      "aliases": [
+        "chinese chess"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Backgammon",
+      "aliases": [
+        "td-gammon"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Bridge",
+      "aliases": [
+        "contract bridge"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Uno",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Scrabble",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Monopoly",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Risk",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Catan",
+      "aliases": [
+        "settlers of catan"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Diplomacy",
+      "aliases": [
+        "cicero"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Hanabi",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Mahjong",
+      "aliases": [
+        "suphx"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Doom",
+      "aliases": [
+        "vizdoom"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Quake III Arena",
+      "aliases": [
+        "quake",
+        "quake 3"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Montezuma's Revenge",
+      "aliases": [
+        "montezuma"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Atari games",
+      "aliases": [
+        "atari",
+        "atari 2600"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Stratego",
+      "aliases": [
+        "deepnash"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Table tennis",
+      "aliases": [
+        "ping pong"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Grand Theft Auto V",
+      "aliases": [
+        "gta",
+        "gta 5",
+        "gta v",
+        "grand theft auto"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Geometry Dash",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Angry Birds",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Donkey Kong",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Sonic the Hedgehog",
+      "aliases": [
+        "sonic"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Street Fighter",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Super Smash Bros.",
+      "aliases": [
+        "smash bros",
+        "smash",
+        "super smash bros melee",
+        "melee"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Trivia",
+      "aliases": [
+        "quiz",
+        "trivia games",
+        "quiz bowl"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Twenty Questions",
+      "aliases": [
+        "20 questions",
+        "akinator"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Werewolf",
+      "aliases": [
+        "mafia"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Dungeons & Dragons",
+      "aliases": [
+        "dnd",
+        "d&d",
+        "dungeons and dragons"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Hearthstone",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Magic: The Gathering",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Yu-Gi-Oh!",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Liar's dice",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Blackjack",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Gin rummy",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Hearts",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Spades",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Skat",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Battleship",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Nim",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Hex",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Arimaa",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Gomoku",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Mancala",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Nine men's morris",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Abalone",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Dots and Boxes",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Ticket to Ride",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Pandemic",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Codenames",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Carcassonne",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Jenga",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Air hockey",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Foosball",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Curling",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Billiards",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Darts",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Basketball",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Kerbal Space Program",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Civilization",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Age of Empires",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Factorio",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "NetHack",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Dwarf Fortress",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Stardew Valley",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Terraria",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "The Legend of Zelda",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Portal",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Halo",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Overwatch",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Honor of Kings",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Clash Royale",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Hollow Knight",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Elden Ring",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Lunar Lander",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "CartPole",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Asteroids",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Pitfall!",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Q*bert",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Frogger",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Seaquest",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Boxing",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Enduro",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Freeway",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Bomberman",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Crossy Road",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Chrome Dino",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Cookie Clicker",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "GeoGuessr",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Zork",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "QWOP",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Overcooked",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Goofspiel",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "No Limit Hold'em",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Kriegspiel",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Chutes and Ladders",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Guess Who?",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Mastermind",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Lemmings",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Sokoban",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Subway Surfers",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Candy Crush",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Plants vs. Zombies",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "osu!",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Guitar Hero",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Beat Saber",
+      "aliases": [],
+      "prior": 0.0005
+    }
+  ],
+  "pearl": "Diplomacy",
+  "sources": [
+    "Written from general knowledge; not checked against a source list"
+  ],
+  "funFact": "Meta's Cicero ranked in the top 10 percent of human players in online Diplomacy, a game about lying to your friends.",
+  "track": "ai"
+}

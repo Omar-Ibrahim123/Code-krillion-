@@ -1,69 +1,59 @@
-import { PROMPTS_PER_DAY, SLOT_DIFFICULTY } from "@/src/config/game";
-import type { Difficulty } from "@/src/contracts/prompt";
+import { SLOT_DIFFICULTY } from "@/src/config/game";
+import { TRACKS, type Difficulty, type Track } from "@/src/contracts/prompt";
 import { daysBetween } from "./day";
 import { seededRandom, shuffle } from "./prng";
 
 export interface SchedulablePrompt {
   id: string;
-  category: string;
   difficulty: Difficulty;
+  track: Track;
   retired?: boolean;
 }
 
 const SCHEDULE_EPOCH = "2026-01-01";
+/** Picked with scripts/check-content.ts so that lookalike questions (LOOKALIKES there) never share a day. */
+const DECK_SALT = "deck-30";
+const DIFFICULTIES: readonly Difficulty[] = ["easy", "medium", "hard"];
 
 /**
- * Deterministic schedule for any date. The bank is cut into cycles: each
- * cycle shuffles every difficulty pool (seeded by the cycle number) and deals
- * 2 prompts per difficulty per day, all 6 from different categories. A prompt
- * appears at most once per cycle, so repeats are at least a cycle apart.
+ * Deterministic schedule for any date: 2 prompts per difficulty and 2 per
+ * track. Each difficulty skips one track a day, a different one each, and the
+ * skips rotate every 3 days so all nine track and difficulty pairs get equal
+ * use. A pair works through its own deck, so with 8 prompts per pair a prompt
+ * comes back after about 12 days.
  */
-export function scheduleForDate(date: string, bank: readonly SchedulablePrompt[]): string[] {
-  const pools: Record<Difficulty, SchedulablePrompt[]> = { easy: [], medium: [], hard: [] };
-  for (const p of [...bank].sort((a, b) => a.id.localeCompare(b.id))) if (!p.retired) pools[p.difficulty].push(p);
-  const perDay = { easy: 0, medium: 0, hard: 0 } as Record<Difficulty, number>;
-  for (const d of SLOT_DIFFICULTY) perDay[d]++;
-  const cycleLen = Math.max(
-    1,
-    Math.min(...(Object.keys(perDay) as Difficulty[]).map((d) => Math.floor(pools[d].length / perDay[d]))),
-  );
-  const dayIndex = daysBetween(SCHEDULE_EPOCH, date);
-  const cycle = Math.floor(dayIndex / cycleLen);
-  const dayInCycle = dayIndex - cycle * cycleLen;
-  const days = dealCycle(pools, cycleLen, `bare-metal-cycle-${cycle}`);
-  return days[dayInCycle];
+export function scheduleForDate(date: string, bank: readonly SchedulablePrompt[], salt = DECK_SALT): string[] {
+  const active = bank.filter((p) => !p.retired).sort((a, b) => a.id.localeCompare(b.id));
+  const day = Math.max(0, daysBetween(SCHEDULE_EPOCH, date));
+  const rand = seededRandom(`day-${date}`);
+  const cell = (d: Difficulty, t: Track) => active.filter((p) => p.difficulty === d && p.track === t);
+  const complete = DIFFICULTIES.every((d) => TRACKS.every((t) => cell(d, t).length > 0));
+
+  const picks = {} as Record<Difficulty, string[]>;
+  DIFFICULTIES.forEach((d, i) => {
+    if (!complete) {
+      // Bank too small to balance tracks: go by difficulty only.
+      picks[d] = shuffle(active.filter((p) => p.difficulty === d), rand).map((p) => p.id);
+      return;
+    }
+    const skipped = (n: number) => (i + n) % TRACKS.length;
+    const today = TRACKS.flatMap((t, ti) => {
+      if (skipped(day) === ti) return [];
+      let uses = Math.floor(day / 3) * 2;
+      for (let n = day - (day % 3); n < day; n++) if (skipped(n) !== ti) uses++;
+      return [draw(cell(d, t), uses, `${salt}-${t}-${d}`)];
+    });
+    picks[d] = shuffle(today, rand);
+  });
+  return SLOT_DIFFICULTY.map((d) => picks[d].shift()!);
 }
 
-function dealCycle(pools: Record<Difficulty, SchedulablePrompt[]>, cycleLen: number, seed: string): string[][] {
-  for (let attempt = 0; attempt < 200; attempt++) {
-    const rand = seededRandom(`${seed}:${attempt}`);
-    const remaining: Record<Difficulty, SchedulablePrompt[]> = {
-      easy: shuffle(pools.easy, rand),
-      medium: shuffle(pools.medium, rand),
-      hard: shuffle(pools.hard, rand),
-    };
-    const out: string[][] = [];
-    let ok = true;
-    for (let d = 0; d < cycleLen && ok; d++) {
-      const used = new Set<string>();
-      const day: string[] = [];
-      for (const diff of SLOT_DIFFICULTY) {
-        const pool = remaining[diff];
-        const i = pool.findIndex((p) => !used.has(p.category));
-        if (i < 0) {
-          ok = false;
-          break;
-        }
-        const [p] = pool.splice(i, 1);
-        used.add(p.category);
-        day.push(p.id);
-      }
-      if (day.length === PROMPTS_PER_DAY) out.push(day);
-    }
-    if (ok && out.length === cycleLen) return out;
-  }
-  // Bank too small for distinct categories: fall back to difficulty only.
-  const rand = seededRandom(seed);
-  const rem = { easy: shuffle(pools.easy, rand), medium: shuffle(pools.medium, rand), hard: shuffle(pools.hard, rand) };
-  return Array.from({ length: cycleLen }, () => SLOT_DIFFICULTY.map((d) => rem[d].shift()!.id));
+/** The nth prompt from a deck. Each lap swaps some neighbours, so days don't repeat as a set. */
+function draw(pool: readonly SchedulablePrompt[], n: number, seed: string): string {
+  const deck = shuffle([...pool], seededRandom(`${seed}`));
+  const lap = Math.floor(n / deck.length);
+  const at = n % deck.length;
+  const pair = at - (at % 2);
+  const swap = pair + 1 < deck.length && seededRandom(`lap-${seed}-${lap}-${pair}`)() < 0.5;
+  return deck[swap ? pair + (1 - (at % 2)) : at].id;
 }

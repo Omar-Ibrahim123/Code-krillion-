@@ -1113,5 +1113,6 @@
     "Wikipedia: Software development roles",
     "Stack Overflow Developer Survey: developer types"
   ],
-  "funFact": "Margaret Hamilton popularised the title software engineer while working on Apollo."
+  "funFact": "Margaret Hamilton popularised the title software engineer while working on Apollo.",
+  "retired": true
 }

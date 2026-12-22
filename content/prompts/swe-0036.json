@@ -1320,5 +1320,6 @@
     "Python documentation: Python Module Index",
     "PEP 594"
   ],
-  "funFact": "Running import antigravity opens an xkcd comic in your web browser."
+  "funFact": "Running import antigravity opens an xkcd comic in your web browser.",
+  "retired": true
 }

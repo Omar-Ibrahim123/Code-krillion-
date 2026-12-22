@@ -723,5 +723,6 @@
   "sources": [
     "Written from general knowledge; not checked against a source list"
   ],
-  "funFact": "Friendster was asking people to add friends in 2002, two years before Facebook."
+  "funFact": "Friendster was asking people to add friends in 2002, two years before Facebook.",
+  "retired": true
 }

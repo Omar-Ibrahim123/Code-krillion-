@@ -2,7 +2,7 @@
   "id": "swe-0020",
   "text": "Name a type of cyberattack",
   "category": "security",
-  "difficulty": "medium",
+  "difficulty": "easy",
   "answerKind": "attack",
   "validationRules": "A recognized category or named technique of cyberattack or exploit: web, network, social engineering, cryptographic, hardware or AI-specific. Malware families, security tools and vague words (hack, virus) do not count.",
   "forbidden": [
@@ -734,5 +734,6 @@
     "MITRE ATT&CK",
     "Wikipedia: Cyberattack"
   ],
-  "funFact": "A billion laughs payload is under a kilobyte of XML that expands to about three gigabytes."
+  "funFact": "A billion laughs payload is under a kilobyte of XML that expands to about three gigabytes.",
+  "track": "tech"
 }

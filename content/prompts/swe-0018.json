@@ -851,5 +851,6 @@
     "Wikipedia: List of network protocols (OSI model)",
     "IETF RFC index"
   ],
-  "funFact": "Gopher briefly rivalled the web until the University of Minnesota floated licence fees in 1993."
+  "funFact": "Gopher briefly rivalled the web until the University of Minnesota floated licence fees in 1993.",
+  "retired": true
 }

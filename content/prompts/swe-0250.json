@@ -1,0 +1,666 @@
+{
+  "id": "swe-0250",
+  "text": "Name a search algorithm",
+  "category": "algorithms",
+  "difficulty": "medium",
+  "answerKind": "search-algorithm",
+  "validationRules": "An algorithm for finding an item, a path, a pattern in text, or a best answer. Search engine products do not count, but the algorithms behind them do.",
+  "forbidden": [
+    "search",
+    "google",
+    "algorithm",
+    "ctrl f",
+    "bing",
+    "sort"
+  ],
+  "seedAnswers": [
+    {
+      "canonical": "Binary search",
+      "aliases": [
+        "binary",
+        "bisection",
+        "binary search algorithm",
+        "bisect",
+        "half interval search"
+      ],
+      "prior": 0.3288
+    },
+    {
+      "canonical": "Linear search",
+      "aliases": [
+        "linear",
+        "sequential search",
+        "sequential",
+        "linear scan",
+        "brute force",
+        "brute force search"
+      ],
+      "prior": 0.1918
+    },
+    {
+      "canonical": "Depth-first search",
+      "aliases": [
+        "dfs",
+        "depth first"
+      ],
+      "prior": 0.1096
+    },
+    {
+      "canonical": "Breadth-first search",
+      "aliases": [
+        "bfs",
+        "breadth first",
+        "bredth first search"
+      ],
+      "prior": 0.0913
+    },
+    {
+      "canonical": "A*",
+      "aliases": [
+        "a star",
+        "a* search",
+        "a star search"
+      ],
+      "prior": 0.0274
+    },
+    {
+      "canonical": "Dijkstra's algorithm",
+      "aliases": [
+        "dijkstra",
+        "dijkstras",
+        "djikstra",
+        "djikstras",
+        "shortest path",
+        "uniform cost search"
+      ],
+      "prior": 0.0365
+    },
+    {
+      "canonical": "Binary search tree",
+      "aliases": [
+        "bst",
+        "tree search",
+        "binary tree search",
+        "search tree",
+        "bst search",
+        "tree traversal",
+        "avl tree"
+      ],
+      "prior": 0.011
+    },
+    {
+      "canonical": "Jump search",
+      "aliases": [
+        "jump",
+        "block search"
+      ],
+      "prior": 0.0092
+    },
+    {
+      "canonical": "Interpolation search",
+      "aliases": [
+        "interpolation"
+      ],
+      "prior": 0.0092
+    },
+    {
+      "canonical": "Exponential search",
+      "aliases": [
+        "exponential",
+        "galloping search",
+        "doubling search"
+      ],
+      "prior": 0.0073
+    },
+    {
+      "canonical": "PageRank",
+      "aliases": [
+        "google pagerank",
+        "google search algorithm"
+      ],
+      "prior": 0.0073
+    },
+    {
+      "canonical": "Ternary search",
+      "aliases": [
+        "ternary"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Hashing",
+      "aliases": [
+        "hash",
+        "hash table lookup",
+        "hash search",
+        "hash table",
+        "hash map",
+        "hash lookup",
+        "hash map lookup"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Fibonacci search",
+      "aliases": [
+        "fibonacci"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Best-first search",
+      "aliases": [
+        "greedy best first search",
+        "best first",
+        "greedy search",
+        "greedy"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Iterative deepening",
+      "aliases": [
+        "iddfs",
+        "iterative deepening depth first search",
+        "iterative deepening dfs",
+        "ida*",
+        "iterative deepening a*"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Bidirectional search",
+      "aliases": [
+        "bidirectional",
+        "bidirectional bfs"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Beam search",
+      "aliases": [
+        "beam"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Knuth-Morris-Pratt",
+      "aliases": [
+        "kmp",
+        "knuth morris pratt algorithm",
+        "string search",
+        "string matching"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Boyer-Moore",
+      "aliases": [
+        "boyer-moore string search"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Rabin-Karp",
+      "aliases": [
+        "rolling hash"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Aho-Corasick",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Quickselect",
+      "aliases": [
+        "median of medians"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Minimax",
+      "aliases": [
+        "min max"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Alpha-beta pruning",
+      "aliases": [
+        "alpha beta"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Monte Carlo tree search",
+      "aliases": [
+        "mcts",
+        "monte carlo",
+        "monte carlo search"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Hill climbing",
+      "aliases": [
+        "hill climb",
+        "local search",
+        "steepest ascent"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Simulated annealing",
+      "aliases": [
+        "annealing"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Genetic algorithm",
+      "aliases": [
+        "genetic",
+        "evolutionary algorithm",
+        "genetic algorithms"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Grover's algorithm",
+      "aliases": [
+        "grovers",
+        "grover search",
+        "quantum search",
+        "grover"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Vector search",
+      "aliases": [
+        "semantic search",
+        "nearest neighbor search",
+        "similarity search",
+        "approximate nearest neighbor",
+        "k nearest neighbors",
+        "knn",
+        "nearest neighbour search",
+        "hnsw",
+        "embedding search",
+        "nearest neighbor"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Full-text search",
+      "aliases": [
+        "inverted index",
+        "fuzzy search",
+        "elasticsearch",
+        "tf-idf",
+        "bm25",
+        "keyword search"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Bogosearch",
+      "aliases": [
+        "random search",
+        "bogo",
+        "random"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Bellman-Ford",
+      "aliases": [
+        "floyd warshall"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Trie search",
+      "aliases": [
+        "trie",
+        "prefix tree",
+        "prefix search",
+        "radix search"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Backtracking",
+      "aliases": [
+        "constraint search",
+        "dynamic programming"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Two pointers",
+      "aliases": [
+        "two pointer",
+        "saddleback search",
+        "staircase search",
+        "two pointer search"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Tabu search",
+      "aliases": [
+        "tabu"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Grid search",
+      "aliases": [
+        "hyperparameter search"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "B-tree search",
+      "aliases": [
+        "b tree"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Bloom filter",
+      "aliases": [
+        "bloom"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Exhaustive search",
+      "aliases": [
+        "naive search",
+        "naive"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Regular expressions",
+      "aliases": [
+        "regex",
+        "regular expression",
+        "grep",
+        "regex search",
+        "wildcard search"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Particle swarm optimization",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Ant colony optimization",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Uniform binary search",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Eytzinger search",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Sentinel linear search",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Unbounded binary search",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Fractional cascading",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Depth-limited search",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "D*",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "D* Lite",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Theta*",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Jump point search",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Fringe search",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "SMA*",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Beam stack search",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Stochastic beam search",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Branch and bound",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Golden-section search",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Newton's method",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Gradient descent",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Great deluge",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Cuckoo search",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Harmony search",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Bitap",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Z algorithm",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Finite automaton search",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Suffix array search",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Commentz-Walter",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Two-way string matching",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Raita",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Horspool",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Ukkonen's algorithm",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "BLAST",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Smith-Waterman",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Needleman-Wunsch",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "HITS",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Locality-sensitive hashing",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Ball tree",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "k-d tree search",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Range search",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Meta-binary search",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Sublist search",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Lexicographic breadth-first search",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Negamax",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Principal variation search",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Scout",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Bayesian optimization",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Basin hopping",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Rapidly-exploring random tree",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "British Museum algorithm",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Consistent hashing",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Skip list search",
+      "aliases": [],
+      "prior": 0.0005
+    }
+  ],
+  "pearl": "Bogosearch",
+  "sources": [
+    "Written from general knowledge; not checked against a source list"
+  ],
+  "funFact": "Binary search was published in 1946. The first version without a bug took about another sixteen years.",
+  "track": "dsa"
+}

@@ -856,5 +856,6 @@
   "sources": [
     "Written from general knowledge; not checked against a source list"
   ],
-  "funFact": "Storing the password itself is the classic mistake. Store a slow, salted hash."
+  "funFact": "Storing the password itself is the classic mistake. Store a slow, salted hash.",
+  "retired": true
 }

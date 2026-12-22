@@ -1867,5 +1867,6 @@
     "Wikipedia: List of home computers",
     "Wikipedia: Home computer"
   ],
-  "funFact": "The Commodore 64 took its name from its 64 kilobytes of RAM."
+  "funFact": "The Commodore 64 took its name from its 64 kilobytes of RAM.",
+  "retired": true
 }

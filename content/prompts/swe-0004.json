@@ -2,7 +2,7 @@
   "id": "swe-0004",
   "text": "Name a data structure",
   "category": "cs-basics",
-  "difficulty": "medium",
+  "difficulty": "easy",
   "answerKind": "data-structure",
   "validationRules": "A recognized data structure or abstract data type, including named tree, heap, list and probabilistic variants. Algorithms, primitive types and generic words do not count.",
   "forbidden": [
@@ -494,5 +494,6 @@
   "sources": [
     "Wikipedia: List of data structures"
   ],
-  "funFact": "Ropes store long strings as trees, so editors can insert into the middle of a huge file cheaply."
+  "funFact": "Ropes store long strings as trees, so editors can insert into the middle of a huge file cheaply.",
+  "track": "dsa"
 }

@@ -1455,5 +1455,6 @@
     "Linux kernel documentation: Filesystems",
     "Wikipedia: Comparison of file systems"
   ],
-  "funFact": "FAT's 8.3 file name limit lasted until Microsoft added long names with VFAT in the mid 1990s."
+  "funFact": "FAT's 8.3 file name limit lasted until Microsoft added long names with VFAT in the mid 1990s.",
+  "retired": true
 }

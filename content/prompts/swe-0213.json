@@ -9,7 +9,6 @@
     "computer science",
     "computers",
     "cs",
-    "coding",
     "class"
   ],
   "seedAnswers": [
@@ -826,5 +825,6 @@
   "sources": [
     "Written from general knowledge; not checked against a source list"
   ],
-  "funFact": "Computer science is older than the computer: Alonzo Church published lambda calculus in the 1930s."
+  "funFact": "Computer science is older than the computer: Alonzo Church published lambda calculus in the 1930s.",
+  "track": "dsa"
 }

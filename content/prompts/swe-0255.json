@@ -1,0 +1,1194 @@
+{
+  "id": "swe-0255",
+  "text": "Name somewhere people go to learn or practise coding",
+  "category": "practice",
+  "difficulty": "medium",
+  "answerKind": "learn-code",
+  "validationRules": "A website, app, course, channel, game, book, school, community or place used to learn programming or practise it.",
+  "forbidden": [
+    "coding",
+    "online",
+    "computer",
+    "the internet",
+    "internet",
+    "website",
+    "laptop"
+  ],
+  "seedAnswers": [
+    {
+      "canonical": "LeetCode",
+      "aliases": [
+        "leetcode.com"
+      ],
+      "prior": 0.2153
+    },
+    {
+      "canonical": "YouTube",
+      "aliases": [
+        "yt",
+        "youtube tutorials",
+        "youtube videos"
+      ],
+      "prior": 0.1407
+    },
+    {
+      "canonical": "Codecademy",
+      "aliases": [
+        "code academy"
+      ],
+      "prior": 0.0745
+    },
+    {
+      "canonical": "freeCodeCamp",
+      "aliases": [
+        "freecodecamp.org"
+      ],
+      "prior": 0.0497
+    },
+    {
+      "canonical": "University",
+      "aliases": [
+        "college",
+        "school",
+        "uni",
+        "class",
+        "high school",
+        "university of waterloo",
+        "classes",
+        "computer science degree",
+        "waterloo",
+        "lectures",
+        "campus"
+      ],
+      "prior": 0.0414
+    },
+    {
+      "canonical": "HackerRank",
+      "aliases": [],
+      "prior": 0.0414
+    },
+    {
+      "canonical": "W3Schools",
+      "aliases": [
+        "w3school"
+      ],
+      "prior": 0.0414
+    },
+    {
+      "canonical": "Khan Academy",
+      "aliases": [
+        "khan"
+      ],
+      "prior": 0.0331
+    },
+    {
+      "canonical": "GitHub",
+      "aliases": [],
+      "prior": 0.0166
+    },
+    {
+      "canonical": "Stack Overflow",
+      "aliases": [],
+      "prior": 0.0249
+    },
+    {
+      "canonical": "ChatGPT",
+      "aliases": [
+        "ai",
+        "ask ai"
+      ],
+      "prior": 0.0166
+    },
+    {
+      "canonical": "Claude",
+      "aliases": [
+        "claude code"
+      ],
+      "prior": 0.0066
+    },
+    {
+      "canonical": "Gemini",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Udemy",
+      "aliases": [],
+      "prior": 0.0249
+    },
+    {
+      "canonical": "Coursera",
+      "aliases": [],
+      "prior": 0.0166
+    },
+    {
+      "canonical": "Scratch",
+      "aliases": [
+        "mit scratch",
+        "scratch.mit.edu"
+      ],
+      "prior": 0.0166
+    },
+    {
+      "canonical": "CS50",
+      "aliases": [
+        "harvard cs50",
+        "harvard",
+        "cs50x",
+        "harvard's cs50"
+      ],
+      "prior": 0.01
+    },
+    {
+      "canonical": "Codeforces",
+      "aliases": [],
+      "prior": 0.0083
+    },
+    {
+      "canonical": "Code.org",
+      "aliases": [
+        "hour of code"
+      ],
+      "prior": 0.0083
+    },
+    {
+      "canonical": "Reddit",
+      "aliases": [
+        "r/learnprogramming",
+        "forums",
+        "learnprogramming"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Discord",
+      "aliases": [
+        "discord server"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Bootcamp",
+      "aliases": [
+        "coding bootcamp",
+        "bootcamps",
+        "coding camp",
+        "summer camp",
+        "coding bootcamps"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Library",
+      "aliases": [
+        "books",
+        "book",
+        "textbook",
+        "textbooks",
+        "programming books"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Hackathon",
+      "aliases": [
+        "hackathons",
+        "hack the north",
+        "coding club",
+        "meetup",
+        "hackerspace",
+        "coding competitions",
+        "mlh",
+        "robotics club",
+        "game jam",
+        "programming club"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "edX",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "MIT OpenCourseWare",
+      "aliases": [
+        "mit",
+        "mit ocw",
+        "ocw",
+        "opencourseware"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Replit",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "CodePen",
+      "aliases": [
+        "jsfiddle",
+        "codesandbox",
+        "stackblitz"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Google Colab",
+      "aliases": [
+        "colab",
+        "jupyter notebook",
+        "jupyter"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "NeetCode",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Codewars",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Kaggle",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Advent of Code",
+      "aliases": [
+        "aoc"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Project Euler",
+      "aliases": [
+        "euler"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "The Odin Project",
+      "aliases": [
+        "odin"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Brilliant",
+      "aliases": [
+        "brilliant.org"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Mimo",
+      "aliases": [
+        "mimo app"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Sololearn",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Grasshopper",
+      "aliases": [
+        "grasshopper app"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Duolingo",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Boot.dev",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "DataCamp",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Pluralsight",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "LinkedIn Learning",
+      "aliases": [
+        "lynda",
+        "linkedin"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Skillshare",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "MDN",
+      "aliases": [
+        "mdn web docs",
+        "mozilla developer network",
+        "documentation",
+        "docs",
+        "python docs",
+        "official documentation",
+        "official docs",
+        "python documentation",
+        "mdn docs"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "GeeksforGeeks",
+      "aliases": [
+        "gfg"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Tutorialspoint",
+      "aliases": [
+        "javatpoint"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Programiz",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Exercism",
+      "aliases": [
+        "exercism.io"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Codédex",
+      "aliases": [
+        "codedex"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Bro Code",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Fireship",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "The Coding Train",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Traversy Media",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Programming with Mosh",
+      "aliases": [
+        "mosh"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Corey Schafer",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "The Net Ninja",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Tech With Tim",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "CS Dojo",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Web Dev Simplified",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Sentdex",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "3Blue1Brown",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "CodeWithHarry",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "TikTok",
+      "aliases": [
+        "reels",
+        "instagram"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Google",
+      "aliases": [
+        "googling",
+        "google it"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Hacker News",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Dev.to",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Medium",
+      "aliases": [
+        "blogs",
+        "blog",
+        "hashnode"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Twitter",
+      "aliases": [
+        "x"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Roblox",
+      "aliases": [
+        "roblox studio"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Minecraft",
+      "aliases": [
+        "minecraft education",
+        "mods",
+        "minecraft mods"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Unity",
+      "aliases": [
+        "unity learn",
+        "game development",
+        "unreal engine",
+        "godot"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "ScratchJr",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Internship",
+      "aliases": [
+        "work",
+        "job",
+        "at work",
+        "internships",
+        "on the job",
+        "open source projects",
+        "open source",
+        "side projects",
+        "personal projects",
+        "projects"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Home",
+      "aliases": [
+        "bedroom",
+        "basement",
+        "my room",
+        "in bed",
+        "room",
+        "parents basement",
+        "at home",
+        "house",
+        "desk"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Coffee shop",
+      "aliases": [
+        "cafe",
+        "starbucks",
+        "café",
+        "coffee shops",
+        "coworking space",
+        "internet cafe"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "AlgoExpert",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "CodeChef",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "AtCoder",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "TopCoder",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "SPOJ",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "HackerEarth",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Kattis",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "DMOJ",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "CodinGame",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "CheckiO",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Coderbyte",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "InterviewBit",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Interview Cake",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "StrataScratch",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "SQLZoo",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "SQLBolt",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Rosalind",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Cryptopals",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "picoCTF",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Hack The Box",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "TryHackMe",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "OverTheWire",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Nand2Tetris",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Learn Git Branching",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Flexbox Froggy",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "CSS Battle",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "CSS Diner",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Frontend Mentor",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Frontend Masters",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Scrimba",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "JavaScript.info",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "React docs",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Learn Python the Hard Way",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Automate the Boring Stuff",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Eloquent JavaScript",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "You Don't Know JS",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Real Python",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "LearnCpp",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Rustlings",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Go by Example",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "A Tour of Go",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Swift Playgrounds",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Codility",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "CodeSignal",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Educative",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Educator.com",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Treehouse",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Udacity",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "FutureLearn",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Zero To Mastery",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Egghead",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Laracasts",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Fast.ai",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Hugging Face courses",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "DeepLearning.AI",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Google Developers",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Microsoft Learn",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "AWS Skill Builder",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Cisco Networking Academy",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Codio",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "zyBooks",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Blockly",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Tynker",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "CodeCombat",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Human Resource Machine",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "TIS-100",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Shenzhen I/O",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Zachtronics",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Vim Adventures",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Untrusted",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Screeps",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Bitburner",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "The Farmer Was Replaced",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Robocode",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Karel",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Alice",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Greenfoot",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "BlueJ",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Logo",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Raspberry Pi Foundation",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Micro:bit",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Arduino",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "CoderDojo",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Code Club",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Girls Who Code",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Black Girls Code",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Lambda School",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Le Wagon",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "General Assembly",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Flatiron School",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Hack Reactor",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "App Academy",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "42",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Recurse Center",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Launch School",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Full Stack Open",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "OSSU",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "roadmap.sh",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Teach Yourself CS",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Missing Semester",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Stanford Online",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "NPTEL",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Programming Hub",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Enki",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Rosetta Code",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Papers We Love",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Google Summer of Code",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Google Code Jam",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "USACO",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Canadian Computing Competition",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "ICPC",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "International Olympiad in Informatics",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Codingbat",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Practice-It",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "JetBrains Academy",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Hyperskill",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Wokwi",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Tinkercad",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Shadertoy",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Processing",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "App Inventor",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Usborne books",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Byte magazine",
+      "aliases": [],
+      "prior": 0.0005
+    }
+  ],
+  "pearl": "Project Euler",
+  "sources": [
+    "Written from general knowledge; not checked against a source list"
+  ],
+  "funFact": "Project Euler's first problem has been solved by over a million people. Some of the later ones, by a few hundred.",
+  "track": "tech"
+}

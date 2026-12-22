@@ -1,0 +1,749 @@
+{
+  "id": "swe-0246",
+  "text": "Name a technique for solving coding problems",
+  "category": "algorithms",
+  "difficulty": "medium",
+  "answerKind": "technique",
+  "validationRules": "A general algorithm design technique, coding pattern, data structure used as a pattern, or problem-solving habit.",
+  "forbidden": [
+    "coding",
+    "algorithm",
+    "algorithms",
+    "technique",
+    "think"
+  ],
+  "seedAnswers": [
+    {
+      "canonical": "Recursion",
+      "aliases": [
+        "recursive",
+        "recurse",
+        "recursive function",
+        "use recursion"
+      ],
+      "prior": 0.129
+    },
+    {
+      "canonical": "Dynamic programming",
+      "aliases": [
+        "dp",
+        "dynamic",
+        "tabulation",
+        "bottom up",
+        "bottom up dp"
+      ],
+      "prior": 0.1204
+    },
+    {
+      "canonical": "Brute force",
+      "aliases": [
+        "try everything",
+        "brute force it",
+        "brute forcing",
+        "exhaustive search",
+        "try all possibilities"
+      ],
+      "prior": 0.1118
+    },
+    {
+      "canonical": "Two pointers",
+      "aliases": [
+        "two pointer",
+        "2 pointers",
+        "2 pointer",
+        "pointers",
+        "two pointer technique"
+      ],
+      "prior": 0.0688
+    },
+    {
+      "canonical": "Divide and conquer",
+      "aliases": [
+        "divide & conquer",
+        "divide",
+        "break it down",
+        "split the problem",
+        "break it into smaller problems",
+        "break down the problem",
+        "decomposition",
+        "break the problem down",
+        "split it up",
+        "break it into steps",
+        "smaller problems",
+        "decompose"
+      ],
+      "prior": 0.086
+    },
+    {
+      "canonical": "Greedy",
+      "aliases": [
+        "greedy algorithm",
+        "greedy algorithms",
+        "greedy approach"
+      ],
+      "prior": 0.0688
+    },
+    {
+      "canonical": "Sliding window",
+      "aliases": [
+        "window"
+      ],
+      "prior": 0.0516
+    },
+    {
+      "canonical": "Hash map",
+      "aliases": [
+        "hashing",
+        "hash table",
+        "dictionary",
+        "use a hashmap",
+        "hash maps",
+        "hash set",
+        "frequency map",
+        "frequency counting"
+      ],
+      "prior": 0.0344
+    },
+    {
+      "canonical": "Binary search",
+      "aliases": [
+        "binary search on the answer",
+        "bisect",
+        "bisection"
+      ],
+      "prior": 0.0258
+    },
+    {
+      "canonical": "Backtracking",
+      "aliases": [
+        "backtrack"
+      ],
+      "prior": 0.0258
+    },
+    {
+      "canonical": "Rubber duck debugging",
+      "aliases": [
+        "rubber duck",
+        "rubber ducking",
+        "rubber duck method",
+        "talk to a duck"
+      ],
+      "prior": 0.0172
+    },
+    {
+      "canonical": "Pseudocode",
+      "aliases": [
+        "write pseudocode",
+        "plan it out",
+        "flowchart",
+        "planning",
+        "write it out",
+        "draw it",
+        "draw it out",
+        "plan",
+        "draw a diagram",
+        "whiteboard",
+        "write out the steps",
+        "whiteboarding",
+        "drawing"
+      ],
+      "prior": 0.0258
+    },
+    {
+      "canonical": "Debugging",
+      "aliases": [
+        "debug",
+        "print statements",
+        "trial and error",
+        "print debugging",
+        "guess and check",
+        "trial & error",
+        "use a debugger",
+        "breakpoints",
+        "trace",
+        "step through",
+        "dry run",
+        "trace through"
+      ],
+      "prior": 0.0258
+    },
+    {
+      "canonical": "Depth-first search",
+      "aliases": [
+        "dfs"
+      ],
+      "prior": 0.0172
+    },
+    {
+      "canonical": "Breadth-first search",
+      "aliases": [
+        "bfs"
+      ],
+      "prior": 0.0172
+    },
+    {
+      "canonical": "Memoization",
+      "aliases": [
+        "memoisation",
+        "memoize",
+        "caching",
+        "cache",
+        "memo",
+        "top down dp",
+        "memorization",
+        "top down"
+      ],
+      "prior": 0.0129
+    },
+    {
+      "canonical": "Sorting",
+      "aliases": [
+        "sort first",
+        "sort",
+        "sort it first",
+        "sort the array",
+        "sorting first"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Ask AI",
+      "aliases": [
+        "chatgpt",
+        "ask chatgpt",
+        "use ai",
+        "claude",
+        "vibe coding",
+        "use chatgpt",
+        "ai",
+        "vibe code",
+        "claude code",
+        "ask claude"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Look it up",
+      "aliases": [
+        "google",
+        "stack overflow",
+        "ask for help",
+        "google it",
+        "search online",
+        "ask a friend",
+        "copy from stack overflow",
+        "research",
+        "read the docs",
+        "documentation"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Loops",
+      "aliases": [
+        "loop",
+        "iteration",
+        "nested loops",
+        "for loop",
+        "iterate",
+        "nested loop",
+        "iterative",
+        "for loops",
+        "use a loop",
+        "linear scan"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Prefix sum",
+      "aliases": [
+        "prefix sums",
+        "cumulative sum",
+        "running sum",
+        "difference array",
+        "suffix sum"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Fast and slow pointers",
+      "aliases": [
+        "tortoise and hare",
+        "floyds cycle detection",
+        "slow and fast pointers",
+        "floyd's algorithm"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Stack",
+      "aliases": [
+        "monotonic stack",
+        "use a stack",
+        "stacks",
+        "queue",
+        "monotonic queue"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Heap",
+      "aliases": [
+        "priority queue",
+        "top k",
+        "two heaps",
+        "min heap",
+        "heaps",
+        "k way merge"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Bit manipulation",
+      "aliases": [
+        "bitwise",
+        "bit masking",
+        "bitmask",
+        "bit tricks",
+        "xor",
+        "bitwise operations"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Union find",
+      "aliases": [
+        "disjoint set",
+        "dsu",
+        "disjoint set union"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Topological sort",
+      "aliases": [
+        "topsort",
+        "topological sorting",
+        "kahns algorithm"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Graph search",
+      "aliases": [
+        "graphs",
+        "graph",
+        "a*",
+        "dijkstra",
+        "graph theory",
+        "graph traversal",
+        "dijkstras algorithm",
+        "shortest path"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Trie",
+      "aliases": [
+        "prefix tree",
+        "tries"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Trees",
+      "aliases": [
+        "tree",
+        "tree traversal",
+        "binary tree",
+        "segment tree",
+        "binary search tree",
+        "fenwick tree"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Linked list reversal",
+      "aliases": [
+        "in place reversal",
+        "linked list",
+        "in-place reversal of a linked list",
+        "dummy node"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Maths",
+      "aliases": [
+        "math",
+        "find a formula",
+        "use math",
+        "modular arithmetic",
+        "combinatorics",
+        "find the pattern",
+        "find a pattern",
+        "pattern recognition",
+        "mathematics",
+        "look for patterns",
+        "patterns"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Test-driven development",
+      "aliases": [
+        "tdd",
+        "write tests",
+        "unit testing",
+        "test cases",
+        "testing",
+        "edge cases",
+        "unit tests",
+        "write tests first",
+        "test",
+        "check edge cases",
+        "test edge cases"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Work backwards",
+      "aliases": [
+        "reverse engineering",
+        "reverse thinking",
+        "start from the end",
+        "working backwards",
+        "backward",
+        "solve it backwards",
+        "reverse engineer"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Start simple",
+      "aliases": [
+        "solve a simpler version",
+        "simplify",
+        "simplification",
+        "smaller example",
+        "simplify the problem",
+        "solve by hand",
+        "do it by hand",
+        "examples",
+        "try examples",
+        "work through an example",
+        "small example",
+        "solve a smaller problem"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Abstraction",
+      "aliases": [
+        "functions",
+        "helper functions",
+        "modular programming",
+        "modularity",
+        "object oriented programming",
+        "use functions",
+        "oop",
+        "encapsulation",
+        "write functions",
+        "functional programming",
+        "classes"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Pair programming",
+      "aliases": [
+        "work with a friend",
+        "pair program",
+        "teamwork",
+        "code review",
+        "mob programming"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Merge intervals",
+      "aliases": [
+        "interval merging",
+        "intervals",
+        "sweep line",
+        "line sweep"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Kadane's algorithm",
+      "aliases": [
+        "kadane",
+        "kadanes"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Cyclic sort",
+      "aliases": [
+        "cycle sort"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Branch and bound",
+      "aliases": [
+        "pruning",
+        "prune"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Randomization",
+      "aliases": [
+        "random",
+        "randomized algorithm",
+        "monte carlo",
+        "randomised algorithm",
+        "monte carlo simulation",
+        "simulation",
+        "simulate",
+        "simulate it"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Read the question",
+      "aliases": [
+        "read the problem",
+        "understand the problem",
+        "read it carefully",
+        "reread the question",
+        "read the question again",
+        "read the problem carefully",
+        "clarify",
+        "ask questions",
+        "understand the question",
+        "read the question carefully",
+        "identify inputs and outputs",
+        "computational thinking"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Take a break",
+      "aliases": [
+        "sleep",
+        "go for a walk",
+        "walk away",
+        "coffee",
+        "take a walk",
+        "sleep on it",
+        "take a shower",
+        "shower",
+        "rest",
+        "nap"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Precomputation",
+      "aliases": [
+        "lookup table",
+        "precompute",
+        "preprocessing"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Reduction",
+      "aliases": [
+        "reduce to a known problem",
+        "transform the problem",
+        "reduction to a known problem"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Hill climbing",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Simulated annealing",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Meet in the middle",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Coordinate compression",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Matrix exponentiation",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Linear programming",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Constraint satisfaction",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Heuristics",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Approximation",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Invariants",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Proof by contradiction",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Proof by induction",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Minimax",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Rolling hash",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "State machine",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Bucket sort",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Reservoir sampling",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Sentinel values",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Lazy evaluation",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Amortization",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Parallelism",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Bidirectional search",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Iterative deepening",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Digit DP",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Space-time tradeoff",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Boyer-Moore voting",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Refactoring",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Copy and paste",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Mo's algorithm",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Sqrt decomposition",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Euler tour",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Convex hull trick",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Network flow",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Inclusion-exclusion",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Pigeonhole principle",
+      "aliases": [],
+      "prior": 0.0005
+    }
+  ],
+  "pearl": "Meet in the middle",
+  "sources": [
+    "Written from general knowledge; not checked against a source list"
+  ],
+  "funFact": "Meet in the middle turns a search of 2 to the 40 into two searches of 2 to the 20. That is a million times less.",
+  "track": "dsa"
+}

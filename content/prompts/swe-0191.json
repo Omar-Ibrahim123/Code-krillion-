@@ -1,10 +1,10 @@
 {
   "id": "swe-0191",
-  "text": "Name a machine learning dataset or benchmark",
+  "text": "Name a dataset or test used to train or score AI",
   "category": "data-ai",
   "difficulty": "hard",
   "answerKind": "dataset",
-  "validationRules": "A named public dataset, corpus, benchmark or leaderboard used to train or evaluate machine learning models. Metrics (accuracy, F1), models and hosting sites do not count.",
+  "validationRules": "A named dataset, corpus, benchmark, exam or leaderboard used to train or evaluate AI models, including informal tests people run on chatbots and well-known sources of training data. Metrics (accuracy, F1) and models do not count.",
   "forbidden": [
     "dataset",
     "benchmark",
@@ -194,7 +194,8 @@
     {
       "canonical": "Humanity's Last Exam",
       "aliases": [
-        "HLE"
+        "HLE",
+        "humanities last exam"
       ],
       "prior": 0.0052
     },
@@ -407,7 +408,8 @@
     {
       "canonical": "Terminal-Bench",
       "aliases": [
-        "tbench"
+        "tbench",
+        "terminal bench 2"
       ],
       "prior": 0.0004
     },
@@ -2154,14 +2156,152 @@
         "metr time horizon"
       ],
       "prior": 0.0004
+    },
+    {
+      "canonical": "Turing test",
+      "aliases": [
+        "imitation game"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Pokémon Red",
+      "aliases": [
+        "pokemon",
+        "pokemon benchmark",
+        "claude plays pokemon"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Reddit",
+      "aliases": [
+        "reddit data",
+        "reddit comments",
+        "reddit posts"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "GitHub code",
+      "aliases": [
+        "github",
+        "code from github"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "YouTube",
+      "aliases": [
+        "youtube videos",
+        "youtube transcripts"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Books",
+      "aliases": [
+        "library genesis",
+        "libgen",
+        "pirated books",
+        "anna's archive"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Bar exam",
+      "aliases": [
+        "sat",
+        "law exam",
+        "medical exam",
+        "sat exam"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Pelican on a bicycle",
+      "aliases": [
+        "pelican riding a bicycle",
+        "svg pelican"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Will Smith eating spaghetti",
+      "aliases": [
+        "will smith spaghetti",
+        "spaghetti"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Strawberry test",
+      "aliases": [
+        "how many rs in strawberry",
+        "strawberry"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Captcha",
+      "aliases": [
+        "captchas",
+        "recaptcha"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Google Street View",
+      "aliases": [
+        "street view"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "The Internet",
+      "aliases": [
+        "the web",
+        "web pages",
+        "websites"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Chess ratings",
+      "aliases": [
+        "chess",
+        "chess elo"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "IQ test",
+      "aliases": [
+        "iq"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Stack Overflow",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Twitter",
+      "aliases": [
+        "tweets",
+        "x posts"
+      ],
+      "prior": 0.0004
     }
   ],
   "pearl": "Iris",
   "sources": [
     "Wikipedia: List of datasets for machine-learning research",
     "Papers with Code datasets",
-    "UCI Machine Learning Repository"
+    "UCI Machine Learning Repository",
+    "https://benchmarkingagents.com/benchmarks-list"
   ],
   "funFact": "The Iris flower dataset was published by Ronald Fisher in 1936.",
-  "retired": true
+  "track": "ai"
 }

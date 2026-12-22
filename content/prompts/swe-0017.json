@@ -1117,5 +1117,6 @@
     "WHATWG HTML Living Standard",
     "MDN: HTML elements reference"
   ],
-  "funFact": "The blink tag never rendered in Internet Explorer, and Firefox finally dropped it in 2013."
+  "funFact": "The blink tag never rendered in Internet Explorer, and Firefox finally dropped it in 2013.",
+  "retired": true
 }

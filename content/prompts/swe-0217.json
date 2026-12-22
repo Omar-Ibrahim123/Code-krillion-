@@ -1521,5 +1521,6 @@
   "sources": [
     "Written from general knowledge; not checked against a source list"
   ],
-  "funFact": "Excel has a ROMAN function that turns 499 into CDXCIX, with five levels of simplification."
+  "funFact": "Excel has a ROMAN function that turns 499 into CDXCIX, with five levels of simplification.",
+  "retired": true
 }

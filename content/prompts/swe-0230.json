@@ -1,0 +1,750 @@
+{
+  "id": "swe-0230",
+  "text": "Name something in real life that uses AI",
+  "category": "data-ai",
+  "difficulty": "easy",
+  "answerKind": "ai-use",
+  "validationRules": "A product, service, feature or job where AI or machine learning is commonly used, named generally or by a well-known example.",
+  "forbidden": [
+    "ai",
+    "everything",
+    "computer",
+    "technology",
+    "internet"
+  ],
+  "seedAnswers": [
+    {
+      "canonical": "Self-driving cars",
+      "aliases": [
+        "self driving car",
+        "tesla",
+        "waymo",
+        "autonomous cars",
+        "autonomous vehicles",
+        "driverless cars",
+        "autopilot",
+        "cars",
+        "robotaxi",
+        "car"
+      ],
+      "prior": 0.186
+    },
+    {
+      "canonical": "Chatbots",
+      "aliases": [
+        "chatgpt",
+        "chatbot",
+        "claude",
+        "gemini",
+        "customer service",
+        "customer support",
+        "customer service bot",
+        "copilot",
+        "grok",
+        "ai assistant"
+      ],
+      "prior": 0.186
+    },
+    {
+      "canonical": "Voice assistants",
+      "aliases": [
+        "siri",
+        "alexa",
+        "google assistant",
+        "voice assistant",
+        "smart speaker",
+        "google home"
+      ],
+      "prior": 0.093
+    },
+    {
+      "canonical": "Recommendations",
+      "aliases": [
+        "recommendation system",
+        "youtube recommendations",
+        "netflix recommendations",
+        "tiktok",
+        "youtube",
+        "netflix",
+        "tiktok algorithm",
+        "for you page",
+        "social media",
+        "instagram",
+        "spotify",
+        "recommendation algorithm",
+        "spotify recommendations",
+        "social media feeds",
+        "fyp",
+        "recommender system",
+        "youtube algorithm"
+      ],
+      "prior": 0.093
+    },
+    {
+      "canonical": "Search engines",
+      "aliases": [
+        "google",
+        "google search",
+        "search",
+        "ai overview",
+        "ai overviews",
+        "search engine"
+      ],
+      "prior": 0.0465
+    },
+    {
+      "canonical": "Face recognition",
+      "aliases": [
+        "facial recognition",
+        "face id",
+        "face unlock",
+        "phone unlock",
+        "airport security"
+      ],
+      "prior": 0.0465
+    },
+    {
+      "canonical": "Robots",
+      "aliases": [
+        "robot",
+        "roomba",
+        "robot vacuum",
+        "humanoid robots",
+        "vacuum",
+        "boston dynamics",
+        "warehouse robots",
+        "robotics"
+      ],
+      "prior": 0.0372
+    },
+    {
+      "canonical": "Medical diagnosis",
+      "aliases": [
+        "healthcare",
+        "medicine",
+        "hospitals",
+        "cancer detection",
+        "medical imaging",
+        "doctors",
+        "diagnosing diseases",
+        "hospital",
+        "x rays",
+        "disease detection",
+        "radiology",
+        "medical"
+      ],
+      "prior": 0.0279
+    },
+    {
+      "canonical": "Phones",
+      "aliases": [
+        "phone",
+        "smartphones",
+        "iphone",
+        "phone camera",
+        "camera",
+        "photo editing",
+        "portrait mode",
+        "cameras",
+        "smartphone"
+      ],
+      "prior": 0.0186
+    },
+    {
+      "canonical": "Video games",
+      "aliases": [
+        "games",
+        "video game npcs",
+        "npcs",
+        "npc",
+        "game ai",
+        "gaming",
+        "chess",
+        "chess engine",
+        "dlss"
+      ],
+      "prior": 0.0186
+    },
+    {
+      "canonical": "Spam filter",
+      "aliases": [
+        "spam filters",
+        "email",
+        "gmail",
+        "spam detection",
+        "email filter",
+        "junk mail",
+        "email spam filter"
+      ],
+      "prior": 0.0186
+    },
+    {
+      "canonical": "Translation",
+      "aliases": [
+        "google translate",
+        "translator",
+        "language translation",
+        "deepl",
+        "translate",
+        "live translation"
+      ],
+      "prior": 0.0139
+    },
+    {
+      "canonical": "Autocorrect",
+      "aliases": [
+        "predictive text",
+        "autocomplete",
+        "keyboard",
+        "spell check",
+        "grammarly",
+        "text prediction",
+        "grammar checker"
+      ],
+      "prior": 0.0139
+    },
+    {
+      "canonical": "Maps",
+      "aliases": [
+        "google maps",
+        "gps",
+        "navigation",
+        "route planning",
+        "traffic prediction",
+        "waze"
+      ],
+      "prior": 0.0112
+    },
+    {
+      "canonical": "Art and image generation",
+      "aliases": [
+        "art",
+        "image generation",
+        "ai art",
+        "music",
+        "image generators",
+        "midjourney",
+        "video generation",
+        "movies",
+        "ai images",
+        "photoshop",
+        "music generation",
+        "graphic design"
+      ],
+      "prior": 0.0139
+    },
+    {
+      "canonical": "Coding",
+      "aliases": [
+        "programming",
+        "software development",
+        "code",
+        "cursor",
+        "github copilot",
+        "claude code",
+        "coding assistant"
+      ],
+      "prior": 0.0186
+    },
+    {
+      "canonical": "School",
+      "aliases": [
+        "education",
+        "homework",
+        "tutoring",
+        "duolingo",
+        "cheating",
+        "essays",
+        "writing essays",
+        "teachers",
+        "grading",
+        "khan academy"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Fraud detection",
+      "aliases": [
+        "banks",
+        "credit card fraud",
+        "banking",
+        "bank fraud detection",
+        "credit score",
+        "loan approval",
+        "finance",
+        "credit cards"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Stock trading",
+      "aliases": [
+        "trading",
+        "stock market",
+        "algorithmic trading",
+        "trading bots",
+        "stocks",
+        "trading bot"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Advertising",
+      "aliases": [
+        "ads",
+        "targeted ads",
+        "marketing",
+        "personalized ads",
+        "ad targeting",
+        "google ads",
+        "commercials"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Online shopping",
+      "aliases": [
+        "amazon",
+        "amazon recommendations",
+        "shopping",
+        "e commerce",
+        "product recommendations",
+        "dynamic pricing",
+        "retail",
+        "amazon go",
+        "self checkout"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Drones",
+      "aliases": [
+        "drone",
+        "military",
+        "military drones",
+        "weapons",
+        "war",
+        "missiles",
+        "defence",
+        "defense",
+        "autonomous weapons"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Security cameras",
+      "aliases": [
+        "surveillance",
+        "cctv",
+        "security",
+        "security camera",
+        "ring doorbell",
+        "surveillance cameras",
+        "police",
+        "license plate readers",
+        "police cameras",
+        "number plate recognition"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Factories",
+      "aliases": [
+        "manufacturing",
+        "assembly lines",
+        "quality control",
+        "factory",
+        "factory robots",
+        "predictive maintenance",
+        "warehouses",
+        "industrial robots",
+        "warehouse"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Farming",
+      "aliases": [
+        "agriculture",
+        "crop monitoring",
+        "tractors",
+        "smart farming",
+        "farms",
+        "crops",
+        "weeding robots"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Weather forecasting",
+      "aliases": [
+        "weather",
+        "weather prediction",
+        "weather forecast",
+        "forecasting",
+        "graphcast"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Hiring",
+      "aliases": [
+        "resume screening",
+        "job applications",
+        "recruitment",
+        "resume scanner",
+        "cv screening",
+        "hr",
+        "ats",
+        "resume filters",
+        "job interviews"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Speech to text",
+      "aliases": [
+        "voice recognition",
+        "speech recognition",
+        "captions",
+        "subtitles",
+        "transcription",
+        "dictation",
+        "live captions",
+        "meeting notes"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Drug discovery",
+      "aliases": [
+        "protein folding",
+        "alphafold",
+        "drug development",
+        "vaccines",
+        "science",
+        "research",
+        "scientific research",
+        "biology"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Delivery",
+      "aliases": [
+        "uber",
+        "ride sharing",
+        "delivery robots",
+        "logistics",
+        "supply chain",
+        "uber eats",
+        "doordash",
+        "food delivery",
+        "package sorting",
+        "shipping"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Smart home",
+      "aliases": [
+        "thermostat",
+        "smart thermostat",
+        "nest",
+        "smart fridge",
+        "fridge",
+        "smart home devices",
+        "washing machine"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Dating apps",
+      "aliases": [
+        "dating",
+        "tinder",
+        "hinge",
+        "bumble"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Content moderation",
+      "aliases": [
+        "moderation",
+        "hate speech detection",
+        "youtube copyright",
+        "content id"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "CAPTCHA",
+      "aliases": [
+        "captchas",
+        "recaptcha"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Glasses and wearables",
+      "aliases": [
+        "smart glasses",
+        "meta glasses",
+        "smart watch",
+        "fitness tracker",
+        "apple watch",
+        "ray ban meta",
+        "oura ring",
+        "fitbit"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Traffic lights",
+      "aliases": [
+        "traffic",
+        "smart cities",
+        "traffic control",
+        "traffic management"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Law",
+      "aliases": [
+        "lawyers",
+        "legal documents",
+        "contracts",
+        "courts",
+        "legal research",
+        "legal"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Sports",
+      "aliases": [
+        "football",
+        "sports analytics",
+        "hawk eye",
+        "var",
+        "sports betting",
+        "tennis",
+        "formula 1"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Space exploration",
+      "aliases": [
+        "nasa",
+        "mars rover",
+        "space",
+        "mars rovers",
+        "astronomy",
+        "satellites",
+        "telescopes",
+        "spacex"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Photo search",
+      "aliases": [
+        "google photos",
+        "google lens",
+        "image search",
+        "photo tagging",
+        "reverse image search",
+        "image recognition"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Shazam",
+      "aliases": [
+        "music recognition",
+        "song recognition"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Office work",
+      "aliases": [
+        "excel",
+        "notion",
+        "powerpoint",
+        "microsoft office",
+        "writing emails",
+        "emails",
+        "meetings",
+        "accounting",
+        "data entry",
+        "presentations",
+        "summarizing",
+        "summaries"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Airplanes",
+      "aliases": [
+        "aviation",
+        "planes",
+        "flight pricing",
+        "air traffic control",
+        "airlines"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Mail sorting",
+      "aliases": [
+        "post office",
+        "handwriting recognition",
+        "reading handwriting",
+        "cheques",
+        "cheque scanning",
+        "check deposit"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Insurance",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Data centres",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Prosthetics",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Wildlife tracking",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Earthquake detection",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Power grid",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Recycling sorting",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Fashion",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Cooking",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Real estate",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Journalism",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Virtual try-on",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Archaeology",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Mining",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Elevator scheduling",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Hearing aids",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Noise cancelling",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Credit scoring",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Museum guides",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Beekeeping",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Fishing",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Brewing",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Perfume design",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Wildfire detection",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Mental health apps",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Elder care",
+      "aliases": [],
+      "prior": 0.0005
+    }
+  ],
+  "pearl": "Spam filter",
+  "sources": [
+    "Written from general knowledge; not checked against a source list"
+  ],
+  "funFact": "Your spam filter was quietly doing machine learning decades before anyone called it AI.",
+  "track": "ai"
+}

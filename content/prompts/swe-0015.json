@@ -206,5 +206,6 @@
   "sources": [
     "Python docs: Lexical analysis, Keywords"
   ],
-  "funFact": "print was a keyword in Python 2 and became a plain function in Python 3."
+  "funFact": "print was a keyword in Python 2 and became a plain function in Python 3.",
+  "retired": true
 }

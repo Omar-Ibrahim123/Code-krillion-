@@ -915,5 +915,6 @@
     "Oracle SQL Language Reference",
     "Snowflake and BigQuery function references"
   ],
-  "funFact": "COUNT(column) skips NULLs, while COUNT(*) counts every row."
+  "funFact": "COUNT(column) skips NULLs, while COUNT(*) counts every row.",
+  "retired": true
 }

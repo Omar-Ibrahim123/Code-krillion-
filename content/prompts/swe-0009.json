@@ -494,5 +494,6 @@
   "sources": [
     "Wikipedia: List of software package management systems"
   ],
-  "funFact": "Gentoo's Portage builds most packages from source, so installing a browser can take an afternoon."
+  "funFact": "Gentoo's Portage builds most packages from source, so installing a browser can take an afternoon.",
+  "retired": true
 }

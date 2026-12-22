@@ -1,0 +1,917 @@
+{
+  "id": "swe-0226",
+  "text": "Name an AI buzzword",
+  "category": "data-ai",
+  "difficulty": "easy",
+  "answerKind": "ai-term",
+  "validationRules": "A term, abbreviation or slang word used when talking about modern AI or machine learning. Company and product names do not count.",
+  "forbidden": [
+    "ai",
+    "artificial intelligence",
+    "chatgpt",
+    "claude",
+    "gemini",
+    "buzzword"
+  ],
+  "seedAnswers": [
+    {
+      "canonical": "LLM",
+      "aliases": [
+        "large language model",
+        "large language models",
+        "llms",
+        "language model"
+      ],
+      "prior": 0.1608
+    },
+    {
+      "canonical": "Machine learning",
+      "aliases": [
+        "ml"
+      ],
+      "prior": 0.0946
+    },
+    {
+      "canonical": "Agent",
+      "aliases": [
+        "ai agent",
+        "agents",
+        "agentic",
+        "agentic ai",
+        "ai agents",
+        "agentic workflow"
+      ],
+      "prior": 0.1041
+    },
+    {
+      "canonical": "Hallucination",
+      "aliases": [
+        "hallucinate",
+        "hallucinations",
+        "hallucinating",
+        "ai hallucination"
+      ],
+      "prior": 0.0662
+    },
+    {
+      "canonical": "Prompt",
+      "aliases": [
+        "prompting",
+        "prompts",
+        "prompt engineering",
+        "prompt engineer"
+      ],
+      "prior": 0.0852
+    },
+    {
+      "canonical": "Neural network",
+      "aliases": [
+        "neural networks",
+        "neural net",
+        "neural nets",
+        "nn"
+      ],
+      "prior": 0.0473
+    },
+    {
+      "canonical": "Vibe coding",
+      "aliases": [
+        "vibe code",
+        "vibe coder"
+      ],
+      "prior": 0.0473
+    },
+    {
+      "canonical": "Generative AI",
+      "aliases": [
+        "genai",
+        "generative",
+        "generative artificial intelligence"
+      ],
+      "prior": 0.0378
+    },
+    {
+      "canonical": "AGI",
+      "aliases": [
+        "artificial general intelligence"
+      ],
+      "prior": 0.0378
+    },
+    {
+      "canonical": "Token",
+      "aliases": [
+        "tokens",
+        "tokenization",
+        "tokenizer",
+        "tokenmaxxing"
+      ],
+      "prior": 0.0284
+    },
+    {
+      "canonical": "Slop",
+      "aliases": [
+        "ai slop",
+        "workslop",
+        "promptslop"
+      ],
+      "prior": 0.0237
+    },
+    {
+      "canonical": "Deep learning",
+      "aliases": [],
+      "prior": 0.0237
+    },
+    {
+      "canonical": "GPT",
+      "aliases": [
+        "generative pre-trained transformer"
+      ],
+      "prior": 0.0142
+    },
+    {
+      "canonical": "RAG",
+      "aliases": [
+        "retrieval augmented generation"
+      ],
+      "prior": 0.0142
+    },
+    {
+      "canonical": "Chatbot",
+      "aliases": [
+        "chatbots",
+        "ai assistant",
+        "assistant"
+      ],
+      "prior": 0.0114
+    },
+    {
+      "canonical": "Transformer",
+      "aliases": [
+        "transformers",
+        "transformer architecture"
+      ],
+      "prior": 0.0114
+    },
+    {
+      "canonical": "Fine-tuning",
+      "aliases": [
+        "fine tune"
+      ],
+      "prior": 0.0095
+    },
+    {
+      "canonical": "Superintelligence",
+      "aliases": [
+        "asi",
+        "artificial super intelligence"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Context window",
+      "aliases": [
+        "context",
+        "context length"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Context engineering",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "MCP",
+      "aliases": [
+        "model context protocol"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Alignment",
+      "aliases": [
+        "ai alignment",
+        "misalignment"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "AI safety",
+      "aliases": [
+        "safety",
+        "guardrails"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "AI ethics",
+      "aliases": [
+        "ethical ai",
+        "responsible ai",
+        "trusted ai"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Deepfake",
+      "aliases": [
+        "deepfakes"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Singularity",
+      "aliases": [
+        "technological singularity"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Training data",
+      "aliases": [
+        "training",
+        "dataset",
+        "training set"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Parameters",
+      "aliases": [
+        "parameter",
+        "weights",
+        "weight",
+        "model weights"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Inference",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Reasoning model",
+      "aliases": [
+        "reasoning",
+        "thinking model",
+        "reasoning models",
+        "thinking"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Chain of thought",
+      "aliases": [
+        "cot"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Reinforcement learning",
+      "aliases": [
+        "rl",
+        "rlhf",
+        "reinforcement learning from human feedback"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Multimodal",
+      "aliases": [
+        "multimodal ai"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Diffusion",
+      "aliases": [
+        "diffusion model",
+        "diffusion models",
+        "stable diffusion"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Embedding",
+      "aliases": [
+        "embeddings",
+        "vector embedding",
+        "vectors"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Vector database",
+      "aliases": [
+        "vector db"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Distillation",
+      "aliases": [
+        "distill",
+        "model distillation"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Quantization",
+      "aliases": [
+        "quantized",
+        "quantisation"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Open source model",
+      "aliases": [
+        "open weights",
+        "open weight",
+        "open source ai",
+        "open-weight model"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Foundation model",
+      "aliases": [
+        "frontier model",
+        "frontier models",
+        "foundation models"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Prompt injection",
+      "aliases": [
+        "prompt injections"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Jailbreak",
+      "aliases": [
+        "jailbreaking"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "AI bubble",
+      "aliases": [
+        "bubble"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Overfitting",
+      "aliases": [
+        "overfit",
+        "underfitting"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Backpropagation",
+      "aliases": [
+        "backprop"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Gradient descent",
+      "aliases": [
+        "sgd"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Attention",
+      "aliases": [
+        "self attention",
+        "attention mechanism",
+        "attention is all you need"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Bias",
+      "aliases": [
+        "ai bias",
+        "algorithmic bias"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Turing test",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "NLP",
+      "aliases": [
+        "natural language processing"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Computer vision",
+      "aliases": [
+        "image recognition"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "GAN",
+      "aliases": [
+        "generative adversarial network",
+        "gans"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Copilot",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Mixture of experts",
+      "aliases": [
+        "moe"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Synthetic data",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "World model",
+      "aliases": [
+        "world models"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Physical AI",
+      "aliases": [
+        "embodied ai"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Automation",
+      "aliases": [
+        "automate",
+        "hyperautomation"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Algorithm",
+      "aliases": [
+        "algorithms"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "P(doom)",
+      "aliases": [
+        "doomer"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Benchmark",
+      "aliases": [
+        "benchmarks",
+        "benchmaxxing",
+        "benchmark maxxing",
+        "evals",
+        "eval",
+        "evaluation"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Compute",
+      "aliases": [
+        "gpu",
+        "gpus",
+        "computing power",
+        "data center",
+        "data centre",
+        "hyperscaler",
+        "hyperscalers"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Knowledge cutoff",
+      "aliases": [
+        "training cutoff",
+        "cutoff date"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Temperature",
+      "aliases": [
+        "top p"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "System prompt",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Zero-shot",
+      "aliases": [
+        "zero shot learning",
+        "few shot",
+        "one shot",
+        "few shot learning"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Tool use",
+      "aliases": [
+        "tool calling",
+        "function calling",
+        "tool call",
+        "tools"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Sycophancy",
+      "aliases": [
+        "sycophantic",
+        "glazing",
+        "glaze"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Model collapse",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Explainable AI",
+      "aliases": [
+        "xai",
+        "explainability",
+        "interpretability",
+        "black box"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "AI wrapper",
+      "aliases": [
+        "wrapper",
+        "gpt wrapper",
+        "chatgpt wrapper"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Memory",
+      "aliases": [
+        "ai memory"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Subagent",
+      "aliases": [
+        "subagents",
+        "multi agent",
+        "multi-agent system",
+        "swarm",
+        "agent swarm"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Harness",
+      "aliases": [
+        "agent harness",
+        "scaffold",
+        "scaffolding"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Human in the loop",
+      "aliases": [
+        "hitl"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Text to image",
+      "aliases": [
+        "image generation",
+        "text to video",
+        "ai art",
+        "ai generated",
+        "ai image"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Supervised learning",
+      "aliases": [
+        "unsupervised learning",
+        "self supervised learning"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Clanker",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Skill",
+      "aliases": [
+        "skills",
+        "agent skills"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Edge AI",
+      "aliases": [
+        "on device ai",
+        "local ai",
+        "local model",
+        "local llm"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Small language model",
+      "aliases": [
+        "slm",
+        "small language models"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Artificial intelligence winter",
+      "aliases": [
+        "ai winter"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Stochastic parrot",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Paperclip maximizer",
+      "aliases": [
+        "paperclip maximiser",
+        "paperclips"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Scaling laws",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Emergent behavior",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Context rot",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "LoRA",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Data mining",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "AI governance",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Shadow AI",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "GEO",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "AEO",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Data moat",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "AI detector",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Effective altruism",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "E/acc",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Watermarking",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Red teaming",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Latent space",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Loss function",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Hyperparameter",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Convolution",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Autocomplete",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Speech recognition",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Knowledge graph",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Expert system",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Narrow AI",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Personalization",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Recommendation system",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Semantic search",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Grounding",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Speculative decoding",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "KV cache",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Softmax",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Logits",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Autonomous",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Chatbot psychosis",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Cognitive offloading",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Brain rot",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "AI companion",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Digital twin",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Neurosymbolic",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Token limit",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Moravec's paradox",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Eliza effect",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "The bitter lesson",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Ralph loop",
+      "aliases": [],
+      "prior": 0.0005
+    }
+  ],
+  "pearl": "P(doom)",
+  "sources": [
+    "https://realpython.com/ref/ai-coding-glossary/",
+    "https://tech.co/news/ai-glossary-terms",
+    "https://www.netlingo.com/tips/ai-slang-dictionary-30-terms-to-know-in-2026.php"
+  ],
+  "funFact": "P(doom) is the probability you give to AI ending badly for everyone. People really do ask each other.",
+  "track": "ai"
+}

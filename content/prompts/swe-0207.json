@@ -862,5 +862,6 @@
   "sources": [
     "Written from general knowledge; not checked against a source list"
   ],
-  "funFact": "WarGames alarmed Ronald Reagan enough that he asked his generals whether it could really happen."
+  "funFact": "WarGames alarmed Ronald Reagan enough that he asked his generals whether it could really happen.",
+  "retired": true
 }

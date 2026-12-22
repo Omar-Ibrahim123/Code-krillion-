@@ -658,5 +658,6 @@
   "sources": [
     "Written from general knowledge; not checked against a source list"
   ],
-  "funFact": "Security questions are weak: researchers at Google found 'pizza' was a very common favourite food."
+  "funFact": "Security questions are weak: researchers at Google found 'pizza' was a very common favourite food.",
+  "retired": true
 }

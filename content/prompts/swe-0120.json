@@ -1218,5 +1218,6 @@
     "Microsoft Learn: Transact-SQL data types",
     "Oracle Database SQL Language Reference"
   ],
-  "funFact": "Oracle stores an empty VARCHAR2 string as NULL."
+  "funFact": "Oracle stores an empty VARCHAR2 string as NULL.",
+  "retired": true
 }

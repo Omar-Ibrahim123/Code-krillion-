@@ -1,0 +1,1008 @@
+{
+  "id": "swe-0252",
+  "text": "Name an algorithm or data structure named after a person",
+  "category": "algorithms",
+  "difficulty": "hard",
+  "answerKind": "eponymous-algorithm",
+  "validationRules": "A computing algorithm, data structure, cipher, test or method whose usual name includes the name of a real person (initials such as RSA or AVL count).",
+  "forbidden": [
+    "algorithm",
+    "quicksort",
+    "bubble sort",
+    "merge sort",
+    "binary search",
+    "bloom"
+  ],
+  "seedAnswers": [
+    {
+      "canonical": "Dijkstra's algorithm",
+      "aliases": [
+        "dijkstra",
+        "dijkstras",
+        "djikstra",
+        "djikstras algorithm",
+        "djikstras",
+        "dijikstra",
+        "dikstra",
+        "dijkstra algorithm"
+      ],
+      "prior": 0.4164
+    },
+    {
+      "canonical": "Kruskal's algorithm",
+      "aliases": [
+        "kruskal",
+        "kruskals"
+      ],
+      "prior": 0.0633
+    },
+    {
+      "canonical": "Prim's algorithm",
+      "aliases": [
+        "prim",
+        "prims"
+      ],
+      "prior": 0.0543
+    },
+    {
+      "canonical": "Bellman-Ford algorithm",
+      "aliases": [
+        "bellman ford",
+        "bellman"
+      ],
+      "prior": 0.0453
+    },
+    {
+      "canonical": "Huffman coding",
+      "aliases": [
+        "huffman",
+        "huffman tree",
+        "huffman code",
+        "huffman encoding"
+      ],
+      "prior": 0.0362
+    },
+    {
+      "canonical": "Euclid's algorithm",
+      "aliases": [
+        "euclid",
+        "euclidean algorithm",
+        "euclidean"
+      ],
+      "prior": 0.0362
+    },
+    {
+      "canonical": "Kadane's algorithm",
+      "aliases": [
+        "kadane",
+        "kadanes"
+      ],
+      "prior": 0.0271
+    },
+    {
+      "canonical": "Floyd-Warshall algorithm",
+      "aliases": [
+        "floyd warshall",
+        "warshall"
+      ],
+      "prior": 0.0271
+    },
+    {
+      "canonical": "RSA",
+      "aliases": [
+        "rivest shamir adleman",
+        "rsa encryption",
+        "rsa algorithm"
+      ],
+      "prior": 0.0181
+    },
+    {
+      "canonical": "Caesar cipher",
+      "aliases": [
+        "caesar",
+        "ceasar cipher",
+        "cesar cipher",
+        "julius caesar"
+      ],
+      "prior": 0.0181
+    },
+    {
+      "canonical": "AVL tree",
+      "aliases": [
+        "avl",
+        "adelson velsky landis",
+        "avl trees"
+      ],
+      "prior": 0.0136
+    },
+    {
+      "canonical": "Bloom filter",
+      "aliases": [
+        "bloom filters"
+      ],
+      "prior": 0.0109
+    },
+    {
+      "canonical": "Sieve of Eratosthenes",
+      "aliases": [
+        "eratosthenes",
+        "sieve",
+        "prime sieve"
+      ],
+      "prior": 0.0109
+    },
+    {
+      "canonical": "Turing machine",
+      "aliases": [
+        "turing",
+        "turing test"
+      ],
+      "prior": 0.0109
+    },
+    {
+      "canonical": "Shell sort",
+      "aliases": [
+        "shell",
+        "shell's sort"
+      ],
+      "prior": 0.0091
+    },
+    {
+      "canonical": "Tim sort",
+      "aliases": [
+        "tim peters"
+      ],
+      "prior": 0.0072
+    },
+    {
+      "canonical": "Knuth-Morris-Pratt algorithm",
+      "aliases": [
+        "kmp",
+        "knuth morris pratt",
+        "knuth"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Boyer-Moore algorithm",
+      "aliases": [
+        "boyer moore",
+        "boyer-moore majority vote",
+        "boyer moore voting"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Rabin-Karp algorithm",
+      "aliases": [
+        "rabin karp",
+        "karp rabin"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Floyd's cycle detection",
+      "aliases": [
+        "floyd",
+        "floyds algorithm",
+        "floyds cycle finding",
+        "floyd's tortoise and hare",
+        "tortoise and hare"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Fibonacci search",
+      "aliases": [
+        "fibonacci",
+        "fibonacci heap",
+        "fibonacci sequence",
+        "fibonacci numbers"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Fisher-Yates shuffle",
+      "aliases": [
+        "fisher yates",
+        "knuth shuffle"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Markov chain",
+      "aliases": [
+        "markov",
+        "markov model",
+        "hidden markov model",
+        "markov decision process"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Bayes' theorem",
+      "aliases": [
+        "naive bayes",
+        "bayes",
+        "bayesian network",
+        "bayesian",
+        "bayes classifier"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Levenshtein distance",
+      "aliases": [
+        "levenshtein",
+        "damerau levenshtein",
+        "levenstein distance"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Ford-Fulkerson algorithm",
+      "aliases": [
+        "ford fulkerson"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Edmonds-Karp algorithm",
+      "aliases": [
+        "edmonds karp"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Kahn's algorithm",
+      "aliases": [
+        "kahn",
+        "kahns"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Tarjan's algorithm",
+      "aliases": [
+        "tarjan",
+        "tarjans"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Kosaraju's algorithm",
+      "aliases": [
+        "kosaraju",
+        "kosarajus"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Newton's method",
+      "aliases": [
+        "newton",
+        "newton raphson"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Diffie-Hellman",
+      "aliases": [
+        "diffie hellman key exchange"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Vigenère cipher",
+      "aliases": [
+        "vigenere",
+        "vigenere cipher",
+        "vigenère"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Fenwick tree",
+      "aliases": [
+        "fenwick"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Lempel-Ziv",
+      "aliases": [
+        "lz77",
+        "lempel ziv welch",
+        "lzw",
+        "lz78"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Grover's algorithm",
+      "aliases": [
+        "grover",
+        "grovers"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Shor's algorithm",
+      "aliases": [
+        "shor",
+        "shors"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Strassen's algorithm",
+      "aliases": [
+        "strassen",
+        "strassens"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Karatsuba algorithm",
+      "aliases": [
+        "karatsuba",
+        "karatsuba multiplication"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Horner's method",
+      "aliases": [
+        "horner",
+        "horner's rule"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Gaussian elimination",
+      "aliases": [
+        "gauss",
+        "gaussian",
+        "gaussian elimination algorithm",
+        "gauss jordan"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Adam optimizer",
+      "aliases": [
+        "adam"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Rijndael",
+      "aliases": [
+        "aes",
+        "daemen"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Luhn algorithm",
+      "aliases": [
+        "luhn"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Hamming code",
+      "aliases": [
+        "hamming",
+        "hamming distance"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Reed-Solomon",
+      "aliases": [
+        "reed solomon codes"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Merkle tree",
+      "aliases": [
+        "merkle",
+        "merkle trees"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Hoare partition",
+      "aliases": [
+        "hoare",
+        "hoare partition scheme",
+        "lomuto partition",
+        "lomuto",
+        "hoares algorithm"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Von Neumann architecture",
+      "aliases": [
+        "von neumann"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Conway's Game of Life",
+      "aliases": [
+        "game of life",
+        "conway",
+        "conway's"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Manacher's algorithm",
+      "aliases": [
+        "manacher",
+        "manachers"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Hopfield network",
+      "aliases": [
+        "hopfield",
+        "boltzmann machine",
+        "boltzmann"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Fourier transform",
+      "aliases": [
+        "fourier",
+        "fast fourier transform",
+        "fft",
+        "cooley tukey",
+        "discrete fourier transform"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Bresenham's line algorithm",
+      "aliases": [
+        "bresenham",
+        "bresenhams",
+        "bresenham's algorithm"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Ackermann function",
+      "aliases": [
+        "ackermann",
+        "collatz conjecture",
+        "collatz"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Voronoi diagram",
+      "aliases": [
+        "voronoi",
+        "delaunay triangulation",
+        "delaunay",
+        "lloyds algorithm"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Perlin noise",
+      "aliases": [
+        "perlin"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Monte Carlo tree search",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Borůvka's algorithm",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Johnson's algorithm",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Hopcroft-Karp algorithm",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Hopcroft's algorithm",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Dinic's algorithm",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Yen's algorithm",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Suurballe's algorithm",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Christofides algorithm",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Held-Karp algorithm",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Hungarian algorithm",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Gale-Shapley algorithm",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Graham scan",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Jarvis march",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Bentley-Ottmann algorithm",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Fortune's algorithm",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Mo's algorithm",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Ukkonen's algorithm",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Aho-Corasick algorithm",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Boyer-Moore-Horspool algorithm",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Thompson's construction",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Earley parser",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "CYK algorithm",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Pratt parser",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Wagner-Fischer algorithm",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Needleman-Wunsch algorithm",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Smith-Waterman algorithm",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Viterbi algorithm",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Baum-Welch algorithm",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Kalman filter",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Metropolis-Hastings algorithm",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Gibbs sampling",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Miller-Rabin primality test",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Fermat primality test",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Pollard's rho algorithm",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Lucas-Lehmer test",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Sieve of Atkin",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Toom-Cook multiplication",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Schönhage-Strassen algorithm",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Montgomery multiplication",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Bailey-Borwein-Plouffe formula",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Marching cubes",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Gouraud shading",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Phong shading",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Floyd-Steinberg dithering",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Cohen-Sutherland algorithm",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Sobel operator",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Canny edge detector",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Gabor filter",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Hough transform",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Otsu's method",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Zobrist hashing",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Fowler-Noll-Vo hash",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Pearson hashing",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Jenkins hash",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "MurmurHash",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Morris traversal",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Zeller's congruence",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Kaprekar's routine",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Peterson's algorithm",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Dekker's algorithm",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Lamport timestamp",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Lamport's bakery algorithm",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Banker's algorithm",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Chandy-Lamport algorithm",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Nagle's algorithm",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Karn's algorithm",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Shamir's secret sharing",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "ElGamal",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Schnorr signature",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Blum Blum Shub",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Paillier",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Playfair cipher",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Hill cipher",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Feistel cipher",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Shannon-Fano coding",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Golomb coding",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Burrows-Wheeler transform",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Elias gamma coding",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Kohonen map",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Q-learning by Watkins",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Van Emde Boas tree",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Patricia trie",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Dancing Links by Knuth",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Schreier-Sims algorithm",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Steinhaus-Johnson-Trotter algorithm",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Heap's algorithm",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Batcher's sort",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Gauss-Seidel method",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Runge-Kutta method",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Remez algorithm",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Buchberger's algorithm",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Risch algorithm",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Robinson's unification",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Hindley-Milner",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Quine-McCluskey algorithm",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Booth's algorithm",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Tomasulo's algorithm",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Cannon's algorithm",
+      "aliases": [],
+      "prior": 0.0005
+    }
+  ],
+  "pearl": "Bloom filter",
+  "sources": [
+    "Written from general knowledge; not checked against a source list"
+  ],
+  "funFact": "Bloom filters have nothing to do with flowers. They are named after Burton Howard Bloom, who described them in 1970.",
+  "track": "dsa"
+}

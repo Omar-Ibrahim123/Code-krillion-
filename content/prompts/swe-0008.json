@@ -1010,5 +1010,6 @@
     "MDN: CSS reference",
     "W3C: CSS Snapshot"
   ],
-  "funFact": "z-index only works on positioned or flex and grid items, which is the root of most stacking bugs."
+  "funFact": "z-index only works on positioned or flex and grid items, which is the root of most stacking bugs.",
+  "retired": true
 }

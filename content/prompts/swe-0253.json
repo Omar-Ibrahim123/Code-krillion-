@@ -1,0 +1,764 @@
+{
+  "id": "swe-0253",
+  "text": "Name a problem you can solve with dynamic programming",
+  "category": "algorithms",
+  "difficulty": "hard",
+  "answerKind": "dp-problem",
+  "validationRules": "A well-known problem that is commonly solved with dynamic programming or memoization, or an algorithm that is itself dynamic programming.",
+  "forbidden": [
+    "dynamic programming",
+    "dp",
+    "leetcode",
+    "problem",
+    "recursion",
+    "coding"
+  ],
+  "seedAnswers": [
+    {
+      "canonical": "Fibonacci",
+      "aliases": [
+        "fibonacci sequence",
+        "fib",
+        "fibonacci numbers",
+        "nth fibonacci",
+        "fibonnaci",
+        "fibbonacci"
+      ],
+      "prior": 0.2826
+    },
+    {
+      "canonical": "Knapsack",
+      "aliases": [
+        "knapsack problem",
+        "0/1 knapsack",
+        "unbounded knapsack",
+        "napsack"
+      ],
+      "prior": 0.1823
+    },
+    {
+      "canonical": "Coin change",
+      "aliases": [
+        "coins",
+        "making change",
+        "change making",
+        "coin problem",
+        "coin change problem",
+        "change making problem",
+        "minimum coins",
+        "min coins",
+        "minimum number of coins"
+      ],
+      "prior": 0.082
+    },
+    {
+      "canonical": "Climbing stairs",
+      "aliases": [
+        "stairs",
+        "climb stairs",
+        "staircase",
+        "stairs problem",
+        "staircase problem"
+      ],
+      "prior": 0.0638
+    },
+    {
+      "canonical": "Longest common subsequence",
+      "aliases": [
+        "lcs",
+        "common subsequence"
+      ],
+      "prior": 0.0456
+    },
+    {
+      "canonical": "Shortest path",
+      "aliases": [
+        "floyd warshall",
+        "bellman ford",
+        "dijkstra",
+        "shortest paths",
+        "path finding",
+        "shortest path in a graph",
+        "paths in a maze",
+        "maze"
+      ],
+      "prior": 0.0273
+    },
+    {
+      "canonical": "Longest increasing subsequence",
+      "aliases": [
+        "lis",
+        "increasing subsequence"
+      ],
+      "prior": 0.0273
+    },
+    {
+      "canonical": "Edit distance",
+      "aliases": [
+        "levenshtein distance",
+        "levenshtein",
+        "spell check",
+        "autocorrect"
+      ],
+      "prior": 0.0273
+    },
+    {
+      "canonical": "Travelling salesman",
+      "aliases": [
+        "traveling salesman",
+        "tsp",
+        "travelling salesman problem",
+        "held karp",
+        "traveling salesman problem"
+      ],
+      "prior": 0.0273
+    },
+    {
+      "canonical": "House robber",
+      "aliases": [
+        "robber",
+        "robbing houses",
+        "house robber problem"
+      ],
+      "prior": 0.0183
+    },
+    {
+      "canonical": "Maximum subarray",
+      "aliases": [
+        "kadanes algorithm",
+        "max subarray",
+        "kadane",
+        "maximum subarray sum",
+        "largest sum subarray",
+        "max subarray sum"
+      ],
+      "prior": 0.0137
+    },
+    {
+      "canonical": "Rod cutting",
+      "aliases": [
+        "cutting rods",
+        "cut rod",
+        "rod cutting problem"
+      ],
+      "prior": 0.0091
+    },
+    {
+      "canonical": "Matrix chain multiplication",
+      "aliases": [
+        "matrix multiplication",
+        "matrix chain"
+      ],
+      "prior": 0.0091
+    },
+    {
+      "canonical": "Unique paths",
+      "aliases": [
+        "grid paths",
+        "paths in a grid",
+        "robot in a grid",
+        "counting paths",
+        "count paths",
+        "lattice paths",
+        "grid traveler",
+        "robot paths"
+      ],
+      "prior": 0.011
+    },
+    {
+      "canonical": "Egg drop",
+      "aliases": [
+        "egg dropping",
+        "egg drop problem",
+        "egg dropping problem",
+        "eggs"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Subset sum",
+      "aliases": [
+        "partition equal subset sum",
+        "subset sum problem",
+        "partition problem",
+        "target sum",
+        "can sum"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Factorial",
+      "aliases": [
+        "factorials"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Longest palindromic substring",
+      "aliases": [
+        "longest palindrome",
+        "palindromic substrings",
+        "longest palindromic subsequence",
+        "palindrome",
+        "palindrome partitioning",
+        "palindromes"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Minimum path sum",
+      "aliases": [
+        "min path sum",
+        "grid path sum",
+        "triangle",
+        "min cost path",
+        "minimum cost path",
+        "max path sum",
+        "dungeon game"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Word break",
+      "aliases": [
+        "word break problem",
+        "word segmentation"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Buy and sell stock",
+      "aliases": [
+        "best time to buy and sell stock",
+        "stocks",
+        "stock problem",
+        "buy and sell stocks",
+        "stock trading",
+        "best time to buy stock"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Jump game",
+      "aliases": [
+        "jump game 2",
+        "frog jump",
+        "jumping frog",
+        "frog"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Decode ways",
+      "aliases": [
+        "decoding ways",
+        "decode message"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Combination sum",
+      "aliases": [
+        "combination sum 4",
+        "combinations",
+        "dice rolls",
+        "number of dice rolls",
+        "dice throw"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Pascal's triangle",
+      "aliases": [
+        "binomial coefficient",
+        "binomial coefficients",
+        "n choose k"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Longest common substring",
+      "aliases": [
+        "common substring"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Weighted interval scheduling",
+      "aliases": [
+        "interval scheduling",
+        "job scheduling",
+        "weighted job scheduling",
+        "scheduling",
+        "activity selection"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Maximal square",
+      "aliases": [
+        "largest square",
+        "largest square of 1s",
+        "maximal rectangle",
+        "maximum square"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Regular expression matching",
+      "aliases": [
+        "regex matching",
+        "wildcard matching",
+        "pattern matching",
+        "regex",
+        "regex match"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Burst balloons",
+      "aliases": [
+        "balloons",
+        "balloon burst"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Text justification",
+      "aliases": [
+        "word wrap",
+        "line breaking",
+        "text wrapping",
+        "word wrap problem"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Tiling",
+      "aliases": [
+        "domino tiling",
+        "tiling a floor",
+        "tiling problem",
+        "domino and tromino tiling"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Optimal binary search tree",
+      "aliases": [
+        "optimal bst",
+        "unique binary search trees",
+        "unique bsts"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Perfect squares",
+      "aliases": [
+        "numsquares"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Catalan numbers",
+      "aliases": [
+        "catalan"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Games",
+      "aliases": [
+        "game theory",
+        "nim",
+        "stone game",
+        "tic tac toe",
+        "predict the winner",
+        "chess"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Sequence alignment",
+      "aliases": [
+        "dna alignment",
+        "needleman wunsch",
+        "dna sequence alignment",
+        "smith waterman",
+        "dna",
+        "dna matching",
+        "bioinformatics"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Trapping rain water",
+      "aliases": [
+        "rain water",
+        "container with most water"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Counting subsets",
+      "aliases": [
+        "number of subsets",
+        "count subsets"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Maximum product subarray",
+      "aliases": [
+        "max product subarray"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Interleaving string",
+      "aliases": [
+        "interleaving strings"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Distinct subsequences",
+      "aliases": [
+        "count subsequences"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Paint house",
+      "aliases": [
+        "paint fence",
+        "painting houses",
+        "paint the fence",
+        "paint houses"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Viterbi algorithm",
+      "aliases": [
+        "hidden markov model",
+        "viterbi",
+        "speech recognition",
+        "hidden markov models"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Reinforcement learning",
+      "aliases": [
+        "value iteration",
+        "markov decision process",
+        "policy iteration",
+        "q learning",
+        "bellman equation"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Delete and earn",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Min cost climbing stairs",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Tribonacci",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Counting bits",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Ugly numbers",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Cherry pickup",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Super egg drop",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Scramble string",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Minimum falling path sum",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Arithmetic slices",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Russian doll envelopes",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Word ladder",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Partition to K equal sum subsets",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Matrix path with obstacles",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Knight probability",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Knight dialer",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Out of boundary paths",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Student attendance",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Palindrome partitioning II",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Box stacking",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Bitonic subsequence",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Shortest common supersequence",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Longest repeating subsequence",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Minimum insertions for a palindrome",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Longest valid parentheses",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Longest divisible subsequence",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Assembly line scheduling",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Boolean parenthesization",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Optimal strategy for a game",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Integer break",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Integer partitions",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Checkerboard paths",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Seam carving",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "RNA folding",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "CYK parsing",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Dynamic time warping",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Steiner tree",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Chinese postman",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Digit counting",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Bin packing",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Inventory management",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Gerrymandering",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Beam cutting",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Ones and zeroes",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Last stone weight",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Best sightseeing pair",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Minimum cost for tickets",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Ackermann function",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Josephus problem",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Collatz",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Fast doubling",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Resource allocation",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Maximum independent set on a tree",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Diameter of a tree",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Longest path in a DAG",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Lights out",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Wine selling problem",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Matrix block sum",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Range sum query",
+      "aliases": [],
+      "prior": 0.0005
+    }
+  ],
+  "pearl": "Egg drop",
+  "sources": [
+    "Written from general knowledge; not checked against a source list"
+  ],
+  "funFact": "Richard Bellman said he chose the name \"dynamic programming\" partly to hide the maths from a politician who hated research.",
+  "track": "dsa"
+}

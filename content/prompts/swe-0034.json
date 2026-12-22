@@ -744,5 +744,6 @@
     "W3C: CSS Color Module Level 4, Named Colors",
     "MDN: <named-color>"
   ],
-  "funFact": "rebeccapurple is #663399 and was added in 2014 in memory of Rebecca Meyer, the daughter of CSS author Eric Meyer."
+  "funFact": "rebeccapurple is #663399 and was added in 2014 in memory of Rebecca Meyer, the daughter of CSS author Eric Meyer.",
+  "retired": true
 }

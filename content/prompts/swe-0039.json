@@ -6646,5 +6646,6 @@
     "IANA: Root Zone Database",
     "RFC 6761: Special-Use Domain Names"
   ],
-  "funFact": "The Soviet Union was given .su in September 1990 and dissolved about 15 months later."
+  "funFact": "The Soviet Union was given .su in September 1990 and dissolved about 15 months later.",
+  "retired": true
 }

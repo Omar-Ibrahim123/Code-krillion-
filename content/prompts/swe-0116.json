@@ -1562,5 +1562,6 @@
     "Wikipedia: Comparison of graphics file formats",
     "ImageMagick: Supported formats"
   ],
-  "funFact": "The PNG format was created in the mid 1990s largely because of the patent on the LZW compression used in GIF."
+  "funFact": "The PNG format was created in the mid 1990s largely because of the patent on the LZW compression used in GIF.",
+  "retired": true
 }

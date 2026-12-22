@@ -503,5 +503,6 @@
     "Wikipedia: Timeline of programming languages",
     "Wikipedia: History of programming languages"
   ],
-  "funFact": "Konrad Zuse designed Plankalkül in the 1940s, decades before anyone implemented it."
+  "funFact": "Konrad Zuse designed Plankalkül in the 1940s, decades before anyone implemented it.",
+  "retired": true
 }

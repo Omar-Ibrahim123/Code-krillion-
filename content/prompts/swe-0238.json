@@ -1,0 +1,975 @@
+{
+  "id": "swe-0238",
+  "text": "Name an AI model you can download and run yourself",
+  "category": "data-ai",
+  "difficulty": "hard",
+  "answerKind": "open-model",
+  "validationRules": "A model or model family whose weights have been released publicly, for text, code, images, speech or anything else.",
+  "forbidden": [
+    "ai",
+    "chatgpt",
+    "claude",
+    "gemini",
+    "open source",
+    "ollama",
+    "lm studio"
+  ],
+  "seedAnswers": [
+    {
+      "canonical": "Llama",
+      "aliases": [
+        "meta llama",
+        "llama 3",
+        "llama 4",
+        "llama 2",
+        "llama 3.1",
+        "lama",
+        "meta",
+        "facebook llama",
+        "ollama llama"
+      ],
+      "prior": 0.266
+    },
+    {
+      "canonical": "DeepSeek",
+      "aliases": [
+        "deepseek r1",
+        "deepseek v3",
+        "deepseek v4",
+        "r1"
+      ],
+      "prior": 0.1774
+    },
+    {
+      "canonical": "Qwen",
+      "aliases": [
+        "alibaba qwen",
+        "qwen 3",
+        "qwen 2.5",
+        "qwen coder",
+        "qwen4",
+        "alibaba"
+      ],
+      "prior": 0.0886
+    },
+    {
+      "canonical": "Mistral",
+      "aliases": [
+        "mistral 7b",
+        "mistral small",
+        "mistral ai",
+        "mistral 5",
+        "mistral nemo",
+        "mistral large",
+        "ministral"
+      ],
+      "prior": 0.0798
+    },
+    {
+      "canonical": "Gemma",
+      "aliases": [
+        "google gemma",
+        "gemma 3",
+        "gemma 4",
+        "gemma 2",
+        "gemma 3n"
+      ],
+      "prior": 0.0532
+    },
+    {
+      "canonical": "gpt-oss",
+      "aliases": [
+        "gpt oss 20b",
+        "gpt oss 120b",
+        "openai gpt oss"
+      ],
+      "prior": 0.0355
+    },
+    {
+      "canonical": "Stable Diffusion",
+      "aliases": [
+        "sdxl",
+        "stable diffusion xl",
+        "sd 1.5",
+        "stable diffusion 3"
+      ],
+      "prior": 0.0266
+    },
+    {
+      "canonical": "Kimi",
+      "aliases": [
+        "kimi k2",
+        "kimi k3",
+        "moonshot",
+        "moonshot kimi"
+      ],
+      "prior": 0.0177
+    },
+    {
+      "canonical": "Whisper",
+      "aliases": [
+        "openai whisper"
+      ],
+      "prior": 0.0106
+    },
+    {
+      "canonical": "GLM",
+      "aliases": [
+        "glm 4.5",
+        "glm 5",
+        "z.ai",
+        "zhipu",
+        "chatglm",
+        "glm 4.6"
+      ],
+      "prior": 0.0106
+    },
+    {
+      "canonical": "Phi",
+      "aliases": [
+        "microsoft phi",
+        "phi 3",
+        "phi 4",
+        "phi 2"
+      ],
+      "prior": 0.0106
+    },
+    {
+      "canonical": "GPT-2",
+      "aliases": [],
+      "prior": 0.0089
+    },
+    {
+      "canonical": "BERT",
+      "aliases": [
+        "google bert"
+      ],
+      "prior": 0.0089
+    },
+    {
+      "canonical": "Flux",
+      "aliases": [
+        "flux dev",
+        "flux schnell",
+        "flux.1",
+        "flux 2",
+        "black forest labs"
+      ],
+      "prior": 0.0071
+    },
+    {
+      "canonical": "MiniMax",
+      "aliases": [
+        "minimax m2",
+        "minimax m3",
+        "minimax m4"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Mixtral",
+      "aliases": [
+        "mixtral 8x7b"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Nemotron",
+      "aliases": [
+        "nvidia nemotron",
+        "nemotron 3"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Grok-1",
+      "aliases": [
+        "grok",
+        "grok 2"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Command R",
+      "aliases": [
+        "cohere command",
+        "command a",
+        "cohere"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "OLMo",
+      "aliases": [
+        "olmo 2",
+        "ai2 olmo",
+        "olmo 3"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Falcon",
+      "aliases": [
+        "falcon 180b",
+        "falcon 40b"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "BLOOM",
+      "aliases": [
+        "bigscience bloom"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Vicuna",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Alpaca",
+      "aliases": [
+        "stanford alpaca"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Code Llama",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "StarCoder",
+      "aliases": [
+        "starcoder2"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Codestral",
+      "aliases": [
+        "devstral"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Yi",
+      "aliases": [
+        "01.ai yi"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Granite",
+      "aliases": [
+        "ibm granite"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Hunyuan",
+      "aliases": [
+        "tencent hunyuan",
+        "hy3",
+        "hy4"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "YOLO",
+      "aliases": [
+        "yolov8",
+        "you only look once",
+        "yolov5"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "CLIP",
+      "aliases": [
+        "openai clip"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Segment Anything",
+      "aliases": [
+        "sam",
+        "segment anything model",
+        "sam 2",
+        "sam 3"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "LLaVA",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "T5",
+      "aliases": [
+        "flan t5",
+        "google t5"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "GPT-J",
+      "aliases": [
+        "gpt-j 6b"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "GPT-Neo",
+      "aliases": [
+        "gpt neox"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "MPT",
+      "aliases": [
+        "mosaicml mpt"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Wan",
+      "aliases": [
+        "wan 2.1",
+        "wan 2.2"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "AlphaFold",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "TinyLlama",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "SmolLM",
+      "aliases": [
+        "smollm2",
+        "smollm3"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Dolphin",
+      "aliases": [
+        "dolphin mixtral",
+        "dolphin llama"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Hermes",
+      "aliases": [
+        "nous hermes"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "OpenHermes",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "WizardLM",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Orca",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Zephyr",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "StableLM",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Pythia",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "RedPajama",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Dolly",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "OPT",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Galactica",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Muse Glimmer",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Inkling",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "MiMo",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Step",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Ling",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Ring",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Seed-OSS",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "ERNIE 4.5",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "InternLM",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "InternVL",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Baichuan",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Aquila",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Skywork",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Jamba",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "DBRX",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Arctic",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Solar",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "EXAONE",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "HyperCLOVA X SEED",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Sarvam",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Aya",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Apertus",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "SEA-LION",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Marin",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "INTELLECT",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "DeepSeek Coder",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "DeepSeek-OCR",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Magistral",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Pixtral",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Voxtral",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Molmo",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Moondream",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Florence-2",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "PaliGemma",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "CodeGemma",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "MedGemma",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "EmbeddingGemma",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "FunctionGemma",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "RWKV",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Mamba",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "BitNet",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "nanoGPT",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "nanochat",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "HunyuanVideo",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "LTX-Video",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Mochi",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "CogVideo",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "AnimateDiff",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "ControlNet",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Kandinsky",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "PixArt",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "AuraFlow",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "HiDream",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Chroma",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Z-Image",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Qwen-Image",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "DeepFloyd IF",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "MusicGen",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Stable Audio Open",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "ACE-Step",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Bark",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Kokoro",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Piper",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "XTTS",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Tortoise",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Dia",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Orpheus",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Chatterbox",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Parler-TTS",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Wav2Vec 2.0",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Parakeet",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Canary",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Vosk",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "RoBERTa",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "DistilBERT",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "DeBERTa",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "ELECTRA",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "XLNet",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "BART",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "MiniLM",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "E5",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "BGE",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Nomic Embed",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "SAM Audio",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "DINOv2",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "DINOv3",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "ResNet",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "MobileNet",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "EfficientNet",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Vision Transformer",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Depth Anything",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "RF-DETR",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "ESM",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Evo",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "OpenVLA",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Octo",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "GR00T",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Leela Chess Zero",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "KataGo",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Word2vec",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "GloVe",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "fastText",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "ELMo",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Craiyon",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "GPT4All",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Guanaco",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Koala",
+      "aliases": [],
+      "prior": 0.0005
+    }
+  ],
+  "pearl": "GPT-2",
+  "sources": [
+    "https://www.onyx.app/open-llm-leaderboard",
+    "https://openrouter.ai/blog/insights/the-open-weight-models-that-matter-june-2026/",
+    "https://beevr.ai/blog/ai-model-releases-december-2026",
+    "https://llmgateway.io/timeline"
+  ],
+  "funFact": "OpenAI first held back GPT-2 as too dangerous to release. You can now run it in a browser tab.",
+  "track": "ai"
+}

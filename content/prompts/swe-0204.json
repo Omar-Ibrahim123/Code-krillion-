@@ -741,5 +741,6 @@
   "sources": [
     "Written from general knowledge; not checked against a source list"
   ],
-  "funFact": "Nintendo's Virtual Boy showed everything in red and lasted less than a year."
+  "funFact": "Nintendo's Virtual Boy showed everything in red and lasted less than a year.",
+  "retired": true
 }

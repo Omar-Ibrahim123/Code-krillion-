@@ -1364,5 +1364,6 @@
     "Wikipedia: Comparison of instruction set architectures",
     "Wikipedia: List of instruction sets"
   ],
-  "funFact": "The first ARM chip was designed at Acorn and first ran in April 1985."
+  "funFact": "The first ARM chip was designed at Acorn and first ran in April 1985.",
+  "retired": true
 }

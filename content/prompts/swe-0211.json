@@ -858,5 +858,6 @@
   "sources": [
     "Written from general knowledge; not checked against a source list"
   ],
-  "funFact": "The first Apple computer sold for 666.66 dollars."
+  "funFact": "The first Apple computer sold for 666.66 dollars.",
+  "retired": true
 }

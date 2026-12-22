@@ -1482,5 +1482,6 @@
   "sources": [
     "Written from general knowledge; not checked against a source list"
   ],
-  "funFact": "Comic Sans was drawn for a cartoon dog who gave help in Microsoft Bob."
+  "funFact": "Comic Sans was drawn for a cartoon dog who gave help in Microsoft Bob.",
+  "retired": true
 }

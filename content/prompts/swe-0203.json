@@ -630,5 +630,6 @@
   "sources": [
     "Written from general knowledge; not checked against a source list"
   ],
-  "funFact": "ICQ ran from 1996 to 2024, and early users still remember their number."
+  "funFact": "ICQ ran from 1996 to 2024, and early users still remember their number.",
+  "retired": true
 }

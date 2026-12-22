@@ -2014,5 +2014,6 @@
     "vimcolorschemes.com",
     "base16 scheme list"
   ],
-  "funFact": "Solarized was designed by Ethan Schoonover and released in 2011 with eight monotones and eight accent colours."
+  "funFact": "Solarized was designed by Ethan Schoonover and released in 2011 with eight monotones and eight accent colours.",
+  "retired": true
 }

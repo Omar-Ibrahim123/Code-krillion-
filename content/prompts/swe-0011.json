@@ -455,5 +455,6 @@
   "sources": [
     "Wikipedia: List of web browsers"
   ],
-  "funFact": "The first web browser was called WorldWideWeb and was later renamed Nexus to avoid confusion with the web itself."
+  "funFact": "The first web browser was called WorldWideWeb and was later renamed Nexus to avoid confusion with the web itself.",
+  "retired": true
 }
