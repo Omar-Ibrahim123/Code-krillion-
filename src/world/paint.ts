@@ -1,6 +1,6 @@
 import { seededRandom } from "@/src/game/prng";
 import { drawCentered, drawText, LINE, textWidth } from "./font";
-import { BOTTOM_Y, WORLD_H, zoneTop } from "./layout";
+import { WORLD_H, zoneTop } from "./layout";
 import { C } from "./palette";
 import { spriteCanvas, type SpriteName } from "./sprites";
 import { CODE, FILES, PROCESSES, TERMINAL, WHISPERS } from "./text";
@@ -418,11 +418,7 @@ function paintRaw(g: G, w: number, y0: number, y1: number, live: Live[]) {
       },
     });
   });
-  // and then there's nothing left to run
-  const y = BOTTOM_Y + 36;
-  ["Segmentation fault (core dumped)", "", "That was the last byte."].forEach((s, i) => drawText(g, s, 12, y + i * LINE, C.white));
-  drawText(g, "$", 12, y + 4 * LINE, C.white);
-  live.push({ y0: y + 56, y1: y + 70, draw: (l, t) => t % 1 < 0.5 && R(l, 26, y + 4 * LINE, 7, 13, C.white) });
+  // below this there is nothing: the results screen has the last word
 }
 
 // ---------------------------------------------------------------- between two layers

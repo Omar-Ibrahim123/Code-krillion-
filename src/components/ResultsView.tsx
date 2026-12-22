@@ -70,7 +70,7 @@ export function ResultsView({ date }: { date: string }) {
         <div className="mt-[calc(17*var(--vh))] mb-8 text-center">
           {d.played ? (
             <>
-              <h1 data-testid="results-depth" className="sky big">
+              <h1 data-testid="results-depth" className={"sky big" + (zone.zone === "raw" ? " solid" : "")}>
                 {fmtNum(d.depthM)}
               </h1>
               <p className="mt-5">

@@ -422,6 +422,13 @@ body {
     --o: 8px;
     font-size: clamp(66px, 9.2vw, 132px);
   }
+  /* nothing outlined survives on top of raw bits */
+  .sky.big.solid {
+    display: inline-block;
+    padding: 12px 24px 4px;
+    background: #14101f;
+    text-shadow: none;
+  }
   .sky.mid {
     font-size: clamp(33px, 3.1vw, 44px);
   }

@@ -144,7 +144,7 @@ export function PlayStage(p: StageProps) {
             ) : (
               <>
                 <p className="flex flex-col items-center gap-4">
-                  <span className="sky big">+{fmtNum(p.flash.addedM)}</span> <span className="strip">bytes deeper</span>
+                  <span className={"sky big" + (zone.zone === "raw" ? " solid" : "")}>+{fmtNum(p.flash.addedM)}</span> <span className="strip">bytes deeper</span>
                 </p>
                 <Panel title={TIER_LABEL[p.flash.tier]} body="flex items-center gap-4 px-5 py-3 text-left" className="min-w-[300px]">
                   <Sprite name={p.flash.tier} scale={4} className="shrink-0" />

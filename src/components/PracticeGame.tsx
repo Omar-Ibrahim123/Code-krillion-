@@ -72,7 +72,7 @@ function Summary({ data, depth, log }: { data: PracticeResponse; depth: number; 
   return (
     <main className="mx-auto w-full max-w-[820px] px-3 pb-10">
       <div className="mt-[calc(17*var(--vh))] mb-8 text-center">
-        <h1 data-testid="practice-depth" className="sky big">
+        <h1 data-testid="practice-depth" className={"sky big" + (zone.zone === "raw" ? " solid" : "")}>
           {fmtNum(depth)}
         </h1>
         <p className="mt-5">
