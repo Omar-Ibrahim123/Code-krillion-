@@ -7,7 +7,7 @@ export interface ShareSlot {
   isPearl?: boolean;
 }
 
-/** Share text: dive number, depth, zone and one emoji per prompt. Never answers. */
+/** Share text: run number, depth, zone and one emoji per prompt. Never answers. */
 export function shareText(number: number, depthM: number, slots: ShareSlot[], siteUrl: string): string {
   const zone = ZONES.find((z) => z.zone === zoneForDepth(depthM))!;
   const emojis = slots
@@ -17,7 +17,7 @@ export function shareText(number: number, depthM: number, slots: ShareSlot[], si
       return TIER_EMOJI[(s.tier as Tier) ?? "common"];
     })
     .join(" ");
-  const lines = [`Trench #${number} · ${depthM.toLocaleString("en-US")} m · ${zone.name}`, emojis];
+  const lines = [`Bare Metal #${number} · ${depthM.toLocaleString("en-US")} layers down · ${zone.name}`, emojis];
   if (siteUrl) lines.push(siteUrl);
   return lines.join("\n");
 }

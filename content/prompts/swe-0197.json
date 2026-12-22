@@ -1,0 +1,1211 @@
+{
+  "id": "swe-0197",
+  "text": "Name an authentication protocol or standard",
+  "category": "security",
+  "difficulty": "hard",
+  "answerKind": "protocol",
+  "validationRules": "A named protocol, standard, scheme or token format used to authenticate users, devices or messages, or to delegate or federate identity. Widely used authentication methods (passkeys, TOTP) are accepted. Login vendors and ciphers do not count.",
+  "forbidden": [
+    "authentication",
+    "auth",
+    "protocol",
+    "login",
+    "password",
+    "security",
+    "standard",
+    "encryption"
+  ],
+  "seedAnswers": [
+    {
+      "canonical": "OAuth 2.0",
+      "aliases": [
+        "oauth",
+        "oauth2",
+        "oauth 2.1",
+        "open authorization"
+      ],
+      "prior": 0.2339
+    },
+    {
+      "canonical": "SAML",
+      "aliases": [
+        "SAML 2.0",
+        "security assertion markup language",
+        "saml2"
+      ],
+      "prior": 0.108
+    },
+    {
+      "canonical": "OpenID Connect",
+      "aliases": [
+        "OIDC"
+      ],
+      "prior": 0.0899
+    },
+    {
+      "canonical": "Kerberos",
+      "aliases": [
+        "kerberos v5",
+        "kerberos 5",
+        "krb5",
+        "cerberus"
+      ],
+      "prior": 0.0809
+    },
+    {
+      "canonical": "JWT",
+      "aliases": [
+        "JSON web token",
+        "json web tokens",
+        "jwt bearer",
+        "JOSE",
+        "JWS"
+      ],
+      "prior": 0.063
+    },
+    {
+      "canonical": "LDAP",
+      "aliases": [
+        "lightweight directory access protocol",
+        "LDAPS",
+        "active directory"
+      ],
+      "prior": 0.045
+    },
+    {
+      "canonical": "FIDO2",
+      "aliases": [
+        "FIDO",
+        "fido alliance"
+      ],
+      "prior": 0.0179
+    },
+    {
+      "canonical": "WebAuthn",
+      "aliases": [
+        "web authentication",
+        "web authentication api"
+      ],
+      "prior": 0.0179
+    },
+    {
+      "canonical": "RADIUS",
+      "aliases": [
+        "remote authentication dial-in user service"
+      ],
+      "prior": 0.0179
+    },
+    {
+      "canonical": "Basic authentication",
+      "aliases": [
+        "basic auth",
+        "http basic",
+        "http basic auth",
+        "basic access authentication"
+      ],
+      "prior": 0.0179
+    },
+    {
+      "canonical": "TLS",
+      "aliases": [
+        "SSL",
+        "HTTPS",
+        "transport layer security",
+        "ssl/tls",
+        "tls 1.3"
+      ],
+      "prior": 0.0108
+    },
+    {
+      "canonical": "Mutual TLS",
+      "aliases": [
+        "mTLS",
+        "mutual authentication",
+        "client certificate",
+        "client certificates",
+        "client certificate authentication",
+        "two-way ssl"
+      ],
+      "prior": 0.009
+    },
+    {
+      "canonical": "TOTP",
+      "aliases": [
+        "time-based one-time password",
+        "google authenticator",
+        "authenticator app"
+      ],
+      "prior": 0.0108
+    },
+    {
+      "canonical": "OpenID",
+      "aliases": [
+        "openid 2.0"
+      ],
+      "prior": 0.0108
+    },
+    {
+      "canonical": "NTLM",
+      "aliases": [
+        "NT LAN manager",
+        "ntlmv2",
+        "ntlmv1"
+      ],
+      "prior": 0.0108
+    },
+    {
+      "canonical": "OAuth 1.0",
+      "aliases": [
+        "oauth 1",
+        "oauth 1.0a"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Passkeys",
+      "aliases": [
+        "passkey",
+        "passwordless"
+      ],
+      "prior": 0.009
+    },
+    {
+      "canonical": "Multi-factor authentication",
+      "aliases": [
+        "MFA",
+        "2FA",
+        "two factor authentication",
+        "two-factor",
+        "two step verification",
+        "multifactor"
+      ],
+      "prior": 0.0135
+    },
+    {
+      "canonical": "Single sign-on",
+      "aliases": [
+        "SSO"
+      ],
+      "prior": 0.0108
+    },
+    {
+      "canonical": "SSH",
+      "aliases": [
+        "secure shell",
+        "ssh keys",
+        "ssh key",
+        "ssh public key authentication",
+        "public key authentication"
+      ],
+      "prior": 0.0072
+    },
+    {
+      "canonical": "HOTP",
+      "aliases": [
+        "HMAC-based one-time password",
+        "OTP",
+        "one time password",
+        "one-time passwords",
+        "OATH"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "U2F",
+      "aliases": [
+        "universal 2nd factor",
+        "universal second factor",
+        "fido u2f"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "UAF",
+      "aliases": [
+        "fido uaf",
+        "universal authentication framework"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "CTAP",
+      "aliases": [
+        "CTAP2",
+        "client to authenticator protocol",
+        "ctap1"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "LM hash",
+      "aliases": [
+        "LAN manager",
+        "LANMAN",
+        "lm authentication"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Digest authentication",
+      "aliases": [
+        "digest",
+        "http digest",
+        "digest access authentication",
+        "digest auth"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Bearer token",
+      "aliases": [
+        "bearer",
+        "bearer authentication",
+        "bearer auth",
+        "token authentication",
+        "access token"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "API key",
+      "aliases": [
+        "api keys",
+        "api key authentication"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "HMAC",
+      "aliases": [
+        "hash-based message authentication code",
+        "hmac authentication",
+        "hawk",
+        "CMAC",
+        "MAC",
+        "message authentication code"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "AWS Signature Version 4",
+      "aliases": [
+        "sigv4",
+        "aws sigv4",
+        "http message signatures",
+        "http signatures"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Session cookie",
+      "aliases": [
+        "cookie authentication",
+        "cookies",
+        "session authentication",
+        "session based authentication",
+        "cookie",
+        "session"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "SPNEGO",
+      "aliases": [
+        "negotiate",
+        "simple and protected GSSAPI negotiation mechanism",
+        "integrated windows authentication",
+        "windows authentication"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "GSSAPI",
+      "aliases": [
+        "generic security services api",
+        "SSPI"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "SASL",
+      "aliases": [
+        "simple authentication and security layer"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "SCRAM",
+      "aliases": [
+        "salted challenge response authentication mechanism",
+        "SCRAM-SHA-256",
+        "SCRAM-SHA-1"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "CRAM-MD5",
+      "aliases": [
+        "challenge-response authentication mechanism"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "DIGEST-MD5",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "APOP",
+      "aliases": [
+        "authenticated post office protocol"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "XOAUTH2",
+      "aliases": [
+        "oauthbearer"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "SASL PLAIN",
+      "aliases": [
+        "plain",
+        "auth plain",
+        "login plain"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "SASL EXTERNAL",
+      "aliases": [
+        "external"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "SASL ANONYMOUS",
+      "aliases": [
+        "anonymous"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "CHAP",
+      "aliases": [
+        "challenge handshake authentication protocol",
+        "challenge response",
+        "challenge response authentication"
+      ],
+      "prior": 0.0054
+    },
+    {
+      "canonical": "PAP",
+      "aliases": [
+        "password authentication protocol"
+      ],
+      "prior": 0.0045
+    },
+    {
+      "canonical": "MS-CHAP",
+      "aliases": [
+        "MS-CHAPv2",
+        "microsoft chap"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "EAP",
+      "aliases": [
+        "extensible authentication protocol"
+      ],
+      "prior": 0.0054
+    },
+    {
+      "canonical": "EAP-TLS",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "EAP-TTLS",
+      "aliases": [
+        "TTLS",
+        "tunneled tls"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "PEAP",
+      "aliases": [
+        "protected EAP",
+        "protected extensible authentication protocol"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "LEAP",
+      "aliases": [
+        "lightweight EAP",
+        "lightweight extensible authentication protocol",
+        "cisco leap"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "EAP-FAST",
+      "aliases": [
+        "flexible authentication via secure tunneling"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "EAP-SIM",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "EAP-AKA",
+      "aliases": [
+        "AKA",
+        "authentication and key agreement",
+        "5G-AKA"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "EAP-MD5",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "EAP-PSK",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "EAP-PWD",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "EAP-GTC",
+      "aliases": [
+        "generic token card"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "EAP-IKEv2",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "EAP-NOOB",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "TEAP",
+      "aliases": [
+        "tunnel extensible authentication protocol"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "802.1X",
+      "aliases": [
+        "IEEE 802.1X",
+        "dot1x",
+        "EAPOL",
+        "port-based network access control"
+      ],
+      "prior": 0.0063
+    },
+    {
+      "canonical": "WPA2",
+      "aliases": [
+        "WPA",
+        "WPA3",
+        "WPA2-enterprise",
+        "wpa-enterprise",
+        "wifi protected access",
+        "WPA-PSK",
+        "wpa2-psk",
+        "pre-shared key",
+        "PSK"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "WEP",
+      "aliases": [
+        "wired equivalent privacy",
+        "shared key authentication"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "WPS",
+      "aliases": [
+        "wi-fi protected setup"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "SAE",
+      "aliases": [
+        "dragonfly",
+        "simultaneous authentication of equals",
+        "dragonfly handshake"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "TACACS+",
+      "aliases": [
+        "tacacs plus",
+        "XTACACS",
+        "terminal access controller access-control system"
+      ],
+      "prior": 0.0054
+    },
+    {
+      "canonical": "Diameter",
+      "aliases": [
+        "diameter protocol"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "CAS",
+      "aliases": [
+        "central authentication service",
+        "cas protocol"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Shibboleth",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "WS-Federation",
+      "aliases": [
+        "ws-fed"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "WS-Security",
+      "aliases": [
+        "wss",
+        "web services security"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "WS-Trust",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Liberty Alliance ID-FF",
+      "aliases": [
+        "id-ff",
+        "liberty alliance",
+        "liberty id-ff"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "SCIM",
+      "aliases": [
+        "system for cross-domain identity management"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "XACML",
+      "aliases": [
+        "extensible access control markup language"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "UMA",
+      "aliases": [
+        "user-managed access"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "PKCE",
+      "aliases": [
+        "proof key for code exchange",
+        "pixy"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "OAuth device flow",
+      "aliases": [
+        "device authorization grant",
+        "device code",
+        "device flow",
+        "device code flow"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Client credentials",
+      "aliases": [
+        "client credentials grant",
+        "client credentials flow"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Authorization code flow",
+      "aliases": [
+        "authorization code",
+        "auth code flow",
+        "authorization code grant",
+        "implicit flow",
+        "implicit grant"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "CIBA",
+      "aliases": [
+        "client-initiated backchannel authentication"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "DPoP",
+      "aliases": [
+        "demonstrating proof of possession",
+        "demonstration of proof of possession"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Token binding",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "PASETO",
+      "aliases": [
+        "platform-agnostic security tokens"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Macaroons",
+      "aliases": [
+        "macaroon",
+        "biscuit"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Branca",
+      "aliases": [
+        "fernet"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "FAPI",
+      "aliases": [
+        "financial-grade api"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "GNAP",
+      "aliases": [
+        "grant negotiation and authorization protocol"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "IndieAuth",
+      "aliases": [
+        "relmeauth"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Mozilla Persona",
+      "aliases": [
+        "persona",
+        "browserid"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Microsoft Passport",
+      "aliases": [
+        "passport",
+        "microsoft account",
+        "windows live id"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Windows Hello",
+      "aliases": [
+        "hello",
+        "windows hello for business"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "OpenID4VC",
+      "aliases": [
+        "openid4vp",
+        "openid4vci",
+        "verifiable credentials",
+        "verifiable credential"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "DID",
+      "aliases": [
+        "decentralized identifiers",
+        "decentralized identifier",
+        "didauth"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Sign-In with Ethereum",
+      "aliases": [
+        "siwe",
+        "eip-4361"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Sign in with Apple",
+      "aliases": [
+        "sign in with google",
+        "login with google",
+        "social login",
+        "facebook login",
+        "federated identity",
+        "federated login"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Magic link",
+      "aliases": [
+        "magic links",
+        "email link",
+        "email magic link"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "SQRL",
+      "aliases": [
+        "secure quick reliable login",
+        "squirrel"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "X.509",
+      "aliases": [
+        "x.509 certificate",
+        "PKI",
+        "public key infrastructure",
+        "certificate",
+        "certificates",
+        "digital certificate",
+        "certificate based authentication",
+        "digital signature"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "X.500",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "PKINIT",
+      "aliases": [
+        "kerberos pkinit"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "S/KEY",
+      "aliases": [
+        "OPIE",
+        "lamport one-time password",
+        "lamport scheme"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "SRP",
+      "aliases": [
+        "secure remote password",
+        "secure remote password protocol"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "OPAQUE",
+      "aliases": [
+        "opaque pake"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "PAKE",
+      "aliases": [
+        "password-authenticated key exchange",
+        "password authenticated key agreement"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "SPAKE2",
+      "aliases": [
+        "spake"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "CPace",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "J-PAKE",
+      "aliases": [
+        "password authenticated key exchange by juggling"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "SPEKE",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "EKE",
+      "aliases": [
+        "encrypted key exchange"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Needham-Schroeder",
+      "aliases": [
+        "needham schroeder protocol",
+        "needham schroeder lowe"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Otway-Rees",
+      "aliases": [
+        "otway rees protocol"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Yahalom",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Wide Mouth Frog",
+      "aliases": [
+        "wide mouthed frog"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Woo-Lam",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Denning-Sacco",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Neuman-Stubblebine",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Feige-Fiat-Shamir",
+      "aliases": [
+        "zero knowledge proof",
+        "ZKP",
+        "zero-knowledge",
+        "fiat-shamir"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Schnorr identification",
+      "aliases": [
+        "schnorr",
+        "schnorr protocol"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Guillou-Quisquater",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "IKE",
+      "aliases": [
+        "IKEv2",
+        "internet key exchange",
+        "IPsec",
+        "ISAKMP",
+        "IPsec AH",
+        "authentication header"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Station-to-Station",
+      "aliases": [
+        "STS",
+        "station to station protocol"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "SIGMA",
+      "aliases": [
+        "sign-and-mac"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "MQV",
+      "aliases": [
+        "HMQV",
+        "ECMQV"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Noise Protocol Framework",
+      "aliases": [
+        "noise",
+        "noise protocol"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "SKIP",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "SIM authentication",
+      "aliases": [
+        "COMP128"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "STIR/SHAKEN",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "SPF",
+      "aliases": [
+        "sender policy framework"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "DKIM",
+      "aliases": [
+        "domainkeys identified mail"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "DMARC",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "DNSSEC",
+      "aliases": [
+        "DANE",
+        "TSIG"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "SPIFFE",
+      "aliases": [
+        "SPIRE",
+        "svid"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "PIV",
+      "aliases": [
+        "personal identity verification",
+        "CAC",
+        "fips 201",
+        "common access card",
+        "smart card",
+        "smart cards"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "FIPS 196",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "NIST SP 800-63",
+      "aliases": [
+        "nist 800-63",
+        "800-63b"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "ISO/IEC 9798",
+      "aliases": [
+        "iso 9798"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "OATH OCRA",
+      "aliases": [
+        "ocra"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "RSA SecurID",
+      "aliases": [
+        "securid",
+        "hardware token",
+        "secureid"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "YubiKey OTP",
+      "aliases": [
+        "yubico otp",
+        "yubikey",
+        "security key"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "3-D Secure",
+      "aliases": [
+        "3ds",
+        "verified by visa",
+        "EMV"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "BAC",
+      "aliases": [
+        "basic access control passport",
+        "PACE",
+        "password authenticated connection establishment"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "IDENT",
+      "aliases": [
+        "ident protocol",
+        "rlogin",
+        "rhosts"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "HTTP Mutual",
+      "aliases": [
+        "mutual http authentication",
+        "HOBA",
+        "http origin-bound authentication"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Biometrics",
+      "aliases": [
+        "biometric",
+        "biometric authentication",
+        "face id",
+        "touch id",
+        "fingerprint"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "PAM",
+      "aliases": [
+        "pluggable authentication modules"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "AKMA",
+      "aliases": [
+        "GBA",
+        "generic bootstrapping architecture"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "ARC",
+      "aliases": [],
+      "prior": 0.002
+    },
+    {
+      "canonical": "BIMI",
+      "aliases": [],
+      "prior": 0.002
+    }
+  ],
+  "pearl": "Needham-Schroeder",
+  "sources": [
+    "Wikipedia: Authentication protocol",
+    "IANA HTTP Authentication Scheme Registry",
+    "IANA SASL Mechanisms",
+    "IANA EAP Method Types"
+  ],
+  "funFact": "Kerberos is named after the three-headed dog that guards Hades."
+}

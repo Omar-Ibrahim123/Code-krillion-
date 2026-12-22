@@ -1,436 +1,5149 @@
 {
   "id": "swe-0164",
-  "text": "Name a Unix signal",
+  "text": "Name an x86 instruction",
   "category": "systems",
   "difficulty": "hard",
-  "answerKind": "signal",
-  "validationRules": "A signal defined by POSIX or by a Unix-like OS (Linux, BSD, macOS, Solaris, AIX), named with or without the SIG prefix. Numbers are accepted only where POSIX fixes them (1, 2, 3, 6, 9, 14, 15). Generic words like 'signal' do not count.",
+  "answerKind": "instruction",
+  "validationRules": "Any instruction mnemonic of the x86 or x86-64 architecture, from the 8086 to AVX-512, in Intel or AT&T spelling. Prefixes written as mnemonics (REP, LOCK) count. Registers (EAX), assembler directives (DB) and instructions of other architectures (LDR, BEQ) do not.",
   "forbidden": [
-    "signal",
-    "sig",
-    "interrupt handler"
+    "instruction",
+    "opcode",
+    "eax",
+    "rax",
+    "register",
+    "assembly"
   ],
   "seedAnswers": [
     {
-      "canonical": "SIGHUP",
+      "canonical": "MOV",
       "aliases": [
-        "hup",
-        "hangup",
-        "signal 1"
+        "move",
+        "movabs",
+        "MOVB",
+        "MOVW",
+        "MOVL"
       ],
-      "prior": 0.06
+      "prior": 0.1971
     },
     {
-      "canonical": "SIGINT",
+      "canonical": "ADD",
       "aliases": [
-        "int",
+        "ADDB",
+        "ADDW",
+        "ADDL",
+        "ADDQ"
+      ],
+      "prior": 0.0788
+    },
+    {
+      "canonical": "JMP",
+      "aliases": [
+        "jump",
+        "ljmp"
+      ],
+      "prior": 0.0631
+    },
+    {
+      "canonical": "PUSH",
+      "aliases": [
+        "PUSHB",
+        "PUSHW",
+        "PUSHL",
+        "PUSHQ"
+      ],
+      "prior": 0.0394
+    },
+    {
+      "canonical": "POP",
+      "aliases": [
+        "POPB",
+        "POPW",
+        "POPL",
+        "POPQ"
+      ],
+      "prior": 0.0237
+    },
+    {
+      "canonical": "SUB",
+      "aliases": [
+        "subtract",
+        "SUBB",
+        "SUBW",
+        "SUBL",
+        "SUBQ"
+      ],
+      "prior": 0.0237
+    },
+    {
+      "canonical": "LEA",
+      "aliases": [
+        "load effective address",
+        "LEAB",
+        "LEAW",
+        "LEAL",
+        "LEAQ"
+      ],
+      "prior": 0.0315
+    },
+    {
+      "canonical": "CALL",
+      "aliases": [
+        "lcall",
+        "CALLB",
+        "CALLW",
+        "CALLL",
+        "CALLQ"
+      ],
+      "prior": 0.0237
+    },
+    {
+      "canonical": "RET",
+      "aliases": [
+        "return",
+        "retn",
+        "retf",
+        "lret",
+        "RETB",
+        "RETW",
+        "RETL",
+        "RETQ"
+      ],
+      "prior": 0.0197
+    },
+    {
+      "canonical": "CMP",
+      "aliases": [
+        "compare",
+        "CMPB",
+        "CMPW",
+        "CMPL",
+        "CMPQ"
+      ],
+      "prior": 0.0158
+    },
+    {
+      "canonical": "XOR",
+      "aliases": [
+        "exclusive or",
+        "XORB",
+        "XORW",
+        "XORL",
+        "XORQ"
+      ],
+      "prior": 0.0158
+    },
+    {
+      "canonical": "NOP",
+      "aliases": [
+        "no op",
+        "no operation"
+      ],
+      "prior": 0.0158
+    },
+    {
+      "canonical": "JE",
+      "aliases": [
+        "jz",
+        "jump if equal",
+        "jump if zero"
+      ],
+      "prior": 0.0158
+    },
+    {
+      "canonical": "JNE",
+      "aliases": [
+        "jnz",
+        "jump if not equal",
+        "jump if not zero"
+      ],
+      "prior": 0.0118
+    },
+    {
+      "canonical": "INT",
+      "aliases": [
         "interrupt",
-        "signal 2"
+        "int 3",
+        "int 0x80",
+        "int 80h",
+        "breakpoint"
       ],
-      "prior": 0.15
+      "prior": 0.0079
     },
     {
-      "canonical": "SIGQUIT",
+      "canonical": "MUL",
       "aliases": [
-        "quit",
-        "signal 3"
+        "multiply",
+        "MULB",
+        "MULW",
+        "MULL",
+        "MULQ"
       ],
-      "prior": 0.02
+      "prior": 0.0063
     },
     {
-      "canonical": "SIGILL",
+      "canonical": "HLT",
       "aliases": [
-        "ill",
-        "illegal instruction"
+        "halt"
       ],
-      "prior": 0.005
+      "prior": 0.0063
     },
     {
-      "canonical": "SIGTRAP",
-      "aliases": [
-        "trap"
-      ],
-      "prior": 0.005
+      "canonical": "SYSCALL",
+      "aliases": [],
+      "prior": 0.0063
     },
     {
-      "canonical": "SIGABRT",
+      "canonical": "AND",
       "aliases": [
-        "abrt",
-        "abort",
-        "signal 6"
+        "ANDB",
+        "ANDW",
+        "ANDL",
+        "ANDQ"
       ],
-      "prior": 0.02
+      "prior": 0.0047
     },
     {
-      "canonical": "SIGIOT",
+      "canonical": "OR",
       "aliases": [
-        "iot"
+        "ORB",
+        "ORW",
+        "ORL",
+        "ORQ"
       ],
-      "prior": 0.001
+      "prior": 0.0032
     },
     {
-      "canonical": "SIGBUS",
+      "canonical": "TEST",
       "aliases": [
-        "bus",
-        "bus error"
+        "TESTB",
+        "TESTW",
+        "TESTL",
+        "TESTQ"
       ],
-      "prior": 0.008
+      "prior": 0.0032
     },
     {
-      "canonical": "SIGFPE",
+      "canonical": "INC",
       "aliases": [
-        "fpe",
-        "floating point exception"
+        "increment",
+        "INCB",
+        "INCW",
+        "INCL",
+        "INCQ"
       ],
-      "prior": 0.006
+      "prior": 0.0039
     },
     {
-      "canonical": "SIGKILL",
+      "canonical": "DEC",
       "aliases": [
-        "kill",
-        "signal 9",
-        "kill -9"
+        "decrement",
+        "DECB",
+        "DECW",
+        "DECL",
+        "DECQ"
       ],
-      "prior": 0.2
+      "prior": 0.0032
     },
     {
-      "canonical": "SIGUSR1",
-      "aliases": [
-        "usr1",
-        "user signal 1"
-      ],
-      "prior": 0.02
+      "canonical": "CPUID",
+      "aliases": [],
+      "prior": 0.0032
     },
     {
-      "canonical": "SIGSEGV",
+      "canonical": "DIV",
       "aliases": [
-        "segv",
-        "segfault",
-        "segmentation fault",
-        "signal 11"
+        "divide",
+        "DIVB",
+        "DIVW",
+        "DIVL",
+        "DIVQ"
       ],
-      "prior": 0.08
+      "prior": 0.0032
     },
     {
-      "canonical": "SIGUSR2",
+      "canonical": "IMUL",
       "aliases": [
-        "usr2",
-        "user signal 2"
+        "signed multiply",
+        "IMULB",
+        "IMULW",
+        "IMULL",
+        "IMULQ"
       ],
-      "prior": 0.008
+      "prior": 0.0024
     },
     {
-      "canonical": "SIGPIPE",
+      "canonical": "IDIV",
       "aliases": [
-        "pipe",
-        "broken pipe",
-        "signal 13"
+        "signed divide",
+        "IDIVB",
+        "IDIVW",
+        "IDIVL",
+        "IDIVQ"
       ],
-      "prior": 0.015
+      "prior": 0.0015
     },
     {
-      "canonical": "SIGALRM",
+      "canonical": "NOT",
       "aliases": [
-        "alrm",
-        "alarm",
-        "signal 14"
+        "NOTB",
+        "NOTW",
+        "NOTL",
+        "NOTQ"
       ],
-      "prior": 0.006
+      "prior": 0.0024
     },
     {
-      "canonical": "SIGTERM",
+      "canonical": "NEG",
       "aliases": [
-        "term",
-        "terminate",
-        "signal 15"
+        "negate",
+        "NEGB",
+        "NEGW",
+        "NEGL",
+        "NEGQ"
       ],
-      "prior": 0.15
+      "prior": 0.0015
     },
     {
-      "canonical": "SIGSTKFLT",
+      "canonical": "SHL",
       "aliases": [
-        "stkflt",
-        "stack fault"
+        "sal",
+        "shift left",
+        "SHLB",
+        "SHLW",
+        "SHLL",
+        "SHLQ"
       ],
-      "prior": 0.001
+      "prior": 0.0032
     },
     {
-      "canonical": "SIGCHLD",
+      "canonical": "SHR",
       "aliases": [
-        "chld",
-        "sigcld",
-        "child"
+        "shift right",
+        "SHRB",
+        "SHRW",
+        "SHRL",
+        "SHRQ"
       ],
-      "prior": 0.02
+      "prior": 0.0024
     },
     {
-      "canonical": "SIGCONT",
+      "canonical": "JL",
       "aliases": [
-        "cont",
-        "continue"
+        "jnge",
+        "jump if less"
       ],
-      "prior": 0.01
+      "prior": 0.0015
     },
     {
-      "canonical": "SIGSTOP",
+      "canonical": "JG",
       "aliases": [
-        "stop",
-        "signal 19"
+        "jnle",
+        "jump if greater"
       ],
-      "prior": 0.02
+      "prior": 0.0015
     },
     {
-      "canonical": "SIGTSTP",
+      "canonical": "XCHG",
       "aliases": [
-        "tstp",
-        "terminal stop"
+        "exchange",
+        "XCHGB",
+        "XCHGW",
+        "XCHGL",
+        "XCHGQ"
       ],
-      "prior": 0.008
+      "prior": 0.0015
     },
     {
-      "canonical": "SIGTTIN",
+      "canonical": "CMPXCHG",
       "aliases": [
-        "ttin"
+        "compare and exchange",
+        "compare and swap",
+        "lock cmpxchg"
       ],
-      "prior": 0.002
+      "prior": 0.0015
     },
     {
-      "canonical": "SIGTTOU",
-      "aliases": [
-        "ttou"
-      ],
-      "prior": 0.002
+      "canonical": "LOOP",
+      "aliases": [],
+      "prior": 0.0015
     },
     {
-      "canonical": "SIGURG",
+      "canonical": "SAR",
       "aliases": [
-        "urg",
-        "urgent"
+        "shift arithmetic right",
+        "SARB",
+        "SARW",
+        "SARL",
+        "SARQ"
       ],
-      "prior": 0.001
+      "prior": 0.0008
     },
     {
-      "canonical": "SIGXCPU",
+      "canonical": "RDTSC",
       "aliases": [
-        "xcpu"
+        "read time stamp counter"
       ],
-      "prior": 0.002
+      "prior": 0.0008
     },
     {
-      "canonical": "SIGXFSZ",
+      "canonical": "LEAVE",
       "aliases": [
-        "xfsz"
+        "LEAVEB",
+        "LEAVEW",
+        "LEAVEL",
+        "LEAVEQ"
       ],
-      "prior": 0.001
+      "prior": 0.0008
     },
     {
-      "canonical": "SIGVTALRM",
-      "aliases": [
-        "vtalrm"
-      ],
-      "prior": 0.001
+      "canonical": "ENTER",
+      "aliases": [],
+      "prior": 0.0008
     },
     {
-      "canonical": "SIGPROF",
+      "canonical": "REP",
       "aliases": [
-        "prof"
+        "repe",
+        "repz",
+        "rep movsb"
       ],
-      "prior": 0.002
+      "prior": 0.0008
     },
     {
-      "canonical": "SIGWINCH",
-      "aliases": [
-        "winch",
-        "window change"
-      ],
-      "prior": 0.006
+      "canonical": "LOCK",
+      "aliases": [],
+      "prior": 0.0008
     },
     {
-      "canonical": "SIGIO",
-      "aliases": [
-        "io",
-        "sigpoll",
-        "poll"
-      ],
-      "prior": 0.002
+      "canonical": "IN",
+      "aliases": [],
+      "prior": 0.0008
     },
     {
-      "canonical": "SIGPWR",
-      "aliases": [
-        "pwr",
-        "power failure"
-      ],
-      "prior": 0.001
+      "canonical": "OUT",
+      "aliases": [],
+      "prior": 0.0008
     },
     {
-      "canonical": "SIGSYS",
+      "canonical": "CMOVE",
       "aliases": [
-        "sys",
-        "sigunused",
-        "bad system call"
+        "cmovz",
+        "cmov",
+        "cmovcc",
+        "conditional move"
       ],
-      "prior": 0.002
+      "prior": 0.0003
     },
     {
-      "canonical": "SIGEMT",
+      "canonical": "MOVSX",
       "aliases": [
-        "emt"
+        "movsxd",
+        "movsbl",
+        "movslq"
       ],
-      "prior": 0.001
+      "prior": 0.0003
     },
     {
-      "canonical": "SIGINFO",
+      "canonical": "MOVZX",
       "aliases": [
-        "info"
+        "movzbl",
+        "movzwl"
       ],
-      "prior": 0.001
+      "prior": 0.0003
     },
     {
-      "canonical": "SIGLOST",
+      "canonical": "IRET",
       "aliases": [
-        "lost"
+        "iretd",
+        "iretq"
       ],
-      "prior": 0.001
+      "prior": 0.0003
     },
     {
-      "canonical": "SIGRTMIN",
+      "canonical": "POPCNT",
       "aliases": [
-        "rtmin",
-        "real-time signal"
+        "population count"
       ],
-      "prior": 0.002
+      "prior": 0.0003
     },
     {
-      "canonical": "SIGRTMAX",
+      "canonical": "UD2",
       "aliases": [
-        "rtmax"
+        "undefined instruction"
       ],
-      "prior": 0.001
+      "prior": 0.0003
     },
     {
-      "canonical": "SIGTHR",
+      "canonical": "CLI",
       "aliases": [
-        "thr"
+        "clear interrupt flag"
       ],
-      "prior": 0.001
+      "prior": 0.0003
     },
     {
-      "canonical": "SIGLIBRT",
+      "canonical": "STI",
       "aliases": [
-        "librt"
+        "set interrupt flag"
       ],
-      "prior": 0.0005
+      "prior": 0.0003
     },
     {
-      "canonical": "SIGCANCEL",
+      "canonical": "SALC",
       "aliases": [
-        "cancel"
+        "setalc"
       ],
-      "prior": 0.0005
+      "prior": 0.0003
     },
     {
-      "canonical": "SIGWAITING",
+      "canonical": "REPNE",
       "aliases": [
-        "waiting"
+        "repnz"
       ],
-      "prior": 0.0005
+      "prior": 0.0003
     },
     {
-      "canonical": "SIGLWP",
+      "canonical": "LOOPE",
       "aliases": [
-        "lwp"
+        "loopz"
       ],
-      "prior": 0.0005
+      "prior": 0.0003
     },
     {
-      "canonical": "SIGFREEZE",
+      "canonical": "LOOPNE",
       "aliases": [
-        "freeze"
+        "loopnz"
       ],
-      "prior": 0.0005
+      "prior": 0.0003
     },
     {
-      "canonical": "SIGTHAW",
+      "canonical": "WAIT",
       "aliases": [
-        "thaw"
+        "fwait"
       ],
-      "prior": 0.0005
+      "prior": 0.0003
     },
     {
-      "canonical": "SIGXRES",
+      "canonical": "JCXZ",
       "aliases": [
-        "xres"
+        "jecxz",
+        "jrcxz"
       ],
-      "prior": 0.0005
+      "prior": 0.0003
     },
     {
-      "canonical": "SIGJVM1",
+      "canonical": "INT1",
       "aliases": [
-        "jvm1"
+        "icebp"
       ],
-      "prior": 0.0005
+      "prior": 0.0003
     },
     {
-      "canonical": "SIGJVM2",
+      "canonical": "MOVS",
       "aliases": [
-        "jvm2"
+        "movsb",
+        "movsw",
+        "movsq",
+        "move string"
       ],
-      "prior": 0.0005
+      "prior": 0.0003
     },
     {
-      "canonical": "SIGDANGER",
+      "canonical": "LODS",
       "aliases": [
-        "danger"
+        "lodsb",
+        "lodsw",
+        "lodsd",
+        "lodsq"
       ],
-      "prior": 0.0005
+      "prior": 0.0003
     },
     {
-      "canonical": "SIGMIGRATE",
+      "canonical": "STOS",
       "aliases": [
-        "migrate"
+        "stosb",
+        "stosw",
+        "stosd",
+        "stosq",
+        "rep stosb"
       ],
-      "prior": 0.0005
+      "prior": 0.0003
     },
     {
-      "canonical": "SIGPRE",
+      "canonical": "SCAS",
       "aliases": [
-        "pre"
+        "scasb",
+        "scasw",
+        "scasd",
+        "scasq"
       ],
-      "prior": 0.0005
+      "prior": 0.0003
     },
     {
-      "canonical": "SIGGRANT",
+      "canonical": "CMPS",
       "aliases": [
-        "grant"
+        "cmpsb",
+        "cmpsw",
+        "cmpsq"
       ],
-      "prior": 0.0005
+      "prior": 0.0003
     },
     {
-      "canonical": "SIGRETRACT",
+      "canonical": "INS",
       "aliases": [
-        "retract"
+        "insb",
+        "insw",
+        "insd"
       ],
-      "prior": 0.0005
+      "prior": 0.0003
     },
     {
-      "canonical": "SIGSOUND",
+      "canonical": "OUTS",
       "aliases": [
-        "sound"
+        "outsb",
+        "outsw",
+        "outsd"
       ],
-      "prior": 0.0005
+      "prior": 0.0003
     },
     {
-      "canonical": "SIGMSG",
+      "canonical": "PUSHA",
       "aliases": [
-        "msg"
+        "pushad",
+        "pushal"
       ],
-      "prior": 0.0005
+      "prior": 0.0003
+    },
+    {
+      "canonical": "POPA",
+      "aliases": [
+        "popad",
+        "popal"
+      ],
+      "prior": 0.0003
+    },
+    {
+      "canonical": "PUSHF",
+      "aliases": [
+        "pushfd",
+        "pushfq"
+      ],
+      "prior": 0.0003
+    },
+    {
+      "canonical": "POPF",
+      "aliases": [
+        "popfd",
+        "popfq"
+      ],
+      "prior": 0.0003
+    },
+    {
+      "canonical": "CBW",
+      "aliases": [
+        "cwde",
+        "cdqe",
+        "cltq"
+      ],
+      "prior": 0.0003
+    },
+    {
+      "canonical": "CWD",
+      "aliases": [
+        "cdq",
+        "cqo",
+        "cltd",
+        "cqto"
+      ],
+      "prior": 0.0003
+    },
+    {
+      "canonical": "XLAT",
+      "aliases": [
+        "xlatb"
+      ],
+      "prior": 0.0003
+    },
+    {
+      "canonical": "MOVSD",
+      "aliases": [
+        "vmovsd"
+      ],
+      "prior": 0.0003
+    },
+    {
+      "canonical": "CMPSD",
+      "aliases": [
+        "vcmpsd"
+      ],
+      "prior": 0.0003
+    },
+    {
+      "canonical": "FXSAVE",
+      "aliases": [
+        "fxsave64"
+      ],
+      "prior": 0.0003
+    },
+    {
+      "canonical": "FXRSTOR",
+      "aliases": [
+        "fxrstor64"
+      ],
+      "prior": 0.0003
+    },
+    {
+      "canonical": "XSAVE",
+      "aliases": [
+        "xsave64"
+      ],
+      "prior": 0.0003
+    },
+    {
+      "canonical": "XRSTOR",
+      "aliases": [
+        "xrstor64"
+      ],
+      "prior": 0.0003
+    },
+    {
+      "canonical": "FSTSW",
+      "aliases": [
+        "fnstsw"
+      ],
+      "prior": 0.0003
+    },
+    {
+      "canonical": "FSTCW",
+      "aliases": [
+        "fnstcw"
+      ],
+      "prior": 0.0003
+    },
+    {
+      "canonical": "FINIT",
+      "aliases": [
+        "fninit"
+      ],
+      "prior": 0.0003
+    },
+    {
+      "canonical": "FCLEX",
+      "aliases": [
+        "fnclex"
+      ],
+      "prior": 0.0003
+    },
+    {
+      "canonical": "FSAVE",
+      "aliases": [
+        "fnsave"
+      ],
+      "prior": 0.0003
+    },
+    {
+      "canonical": "FSTENV",
+      "aliases": [
+        "fnstenv"
+      ],
+      "prior": 0.0003
+    },
+    {
+      "canonical": "JO",
+      "aliases": [],
+      "prior": 0.0003
+    },
+    {
+      "canonical": "SETO",
+      "aliases": [],
+      "prior": 0.0003
+    },
+    {
+      "canonical": "CMOVO",
+      "aliases": [],
+      "prior": 0.0003
+    },
+    {
+      "canonical": "JNO",
+      "aliases": [],
+      "prior": 0.0003
+    },
+    {
+      "canonical": "SETNO",
+      "aliases": [],
+      "prior": 0.0003
+    },
+    {
+      "canonical": "CMOVNO",
+      "aliases": [],
+      "prior": 0.0003
+    },
+    {
+      "canonical": "JB",
+      "aliases": [
+        "JC",
+        "JNAE"
+      ],
+      "prior": 0.0003
+    },
+    {
+      "canonical": "SETB",
+      "aliases": [
+        "SETC",
+        "SETNAE"
+      ],
+      "prior": 0.0003
+    },
+    {
+      "canonical": "CMOVB",
+      "aliases": [
+        "CMOVC",
+        "CMOVNAE"
+      ],
+      "prior": 0.0003
+    },
+    {
+      "canonical": "JAE",
+      "aliases": [
+        "JNC",
+        "JNB"
+      ],
+      "prior": 0.0003
+    },
+    {
+      "canonical": "SETAE",
+      "aliases": [
+        "SETNC",
+        "SETNB"
+      ],
+      "prior": 0.0003
+    },
+    {
+      "canonical": "CMOVAE",
+      "aliases": [
+        "CMOVNC",
+        "CMOVNB"
+      ],
+      "prior": 0.0003
+    },
+    {
+      "canonical": "SETE",
+      "aliases": [
+        "SETZ"
+      ],
+      "prior": 0.0003
+    },
+    {
+      "canonical": "SETNE",
+      "aliases": [
+        "SETNZ"
+      ],
+      "prior": 0.0003
+    },
+    {
+      "canonical": "CMOVNE",
+      "aliases": [
+        "CMOVNZ"
+      ],
+      "prior": 0.0003
+    },
+    {
+      "canonical": "JBE",
+      "aliases": [
+        "JNA"
+      ],
+      "prior": 0.0003
+    },
+    {
+      "canonical": "SETBE",
+      "aliases": [
+        "SETNA"
+      ],
+      "prior": 0.0003
+    },
+    {
+      "canonical": "CMOVBE",
+      "aliases": [
+        "CMOVNA"
+      ],
+      "prior": 0.0003
+    },
+    {
+      "canonical": "JA",
+      "aliases": [
+        "JNBE"
+      ],
+      "prior": 0.0003
+    },
+    {
+      "canonical": "SETA",
+      "aliases": [
+        "SETNBE"
+      ],
+      "prior": 0.0003
+    },
+    {
+      "canonical": "CMOVA",
+      "aliases": [
+        "CMOVNBE"
+      ],
+      "prior": 0.0003
+    },
+    {
+      "canonical": "JS",
+      "aliases": [],
+      "prior": 0.0003
+    },
+    {
+      "canonical": "SETS",
+      "aliases": [],
+      "prior": 0.0003
+    },
+    {
+      "canonical": "CMOVS",
+      "aliases": [],
+      "prior": 0.0003
+    },
+    {
+      "canonical": "JNS",
+      "aliases": [],
+      "prior": 0.0003
+    },
+    {
+      "canonical": "SETNS",
+      "aliases": [],
+      "prior": 0.0003
+    },
+    {
+      "canonical": "CMOVNS",
+      "aliases": [],
+      "prior": 0.0003
+    },
+    {
+      "canonical": "JP",
+      "aliases": [
+        "JPE"
+      ],
+      "prior": 0.0003
+    },
+    {
+      "canonical": "SETP",
+      "aliases": [
+        "SETPE"
+      ],
+      "prior": 0.0003
+    },
+    {
+      "canonical": "CMOVP",
+      "aliases": [
+        "CMOVPE"
+      ],
+      "prior": 0.0003
+    },
+    {
+      "canonical": "JNP",
+      "aliases": [
+        "JPO"
+      ],
+      "prior": 0.0003
+    },
+    {
+      "canonical": "SETNP",
+      "aliases": [
+        "SETPO"
+      ],
+      "prior": 0.0003
+    },
+    {
+      "canonical": "CMOVNP",
+      "aliases": [
+        "CMOVPO"
+      ],
+      "prior": 0.0003
+    },
+    {
+      "canonical": "SETL",
+      "aliases": [
+        "SETNGE"
+      ],
+      "prior": 0.0003
+    },
+    {
+      "canonical": "CMOVL",
+      "aliases": [
+        "CMOVNGE"
+      ],
+      "prior": 0.0003
+    },
+    {
+      "canonical": "JGE",
+      "aliases": [
+        "JNL"
+      ],
+      "prior": 0.0003
+    },
+    {
+      "canonical": "SETGE",
+      "aliases": [
+        "SETNL"
+      ],
+      "prior": 0.0003
+    },
+    {
+      "canonical": "CMOVGE",
+      "aliases": [
+        "CMOVNL"
+      ],
+      "prior": 0.0003
+    },
+    {
+      "canonical": "JLE",
+      "aliases": [
+        "JNG"
+      ],
+      "prior": 0.0003
+    },
+    {
+      "canonical": "SETLE",
+      "aliases": [
+        "SETNG"
+      ],
+      "prior": 0.0003
+    },
+    {
+      "canonical": "CMOVLE",
+      "aliases": [
+        "CMOVNG"
+      ],
+      "prior": 0.0003
+    },
+    {
+      "canonical": "SETG",
+      "aliases": [
+        "SETNLE"
+      ],
+      "prior": 0.0003
+    },
+    {
+      "canonical": "CMOVG",
+      "aliases": [
+        "CMOVNLE"
+      ],
+      "prior": 0.0003
+    },
+    {
+      "canonical": "AAA",
+      "aliases": [],
+      "prior": 0.0003
+    },
+    {
+      "canonical": "AAD",
+      "aliases": [],
+      "prior": 0.0003
+    },
+    {
+      "canonical": "AAM",
+      "aliases": [],
+      "prior": 0.0003
+    },
+    {
+      "canonical": "AAS",
+      "aliases": [],
+      "prior": 0.0003
+    },
+    {
+      "canonical": "ADC",
+      "aliases": [
+        "ADCB",
+        "ADCW",
+        "ADCL",
+        "ADCQ"
+      ],
+      "prior": 0.0003
+    },
+    {
+      "canonical": "ADCX",
+      "aliases": [],
+      "prior": 0.0003
+    },
+    {
+      "canonical": "ADOX",
+      "aliases": [],
+      "prior": 0.0003
+    },
+    {
+      "canonical": "ANDN",
+      "aliases": [],
+      "prior": 0.0003
+    },
+    {
+      "canonical": "ARPL",
+      "aliases": [],
+      "prior": 0.0003
+    },
+    {
+      "canonical": "BEXTR",
+      "aliases": [],
+      "prior": 0.0003
+    },
+    {
+      "canonical": "BLSI",
+      "aliases": [],
+      "prior": 0.0003
+    },
+    {
+      "canonical": "BLSMSK",
+      "aliases": [],
+      "prior": 0.0003
+    },
+    {
+      "canonical": "BLSR",
+      "aliases": [],
+      "prior": 0.0003
+    },
+    {
+      "canonical": "BOUND",
+      "aliases": [],
+      "prior": 0.0003
+    },
+    {
+      "canonical": "BSF",
+      "aliases": [],
+      "prior": 0.0003
+    },
+    {
+      "canonical": "BSR",
+      "aliases": [],
+      "prior": 0.0003
+    },
+    {
+      "canonical": "BSWAP",
+      "aliases": [],
+      "prior": 0.0003
+    },
+    {
+      "canonical": "BT",
+      "aliases": [],
+      "prior": 0.0003
+    },
+    {
+      "canonical": "BTC",
+      "aliases": [],
+      "prior": 0.0003
+    },
+    {
+      "canonical": "BTR",
+      "aliases": [],
+      "prior": 0.0003
+    },
+    {
+      "canonical": "BTS",
+      "aliases": [],
+      "prior": 0.0003
+    },
+    {
+      "canonical": "BZHI",
+      "aliases": [],
+      "prior": 0.0003
+    },
+    {
+      "canonical": "CLAC",
+      "aliases": [],
+      "prior": 0.0003
+    },
+    {
+      "canonical": "CLC",
+      "aliases": [],
+      "prior": 0.0003
+    },
+    {
+      "canonical": "CLD",
+      "aliases": [],
+      "prior": 0.0003
+    },
+    {
+      "canonical": "CLDEMOTE",
+      "aliases": [],
+      "prior": 0.0003
+    },
+    {
+      "canonical": "CLFLUSH",
+      "aliases": [],
+      "prior": 0.0003
+    },
+    {
+      "canonical": "CLFLUSHOPT",
+      "aliases": [],
+      "prior": 0.0003
+    },
+    {
+      "canonical": "CLGI",
+      "aliases": [],
+      "prior": 0.0003
+    },
+    {
+      "canonical": "CLTS",
+      "aliases": [],
+      "prior": 0.0003
+    },
+    {
+      "canonical": "CLUI",
+      "aliases": [],
+      "prior": 0.0003
+    },
+    {
+      "canonical": "CLWB",
+      "aliases": [],
+      "prior": 0.0003
+    },
+    {
+      "canonical": "CLZERO",
+      "aliases": [],
+      "prior": 0.0003
+    },
+    {
+      "canonical": "CMC",
+      "aliases": [],
+      "prior": 0.0003
+    },
+    {
+      "canonical": "CMPXCHG16B",
+      "aliases": [],
+      "prior": 0.0003
+    },
+    {
+      "canonical": "CMPXCHG8B",
+      "aliases": [],
+      "prior": 0.0003
+    },
+    {
+      "canonical": "CRC32",
+      "aliases": [],
+      "prior": 0.0003
+    },
+    {
+      "canonical": "DAA",
+      "aliases": [],
+      "prior": 0.0003
+    },
+    {
+      "canonical": "DAS",
+      "aliases": [],
+      "prior": 0.0003
+    },
+    {
+      "canonical": "EMMS",
+      "aliases": [],
+      "prior": 0.0003
+    },
+    {
+      "canonical": "FEMMS",
+      "aliases": [],
+      "prior": 0.0003
+    },
+    {
+      "canonical": "ENCLS",
+      "aliases": [],
+      "prior": 0.0003
+    },
+    {
+      "canonical": "ENCLU",
+      "aliases": [],
+      "prior": 0.0003
+    },
+    {
+      "canonical": "ENCLV",
+      "aliases": [],
+      "prior": 0.0003
+    },
+    {
+      "canonical": "ENDBR32",
+      "aliases": [],
+      "prior": 0.0003
+    },
+    {
+      "canonical": "ENDBR64",
+      "aliases": [],
+      "prior": 0.0003
+    },
+    {
+      "canonical": "ENQCMD",
+      "aliases": [],
+      "prior": 0.0003
+    },
+    {
+      "canonical": "ENQCMDS",
+      "aliases": [],
+      "prior": 0.0003
+    },
+    {
+      "canonical": "GETSEC",
+      "aliases": [],
+      "prior": 0.0003
+    },
+    {
+      "canonical": "HRESET",
+      "aliases": [],
+      "prior": 0.0003
+    },
+    {
+      "canonical": "INCSSPD",
+      "aliases": [],
+      "prior": 0.0003
+    },
+    {
+      "canonical": "INCSSPQ",
+      "aliases": [],
+      "prior": 0.0003
+    },
+    {
+      "canonical": "INTO",
+      "aliases": [],
+      "prior": 0.0003
+    },
+    {
+      "canonical": "INVD",
+      "aliases": [],
+      "prior": 0.0003
+    },
+    {
+      "canonical": "INVEPT",
+      "aliases": [],
+      "prior": 0.0003
+    },
+    {
+      "canonical": "INVLPG",
+      "aliases": [],
+      "prior": 0.0003
+    },
+    {
+      "canonical": "INVLPGA",
+      "aliases": [],
+      "prior": 0.0003
+    },
+    {
+      "canonical": "INVLPGB",
+      "aliases": [],
+      "prior": 0.0003
+    },
+    {
+      "canonical": "INVPCID",
+      "aliases": [],
+      "prior": 0.0003
+    },
+    {
+      "canonical": "INVVPID",
+      "aliases": [],
+      "prior": 0.0003
+    },
+    {
+      "canonical": "LAHF",
+      "aliases": [],
+      "prior": 0.0003
+    },
+    {
+      "canonical": "LAR",
+      "aliases": [],
+      "prior": 0.0003
+    },
+    {
+      "canonical": "LDMXCSR",
+      "aliases": [],
+      "prior": 0.0003
+    },
+    {
+      "canonical": "LDS",
+      "aliases": [],
+      "prior": 0.0003
+    },
+    {
+      "canonical": "LES",
+      "aliases": [],
+      "prior": 0.0003
+    },
+    {
+      "canonical": "LFENCE",
+      "aliases": [],
+      "prior": 0.0003
+    },
+    {
+      "canonical": "LFS",
+      "aliases": [],
+      "prior": 0.0003
+    },
+    {
+      "canonical": "LGDT",
+      "aliases": [],
+      "prior": 0.0003
+    },
+    {
+      "canonical": "LGS",
+      "aliases": [],
+      "prior": 0.0003
+    },
+    {
+      "canonical": "LIDT",
+      "aliases": [],
+      "prior": 0.0003
+    },
+    {
+      "canonical": "LLDT",
+      "aliases": [],
+      "prior": 0.0003
+    },
+    {
+      "canonical": "LMSW",
+      "aliases": [],
+      "prior": 0.0003
+    },
+    {
+      "canonical": "LSL",
+      "aliases": [],
+      "prior": 0.0003
+    },
+    {
+      "canonical": "LSS",
+      "aliases": [],
+      "prior": 0.0003
+    },
+    {
+      "canonical": "LTR",
+      "aliases": [],
+      "prior": 0.0003
+    },
+    {
+      "canonical": "LZCNT",
+      "aliases": [],
+      "prior": 0.0003
+    },
+    {
+      "canonical": "MFENCE",
+      "aliases": [],
+      "prior": 0.0003
+    },
+    {
+      "canonical": "MONITOR",
+      "aliases": [],
+      "prior": 0.0003
+    },
+    {
+      "canonical": "MONITORX",
+      "aliases": [],
+      "prior": 0.0003
+    },
+    {
+      "canonical": "MOVBE",
+      "aliases": [],
+      "prior": 0.0003
+    },
+    {
+      "canonical": "MOVDIR64B",
+      "aliases": [],
+      "prior": 0.0003
+    },
+    {
+      "canonical": "MOVDIRI",
+      "aliases": [],
+      "prior": 0.0003
+    },
+    {
+      "canonical": "MOVNTI",
+      "aliases": [],
+      "prior": 0.0003
+    },
+    {
+      "canonical": "MULX",
+      "aliases": [],
+      "prior": 0.0003
+    },
+    {
+      "canonical": "MWAIT",
+      "aliases": [],
+      "prior": 0.0003
+    },
+    {
+      "canonical": "MWAITX",
+      "aliases": [],
+      "prior": 0.0003
+    },
+    {
+      "canonical": "PAUSE",
+      "aliases": [],
+      "prior": 0.0003
+    },
+    {
+      "canonical": "PCONFIG",
+      "aliases": [],
+      "prior": 0.0003
+    },
+    {
+      "canonical": "PDEP",
+      "aliases": [],
+      "prior": 0.0003
+    },
+    {
+      "canonical": "PEXT",
+      "aliases": [],
+      "prior": 0.0003
+    },
+    {
+      "canonical": "PREFETCHNTA",
+      "aliases": [],
+      "prior": 0.0003
+    },
+    {
+      "canonical": "PREFETCHT0",
+      "aliases": [],
+      "prior": 0.0003
+    },
+    {
+      "canonical": "PREFETCHT1",
+      "aliases": [],
+      "prior": 0.0003
+    },
+    {
+      "canonical": "PREFETCHT2",
+      "aliases": [],
+      "prior": 0.0003
+    },
+    {
+      "canonical": "PREFETCHW",
+      "aliases": [],
+      "prior": 0.0003
+    },
+    {
+      "canonical": "PREFETCH",
+      "aliases": [],
+      "prior": 0.0003
+    },
+    {
+      "canonical": "PSMASH",
+      "aliases": [],
+      "prior": 0.0003
+    },
+    {
+      "canonical": "PTWRITE",
+      "aliases": [],
+      "prior": 0.0003
+    },
+    {
+      "canonical": "PVALIDATE",
+      "aliases": [],
+      "prior": 0.0003
+    },
+    {
+      "canonical": "RCL",
+      "aliases": [],
+      "prior": 0.0003
+    },
+    {
+      "canonical": "RCR",
+      "aliases": [],
+      "prior": 0.0003
+    },
+    {
+      "canonical": "RDFSBASE",
+      "aliases": [],
+      "prior": 0.0003
+    },
+    {
+      "canonical": "RDGSBASE",
+      "aliases": [],
+      "prior": 0.0003
+    },
+    {
+      "canonical": "RDMSR",
+      "aliases": [],
+      "prior": 0.0003
+    },
+    {
+      "canonical": "RDPID",
+      "aliases": [],
+      "prior": 0.0003
+    },
+    {
+      "canonical": "RDPKRU",
+      "aliases": [],
+      "prior": 0.0003
+    },
+    {
+      "canonical": "RDPMC",
+      "aliases": [],
+      "prior": 0.0003
+    },
+    {
+      "canonical": "RDRAND",
+      "aliases": [],
+      "prior": 0.0003
+    },
+    {
+      "canonical": "RDSEED",
+      "aliases": [],
+      "prior": 0.0003
+    },
+    {
+      "canonical": "RDSSPD",
+      "aliases": [],
+      "prior": 0.0003
+    },
+    {
+      "canonical": "RDSSPQ",
+      "aliases": [],
+      "prior": 0.0003
+    },
+    {
+      "canonical": "RDTSCP",
+      "aliases": [],
+      "prior": 0.0003
+    },
+    {
+      "canonical": "RMPADJUST",
+      "aliases": [],
+      "prior": 0.0003
+    },
+    {
+      "canonical": "RMPUPDATE",
+      "aliases": [],
+      "prior": 0.0003
+    },
+    {
+      "canonical": "ROL",
+      "aliases": [],
+      "prior": 0.0003
+    },
+    {
+      "canonical": "ROR",
+      "aliases": [],
+      "prior": 0.0003
+    },
+    {
+      "canonical": "RORX",
+      "aliases": [],
+      "prior": 0.0003
+    },
+    {
+      "canonical": "RSM",
+      "aliases": [],
+      "prior": 0.0003
+    },
+    {
+      "canonical": "RSTORSSP",
+      "aliases": [],
+      "prior": 0.0003
+    },
+    {
+      "canonical": "SAHF",
+      "aliases": [],
+      "prior": 0.0003
+    },
+    {
+      "canonical": "SARX",
+      "aliases": [],
+      "prior": 0.0003
+    },
+    {
+      "canonical": "SAVEPREVSSP",
+      "aliases": [],
+      "prior": 0.0003
+    },
+    {
+      "canonical": "SBB",
+      "aliases": [
+        "SBBB",
+        "SBBW",
+        "SBBL",
+        "SBBQ"
+      ],
+      "prior": 0.0003
+    },
+    {
+      "canonical": "SENDUIPI",
+      "aliases": [],
+      "prior": 0.0003
+    },
+    {
+      "canonical": "SERIALIZE",
+      "aliases": [],
+      "prior": 0.0003
+    },
+    {
+      "canonical": "SETSSBSY",
+      "aliases": [],
+      "prior": 0.0003
+    },
+    {
+      "canonical": "CLRSSBSY",
+      "aliases": [],
+      "prior": 0.0003
+    },
+    {
+      "canonical": "SFENCE",
+      "aliases": [],
+      "prior": 0.0003
+    },
+    {
+      "canonical": "SGDT",
+      "aliases": [],
+      "prior": 0.0003
+    },
+    {
+      "canonical": "SHLD",
+      "aliases": [],
+      "prior": 0.0003
+    },
+    {
+      "canonical": "SHLX",
+      "aliases": [],
+      "prior": 0.0003
+    },
+    {
+      "canonical": "SHRD",
+      "aliases": [],
+      "prior": 0.0003
+    },
+    {
+      "canonical": "SHRX",
+      "aliases": [],
+      "prior": 0.0003
+    },
+    {
+      "canonical": "SIDT",
+      "aliases": [],
+      "prior": 0.0003
+    },
+    {
+      "canonical": "SKINIT",
+      "aliases": [],
+      "prior": 0.0003
+    },
+    {
+      "canonical": "SLDT",
+      "aliases": [],
+      "prior": 0.0003
+    },
+    {
+      "canonical": "SMSW",
+      "aliases": [],
+      "prior": 0.0003
+    },
+    {
+      "canonical": "STAC",
+      "aliases": [],
+      "prior": 0.0003
+    },
+    {
+      "canonical": "STC",
+      "aliases": [],
+      "prior": 0.0003
+    },
+    {
+      "canonical": "STD",
+      "aliases": [],
+      "prior": 0.0003
+    },
+    {
+      "canonical": "STGI",
+      "aliases": [],
+      "prior": 0.0003
+    },
+    {
+      "canonical": "STMXCSR",
+      "aliases": [],
+      "prior": 0.0003
+    },
+    {
+      "canonical": "STR",
+      "aliases": [],
+      "prior": 0.0003
+    },
+    {
+      "canonical": "STUI",
+      "aliases": [],
+      "prior": 0.0003
+    },
+    {
+      "canonical": "SWAPGS",
+      "aliases": [],
+      "prior": 0.0003
+    },
+    {
+      "canonical": "SYSENTER",
+      "aliases": [],
+      "prior": 0.0003
+    },
+    {
+      "canonical": "SYSEXIT",
+      "aliases": [],
+      "prior": 0.0003
+    },
+    {
+      "canonical": "SYSRET",
+      "aliases": [],
+      "prior": 0.0003
+    },
+    {
+      "canonical": "TESTUI",
+      "aliases": [],
+      "prior": 0.0003
+    },
+    {
+      "canonical": "TLBSYNC",
+      "aliases": [],
+      "prior": 0.0003
+    },
+    {
+      "canonical": "TPAUSE",
+      "aliases": [],
+      "prior": 0.0003
+    },
+    {
+      "canonical": "TZCNT",
+      "aliases": [],
+      "prior": 0.0003
+    },
+    {
+      "canonical": "UD0",
+      "aliases": [],
+      "prior": 0.0003
+    },
+    {
+      "canonical": "UD1",
+      "aliases": [],
+      "prior": 0.0003
+    },
+    {
+      "canonical": "UIRET",
+      "aliases": [],
+      "prior": 0.0003
+    },
+    {
+      "canonical": "UMONITOR",
+      "aliases": [],
+      "prior": 0.0003
+    },
+    {
+      "canonical": "UMWAIT",
+      "aliases": [],
+      "prior": 0.0003
+    },
+    {
+      "canonical": "VERR",
+      "aliases": [],
+      "prior": 0.0003
+    },
+    {
+      "canonical": "VERW",
+      "aliases": [],
+      "prior": 0.0003
+    },
+    {
+      "canonical": "VMCALL",
+      "aliases": [],
+      "prior": 0.0003
+    },
+    {
+      "canonical": "VMCLEAR",
+      "aliases": [],
+      "prior": 0.0003
+    },
+    {
+      "canonical": "VMFUNC",
+      "aliases": [],
+      "prior": 0.0003
+    },
+    {
+      "canonical": "VMLAUNCH",
+      "aliases": [],
+      "prior": 0.0003
+    },
+    {
+      "canonical": "VMLOAD",
+      "aliases": [],
+      "prior": 0.0003
+    },
+    {
+      "canonical": "VMMCALL",
+      "aliases": [],
+      "prior": 0.0003
+    },
+    {
+      "canonical": "VMPTRLD",
+      "aliases": [],
+      "prior": 0.0003
+    },
+    {
+      "canonical": "VMPTRST",
+      "aliases": [],
+      "prior": 0.0003
+    },
+    {
+      "canonical": "VMREAD",
+      "aliases": [],
+      "prior": 0.0003
+    },
+    {
+      "canonical": "VMRESUME",
+      "aliases": [],
+      "prior": 0.0003
+    },
+    {
+      "canonical": "VMRUN",
+      "aliases": [],
+      "prior": 0.0003
+    },
+    {
+      "canonical": "VMSAVE",
+      "aliases": [],
+      "prior": 0.0003
+    },
+    {
+      "canonical": "VMWRITE",
+      "aliases": [],
+      "prior": 0.0003
+    },
+    {
+      "canonical": "VMXOFF",
+      "aliases": [],
+      "prior": 0.0003
+    },
+    {
+      "canonical": "VMXON",
+      "aliases": [],
+      "prior": 0.0003
+    },
+    {
+      "canonical": "WBINVD",
+      "aliases": [],
+      "prior": 0.0003
+    },
+    {
+      "canonical": "WBNOINVD",
+      "aliases": [],
+      "prior": 0.0003
+    },
+    {
+      "canonical": "WRFSBASE",
+      "aliases": [],
+      "prior": 0.0003
+    },
+    {
+      "canonical": "WRGSBASE",
+      "aliases": [],
+      "prior": 0.0003
+    },
+    {
+      "canonical": "WRMSR",
+      "aliases": [],
+      "prior": 0.0003
+    },
+    {
+      "canonical": "WRMSRNS",
+      "aliases": [],
+      "prior": 0.0003
+    },
+    {
+      "canonical": "WRPKRU",
+      "aliases": [],
+      "prior": 0.0003
+    },
+    {
+      "canonical": "WRSSD",
+      "aliases": [],
+      "prior": 0.0003
+    },
+    {
+      "canonical": "WRSSQ",
+      "aliases": [],
+      "prior": 0.0003
+    },
+    {
+      "canonical": "WRUSSD",
+      "aliases": [],
+      "prior": 0.0003
+    },
+    {
+      "canonical": "WRUSSQ",
+      "aliases": [],
+      "prior": 0.0003
+    },
+    {
+      "canonical": "XABORT",
+      "aliases": [],
+      "prior": 0.0003
+    },
+    {
+      "canonical": "XACQUIRE",
+      "aliases": [],
+      "prior": 0.0003
+    },
+    {
+      "canonical": "XADD",
+      "aliases": [],
+      "prior": 0.0003
+    },
+    {
+      "canonical": "XBEGIN",
+      "aliases": [],
+      "prior": 0.0003
+    },
+    {
+      "canonical": "XEND",
+      "aliases": [],
+      "prior": 0.0003
+    },
+    {
+      "canonical": "XGETBV",
+      "aliases": [],
+      "prior": 0.0003
+    },
+    {
+      "canonical": "XRELEASE",
+      "aliases": [],
+      "prior": 0.0003
+    },
+    {
+      "canonical": "XRSTORS",
+      "aliases": [],
+      "prior": 0.0003
+    },
+    {
+      "canonical": "XSAVEC",
+      "aliases": [],
+      "prior": 0.0003
+    },
+    {
+      "canonical": "XSAVEOPT",
+      "aliases": [],
+      "prior": 0.0003
+    },
+    {
+      "canonical": "XSAVES",
+      "aliases": [],
+      "prior": 0.0003
+    },
+    {
+      "canonical": "XSETBV",
+      "aliases": [],
+      "prior": 0.0003
+    },
+    {
+      "canonical": "XTEST",
+      "aliases": [],
+      "prior": 0.0003
+    },
+    {
+      "canonical": "XSUSLDTRK",
+      "aliases": [],
+      "prior": 0.0003
+    },
+    {
+      "canonical": "XRESLDTRK",
+      "aliases": [],
+      "prior": 0.0003
+    },
+    {
+      "canonical": "LOADALL",
+      "aliases": [],
+      "prior": 0.0003
+    },
+    {
+      "canonical": "LDTILECFG",
+      "aliases": [],
+      "prior": 0.0003
+    },
+    {
+      "canonical": "STTILECFG",
+      "aliases": [],
+      "prior": 0.0003
+    },
+    {
+      "canonical": "TILELOADD",
+      "aliases": [],
+      "prior": 0.0003
+    },
+    {
+      "canonical": "TILELOADDT1",
+      "aliases": [],
+      "prior": 0.0003
+    },
+    {
+      "canonical": "TILERELEASE",
+      "aliases": [],
+      "prior": 0.0003
+    },
+    {
+      "canonical": "TILESTORED",
+      "aliases": [],
+      "prior": 0.0003
+    },
+    {
+      "canonical": "TILEZERO",
+      "aliases": [],
+      "prior": 0.0003
+    },
+    {
+      "canonical": "TDPBF16PS",
+      "aliases": [],
+      "prior": 0.0003
+    },
+    {
+      "canonical": "TDPBSSD",
+      "aliases": [],
+      "prior": 0.0003
+    },
+    {
+      "canonical": "TDPBSUD",
+      "aliases": [],
+      "prior": 0.0003
+    },
+    {
+      "canonical": "TDPBUSD",
+      "aliases": [],
+      "prior": 0.0003
+    },
+    {
+      "canonical": "TDPBUUD",
+      "aliases": [],
+      "prior": 0.0003
+    },
+    {
+      "canonical": "TDPFP16PS",
+      "aliases": [],
+      "prior": 0.0003
+    },
+    {
+      "canonical": "SHA1MSG1",
+      "aliases": [],
+      "prior": 0.0003
+    },
+    {
+      "canonical": "SHA1MSG2",
+      "aliases": [],
+      "prior": 0.0003
+    },
+    {
+      "canonical": "SHA1NEXTE",
+      "aliases": [],
+      "prior": 0.0003
+    },
+    {
+      "canonical": "SHA1RNDS4",
+      "aliases": [],
+      "prior": 0.0003
+    },
+    {
+      "canonical": "SHA256MSG1",
+      "aliases": [],
+      "prior": 0.0003
+    },
+    {
+      "canonical": "SHA256MSG2",
+      "aliases": [],
+      "prior": 0.0003
+    },
+    {
+      "canonical": "SHA256RNDS2",
+      "aliases": [],
+      "prior": 0.0003
+    },
+    {
+      "canonical": "LOADIWKEY",
+      "aliases": [],
+      "prior": 0.0003
+    },
+    {
+      "canonical": "ENCODEKEY128",
+      "aliases": [],
+      "prior": 0.0003
+    },
+    {
+      "canonical": "ENCODEKEY256",
+      "aliases": [],
+      "prior": 0.0003
+    },
+    {
+      "canonical": "F2XM1",
+      "aliases": [],
+      "prior": 0.0003
+    },
+    {
+      "canonical": "FABS",
+      "aliases": [],
+      "prior": 0.0003
+    },
+    {
+      "canonical": "FADD",
+      "aliases": [],
+      "prior": 0.0003
+    },
+    {
+      "canonical": "FADDP",
+      "aliases": [],
+      "prior": 0.0003
+    },
+    {
+      "canonical": "FBLD",
+      "aliases": [],
+      "prior": 0.0003
+    },
+    {
+      "canonical": "FBSTP",
+      "aliases": [],
+      "prior": 0.0003
+    },
+    {
+      "canonical": "FCHS",
+      "aliases": [],
+      "prior": 0.0003
+    },
+    {
+      "canonical": "FCMOVB",
+      "aliases": [],
+      "prior": 0.0003
+    },
+    {
+      "canonical": "FCMOVBE",
+      "aliases": [],
+      "prior": 0.0003
+    },
+    {
+      "canonical": "FCMOVE",
+      "aliases": [],
+      "prior": 0.0003
+    },
+    {
+      "canonical": "FCMOVNB",
+      "aliases": [],
+      "prior": 0.0003
+    },
+    {
+      "canonical": "FCMOVNBE",
+      "aliases": [],
+      "prior": 0.0003
+    },
+    {
+      "canonical": "FCMOVNE",
+      "aliases": [],
+      "prior": 0.0003
+    },
+    {
+      "canonical": "FCMOVNU",
+      "aliases": [],
+      "prior": 0.0003
+    },
+    {
+      "canonical": "FCMOVU",
+      "aliases": [],
+      "prior": 0.0003
+    },
+    {
+      "canonical": "FCOM",
+      "aliases": [],
+      "prior": 0.0003
+    },
+    {
+      "canonical": "FCOMI",
+      "aliases": [],
+      "prior": 0.0003
+    },
+    {
+      "canonical": "FCOMIP",
+      "aliases": [],
+      "prior": 0.0003
+    },
+    {
+      "canonical": "FCOMP",
+      "aliases": [],
+      "prior": 0.0003
+    },
+    {
+      "canonical": "FCOMPP",
+      "aliases": [],
+      "prior": 0.0003
+    },
+    {
+      "canonical": "FCOS",
+      "aliases": [],
+      "prior": 0.0003
+    },
+    {
+      "canonical": "FDECSTP",
+      "aliases": [],
+      "prior": 0.0003
+    },
+    {
+      "canonical": "FDIV",
+      "aliases": [],
+      "prior": 0.0003
+    },
+    {
+      "canonical": "FDIVP",
+      "aliases": [],
+      "prior": 0.0003
+    },
+    {
+      "canonical": "FDIVR",
+      "aliases": [],
+      "prior": 0.0003
+    },
+    {
+      "canonical": "FDIVRP",
+      "aliases": [],
+      "prior": 0.0003
+    },
+    {
+      "canonical": "FFREE",
+      "aliases": [],
+      "prior": 0.0003
+    },
+    {
+      "canonical": "FIADD",
+      "aliases": [],
+      "prior": 0.0003
+    },
+    {
+      "canonical": "FICOM",
+      "aliases": [],
+      "prior": 0.0003
+    },
+    {
+      "canonical": "FICOMP",
+      "aliases": [],
+      "prior": 0.0003
+    },
+    {
+      "canonical": "FIDIV",
+      "aliases": [],
+      "prior": 0.0003
+    },
+    {
+      "canonical": "FIDIVR",
+      "aliases": [],
+      "prior": 0.0003
+    },
+    {
+      "canonical": "FILD",
+      "aliases": [],
+      "prior": 0.0003
+    },
+    {
+      "canonical": "FIMUL",
+      "aliases": [],
+      "prior": 0.0003
+    },
+    {
+      "canonical": "FINCSTP",
+      "aliases": [],
+      "prior": 0.0003
+    },
+    {
+      "canonical": "FIST",
+      "aliases": [],
+      "prior": 0.0003
+    },
+    {
+      "canonical": "FISTP",
+      "aliases": [],
+      "prior": 0.0003
+    },
+    {
+      "canonical": "FISTTP",
+      "aliases": [],
+      "prior": 0.0003
+    },
+    {
+      "canonical": "FISUB",
+      "aliases": [],
+      "prior": 0.0003
+    },
+    {
+      "canonical": "FISUBR",
+      "aliases": [],
+      "prior": 0.0003
+    },
+    {
+      "canonical": "FLD",
+      "aliases": [],
+      "prior": 0.0003
+    },
+    {
+      "canonical": "FLD1",
+      "aliases": [],
+      "prior": 0.0003
+    },
+    {
+      "canonical": "FLDCW",
+      "aliases": [],
+      "prior": 0.0003
+    },
+    {
+      "canonical": "FLDENV",
+      "aliases": [],
+      "prior": 0.0003
+    },
+    {
+      "canonical": "FLDL2E",
+      "aliases": [],
+      "prior": 0.0003
+    },
+    {
+      "canonical": "FLDL2T",
+      "aliases": [],
+      "prior": 0.0003
+    },
+    {
+      "canonical": "FLDLG2",
+      "aliases": [],
+      "prior": 0.0003
+    },
+    {
+      "canonical": "FLDLN2",
+      "aliases": [],
+      "prior": 0.0003
+    },
+    {
+      "canonical": "FLDPI",
+      "aliases": [],
+      "prior": 0.0003
+    },
+    {
+      "canonical": "FLDZ",
+      "aliases": [],
+      "prior": 0.0003
+    },
+    {
+      "canonical": "FMUL",
+      "aliases": [],
+      "prior": 0.0003
+    },
+    {
+      "canonical": "FMULP",
+      "aliases": [],
+      "prior": 0.0003
+    },
+    {
+      "canonical": "FNOP",
+      "aliases": [],
+      "prior": 0.0003
+    },
+    {
+      "canonical": "FPATAN",
+      "aliases": [],
+      "prior": 0.0003
+    },
+    {
+      "canonical": "FPREM",
+      "aliases": [],
+      "prior": 0.0003
+    },
+    {
+      "canonical": "FPREM1",
+      "aliases": [],
+      "prior": 0.0003
+    },
+    {
+      "canonical": "FPTAN",
+      "aliases": [],
+      "prior": 0.0003
+    },
+    {
+      "canonical": "FRNDINT",
+      "aliases": [],
+      "prior": 0.0003
+    },
+    {
+      "canonical": "FRSTOR",
+      "aliases": [],
+      "prior": 0.0003
+    },
+    {
+      "canonical": "FSCALE",
+      "aliases": [],
+      "prior": 0.0003
+    },
+    {
+      "canonical": "FSIN",
+      "aliases": [],
+      "prior": 0.0003
+    },
+    {
+      "canonical": "FSINCOS",
+      "aliases": [],
+      "prior": 0.0003
+    },
+    {
+      "canonical": "FSQRT",
+      "aliases": [],
+      "prior": 0.0003
+    },
+    {
+      "canonical": "FST",
+      "aliases": [],
+      "prior": 0.0003
+    },
+    {
+      "canonical": "FSTP",
+      "aliases": [],
+      "prior": 0.0003
+    },
+    {
+      "canonical": "FSUB",
+      "aliases": [],
+      "prior": 0.0003
+    },
+    {
+      "canonical": "FSUBP",
+      "aliases": [],
+      "prior": 0.0003
+    },
+    {
+      "canonical": "FSUBR",
+      "aliases": [],
+      "prior": 0.0003
+    },
+    {
+      "canonical": "FSUBRP",
+      "aliases": [],
+      "prior": 0.0003
+    },
+    {
+      "canonical": "FTST",
+      "aliases": [],
+      "prior": 0.0003
+    },
+    {
+      "canonical": "FUCOM",
+      "aliases": [],
+      "prior": 0.0003
+    },
+    {
+      "canonical": "FUCOMI",
+      "aliases": [],
+      "prior": 0.0003
+    },
+    {
+      "canonical": "FUCOMIP",
+      "aliases": [],
+      "prior": 0.0003
+    },
+    {
+      "canonical": "FUCOMP",
+      "aliases": [],
+      "prior": 0.0003
+    },
+    {
+      "canonical": "FUCOMPP",
+      "aliases": [],
+      "prior": 0.0003
+    },
+    {
+      "canonical": "FXAM",
+      "aliases": [],
+      "prior": 0.0003
+    },
+    {
+      "canonical": "FXCH",
+      "aliases": [],
+      "prior": 0.0003
+    },
+    {
+      "canonical": "FXTRACT",
+      "aliases": [],
+      "prior": 0.0003
+    },
+    {
+      "canonical": "FYL2X",
+      "aliases": [],
+      "prior": 0.0003
+    },
+    {
+      "canonical": "FYL2XP1",
+      "aliases": [],
+      "prior": 0.0003
+    },
+    {
+      "canonical": "CVTPD2PI",
+      "aliases": [],
+      "prior": 0.0003
+    },
+    {
+      "canonical": "CVTPI2PD",
+      "aliases": [],
+      "prior": 0.0003
+    },
+    {
+      "canonical": "CVTPI2PS",
+      "aliases": [],
+      "prior": 0.0003
+    },
+    {
+      "canonical": "CVTPS2PI",
+      "aliases": [],
+      "prior": 0.0003
+    },
+    {
+      "canonical": "CVTTPD2PI",
+      "aliases": [],
+      "prior": 0.0003
+    },
+    {
+      "canonical": "CVTTPS2PI",
+      "aliases": [],
+      "prior": 0.0003
+    },
+    {
+      "canonical": "MASKMOVQ",
+      "aliases": [],
+      "prior": 0.0003
+    },
+    {
+      "canonical": "MOVDQ2Q",
+      "aliases": [],
+      "prior": 0.0003
+    },
+    {
+      "canonical": "MOVNTQ",
+      "aliases": [],
+      "prior": 0.0003
+    },
+    {
+      "canonical": "MOVQ2DQ",
+      "aliases": [],
+      "prior": 0.0003
+    },
+    {
+      "canonical": "PSHUFW",
+      "aliases": [],
+      "prior": 0.0003
+    },
+    {
+      "canonical": "MOVNTSD",
+      "aliases": [],
+      "prior": 0.0003
+    },
+    {
+      "canonical": "MOVNTSS",
+      "aliases": [],
+      "prior": 0.0003
+    },
+    {
+      "canonical": "EXTRQ",
+      "aliases": [],
+      "prior": 0.0003
+    },
+    {
+      "canonical": "INSERTQ",
+      "aliases": [],
+      "prior": 0.0003
+    },
+    {
+      "canonical": "PFADD",
+      "aliases": [],
+      "prior": 0.0003
+    },
+    {
+      "canonical": "PFSUB",
+      "aliases": [],
+      "prior": 0.0003
+    },
+    {
+      "canonical": "PFMUL",
+      "aliases": [],
+      "prior": 0.0003
+    },
+    {
+      "canonical": "PFACC",
+      "aliases": [],
+      "prior": 0.0003
+    },
+    {
+      "canonical": "PFCMPEQ",
+      "aliases": [],
+      "prior": 0.0003
+    },
+    {
+      "canonical": "PFCMPGE",
+      "aliases": [],
+      "prior": 0.0003
+    },
+    {
+      "canonical": "PFCMPGT",
+      "aliases": [],
+      "prior": 0.0003
+    },
+    {
+      "canonical": "PFMAX",
+      "aliases": [],
+      "prior": 0.0003
+    },
+    {
+      "canonical": "PFMIN",
+      "aliases": [],
+      "prior": 0.0003
+    },
+    {
+      "canonical": "PFRCP",
+      "aliases": [],
+      "prior": 0.0003
+    },
+    {
+      "canonical": "PFRSQRT",
+      "aliases": [],
+      "prior": 0.0003
+    },
+    {
+      "canonical": "PI2FD",
+      "aliases": [],
+      "prior": 0.0003
+    },
+    {
+      "canonical": "PF2ID",
+      "aliases": [],
+      "prior": 0.0003
+    },
+    {
+      "canonical": "PAVGUSB",
+      "aliases": [],
+      "prior": 0.0003
+    },
+    {
+      "canonical": "PSWAPD",
+      "aliases": [],
+      "prior": 0.0003
+    },
+    {
+      "canonical": "VBROADCASTF128",
+      "aliases": [],
+      "prior": 0.0003
+    },
+    {
+      "canonical": "VBROADCASTI128",
+      "aliases": [],
+      "prior": 0.0003
+    },
+    {
+      "canonical": "VBROADCASTSD",
+      "aliases": [],
+      "prior": 0.0003
+    },
+    {
+      "canonical": "VBROADCASTSS",
+      "aliases": [],
+      "prior": 0.0003
+    },
+    {
+      "canonical": "VCVTPH2PS",
+      "aliases": [],
+      "prior": 0.0003
+    },
+    {
+      "canonical": "VCVTPS2PH",
+      "aliases": [],
+      "prior": 0.0003
+    },
+    {
+      "canonical": "VEXTRACTF128",
+      "aliases": [],
+      "prior": 0.0003
+    },
+    {
+      "canonical": "VEXTRACTI128",
+      "aliases": [],
+      "prior": 0.0003
+    },
+    {
+      "canonical": "VINSERTF128",
+      "aliases": [],
+      "prior": 0.0003
+    },
+    {
+      "canonical": "VINSERTI128",
+      "aliases": [],
+      "prior": 0.0003
+    },
+    {
+      "canonical": "VMASKMOVPD",
+      "aliases": [],
+      "prior": 0.0003
+    },
+    {
+      "canonical": "VMASKMOVPS",
+      "aliases": [],
+      "prior": 0.0003
+    },
+    {
+      "canonical": "VPBLENDD",
+      "aliases": [],
+      "prior": 0.0003
+    },
+    {
+      "canonical": "VPBROADCASTB",
+      "aliases": [],
+      "prior": 0.0003
+    },
+    {
+      "canonical": "VPBROADCASTD",
+      "aliases": [],
+      "prior": 0.0003
+    },
+    {
+      "canonical": "VPBROADCASTQ",
+      "aliases": [],
+      "prior": 0.0003
+    },
+    {
+      "canonical": "VPBROADCASTW",
+      "aliases": [],
+      "prior": 0.0003
+    },
+    {
+      "canonical": "VPERM2F128",
+      "aliases": [],
+      "prior": 0.0003
+    },
+    {
+      "canonical": "VPERM2I128",
+      "aliases": [],
+      "prior": 0.0003
+    },
+    {
+      "canonical": "VPERMD",
+      "aliases": [],
+      "prior": 0.0003
+    },
+    {
+      "canonical": "VPERMQ",
+      "aliases": [],
+      "prior": 0.0003
+    },
+    {
+      "canonical": "VPERMPD",
+      "aliases": [],
+      "prior": 0.0003
+    },
+    {
+      "canonical": "VPERMPS",
+      "aliases": [],
+      "prior": 0.0003
+    },
+    {
+      "canonical": "VPERMILPD",
+      "aliases": [],
+      "prior": 0.0003
+    },
+    {
+      "canonical": "VPERMILPS",
+      "aliases": [],
+      "prior": 0.0003
+    },
+    {
+      "canonical": "VPMASKMOVD",
+      "aliases": [],
+      "prior": 0.0003
+    },
+    {
+      "canonical": "VPMASKMOVQ",
+      "aliases": [],
+      "prior": 0.0003
+    },
+    {
+      "canonical": "VGATHERDPD",
+      "aliases": [],
+      "prior": 0.0003
+    },
+    {
+      "canonical": "VGATHERDPS",
+      "aliases": [],
+      "prior": 0.0003
+    },
+    {
+      "canonical": "VGATHERQPD",
+      "aliases": [],
+      "prior": 0.0003
+    },
+    {
+      "canonical": "VGATHERQPS",
+      "aliases": [],
+      "prior": 0.0003
+    },
+    {
+      "canonical": "VPGATHERDD",
+      "aliases": [],
+      "prior": 0.0003
+    },
+    {
+      "canonical": "VPGATHERDQ",
+      "aliases": [],
+      "prior": 0.0003
+    },
+    {
+      "canonical": "VPGATHERQD",
+      "aliases": [],
+      "prior": 0.0003
+    },
+    {
+      "canonical": "VPGATHERQQ",
+      "aliases": [],
+      "prior": 0.0003
+    },
+    {
+      "canonical": "VPSCATTERDD",
+      "aliases": [],
+      "prior": 0.0003
+    },
+    {
+      "canonical": "VPSCATTERDQ",
+      "aliases": [],
+      "prior": 0.0003
+    },
+    {
+      "canonical": "VPSCATTERQD",
+      "aliases": [],
+      "prior": 0.0003
+    },
+    {
+      "canonical": "VPSCATTERQQ",
+      "aliases": [],
+      "prior": 0.0003
+    },
+    {
+      "canonical": "VSCATTERDPS",
+      "aliases": [],
+      "prior": 0.0003
+    },
+    {
+      "canonical": "VSCATTERDPD",
+      "aliases": [],
+      "prior": 0.0003
+    },
+    {
+      "canonical": "VSCATTERQPS",
+      "aliases": [],
+      "prior": 0.0003
+    },
+    {
+      "canonical": "VSCATTERQPD",
+      "aliases": [],
+      "prior": 0.0003
+    },
+    {
+      "canonical": "VPSLLVD",
+      "aliases": [],
+      "prior": 0.0003
+    },
+    {
+      "canonical": "VPSLLVQ",
+      "aliases": [],
+      "prior": 0.0003
+    },
+    {
+      "canonical": "VPSRAVD",
+      "aliases": [],
+      "prior": 0.0003
+    },
+    {
+      "canonical": "VPSRLVD",
+      "aliases": [],
+      "prior": 0.0003
+    },
+    {
+      "canonical": "VPSRLVQ",
+      "aliases": [],
+      "prior": 0.0003
+    },
+    {
+      "canonical": "VTESTPD",
+      "aliases": [],
+      "prior": 0.0003
+    },
+    {
+      "canonical": "VTESTPS",
+      "aliases": [],
+      "prior": 0.0003
+    },
+    {
+      "canonical": "VZEROALL",
+      "aliases": [],
+      "prior": 0.0003
+    },
+    {
+      "canonical": "VZEROUPPER",
+      "aliases": [],
+      "prior": 0.0003
+    },
+    {
+      "canonical": "VPTERNLOGD",
+      "aliases": [],
+      "prior": 0.0003
+    },
+    {
+      "canonical": "VPTERNLOGQ",
+      "aliases": [],
+      "prior": 0.0003
+    },
+    {
+      "canonical": "VPERMB",
+      "aliases": [],
+      "prior": 0.0003
+    },
+    {
+      "canonical": "VPERMW",
+      "aliases": [],
+      "prior": 0.0003
+    },
+    {
+      "canonical": "VPERMI2B",
+      "aliases": [],
+      "prior": 0.0003
+    },
+    {
+      "canonical": "VPERMI2W",
+      "aliases": [],
+      "prior": 0.0003
+    },
+    {
+      "canonical": "VPERMI2D",
+      "aliases": [],
+      "prior": 0.0003
+    },
+    {
+      "canonical": "VPERMI2Q",
+      "aliases": [],
+      "prior": 0.0003
+    },
+    {
+      "canonical": "VPERMI2PS",
+      "aliases": [],
+      "prior": 0.0003
+    },
+    {
+      "canonical": "VPERMI2PD",
+      "aliases": [],
+      "prior": 0.0003
+    },
+    {
+      "canonical": "VPERMT2B",
+      "aliases": [],
+      "prior": 0.0003
+    },
+    {
+      "canonical": "VPERMT2W",
+      "aliases": [],
+      "prior": 0.0003
+    },
+    {
+      "canonical": "VPERMT2D",
+      "aliases": [],
+      "prior": 0.0003
+    },
+    {
+      "canonical": "VPERMT2Q",
+      "aliases": [],
+      "prior": 0.0003
+    },
+    {
+      "canonical": "VPERMT2PS",
+      "aliases": [],
+      "prior": 0.0003
+    },
+    {
+      "canonical": "VPERMT2PD",
+      "aliases": [],
+      "prior": 0.0003
+    },
+    {
+      "canonical": "VPCOMPRESSB",
+      "aliases": [],
+      "prior": 0.0003
+    },
+    {
+      "canonical": "VPCOMPRESSW",
+      "aliases": [],
+      "prior": 0.0003
+    },
+    {
+      "canonical": "VPCOMPRESSD",
+      "aliases": [],
+      "prior": 0.0003
+    },
+    {
+      "canonical": "VPCOMPRESSQ",
+      "aliases": [],
+      "prior": 0.0003
+    },
+    {
+      "canonical": "VPEXPANDB",
+      "aliases": [],
+      "prior": 0.0003
+    },
+    {
+      "canonical": "VPEXPANDW",
+      "aliases": [],
+      "prior": 0.0003
+    },
+    {
+      "canonical": "VPEXPANDD",
+      "aliases": [],
+      "prior": 0.0003
+    },
+    {
+      "canonical": "VPEXPANDQ",
+      "aliases": [],
+      "prior": 0.0003
+    },
+    {
+      "canonical": "VCOMPRESSPS",
+      "aliases": [],
+      "prior": 0.0003
+    },
+    {
+      "canonical": "VCOMPRESSPD",
+      "aliases": [],
+      "prior": 0.0003
+    },
+    {
+      "canonical": "VEXPANDPS",
+      "aliases": [],
+      "prior": 0.0003
+    },
+    {
+      "canonical": "VEXPANDPD",
+      "aliases": [],
+      "prior": 0.0003
+    },
+    {
+      "canonical": "VPCONFLICTD",
+      "aliases": [],
+      "prior": 0.0003
+    },
+    {
+      "canonical": "VPCONFLICTQ",
+      "aliases": [],
+      "prior": 0.0003
+    },
+    {
+      "canonical": "VPLZCNTD",
+      "aliases": [],
+      "prior": 0.0003
+    },
+    {
+      "canonical": "VPLZCNTQ",
+      "aliases": [],
+      "prior": 0.0003
+    },
+    {
+      "canonical": "VPOPCNTB",
+      "aliases": [],
+      "prior": 0.0003
+    },
+    {
+      "canonical": "VPOPCNTW",
+      "aliases": [],
+      "prior": 0.0003
+    },
+    {
+      "canonical": "VPOPCNTD",
+      "aliases": [],
+      "prior": 0.0003
+    },
+    {
+      "canonical": "VPOPCNTQ",
+      "aliases": [],
+      "prior": 0.0003
+    },
+    {
+      "canonical": "VPSHUFBITQMB",
+      "aliases": [],
+      "prior": 0.0003
+    },
+    {
+      "canonical": "VPMULTISHIFTQB",
+      "aliases": [],
+      "prior": 0.0003
+    },
+    {
+      "canonical": "VPDPBUSD",
+      "aliases": [],
+      "prior": 0.0003
+    },
+    {
+      "canonical": "VPDPBUSDS",
+      "aliases": [],
+      "prior": 0.0003
+    },
+    {
+      "canonical": "VPDPWSSD",
+      "aliases": [],
+      "prior": 0.0003
+    },
+    {
+      "canonical": "VPDPWSSDS",
+      "aliases": [],
+      "prior": 0.0003
+    },
+    {
+      "canonical": "VPMADD52LUQ",
+      "aliases": [],
+      "prior": 0.0003
+    },
+    {
+      "canonical": "VPMADD52HUQ",
+      "aliases": [],
+      "prior": 0.0003
+    },
+    {
+      "canonical": "VDPBF16PS",
+      "aliases": [],
+      "prior": 0.0003
+    },
+    {
+      "canonical": "KMOVB",
+      "aliases": [],
+      "prior": 0.0003
+    },
+    {
+      "canonical": "KMOVW",
+      "aliases": [],
+      "prior": 0.0003
+    },
+    {
+      "canonical": "KMOVD",
+      "aliases": [],
+      "prior": 0.0003
+    },
+    {
+      "canonical": "KMOVQ",
+      "aliases": [],
+      "prior": 0.0003
+    },
+    {
+      "canonical": "KANDW",
+      "aliases": [],
+      "prior": 0.0003
+    },
+    {
+      "canonical": "KORW",
+      "aliases": [],
+      "prior": 0.0003
+    },
+    {
+      "canonical": "KXORW",
+      "aliases": [],
+      "prior": 0.0003
+    },
+    {
+      "canonical": "KXNORW",
+      "aliases": [],
+      "prior": 0.0003
+    },
+    {
+      "canonical": "KNOTW",
+      "aliases": [],
+      "prior": 0.0003
+    },
+    {
+      "canonical": "KORTESTW",
+      "aliases": [],
+      "prior": 0.0003
+    },
+    {
+      "canonical": "KTESTW",
+      "aliases": [],
+      "prior": 0.0003
+    },
+    {
+      "canonical": "KUNPCKBW",
+      "aliases": [],
+      "prior": 0.0003
+    },
+    {
+      "canonical": "KSHIFTLW",
+      "aliases": [],
+      "prior": 0.0003
+    },
+    {
+      "canonical": "KSHIFTRW",
+      "aliases": [],
+      "prior": 0.0003
+    },
+    {
+      "canonical": "ADDPD",
+      "aliases": [
+        "VADDPD"
+      ],
+      "prior": 0.0003
+    },
+    {
+      "canonical": "ADDPS",
+      "aliases": [
+        "VADDPS"
+      ],
+      "prior": 0.0003
+    },
+    {
+      "canonical": "ADDSD",
+      "aliases": [
+        "VADDSD"
+      ],
+      "prior": 0.0003
+    },
+    {
+      "canonical": "ADDSS",
+      "aliases": [
+        "VADDSS"
+      ],
+      "prior": 0.0003
+    },
+    {
+      "canonical": "ADDSUBPD",
+      "aliases": [
+        "VADDSUBPD"
+      ],
+      "prior": 0.0003
+    },
+    {
+      "canonical": "ADDSUBPS",
+      "aliases": [
+        "VADDSUBPS"
+      ],
+      "prior": 0.0003
+    },
+    {
+      "canonical": "AESDEC",
+      "aliases": [
+        "VAESDEC"
+      ],
+      "prior": 0.0003
+    },
+    {
+      "canonical": "AESDECLAST",
+      "aliases": [
+        "VAESDECLAST"
+      ],
+      "prior": 0.0003
+    },
+    {
+      "canonical": "AESENC",
+      "aliases": [
+        "VAESENC"
+      ],
+      "prior": 0.0003
+    },
+    {
+      "canonical": "AESENCLAST",
+      "aliases": [
+        "VAESENCLAST"
+      ],
+      "prior": 0.0003
+    },
+    {
+      "canonical": "AESIMC",
+      "aliases": [
+        "VAESIMC"
+      ],
+      "prior": 0.0003
+    },
+    {
+      "canonical": "AESKEYGENASSIST",
+      "aliases": [
+        "VAESKEYGENASSIST"
+      ],
+      "prior": 0.0003
+    },
+    {
+      "canonical": "ANDNPD",
+      "aliases": [
+        "VANDNPD"
+      ],
+      "prior": 0.0003
+    },
+    {
+      "canonical": "ANDNPS",
+      "aliases": [
+        "VANDNPS"
+      ],
+      "prior": 0.0003
+    },
+    {
+      "canonical": "ANDPD",
+      "aliases": [
+        "VANDPD"
+      ],
+      "prior": 0.0003
+    },
+    {
+      "canonical": "ANDPS",
+      "aliases": [
+        "VANDPS"
+      ],
+      "prior": 0.0003
+    },
+    {
+      "canonical": "BLENDPD",
+      "aliases": [
+        "VBLENDPD"
+      ],
+      "prior": 0.0003
+    },
+    {
+      "canonical": "BLENDPS",
+      "aliases": [
+        "VBLENDPS"
+      ],
+      "prior": 0.0003
+    },
+    {
+      "canonical": "BLENDVPD",
+      "aliases": [
+        "VBLENDVPD"
+      ],
+      "prior": 0.0003
+    },
+    {
+      "canonical": "BLENDVPS",
+      "aliases": [
+        "VBLENDVPS"
+      ],
+      "prior": 0.0003
+    },
+    {
+      "canonical": "CMPPD",
+      "aliases": [
+        "VCMPPD"
+      ],
+      "prior": 0.0003
+    },
+    {
+      "canonical": "CMPPS",
+      "aliases": [
+        "VCMPPS"
+      ],
+      "prior": 0.0003
+    },
+    {
+      "canonical": "CMPSS",
+      "aliases": [
+        "VCMPSS"
+      ],
+      "prior": 0.0003
+    },
+    {
+      "canonical": "COMISD",
+      "aliases": [
+        "VCOMISD"
+      ],
+      "prior": 0.0003
+    },
+    {
+      "canonical": "COMISS",
+      "aliases": [
+        "VCOMISS"
+      ],
+      "prior": 0.0003
+    },
+    {
+      "canonical": "CVTDQ2PD",
+      "aliases": [
+        "VCVTDQ2PD"
+      ],
+      "prior": 0.0003
+    },
+    {
+      "canonical": "CVTDQ2PS",
+      "aliases": [
+        "VCVTDQ2PS"
+      ],
+      "prior": 0.0003
+    },
+    {
+      "canonical": "CVTPD2DQ",
+      "aliases": [
+        "VCVTPD2DQ"
+      ],
+      "prior": 0.0003
+    },
+    {
+      "canonical": "CVTPD2PS",
+      "aliases": [
+        "VCVTPD2PS"
+      ],
+      "prior": 0.0003
+    },
+    {
+      "canonical": "CVTPS2DQ",
+      "aliases": [
+        "VCVTPS2DQ"
+      ],
+      "prior": 0.0003
+    },
+    {
+      "canonical": "CVTPS2PD",
+      "aliases": [
+        "VCVTPS2PD"
+      ],
+      "prior": 0.0003
+    },
+    {
+      "canonical": "CVTSD2SI",
+      "aliases": [
+        "VCVTSD2SI"
+      ],
+      "prior": 0.0003
+    },
+    {
+      "canonical": "CVTSD2SS",
+      "aliases": [
+        "VCVTSD2SS"
+      ],
+      "prior": 0.0003
+    },
+    {
+      "canonical": "CVTSI2SD",
+      "aliases": [
+        "VCVTSI2SD"
+      ],
+      "prior": 0.0003
+    },
+    {
+      "canonical": "CVTSI2SS",
+      "aliases": [
+        "VCVTSI2SS"
+      ],
+      "prior": 0.0003
+    },
+    {
+      "canonical": "CVTSS2SD",
+      "aliases": [
+        "VCVTSS2SD"
+      ],
+      "prior": 0.0003
+    },
+    {
+      "canonical": "CVTSS2SI",
+      "aliases": [
+        "VCVTSS2SI"
+      ],
+      "prior": 0.0003
+    },
+    {
+      "canonical": "CVTTPD2DQ",
+      "aliases": [
+        "VCVTTPD2DQ"
+      ],
+      "prior": 0.0003
+    },
+    {
+      "canonical": "CVTTPS2DQ",
+      "aliases": [
+        "VCVTTPS2DQ"
+      ],
+      "prior": 0.0003
+    },
+    {
+      "canonical": "CVTTSD2SI",
+      "aliases": [
+        "VCVTTSD2SI"
+      ],
+      "prior": 0.0003
+    },
+    {
+      "canonical": "CVTTSS2SI",
+      "aliases": [
+        "VCVTTSS2SI"
+      ],
+      "prior": 0.0003
+    },
+    {
+      "canonical": "DIVPD",
+      "aliases": [
+        "VDIVPD"
+      ],
+      "prior": 0.0003
+    },
+    {
+      "canonical": "DIVPS",
+      "aliases": [
+        "VDIVPS"
+      ],
+      "prior": 0.0003
+    },
+    {
+      "canonical": "DIVSD",
+      "aliases": [
+        "VDIVSD"
+      ],
+      "prior": 0.0003
+    },
+    {
+      "canonical": "DIVSS",
+      "aliases": [
+        "VDIVSS"
+      ],
+      "prior": 0.0003
+    },
+    {
+      "canonical": "DPPD",
+      "aliases": [
+        "VDPPD"
+      ],
+      "prior": 0.0003
+    },
+    {
+      "canonical": "DPPS",
+      "aliases": [
+        "VDPPS"
+      ],
+      "prior": 0.0003
+    },
+    {
+      "canonical": "EXTRACTPS",
+      "aliases": [
+        "VEXTRACTPS"
+      ],
+      "prior": 0.0003
+    },
+    {
+      "canonical": "GF2P8AFFINEINVQB",
+      "aliases": [
+        "VGF2P8AFFINEINVQB"
+      ],
+      "prior": 0.0003
+    },
+    {
+      "canonical": "GF2P8AFFINEQB",
+      "aliases": [
+        "VGF2P8AFFINEQB"
+      ],
+      "prior": 0.0003
+    },
+    {
+      "canonical": "GF2P8MULB",
+      "aliases": [
+        "VGF2P8MULB"
+      ],
+      "prior": 0.0003
+    },
+    {
+      "canonical": "HADDPD",
+      "aliases": [
+        "VHADDPD"
+      ],
+      "prior": 0.0003
+    },
+    {
+      "canonical": "HADDPS",
+      "aliases": [
+        "VHADDPS"
+      ],
+      "prior": 0.0003
+    },
+    {
+      "canonical": "HSUBPD",
+      "aliases": [
+        "VHSUBPD"
+      ],
+      "prior": 0.0003
+    },
+    {
+      "canonical": "HSUBPS",
+      "aliases": [
+        "VHSUBPS"
+      ],
+      "prior": 0.0003
+    },
+    {
+      "canonical": "INSERTPS",
+      "aliases": [
+        "VINSERTPS"
+      ],
+      "prior": 0.0003
+    },
+    {
+      "canonical": "LDDQU",
+      "aliases": [
+        "VLDDQU"
+      ],
+      "prior": 0.0003
+    },
+    {
+      "canonical": "MASKMOVDQU",
+      "aliases": [
+        "VMASKMOVDQU"
+      ],
+      "prior": 0.0003
+    },
+    {
+      "canonical": "MAXPD",
+      "aliases": [
+        "VMAXPD"
+      ],
+      "prior": 0.0003
+    },
+    {
+      "canonical": "MAXPS",
+      "aliases": [
+        "VMAXPS"
+      ],
+      "prior": 0.0003
+    },
+    {
+      "canonical": "MAXSD",
+      "aliases": [
+        "VMAXSD"
+      ],
+      "prior": 0.0003
+    },
+    {
+      "canonical": "MAXSS",
+      "aliases": [
+        "VMAXSS"
+      ],
+      "prior": 0.0003
+    },
+    {
+      "canonical": "MINPD",
+      "aliases": [
+        "VMINPD"
+      ],
+      "prior": 0.0003
+    },
+    {
+      "canonical": "MINPS",
+      "aliases": [
+        "VMINPS"
+      ],
+      "prior": 0.0003
+    },
+    {
+      "canonical": "MINSD",
+      "aliases": [
+        "VMINSD"
+      ],
+      "prior": 0.0003
+    },
+    {
+      "canonical": "MINSS",
+      "aliases": [
+        "VMINSS"
+      ],
+      "prior": 0.0003
+    },
+    {
+      "canonical": "MOVAPD",
+      "aliases": [
+        "VMOVAPD"
+      ],
+      "prior": 0.0003
+    },
+    {
+      "canonical": "MOVAPS",
+      "aliases": [
+        "VMOVAPS"
+      ],
+      "prior": 0.0003
+    },
+    {
+      "canonical": "MOVD",
+      "aliases": [
+        "VMOVD"
+      ],
+      "prior": 0.0003
+    },
+    {
+      "canonical": "MOVDDUP",
+      "aliases": [
+        "VMOVDDUP"
+      ],
+      "prior": 0.0003
+    },
+    {
+      "canonical": "MOVDQA",
+      "aliases": [
+        "VMOVDQA"
+      ],
+      "prior": 0.0003
+    },
+    {
+      "canonical": "MOVDQU",
+      "aliases": [
+        "VMOVDQU"
+      ],
+      "prior": 0.0003
+    },
+    {
+      "canonical": "MOVHLPS",
+      "aliases": [
+        "VMOVHLPS"
+      ],
+      "prior": 0.0003
+    },
+    {
+      "canonical": "MOVHPD",
+      "aliases": [
+        "VMOVHPD"
+      ],
+      "prior": 0.0003
+    },
+    {
+      "canonical": "MOVHPS",
+      "aliases": [
+        "VMOVHPS"
+      ],
+      "prior": 0.0003
+    },
+    {
+      "canonical": "MOVLHPS",
+      "aliases": [
+        "VMOVLHPS"
+      ],
+      "prior": 0.0003
+    },
+    {
+      "canonical": "MOVLPD",
+      "aliases": [
+        "VMOVLPD"
+      ],
+      "prior": 0.0003
+    },
+    {
+      "canonical": "MOVLPS",
+      "aliases": [
+        "VMOVLPS"
+      ],
+      "prior": 0.0003
+    },
+    {
+      "canonical": "MOVMSKPD",
+      "aliases": [
+        "VMOVMSKPD"
+      ],
+      "prior": 0.0003
+    },
+    {
+      "canonical": "MOVMSKPS",
+      "aliases": [
+        "VMOVMSKPS"
+      ],
+      "prior": 0.0003
+    },
+    {
+      "canonical": "MOVNTDQ",
+      "aliases": [
+        "VMOVNTDQ"
+      ],
+      "prior": 0.0003
+    },
+    {
+      "canonical": "MOVNTDQA",
+      "aliases": [
+        "VMOVNTDQA"
+      ],
+      "prior": 0.0003
+    },
+    {
+      "canonical": "MOVNTPD",
+      "aliases": [
+        "VMOVNTPD"
+      ],
+      "prior": 0.0003
+    },
+    {
+      "canonical": "MOVNTPS",
+      "aliases": [
+        "VMOVNTPS"
+      ],
+      "prior": 0.0003
+    },
+    {
+      "canonical": "MOVQ",
+      "aliases": [
+        "VMOVQ"
+      ],
+      "prior": 0.0003
+    },
+    {
+      "canonical": "MOVSHDUP",
+      "aliases": [
+        "VMOVSHDUP"
+      ],
+      "prior": 0.0003
+    },
+    {
+      "canonical": "MOVSLDUP",
+      "aliases": [
+        "VMOVSLDUP"
+      ],
+      "prior": 0.0003
+    },
+    {
+      "canonical": "MOVSS",
+      "aliases": [
+        "VMOVSS"
+      ],
+      "prior": 0.0003
+    },
+    {
+      "canonical": "MOVUPD",
+      "aliases": [
+        "VMOVUPD"
+      ],
+      "prior": 0.0003
+    },
+    {
+      "canonical": "MOVUPS",
+      "aliases": [
+        "VMOVUPS"
+      ],
+      "prior": 0.0003
+    },
+    {
+      "canonical": "MPSADBW",
+      "aliases": [
+        "VMPSADBW"
+      ],
+      "prior": 0.0003
+    },
+    {
+      "canonical": "MULPD",
+      "aliases": [
+        "VMULPD"
+      ],
+      "prior": 0.0003
+    },
+    {
+      "canonical": "MULPS",
+      "aliases": [
+        "VMULPS"
+      ],
+      "prior": 0.0003
+    },
+    {
+      "canonical": "MULSD",
+      "aliases": [
+        "VMULSD"
+      ],
+      "prior": 0.0003
+    },
+    {
+      "canonical": "MULSS",
+      "aliases": [
+        "VMULSS"
+      ],
+      "prior": 0.0003
+    },
+    {
+      "canonical": "ORPD",
+      "aliases": [
+        "VORPD"
+      ],
+      "prior": 0.0003
+    },
+    {
+      "canonical": "ORPS",
+      "aliases": [
+        "VORPS"
+      ],
+      "prior": 0.0003
+    },
+    {
+      "canonical": "PABSB",
+      "aliases": [
+        "VPABSB"
+      ],
+      "prior": 0.0003
+    },
+    {
+      "canonical": "PABSD",
+      "aliases": [
+        "VPABSD"
+      ],
+      "prior": 0.0003
+    },
+    {
+      "canonical": "PABSW",
+      "aliases": [
+        "VPABSW"
+      ],
+      "prior": 0.0003
+    },
+    {
+      "canonical": "PACKSSDW",
+      "aliases": [
+        "VPACKSSDW"
+      ],
+      "prior": 0.0003
+    },
+    {
+      "canonical": "PACKSSWB",
+      "aliases": [
+        "VPACKSSWB"
+      ],
+      "prior": 0.0003
+    },
+    {
+      "canonical": "PACKUSDW",
+      "aliases": [
+        "VPACKUSDW"
+      ],
+      "prior": 0.0003
+    },
+    {
+      "canonical": "PACKUSWB",
+      "aliases": [
+        "VPACKUSWB"
+      ],
+      "prior": 0.0003
+    },
+    {
+      "canonical": "PADDB",
+      "aliases": [
+        "VPADDB"
+      ],
+      "prior": 0.0003
+    },
+    {
+      "canonical": "PADDD",
+      "aliases": [
+        "VPADDD"
+      ],
+      "prior": 0.0003
+    },
+    {
+      "canonical": "PADDQ",
+      "aliases": [
+        "VPADDQ"
+      ],
+      "prior": 0.0003
+    },
+    {
+      "canonical": "PADDSB",
+      "aliases": [
+        "VPADDSB"
+      ],
+      "prior": 0.0003
+    },
+    {
+      "canonical": "PADDSW",
+      "aliases": [
+        "VPADDSW"
+      ],
+      "prior": 0.0003
+    },
+    {
+      "canonical": "PADDUSB",
+      "aliases": [
+        "VPADDUSB"
+      ],
+      "prior": 0.0003
+    },
+    {
+      "canonical": "PADDUSW",
+      "aliases": [
+        "VPADDUSW"
+      ],
+      "prior": 0.0003
+    },
+    {
+      "canonical": "PADDW",
+      "aliases": [
+        "VPADDW"
+      ],
+      "prior": 0.0003
+    },
+    {
+      "canonical": "PALIGNR",
+      "aliases": [
+        "VPALIGNR"
+      ],
+      "prior": 0.0003
+    },
+    {
+      "canonical": "PAND",
+      "aliases": [
+        "VPAND"
+      ],
+      "prior": 0.0003
+    },
+    {
+      "canonical": "PANDN",
+      "aliases": [
+        "VPANDN"
+      ],
+      "prior": 0.0003
+    },
+    {
+      "canonical": "PAVGB",
+      "aliases": [
+        "VPAVGB"
+      ],
+      "prior": 0.0003
+    },
+    {
+      "canonical": "PAVGW",
+      "aliases": [
+        "VPAVGW"
+      ],
+      "prior": 0.0003
+    },
+    {
+      "canonical": "PBLENDVB",
+      "aliases": [
+        "VPBLENDVB"
+      ],
+      "prior": 0.0003
+    },
+    {
+      "canonical": "PBLENDW",
+      "aliases": [
+        "VPBLENDW"
+      ],
+      "prior": 0.0003
+    },
+    {
+      "canonical": "PCLMULQDQ",
+      "aliases": [
+        "VPCLMULQDQ"
+      ],
+      "prior": 0.0003
+    },
+    {
+      "canonical": "PCMPEQB",
+      "aliases": [
+        "VPCMPEQB"
+      ],
+      "prior": 0.0003
+    },
+    {
+      "canonical": "PCMPEQD",
+      "aliases": [
+        "VPCMPEQD"
+      ],
+      "prior": 0.0003
+    },
+    {
+      "canonical": "PCMPEQQ",
+      "aliases": [
+        "VPCMPEQQ"
+      ],
+      "prior": 0.0003
+    },
+    {
+      "canonical": "PCMPEQW",
+      "aliases": [
+        "VPCMPEQW"
+      ],
+      "prior": 0.0003
+    },
+    {
+      "canonical": "PCMPESTRI",
+      "aliases": [
+        "VPCMPESTRI"
+      ],
+      "prior": 0.0003
+    },
+    {
+      "canonical": "PCMPESTRM",
+      "aliases": [
+        "VPCMPESTRM"
+      ],
+      "prior": 0.0003
+    },
+    {
+      "canonical": "PCMPGTB",
+      "aliases": [
+        "VPCMPGTB"
+      ],
+      "prior": 0.0003
+    },
+    {
+      "canonical": "PCMPGTD",
+      "aliases": [
+        "VPCMPGTD"
+      ],
+      "prior": 0.0003
+    },
+    {
+      "canonical": "PCMPGTQ",
+      "aliases": [
+        "VPCMPGTQ"
+      ],
+      "prior": 0.0003
+    },
+    {
+      "canonical": "PCMPGTW",
+      "aliases": [
+        "VPCMPGTW"
+      ],
+      "prior": 0.0003
+    },
+    {
+      "canonical": "PCMPISTRI",
+      "aliases": [
+        "VPCMPISTRI"
+      ],
+      "prior": 0.0003
+    },
+    {
+      "canonical": "PCMPISTRM",
+      "aliases": [
+        "VPCMPISTRM"
+      ],
+      "prior": 0.0003
+    },
+    {
+      "canonical": "PEXTRB",
+      "aliases": [
+        "VPEXTRB"
+      ],
+      "prior": 0.0003
+    },
+    {
+      "canonical": "PEXTRD",
+      "aliases": [
+        "VPEXTRD"
+      ],
+      "prior": 0.0003
+    },
+    {
+      "canonical": "PEXTRQ",
+      "aliases": [
+        "VPEXTRQ"
+      ],
+      "prior": 0.0003
+    },
+    {
+      "canonical": "PEXTRW",
+      "aliases": [
+        "VPEXTRW"
+      ],
+      "prior": 0.0003
+    },
+    {
+      "canonical": "PHADDD",
+      "aliases": [
+        "VPHADDD"
+      ],
+      "prior": 0.0003
+    },
+    {
+      "canonical": "PHADDSW",
+      "aliases": [
+        "VPHADDSW"
+      ],
+      "prior": 0.0003
+    },
+    {
+      "canonical": "PHADDW",
+      "aliases": [
+        "VPHADDW"
+      ],
+      "prior": 0.0003
+    },
+    {
+      "canonical": "PHMINPOSUW",
+      "aliases": [
+        "VPHMINPOSUW"
+      ],
+      "prior": 0.0003
+    },
+    {
+      "canonical": "PHSUBD",
+      "aliases": [
+        "VPHSUBD"
+      ],
+      "prior": 0.0003
+    },
+    {
+      "canonical": "PHSUBSW",
+      "aliases": [
+        "VPHSUBSW"
+      ],
+      "prior": 0.0003
+    },
+    {
+      "canonical": "PHSUBW",
+      "aliases": [
+        "VPHSUBW"
+      ],
+      "prior": 0.0003
+    },
+    {
+      "canonical": "PINSRB",
+      "aliases": [
+        "VPINSRB"
+      ],
+      "prior": 0.0003
+    },
+    {
+      "canonical": "PINSRD",
+      "aliases": [
+        "VPINSRD"
+      ],
+      "prior": 0.0003
+    },
+    {
+      "canonical": "PINSRQ",
+      "aliases": [
+        "VPINSRQ"
+      ],
+      "prior": 0.0003
+    },
+    {
+      "canonical": "PINSRW",
+      "aliases": [
+        "VPINSRW"
+      ],
+      "prior": 0.0003
+    },
+    {
+      "canonical": "PMADDUBSW",
+      "aliases": [
+        "VPMADDUBSW"
+      ],
+      "prior": 0.0003
+    },
+    {
+      "canonical": "PMADDWD",
+      "aliases": [
+        "VPMADDWD"
+      ],
+      "prior": 0.0003
+    },
+    {
+      "canonical": "PMAXSB",
+      "aliases": [
+        "VPMAXSB"
+      ],
+      "prior": 0.0003
+    },
+    {
+      "canonical": "PMAXSD",
+      "aliases": [
+        "VPMAXSD"
+      ],
+      "prior": 0.0003
+    },
+    {
+      "canonical": "PMAXSW",
+      "aliases": [
+        "VPMAXSW"
+      ],
+      "prior": 0.0003
+    },
+    {
+      "canonical": "PMAXUB",
+      "aliases": [
+        "VPMAXUB"
+      ],
+      "prior": 0.0003
+    },
+    {
+      "canonical": "PMAXUD",
+      "aliases": [
+        "VPMAXUD"
+      ],
+      "prior": 0.0003
+    },
+    {
+      "canonical": "PMAXUW",
+      "aliases": [
+        "VPMAXUW"
+      ],
+      "prior": 0.0003
+    },
+    {
+      "canonical": "PMINSB",
+      "aliases": [
+        "VPMINSB"
+      ],
+      "prior": 0.0003
+    },
+    {
+      "canonical": "PMINSD",
+      "aliases": [
+        "VPMINSD"
+      ],
+      "prior": 0.0003
+    },
+    {
+      "canonical": "PMINSW",
+      "aliases": [
+        "VPMINSW"
+      ],
+      "prior": 0.0003
+    },
+    {
+      "canonical": "PMINUB",
+      "aliases": [
+        "VPMINUB"
+      ],
+      "prior": 0.0003
+    },
+    {
+      "canonical": "PMINUD",
+      "aliases": [
+        "VPMINUD"
+      ],
+      "prior": 0.0003
+    },
+    {
+      "canonical": "PMINUW",
+      "aliases": [
+        "VPMINUW"
+      ],
+      "prior": 0.0003
+    },
+    {
+      "canonical": "PMOVMSKB",
+      "aliases": [
+        "VPMOVMSKB"
+      ],
+      "prior": 0.0003
+    },
+    {
+      "canonical": "PMOVSXBD",
+      "aliases": [
+        "VPMOVSXBD"
+      ],
+      "prior": 0.0003
+    },
+    {
+      "canonical": "PMOVSXBQ",
+      "aliases": [
+        "VPMOVSXBQ"
+      ],
+      "prior": 0.0003
+    },
+    {
+      "canonical": "PMOVSXBW",
+      "aliases": [
+        "VPMOVSXBW"
+      ],
+      "prior": 0.0003
+    },
+    {
+      "canonical": "PMOVSXDQ",
+      "aliases": [
+        "VPMOVSXDQ"
+      ],
+      "prior": 0.0003
+    },
+    {
+      "canonical": "PMOVSXWD",
+      "aliases": [
+        "VPMOVSXWD"
+      ],
+      "prior": 0.0003
+    },
+    {
+      "canonical": "PMOVSXWQ",
+      "aliases": [
+        "VPMOVSXWQ"
+      ],
+      "prior": 0.0003
+    },
+    {
+      "canonical": "PMOVZXBD",
+      "aliases": [
+        "VPMOVZXBD"
+      ],
+      "prior": 0.0003
+    },
+    {
+      "canonical": "PMOVZXBQ",
+      "aliases": [
+        "VPMOVZXBQ"
+      ],
+      "prior": 0.0003
+    },
+    {
+      "canonical": "PMOVZXBW",
+      "aliases": [
+        "VPMOVZXBW"
+      ],
+      "prior": 0.0003
+    },
+    {
+      "canonical": "PMOVZXDQ",
+      "aliases": [
+        "VPMOVZXDQ"
+      ],
+      "prior": 0.0003
+    },
+    {
+      "canonical": "PMOVZXWD",
+      "aliases": [
+        "VPMOVZXWD"
+      ],
+      "prior": 0.0003
+    },
+    {
+      "canonical": "PMOVZXWQ",
+      "aliases": [
+        "VPMOVZXWQ"
+      ],
+      "prior": 0.0003
+    },
+    {
+      "canonical": "PMULDQ",
+      "aliases": [
+        "VPMULDQ"
+      ],
+      "prior": 0.0003
+    },
+    {
+      "canonical": "PMULHRSW",
+      "aliases": [
+        "VPMULHRSW"
+      ],
+      "prior": 0.0003
+    },
+    {
+      "canonical": "PMULHUW",
+      "aliases": [
+        "VPMULHUW"
+      ],
+      "prior": 0.0003
+    },
+    {
+      "canonical": "PMULHW",
+      "aliases": [
+        "VPMULHW"
+      ],
+      "prior": 0.0003
+    },
+    {
+      "canonical": "PMULLD",
+      "aliases": [
+        "VPMULLD"
+      ],
+      "prior": 0.0003
+    },
+    {
+      "canonical": "PMULLW",
+      "aliases": [
+        "VPMULLW"
+      ],
+      "prior": 0.0003
+    },
+    {
+      "canonical": "PMULUDQ",
+      "aliases": [
+        "VPMULUDQ"
+      ],
+      "prior": 0.0003
+    },
+    {
+      "canonical": "POR",
+      "aliases": [
+        "VPOR"
+      ],
+      "prior": 0.0003
+    },
+    {
+      "canonical": "PSADBW",
+      "aliases": [
+        "VPSADBW"
+      ],
+      "prior": 0.0003
+    },
+    {
+      "canonical": "PSHUFB",
+      "aliases": [
+        "VPSHUFB"
+      ],
+      "prior": 0.0003
+    },
+    {
+      "canonical": "PSHUFD",
+      "aliases": [
+        "VPSHUFD"
+      ],
+      "prior": 0.0003
+    },
+    {
+      "canonical": "PSHUFHW",
+      "aliases": [
+        "VPSHUFHW"
+      ],
+      "prior": 0.0003
+    },
+    {
+      "canonical": "PSHUFLW",
+      "aliases": [
+        "VPSHUFLW"
+      ],
+      "prior": 0.0003
+    },
+    {
+      "canonical": "PSIGNB",
+      "aliases": [
+        "VPSIGNB"
+      ],
+      "prior": 0.0003
+    },
+    {
+      "canonical": "PSIGND",
+      "aliases": [
+        "VPSIGND"
+      ],
+      "prior": 0.0003
+    },
+    {
+      "canonical": "PSIGNW",
+      "aliases": [
+        "VPSIGNW"
+      ],
+      "prior": 0.0003
+    },
+    {
+      "canonical": "PSLLD",
+      "aliases": [
+        "VPSLLD"
+      ],
+      "prior": 0.0003
+    },
+    {
+      "canonical": "PSLLDQ",
+      "aliases": [
+        "VPSLLDQ"
+      ],
+      "prior": 0.0003
+    },
+    {
+      "canonical": "PSLLQ",
+      "aliases": [
+        "VPSLLQ"
+      ],
+      "prior": 0.0003
+    },
+    {
+      "canonical": "PSLLW",
+      "aliases": [
+        "VPSLLW"
+      ],
+      "prior": 0.0003
+    },
+    {
+      "canonical": "PSRAD",
+      "aliases": [
+        "VPSRAD"
+      ],
+      "prior": 0.0003
+    },
+    {
+      "canonical": "PSRAW",
+      "aliases": [
+        "VPSRAW"
+      ],
+      "prior": 0.0003
+    },
+    {
+      "canonical": "PSRLD",
+      "aliases": [
+        "VPSRLD"
+      ],
+      "prior": 0.0003
+    },
+    {
+      "canonical": "PSRLDQ",
+      "aliases": [
+        "VPSRLDQ"
+      ],
+      "prior": 0.0003
+    },
+    {
+      "canonical": "PSRLQ",
+      "aliases": [
+        "VPSRLQ"
+      ],
+      "prior": 0.0003
+    },
+    {
+      "canonical": "PSRLW",
+      "aliases": [
+        "VPSRLW"
+      ],
+      "prior": 0.0003
+    },
+    {
+      "canonical": "PSUBB",
+      "aliases": [
+        "VPSUBB"
+      ],
+      "prior": 0.0003
+    },
+    {
+      "canonical": "PSUBD",
+      "aliases": [
+        "VPSUBD"
+      ],
+      "prior": 0.0003
+    },
+    {
+      "canonical": "PSUBQ",
+      "aliases": [
+        "VPSUBQ"
+      ],
+      "prior": 0.0003
+    },
+    {
+      "canonical": "PSUBSB",
+      "aliases": [
+        "VPSUBSB"
+      ],
+      "prior": 0.0003
+    },
+    {
+      "canonical": "PSUBSW",
+      "aliases": [
+        "VPSUBSW"
+      ],
+      "prior": 0.0003
+    },
+    {
+      "canonical": "PSUBUSB",
+      "aliases": [
+        "VPSUBUSB"
+      ],
+      "prior": 0.0003
+    },
+    {
+      "canonical": "PSUBUSW",
+      "aliases": [
+        "VPSUBUSW"
+      ],
+      "prior": 0.0003
+    },
+    {
+      "canonical": "PSUBW",
+      "aliases": [
+        "VPSUBW"
+      ],
+      "prior": 0.0003
+    },
+    {
+      "canonical": "PTEST",
+      "aliases": [
+        "VPTEST"
+      ],
+      "prior": 0.0003
+    },
+    {
+      "canonical": "PUNPCKHBW",
+      "aliases": [
+        "VPUNPCKHBW"
+      ],
+      "prior": 0.0003
+    },
+    {
+      "canonical": "PUNPCKHDQ",
+      "aliases": [
+        "VPUNPCKHDQ"
+      ],
+      "prior": 0.0003
+    },
+    {
+      "canonical": "PUNPCKHQDQ",
+      "aliases": [
+        "VPUNPCKHQDQ"
+      ],
+      "prior": 0.0003
+    },
+    {
+      "canonical": "PUNPCKHWD",
+      "aliases": [
+        "VPUNPCKHWD"
+      ],
+      "prior": 0.0003
+    },
+    {
+      "canonical": "PUNPCKLBW",
+      "aliases": [
+        "VPUNPCKLBW"
+      ],
+      "prior": 0.0003
+    },
+    {
+      "canonical": "PUNPCKLDQ",
+      "aliases": [
+        "VPUNPCKLDQ"
+      ],
+      "prior": 0.0003
+    },
+    {
+      "canonical": "PUNPCKLQDQ",
+      "aliases": [
+        "VPUNPCKLQDQ"
+      ],
+      "prior": 0.0003
+    },
+    {
+      "canonical": "PUNPCKLWD",
+      "aliases": [
+        "VPUNPCKLWD"
+      ],
+      "prior": 0.0003
+    },
+    {
+      "canonical": "PXOR",
+      "aliases": [
+        "VPXOR"
+      ],
+      "prior": 0.0003
+    },
+    {
+      "canonical": "RCPPS",
+      "aliases": [
+        "VRCPPS"
+      ],
+      "prior": 0.0003
+    },
+    {
+      "canonical": "RCPSS",
+      "aliases": [
+        "VRCPSS"
+      ],
+      "prior": 0.0003
+    },
+    {
+      "canonical": "ROUNDPD",
+      "aliases": [
+        "VROUNDPD"
+      ],
+      "prior": 0.0003
+    },
+    {
+      "canonical": "ROUNDPS",
+      "aliases": [
+        "VROUNDPS"
+      ],
+      "prior": 0.0003
+    },
+    {
+      "canonical": "ROUNDSD",
+      "aliases": [
+        "VROUNDSD"
+      ],
+      "prior": 0.0003
+    },
+    {
+      "canonical": "ROUNDSS",
+      "aliases": [
+        "VROUNDSS"
+      ],
+      "prior": 0.0003
+    },
+    {
+      "canonical": "RSQRTPS",
+      "aliases": [
+        "VRSQRTPS"
+      ],
+      "prior": 0.0003
+    },
+    {
+      "canonical": "RSQRTSS",
+      "aliases": [
+        "VRSQRTSS"
+      ],
+      "prior": 0.0003
+    },
+    {
+      "canonical": "SHUFPD",
+      "aliases": [
+        "VSHUFPD"
+      ],
+      "prior": 0.0003
+    },
+    {
+      "canonical": "SHUFPS",
+      "aliases": [
+        "VSHUFPS"
+      ],
+      "prior": 0.0003
+    },
+    {
+      "canonical": "SQRTPD",
+      "aliases": [
+        "VSQRTPD"
+      ],
+      "prior": 0.0003
+    },
+    {
+      "canonical": "SQRTPS",
+      "aliases": [
+        "VSQRTPS"
+      ],
+      "prior": 0.0003
+    },
+    {
+      "canonical": "SQRTSD",
+      "aliases": [
+        "VSQRTSD"
+      ],
+      "prior": 0.0003
+    },
+    {
+      "canonical": "SQRTSS",
+      "aliases": [
+        "VSQRTSS"
+      ],
+      "prior": 0.0003
+    },
+    {
+      "canonical": "SUBPD",
+      "aliases": [
+        "VSUBPD"
+      ],
+      "prior": 0.0003
+    },
+    {
+      "canonical": "SUBPS",
+      "aliases": [
+        "VSUBPS"
+      ],
+      "prior": 0.0003
+    },
+    {
+      "canonical": "SUBSD",
+      "aliases": [
+        "VSUBSD"
+      ],
+      "prior": 0.0003
+    },
+    {
+      "canonical": "SUBSS",
+      "aliases": [
+        "VSUBSS"
+      ],
+      "prior": 0.0003
+    },
+    {
+      "canonical": "UCOMISD",
+      "aliases": [
+        "VUCOMISD"
+      ],
+      "prior": 0.0003
+    },
+    {
+      "canonical": "UCOMISS",
+      "aliases": [
+        "VUCOMISS"
+      ],
+      "prior": 0.0003
+    },
+    {
+      "canonical": "UNPCKHPD",
+      "aliases": [
+        "VUNPCKHPD"
+      ],
+      "prior": 0.0003
+    },
+    {
+      "canonical": "UNPCKHPS",
+      "aliases": [
+        "VUNPCKHPS"
+      ],
+      "prior": 0.0003
+    },
+    {
+      "canonical": "UNPCKLPD",
+      "aliases": [
+        "VUNPCKLPD"
+      ],
+      "prior": 0.0003
+    },
+    {
+      "canonical": "UNPCKLPS",
+      "aliases": [
+        "VUNPCKLPS"
+      ],
+      "prior": 0.0003
+    },
+    {
+      "canonical": "XORPD",
+      "aliases": [
+        "VXORPD"
+      ],
+      "prior": 0.0003
+    },
+    {
+      "canonical": "XORPS",
+      "aliases": [
+        "VXORPS"
+      ],
+      "prior": 0.0003
+    },
+    {
+      "canonical": "VFMADD231PD",
+      "aliases": [
+        "VFMADD132PD",
+        "VFMADD213PD",
+        "VFMADD"
+      ],
+      "prior": 0.0003
+    },
+    {
+      "canonical": "VFMADD231PS",
+      "aliases": [
+        "VFMADD132PS",
+        "VFMADD213PS"
+      ],
+      "prior": 0.0003
+    },
+    {
+      "canonical": "VFMADD231SD",
+      "aliases": [
+        "VFMADD132SD",
+        "VFMADD213SD"
+      ],
+      "prior": 0.0003
+    },
+    {
+      "canonical": "VFMADD231SS",
+      "aliases": [
+        "VFMADD132SS",
+        "VFMADD213SS"
+      ],
+      "prior": 0.0003
+    },
+    {
+      "canonical": "VFMSUB231PD",
+      "aliases": [
+        "VFMSUB132PD",
+        "VFMSUB213PD",
+        "VFMSUB"
+      ],
+      "prior": 0.0003
+    },
+    {
+      "canonical": "VFMSUB231PS",
+      "aliases": [
+        "VFMSUB132PS",
+        "VFMSUB213PS"
+      ],
+      "prior": 0.0003
+    },
+    {
+      "canonical": "VFMSUB231SD",
+      "aliases": [
+        "VFMSUB132SD",
+        "VFMSUB213SD"
+      ],
+      "prior": 0.0003
+    },
+    {
+      "canonical": "VFMSUB231SS",
+      "aliases": [
+        "VFMSUB132SS",
+        "VFMSUB213SS"
+      ],
+      "prior": 0.0003
+    },
+    {
+      "canonical": "VFNMADD231PD",
+      "aliases": [
+        "VFNMADD132PD",
+        "VFNMADD213PD",
+        "VFNMADD"
+      ],
+      "prior": 0.0003
+    },
+    {
+      "canonical": "VFNMADD231PS",
+      "aliases": [
+        "VFNMADD132PS",
+        "VFNMADD213PS"
+      ],
+      "prior": 0.0003
+    },
+    {
+      "canonical": "VFNMADD231SD",
+      "aliases": [
+        "VFNMADD132SD",
+        "VFNMADD213SD"
+      ],
+      "prior": 0.0003
+    },
+    {
+      "canonical": "VFNMADD231SS",
+      "aliases": [
+        "VFNMADD132SS",
+        "VFNMADD213SS"
+      ],
+      "prior": 0.0003
+    },
+    {
+      "canonical": "VFNMSUB231PD",
+      "aliases": [
+        "VFNMSUB132PD",
+        "VFNMSUB213PD",
+        "VFNMSUB"
+      ],
+      "prior": 0.0003
+    },
+    {
+      "canonical": "VFNMSUB231PS",
+      "aliases": [
+        "VFNMSUB132PS",
+        "VFNMSUB213PS"
+      ],
+      "prior": 0.0003
+    },
+    {
+      "canonical": "VFNMSUB231SD",
+      "aliases": [
+        "VFNMSUB132SD",
+        "VFNMSUB213SD"
+      ],
+      "prior": 0.0003
+    },
+    {
+      "canonical": "VFNMSUB231SS",
+      "aliases": [
+        "VFNMSUB132SS",
+        "VFNMSUB213SS"
+      ],
+      "prior": 0.0003
+    },
+    {
+      "canonical": "VFMADDSUB231PD",
+      "aliases": [
+        "VFMADDSUB132PD",
+        "VFMADDSUB213PD",
+        "VFMADDSUB"
+      ],
+      "prior": 0.0003
+    },
+    {
+      "canonical": "VFMADDSUB231PS",
+      "aliases": [
+        "VFMADDSUB132PS",
+        "VFMADDSUB213PS"
+      ],
+      "prior": 0.0003
+    },
+    {
+      "canonical": "VFMSUBADD231PD",
+      "aliases": [
+        "VFMSUBADD132PD",
+        "VFMSUBADD213PD",
+        "VFMSUBADD"
+      ],
+      "prior": 0.0003
+    },
+    {
+      "canonical": "VFMSUBADD231PS",
+      "aliases": [
+        "VFMSUBADD132PS",
+        "VFMSUBADD213PS"
+      ],
+      "prior": 0.0003
     }
   ],
-  "pearl": "SIGWINCH",
+  "pearl": "PCLMULQDQ",
   "sources": [
-    "POSIX signal.h",
-    "man 7 signal"
+    "Intel 64 and IA-32 Architectures Software Developer Manual",
+    "AMD64 Architecture Programmer Manual"
   ],
-  "funFact": "SIGKILL and SIGSTOP are the two signals a process can neither catch nor ignore."
+  "funFact": "The one-byte NOP, 0x90, began as the encoding of XCHG AX, AX."
 }

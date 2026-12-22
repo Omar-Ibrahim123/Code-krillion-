@@ -1,0 +1,953 @@
+{
+  "id": "swe-0114",
+  "text": "Name a version control system",
+  "category": "tools",
+  "difficulty": "medium",
+  "answerKind": "version-control-system",
+  "validationRules": "Software whose job is tracking and storing revisions of files or source code, open or proprietary, current or historical, including data and large-file versioning tools and Git-compatible systems. Hosting sites built on a version control system (GitHub, GitLab, Bitbucket) are accepted because players commonly name them, though they are strictly hosts. GUI clients do not count.",
+  "forbidden": [
+    "vcs",
+    "version control",
+    "version control system",
+    "source control",
+    "scm",
+    "repo",
+    "repository"
+  ],
+  "seedAnswers": [
+    {
+      "canonical": "Git",
+      "aliases": [
+        "git scm"
+      ],
+      "prior": 0.2976
+    },
+    {
+      "canonical": "Subversion",
+      "aliases": [
+        "svn",
+        "apache subversion",
+        "tortoisesvn"
+      ],
+      "prior": 0.1533
+    },
+    {
+      "canonical": "Mercurial",
+      "aliases": [
+        "hg",
+        "mercurial scm",
+        "tortoisehg"
+      ],
+      "prior": 0.1083
+    },
+    {
+      "canonical": "Perforce",
+      "aliases": [
+        "helix core",
+        "perforce helix core",
+        "p4",
+        "perforce helix",
+        "p4v",
+        "p4 one"
+      ],
+      "prior": 0.0541
+    },
+    {
+      "canonical": "CVS",
+      "aliases": [
+        "concurrent versions system",
+        "concurrent version system",
+        "concurrent versioning system"
+      ],
+      "prior": 0.0451
+    },
+    {
+      "canonical": "GitHub",
+      "aliases": [],
+      "prior": 0.027
+    },
+    {
+      "canonical": "GitLab",
+      "aliases": [],
+      "prior": 0.0109
+    },
+    {
+      "canonical": "Bitbucket",
+      "aliases": [
+        "atlassian stash"
+      ],
+      "prior": 0.0072
+    },
+    {
+      "canonical": "Team Foundation Version Control",
+      "aliases": [
+        "tfs",
+        "tfvc",
+        "team foundation server",
+        "azure devops",
+        "azure devops server",
+        "vsts",
+        "visual studio team services",
+        "azure repos",
+        "microsoft tfs"
+      ],
+      "prior": 0.018
+    },
+    {
+      "canonical": "Fossil",
+      "aliases": [
+        "fossil scm"
+      ],
+      "prior": 0.018
+    },
+    {
+      "canonical": "Bazaar",
+      "aliases": [
+        "bzr",
+        "gnu bazaar",
+        "bazaar-ng"
+      ],
+      "prior": 0.0135
+    },
+    {
+      "canonical": "Darcs",
+      "aliases": [],
+      "prior": 0.009
+    },
+    {
+      "canonical": "Jujutsu",
+      "aliases": [
+        "jj",
+        "jj vcs",
+        "jujitsu",
+        "jujutsu vcs"
+      ],
+      "prior": 0.0109
+    },
+    {
+      "canonical": "BitKeeper",
+      "aliases": [
+        "bk"
+      ],
+      "prior": 0.009
+    },
+    {
+      "canonical": "RCS",
+      "aliases": [
+        "revision control system"
+      ],
+      "prior": 0.009
+    },
+    {
+      "canonical": "SCCS",
+      "aliases": [
+        "source code control system"
+      ],
+      "prior": 0.0054
+    },
+    {
+      "canonical": "Visual SourceSafe",
+      "aliases": [
+        "vss",
+        "sourcesafe",
+        "microsoft visual sourcesafe"
+      ],
+      "prior": 0.0063
+    },
+    {
+      "canonical": "Pijul",
+      "aliases": [],
+      "prior": 0.0054
+    },
+    {
+      "canonical": "ClearCase",
+      "aliases": [
+        "ibm clearcase",
+        "rational clearcase",
+        "ibm rational clearcase",
+        "devops code clearcase"
+      ],
+      "prior": 0.0054
+    },
+    {
+      "canonical": "Plastic SCM",
+      "aliases": [
+        "plastic",
+        "unity version control",
+        "uvcs",
+        "unity vcs",
+        "unity devops version control"
+      ],
+      "prior": 0.0054
+    },
+    {
+      "canonical": "Monotone",
+      "aliases": [
+        "mtn"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "GNU arch",
+      "aliases": [
+        "arch",
+        "tla",
+        "gnu arch tla",
+        "tom lord's arch",
+        "larch"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "ArX",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Breezy",
+      "aliases": [
+        "brz"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Sapling",
+      "aliases": [
+        "sapling scm",
+        "facebook sapling",
+        "eden",
+        "edenscm"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Piper",
+      "aliases": [
+        "google piper",
+        "google3"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "CitC",
+      "aliases": [
+        "clients in the cloud"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Game of Trees",
+      "aliases": [
+        "got"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Grace",
+      "aliases": [
+        "grace vcs"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Diversion",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Oxen",
+      "aliases": [
+        "oxen.ai"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "DVC",
+      "aliases": [
+        "data version control",
+        "dvc.org"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Git LFS",
+      "aliases": [
+        "git large file storage",
+        "lfs"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "git-annex",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "lakeFS",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Dolt",
+      "aliases": [
+        "dolthub"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "XetHub",
+      "aliases": [
+        "xet"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Pachyderm",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "DataLad",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Quilt",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Nessie",
+      "aliases": [
+        "project nessie"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "TerminusDB",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Codeville",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "SVK",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "CVSNT",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "OpenCVS",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Vesta",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Aegis",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "CSSC",
+      "aliases": [
+        "gnu cssc"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "PRCS",
+      "aliases": [
+        "project revision control system"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "DCVS",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Superversion",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Veracity",
+      "aliases": [
+        "sourcegear veracity"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "SourceGear Vault",
+      "aliases": [
+        "vault",
+        "vault standard"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "AccuRev",
+      "aliases": [
+        "micro focus accurev",
+        "opentext accurev"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "StarTeam",
+      "aliases": [
+        "borland starteam",
+        "micro focus starteam"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Rational Team Concert",
+      "aliases": [
+        "rtc",
+        "ibm rtc",
+        "engineering workflow management",
+        "ibm engineering workflow management",
+        "ibm jazz",
+        "jazz scm",
+        "ewm"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Rational Synergy",
+      "aliases": [
+        "synergy",
+        "telelogic synergy",
+        "continuus",
+        "cm synergy",
+        "ibm synergy"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "PVCS",
+      "aliases": [
+        "polytron version control system",
+        "serena pvcs",
+        "merant pvcs",
+        "pvcs version manager"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Dimensions CM",
+      "aliases": [
+        "serena dimensions",
+        "serena dimensions cm",
+        "pvcs dimensions"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "ChangeMan ZMF",
+      "aliases": [
+        "changeman",
+        "changeman ds",
+        "serena changeman"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Surround SCM",
+      "aliases": [
+        "helix surround",
+        "seapine surround scm",
+        "surround"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "PTC Integrity",
+      "aliases": [
+        "mks integrity",
+        "windchill rv&s",
+        "mks",
+        "mks source integrity",
+        "integrity",
+        "source integrity"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "CA Harvest",
+      "aliases": [
+        "harvest",
+        "ca harvest scm",
+        "ca harvest software change manager",
+        "allfusion harvest",
+        "ccc/harvest",
+        "harvest scm"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Endevor",
+      "aliases": [
+        "ca endevor",
+        "broadcom endevor",
+        "endevor scm"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Panvalet",
+      "aliases": [
+        "ca panvalet"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Librarian",
+      "aliases": [
+        "ca librarian"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "ISPW",
+      "aliases": [
+        "compuware ispw",
+        "bmc ispw",
+        "code pipeline"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "IBM SCLM",
+      "aliases": [
+        "sclm",
+        "software configuration and library manager"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "UPDATE",
+      "aliases": [
+        "cdc update",
+        "ibm iebupdte",
+        "iebupdte",
+        "cdc 6600 update"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "DEC CMS",
+      "aliases": [
+        "vax cms",
+        "vms cms",
+        "code management system",
+        "dec code management system",
+        "dec cms vms"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Sun TeamWare",
+      "aliases": [
+        "teamware",
+        "sun workshop teamware",
+        "codemgr"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "NSE",
+      "aliases": [
+        "sun nse",
+        "network software environment",
+        "sun network software environment"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "QVCS",
+      "aliases": [
+        "qvcs enterprise"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Source Depot",
+      "aliases": [
+        "microsoft source depot"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "SLM",
+      "aliases": [
+        "microsoft slm",
+        "slime",
+        "source library manager"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "GVFS",
+      "aliases": [
+        "vfs for git",
+        "scalar",
+        "git virtual file system",
+        "virtual file system for git"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Microsoft Delta",
+      "aliases": [
+        "microsoft delta source control"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "IC Manage",
+      "aliases": [
+        "ic manage gdp"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Cliosoft SOS",
+      "aliases": [
+        "sos",
+        "cliosoft",
+        "keysight sos"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "DesignSync",
+      "aliases": [
+        "synchronicity",
+        "dassault designsync"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Alienbrain",
+      "aliases": [
+        "nxn alienbrain"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Anchorpoint",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Code Co-op",
+      "aliases": [
+        "reliable software code co-op"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "CS-RCS",
+      "aliases": [
+        "component software rcs"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "JediVCS",
+      "aliases": [
+        "freevcs"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "TLIB",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "SourceJammer",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Stellation",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "OpenCM",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "LibreSource",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Razor",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "CMVC",
+      "aliases": [
+        "ibm cmvc",
+        "configuration management version control"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Quma VCS",
+      "aliases": [
+        "quma"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "SourceAnywhere",
+      "aliases": [
+        "dynamsoft sourceanywhere",
+        "dynamsoft sourceanywhere for vss"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "SourceHaven",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Domain Software Engineering Environment",
+      "aliases": [
+        "dsee",
+        "apollo dsee"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Store",
+      "aliases": [
+        "smalltalk store",
+        "visualworks store",
+        "cincom store"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "ENVY",
+      "aliases": [
+        "envy developer",
+        "envy manager"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Monticello",
+      "aliases": [
+        "monticello smalltalk",
+        "pharo monticello"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Gitless",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Dat",
+      "aliases": [
+        "dat project",
+        "dat protocol"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Radicle",
+      "aliases": [
+        "radicle heartwood"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Noms",
+      "aliases": [
+        "attic noms"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Irmin",
+      "aliases": [
+        "mirage irmin"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "CodeCommit",
+      "aliases": [
+        "aws codecommit",
+        "amazon codecommit"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Google Cloud Source Repositories",
+      "aliases": [
+        "cloud source repositories",
+        "google cloud source"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "SourceForge",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Gitea",
+      "aliases": [
+        "git tea"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Forgejo",
+      "aliases": [
+        "codeberg"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Gogs",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "SourceHut",
+      "aliases": [
+        "sr.ht",
+        "sourcehut hg"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Launchpad",
+      "aliases": [
+        "canonical launchpad"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Gerrit",
+      "aliases": [
+        "gerrit code review"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Phabricator",
+      "aliases": [
+        "phorge"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Google Code",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Gitee",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "RhodeCode",
+      "aliases": [
+        "kallithea"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Savannah",
+      "aliases": [
+        "gnu savannah"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Assembla",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Beanstalk",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Gitolite",
+      "aliases": [
+        "gitosis"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "CodePlex",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Helix4Git",
+      "aliases": [
+        "helix teamhub",
+        "perforce helix teamhub"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "VMS file versioning",
+      "aliases": [
+        "openvms",
+        "files-11",
+        "vms"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "JGit",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Gitoxide",
+      "aliases": [
+        "gix"
+      ],
+      "prior": 0.0005
+    }
+  ],
+  "pearl": "BitKeeper",
+  "sources": [
+    "Wikipedia: List of version-control software",
+    "Wikipedia: Comparison of version-control software"
+  ],
+  "funFact": "Linus Torvalds started Git in April 2005 after the free BitKeeper licence for Linux kernel developers was withdrawn."
+}

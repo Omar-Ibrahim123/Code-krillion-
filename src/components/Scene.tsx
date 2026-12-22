@@ -1,14 +1,10 @@
-"use client";
+import { World, type WorldProps } from "@/src/world/World";
 
-import { FishSchool, OceanBackground } from "@/src/theme";
-import { zoneForDepth } from "@/src/engine/rarity";
-
-/** Ocean + fish behind every screen. Depth drives the light and the species. */
-export function Scene({ depthM, scatterKey, children }: { depthM: number; scatterKey?: number; children: React.ReactNode }) {
+/** Every page sits on the same painted world, parked at some depth. */
+export function Scene({ children, ...world }: WorldProps & { children: React.ReactNode }) {
   return (
     <>
-      <OceanBackground depthM={depthM} />
-      <FishSchool zone={zoneForDepth(depthM)} scatterKey={scatterKey} />
+      <World {...world} />
       <div className="relative z-10 flex min-h-dvh flex-col">{children}</div>
     </>
   );

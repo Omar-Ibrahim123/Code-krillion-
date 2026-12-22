@@ -1,0 +1,1891 @@
+{
+  "id": "swe-0038",
+  "text": "Name a machine learning library or framework",
+  "category": "data-ai",
+  "difficulty": "easy",
+  "answerKind": "ml-library",
+  "validationRules": "A software library, framework or toolkit used to build, train, serve, track or evaluate machine learning models, including core numeric packages (NumPy, pandas) and LLM frameworks. Model names and programming languages do not count.",
+  "forbidden": [
+    "library",
+    "framework",
+    "machine learning",
+    "ml",
+    "ai",
+    "python",
+    "deep learning"
+  ],
+  "seedAnswers": [
+    {
+      "canonical": "PyTorch",
+      "aliases": [
+        "torch"
+      ],
+      "prior": 0.2322
+    },
+    {
+      "canonical": "TensorFlow",
+      "aliases": [
+        "tf",
+        "tensorflow 2"
+      ],
+      "prior": 0.2137
+    },
+    {
+      "canonical": "scikit-learn",
+      "aliases": [
+        "sklearn",
+        "scikit"
+      ],
+      "prior": 0.1115
+    },
+    {
+      "canonical": "Keras",
+      "aliases": [
+        "tf keras",
+        "keras 3"
+      ],
+      "prior": 0.0557
+    },
+    {
+      "canonical": "NumPy",
+      "aliases": [
+        "np"
+      ],
+      "prior": 0.0186
+    },
+    {
+      "canonical": "pandas",
+      "aliases": [
+        "pd"
+      ],
+      "prior": 0.0139
+    },
+    {
+      "canonical": "Hugging Face Transformers",
+      "aliases": [
+        "hugging face",
+        "transformers",
+        "hf"
+      ],
+      "prior": 0.0279
+    },
+    {
+      "canonical": "JAX",
+      "aliases": [
+        "google jax"
+      ],
+      "prior": 0.0186
+    },
+    {
+      "canonical": "XGBoost",
+      "aliases": [
+        "xgb",
+        "extreme gradient boosting"
+      ],
+      "prior": 0.0186
+    },
+    {
+      "canonical": "LangChain",
+      "aliases": [],
+      "prior": 0.0056
+    },
+    {
+      "canonical": "OpenCV",
+      "aliases": [
+        "cv2",
+        "opencv python"
+      ],
+      "prior": 0.0056
+    },
+    {
+      "canonical": "LightGBM",
+      "aliases": [
+        "lgbm"
+      ],
+      "prior": 0.0037
+    },
+    {
+      "canonical": "CatBoost",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "SciPy",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Matplotlib",
+      "aliases": [
+        "pyplot"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "TensorFlow Lite",
+      "aliases": [
+        "tflite",
+        "litert"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "TensorFlow.js",
+      "aliases": [
+        "tfjs"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "TensorFlow Probability",
+      "aliases": [
+        "tfp"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "TensorFlow Extended",
+      "aliases": [
+        "tfx"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "TensorFlow Federated",
+      "aliases": [
+        "tff"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "TensorBoard",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "PyTorch Lightning",
+      "aliases": [
+        "lightning",
+        "lightning ai"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "TorchVision",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "ExecuTorch",
+      "aliases": [
+        "pytorch mobile"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Torch7",
+      "aliases": [
+        "lua torch"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "fastai",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Theano",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "PyTensor",
+      "aliases": [
+        "aesara"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "MXNet",
+      "aliases": [
+        "apache mxnet",
+        "gluon"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Microsoft Cognitive Toolkit",
+      "aliases": [
+        "cntk",
+        "cognitive toolkit"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "PaddlePaddle",
+      "aliases": [
+        "paddle"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "tinygrad",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "MLX",
+      "aliases": [
+        "apple mlx"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Core ML",
+      "aliases": [
+        "create ml"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "ML Kit",
+      "aliases": [
+        "google ml kit"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "MediaPipe",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "ONNX",
+      "aliases": [
+        "onnx runtime",
+        "open neural network exchange"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "OpenVINO",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "TensorRT",
+      "aliases": [
+        "tensorrt llm"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "CUDA",
+      "aliases": [
+        "cudnn"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "RAPIDS",
+      "aliases": [
+        "cuml",
+        "cudf"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Triton Inference Server",
+      "aliases": [
+        "triton"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Apache TVM",
+      "aliases": [
+        "tvm"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "XLA",
+      "aliases": [
+        "openxla"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Haiku",
+      "aliases": [
+        "dm haiku"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Neon",
+      "aliases": [
+        "nervana neon"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Deeplearning4j",
+      "aliases": [
+        "dl4j",
+        "nd4j"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Deep Java Library",
+      "aliases": [
+        "djl"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Apache Mahout",
+      "aliases": [
+        "mahout"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Spark MLlib",
+      "aliases": [
+        "mllib",
+        "spark ml",
+        "spark",
+        "apache spark",
+        "pyspark"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "H2O",
+      "aliases": [
+        "h2o ai",
+        "h2o automl"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "ML.NET",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Accord.NET",
+      "aliases": [
+        "accord"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "SynapseML",
+      "aliases": [
+        "mmlspark"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "LIBSVM",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Vowpal Wabbit",
+      "aliases": [
+        "vw"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "FANN",
+      "aliases": [
+        "fast artificial neural network library"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Candle",
+      "aliases": [
+        "hf candle"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Flux.jl",
+      "aliases": [
+        "flux"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "MLJ",
+      "aliases": [
+        "mlj jl"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "tidymodels",
+      "aliases": [
+        "parsnip"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "mlr",
+      "aliases": [
+        "mlr3"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Brain.js",
+      "aliases": [
+        "brain"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "ConvNetJS",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "ml5.js",
+      "aliases": [
+        "ml5"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Transformers.js",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Statsmodels",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "NLTK",
+      "aliases": [
+        "natural language toolkit"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "AllenNLP",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "fastText",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Stanford CoreNLP",
+      "aliases": [
+        "corenlp",
+        "stanford nlp"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "TextBlob",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "OpenNLP",
+      "aliases": [
+        "apache opennlp"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Sentence Transformers",
+      "aliases": [
+        "sbert",
+        "sentence bert"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Diffusers",
+      "aliases": [
+        "hugging face diffusers"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Hugging Face Datasets",
+      "aliases": [
+        "datasets"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Accelerate",
+      "aliases": [
+        "hf accelerate"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "timm",
+      "aliases": [
+        "pytorch image models"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "LLaMA-Factory",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "DeepSpeed",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Megatron-LM",
+      "aliases": [
+        "megatron"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "NVIDIA NeMo",
+      "aliases": [
+        "nemo"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "ColossalAI",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Ray",
+      "aliases": [
+        "ray train",
+        "ray tune"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "RLlib",
+      "aliases": [
+        "ray rllib"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "llama.cpp",
+      "aliases": [
+        "ggml"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Text Generation Inference",
+      "aliases": [
+        "tgi"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "LlamaIndex",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "LangGraph",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Semantic Kernel",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "AutoGen",
+      "aliases": [
+        "ag2"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "CrewAI",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Chroma",
+      "aliases": [
+        "chromadb"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "scikit-optimize",
+      "aliases": [
+        "skopt"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "GPyTorch",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "BoTorch",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Keras Tuner",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "auto-sklearn",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "AutoKeras",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "AutoGluon",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "PyCaret",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "MLflow",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Kubeflow",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Weights & Biases",
+      "aliases": [
+        "wandb",
+        "weights and biases"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Comet",
+      "aliases": [
+        "comet ml"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "BentoML",
+      "aliases": [
+        "bento"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Seldon Core",
+      "aliases": [
+        "seldon"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Amazon SageMaker",
+      "aliases": [
+        "sagemaker"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Vertex AI",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Azure Machine Learning",
+      "aliases": [
+        "azure ml"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Gymnasium",
+      "aliases": [
+        "gym",
+        "openai gym"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Stable Baselines",
+      "aliases": [
+        "stable baselines3",
+        "sb3"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Unity ML-Agents",
+      "aliases": [
+        "ml agents"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "TF-Agents",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "imbalanced-learn",
+      "aliases": [
+        "imblearn"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "AI Fairness 360",
+      "aliases": [
+        "aif360"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "PyMC",
+      "aliases": [
+        "pymc3"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Stan",
+      "aliases": [
+        "pystan"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Infer.NET",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Prophet",
+      "aliases": [
+        "facebook prophet",
+        "fbprophet"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "PyTorch Geometric",
+      "aliases": [
+        "pyg",
+        "torch geometric"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Deep Graph Library",
+      "aliases": [
+        "dgl"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Detectron2",
+      "aliases": [
+        "detectron"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "MMDetection",
+      "aliases": [
+        "openmmlab",
+        "mmcv",
+        "mmdet"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Ultralytics",
+      "aliases": [
+        "yolo"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "scikit-image",
+      "aliases": [
+        "skimage"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Pillow",
+      "aliases": [
+        "pil"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "DeepFace",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "SpeechBrain",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Tensor2Tensor",
+      "aliases": [
+        "t2t"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Surprise",
+      "aliases": [
+        "scikit surprise"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Dask-ML",
+      "aliases": [
+        "dask"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Orange",
+      "aliases": [
+        "orange data mining"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "MATLAB Deep Learning Toolbox",
+      "aliases": [
+        "matlab",
+        "statistics and machine learning toolbox"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "PySyft",
+      "aliases": [
+        "syft"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Flower",
+      "aliases": [
+        "flwr"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Composer",
+      "aliases": [
+        "mosaicml composer"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "PyTorch Ignite",
+      "aliases": [
+        "ignite"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "NVIDIA DALI",
+      "aliases": [
+        "dali"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Apache SystemDS",
+      "aliases": [
+        "systemml",
+        "systemds"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Apache SINGA",
+      "aliases": [
+        "singa"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Turi Create",
+      "aliases": [
+        "graphlab",
+        "graphlab create"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "TFLearn",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "TF-Slim",
+      "aliases": [
+        "slim"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Nx",
+      "aliases": [
+        "elixir nx",
+        "axon"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Rubix ML",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "smolagents",
+      "aliases": [
+        "hugging face smolagents"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "UMAP",
+      "aliases": [
+        "umap learn"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "oneDNN",
+      "aliases": [
+        "mkl dnn"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Arm NN",
+      "aliases": [
+        "cmsis nn"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "seaborn",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Polars",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Caffe",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Caffe2",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Chainer",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "MindSpore",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "OneFlow",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "MegEngine",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Jittor",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "micrograd",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "ncnn",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "MNN",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Flax",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Equinox",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Optax",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Trax",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Sonnet",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Brax",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "TorchAudio",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "TorchText",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "TorchServe",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Lasagne",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "nolearn",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Pylearn2",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Darknet",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "DyNet",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Weka",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "TorchSharp",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Shogun",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "mlpack",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "dlib",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "LIBLINEAR",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "OpenNN",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Armadillo",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Eigen",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Flashlight",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "LibTorch",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Burn",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Linfa",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "SmartCore",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "tch-rs",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Gorgonia",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "GoLearn",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Lux.jl",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Knet",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Zygote",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "caret",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "randomForest",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "e1071",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "glmnet",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "rpart",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "ranger",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Synaptic",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "WebLLM",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "spaCy",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Gensim",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Flair",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Stanza",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Tokenizers",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "SentencePiece",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "PEFT",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "TRL",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Unsloth",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Axolotl",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "torchtune",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "FairScale",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Horovod",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "vLLM",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "SGLang",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Ollama",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "ExLlama",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "bitsandbytes",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "LMDeploy",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Haystack",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "DSPy",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Guidance",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Outlines",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Instructor",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "LiteLLM",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Faiss",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Annoy",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "ScaNN",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Optuna",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Hyperopt",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Ax",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "TPOT",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "FLAML",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Ludwig",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Neptune",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "ClearML",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "DVC",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Metaflow",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "ZenML",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "KServe",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Feast",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Dopamine",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Acme",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "CleanRL",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Tianshou",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "PettingZoo",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Tensorforce",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "PyBrain",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "MLxtend",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Featuretools",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "SHAP",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "LIME",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Captum",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Alibi",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "InterpretML",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "ELI5",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Yellowbrick",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Fairlearn",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Pyro",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "NumPyro",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Edward",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "NeuralProphet",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Darts",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "sktime",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "tslearn",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "GluonTS",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "pmdarima",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "StellarGraph",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Spektral",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Albumentations",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Kornia",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "imgaug",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "MONAI",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "ESPnet",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Kaldi",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "fairseq",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "OpenNMT",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Marian",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Tesseract",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "EasyOCR",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "LightFM",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "TorchRec",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "RecBole",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "River",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Numba",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "CuPy",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "RapidMiner",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "KNIME",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "MatConvNet",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Opacus",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Snorkel",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Cleanlab",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Evidently",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "skorch",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Catalyst",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Avalanche",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "einops",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Tribuo",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Smile",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "MALLET",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Encog",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Neuroph",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "ELKI",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "BigDL",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Tensorpack",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "PHP-ML",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Edge Impulse",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Safetensors",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "PyKEEN",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "PyOD",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "HDBSCAN",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "hmmlearn",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "pgmpy",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "GPflow",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "GPy",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "ThunderSVM",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Gradio",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Streamlit",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "NetworkX",
+      "aliases": [],
+      "prior": 0.0005
+    }
+  ],
+  "pearl": "Theano",
+  "sources": [
+    "Wikipedia: Comparison of deep learning software",
+    "Project documentation"
+  ],
+  "funFact": "Keras began as an interface to Theano, before TensorFlow was released."
+}

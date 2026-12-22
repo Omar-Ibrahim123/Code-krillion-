@@ -24,3 +24,9 @@ One line per decision, newest last.
 - 2026-12-04 · Light curve: `--light = 0.04 + 0.96·(1 − d/10800)^2.2`; caustics gone below 2,000 m, rays below 6,500 m (cutoffs mirrored in `src/theme/ocean.css`).
 - 2026-12-04 · Tier icons reuse the zone creatures (common tabfish → unique null jelly), plus an oyster for pearls and bubbles for surfaced.
 - 2026-12-04 · Violet and coral fail 4.5:1 on the surface teal, so they're used for large text, icons or deep backgrounds only.
+- 2026-12-22 · Owner asked for a full redesign with free rein. The ocean is gone: the game is now **Bare Metal**, a bug (a moth, after the 1947 one) falling through a computer: applications, kernel, memory, logic, silicon. The ocean decisions above no longer apply.
+- 2026-12-22 · Look: low-resolution pixel art on one canvas, painted in code at about 225 px tall and scaled by whole numbers. No gradients, blurs, glows or rounded corners. UI is beige plastic with Jersey 15 (display) and Departure Mono (text).
+- 2026-12-22 · Points scale lowered from 20 to 11. At 20 every answer below 3% scored the full 100, so rare, arcane and one of a kind all fell the same distance.
+- 2026-12-22 · A player's own answer is left out of the count when scoring them; otherwise nobody could pass 73 points until hundreds had played.
+- 2026-12-22 · Under 20 finishers the results curve is an estimate from the priors, and labelled as one.
+- 2026-12-22 · Bank is 120 prompts (40 per difficulty): 20 days without a repeat. Near-duplicate prompts across difficulties were removed.

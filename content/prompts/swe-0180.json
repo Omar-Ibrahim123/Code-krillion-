@@ -1,0 +1,2006 @@
+{
+  "id": "swe-0180",
+  "text": "Name a linter or static analysis tool",
+  "category": "practice",
+  "difficulty": "hard",
+  "answerKind": "tool",
+  "validationRules": "A tool that inspects source code, configuration or binaries without running them: linters, type checkers, formatters commonly run as linters, security scanners and formal analysers. Test frameworks (Jest), debuggers and runtime tools such as Valgrind do not count.",
+  "forbidden": [
+    "linter",
+    "lint tool",
+    "static analysis",
+    "compiler",
+    "jest",
+    "valgrind",
+    "pytest"
+  ],
+  "seedAnswers": [
+    {
+      "canonical": "ESLint",
+      "aliases": [
+        "typescript-eslint"
+      ],
+      "prior": 0.2563
+    },
+    {
+      "canonical": "SonarQube",
+      "aliases": [
+        "sonar",
+        "sonarcloud",
+        "sonarlint"
+      ],
+      "prior": 0.1025
+    },
+    {
+      "canonical": "Pylint",
+      "aliases": [],
+      "prior": 0.0683
+    },
+    {
+      "canonical": "Ruff",
+      "aliases": [],
+      "prior": 0.0427
+    },
+    {
+      "canonical": "Prettier",
+      "aliases": [],
+      "prior": 0.0427
+    },
+    {
+      "canonical": "Flake8",
+      "aliases": [],
+      "prior": 0.0342
+    },
+    {
+      "canonical": "RuboCop",
+      "aliases": [],
+      "prior": 0.0171
+    },
+    {
+      "canonical": "mypy",
+      "aliases": [],
+      "prior": 0.0171
+    },
+    {
+      "canonical": "Clang-Tidy",
+      "aliases": [],
+      "prior": 0.0171
+    },
+    {
+      "canonical": "Clippy",
+      "aliases": [
+        "cargo clippy",
+        "rust clippy"
+      ],
+      "prior": 0.0128
+    },
+    {
+      "canonical": "Checkstyle",
+      "aliases": [],
+      "prior": 0.0103
+    },
+    {
+      "canonical": "golangci-lint",
+      "aliases": [
+        "golangci"
+      ],
+      "prior": 0.0103
+    },
+    {
+      "canonical": "Biome",
+      "aliases": [
+        "biomejs"
+      ],
+      "prior": 0.0085
+    },
+    {
+      "canonical": "TSLint",
+      "aliases": [],
+      "prior": 0.0085
+    },
+    {
+      "canonical": "JSHint",
+      "aliases": [],
+      "prior": 0.0068
+    },
+    {
+      "canonical": "ShellCheck",
+      "aliases": [],
+      "prior": 0.0068
+    },
+    {
+      "canonical": "Coverity",
+      "aliases": [
+        "coverity scan"
+      ],
+      "prior": 0.0068
+    },
+    {
+      "canonical": "Black",
+      "aliases": [],
+      "prior": 0.0068
+    },
+    {
+      "canonical": "Stylelint",
+      "aliases": [],
+      "prior": 0.0051
+    },
+    {
+      "canonical": "Cppcheck",
+      "aliases": [],
+      "prior": 0.0051
+    },
+    {
+      "canonical": "SpotBugs",
+      "aliases": [],
+      "prior": 0.0043
+    },
+    {
+      "canonical": "FindBugs",
+      "aliases": [],
+      "prior": 0.0043
+    },
+    {
+      "canonical": "PMD",
+      "aliases": [],
+      "prior": 0.0043
+    },
+    {
+      "canonical": "Pyright",
+      "aliases": [
+        "pylance",
+        "basedpyright"
+      ],
+      "prior": 0.0043
+    },
+    {
+      "canonical": "Semgrep",
+      "aliases": [
+        "opengrep"
+      ],
+      "prior": 0.0043
+    },
+    {
+      "canonical": "CodeQL",
+      "aliases": [
+        "semmle",
+        "lgtm"
+      ],
+      "prior": 0.0043
+    },
+    {
+      "canonical": "JSLint",
+      "aliases": [],
+      "prior": 0.0043
+    },
+    {
+      "canonical": "PHPStan",
+      "aliases": [],
+      "prior": 0.0043
+    },
+    {
+      "canonical": "lint",
+      "aliases": [
+        "unix lint",
+        "c lint"
+      ],
+      "prior": 0.0034
+    },
+    {
+      "canonical": "TypeScript compiler",
+      "aliases": [
+        "tsc",
+        "typescript"
+      ],
+      "prior": 0.0034
+    },
+    {
+      "canonical": "Oxlint",
+      "aliases": [
+        "oxc"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Rome",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "StandardJS",
+      "aliases": [
+        "standard"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "XO",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "JSCS",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Flow",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "deno lint",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "quick-lint-js",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Knip",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "dependency-cruiser",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Madge",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "jscpd",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Closure Compiler",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "HTMLHint",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "HTML Tidy",
+      "aliases": [
+        "tidy",
+        "html validator",
+        "w3c validator"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "html-validate",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "djLint",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "CSSLint",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "sass-lint",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "SCSS-Lint",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "axe",
+      "aliases": [
+        "axe-core",
+        "pa11y"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Lighthouse",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Codelyzer",
+      "aliases": [
+        "angular eslint"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "svelte-check",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Spectral",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "buf",
+      "aliases": [
+        "buf lint"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "protolint",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Pyflakes",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "pycodestyle",
+      "aliases": [
+        "pep8"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "pydocstyle",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "autopep8",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "YAPF",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "isort",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Bandit",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Prospector",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Pylama",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Pyre",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Pyrefly",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "ty",
+      "aliases": [
+        "red knot"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Pytype",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Vulture",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Radon",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "McCabe",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Pysa",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "wemake-python-styleguide",
+      "aliases": [
+        "wemake"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "pyupgrade",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Refurb",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Interrogate",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Sourcery",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "import-linter",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "PyChecker",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Safety",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "pip-audit",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Vermin",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "CrossHair",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Error Prone",
+      "aliases": [
+        "google error prone"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "NullAway",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Infer",
+      "aliases": [
+        "facebook infer",
+        "fbinfer"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Checker Framework",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Find Security Bugs",
+      "aliases": [
+        "findsecbugs"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "IntelliJ inspections",
+      "aliases": [
+        "intellij",
+        "intellij idea",
+        "qodana"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "ArchUnit",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "ktlint",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "detekt",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Android Lint",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Scalastyle",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Scalafix",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "WartRemover",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Scapegoat",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Scalafmt",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Spotless",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "google-java-format",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "CodeNarc",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Soot",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "WALA",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Doop",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Tai-e",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Jtest",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "JArchitect",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "OpenRewrite",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "gofmt",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "go vet",
+      "aliases": [
+        "vet"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Staticcheck",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "golint",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "revive",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "gosec",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "errcheck",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "ineffassign",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "govulncheck",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "gocyclo",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "NilAway",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "goimports",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "gofumpt",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "gometalinter",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "go-critic",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "rustfmt",
+      "aliases": [
+        "cargo fmt"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "cargo-audit",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "cargo-deny",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Kani",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Prusti",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Creusot",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Rudra",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "cargo check",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Dylint",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "rust-analyzer",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Borrow checker",
+      "aliases": [
+        "rust borrow checker"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Clang Static Analyzer",
+      "aliases": [
+        "scan-build",
+        "clang analyzer"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Clang-Format",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Clazy",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "cpplint",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Splint",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Frama-C",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Astrée",
+      "aliases": [
+        "astree"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Polyspace",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "PVS-Studio",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "PC-lint",
+      "aliases": [
+        "flexelint"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Klocwork",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "CodeSonar",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Helix QAC",
+      "aliases": [
+        "qac"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "LDRA",
+      "aliases": [
+        "ldra testbed"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Parasoft C/C++test",
+      "aliases": [
+        "parasoft"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "CppDepend",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "include-what-you-use",
+      "aliases": [
+        "iwyu"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Sparse",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Smatch",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Coccinelle",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "GCC -fanalyzer",
+      "aliases": [
+        "gcc",
+        "fanalyzer",
+        "gcc -wall"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Flawfinder",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "RATS",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "ITS4",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "OCLint",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Lizard",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Vera++",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "ECLAIR",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "CBMC",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "CPAchecker",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "BLAST",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "SLAM",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "SMACK",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "KLEE",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "IKOS",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Phasar",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "SVF",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "checkpatch",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Uncrustify",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Axivion",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Understand",
+      "aliases": [
+        "scitools understand"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "MISRA checker",
+      "aliases": [
+        "misra"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Joern",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "PREfast",
+      "aliases": [
+        "msvc /analyze",
+        "msvc code analysis",
+        "visual studio code analysis"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "PREfix",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Roslyn analyzers",
+      "aliases": [
+        "roslyn"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "StyleCop",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "FxCop",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "ReSharper",
+      "aliases": [
+        "rider"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "NDepend",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Roslynator",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Security Code Scan",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Gendarme",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "dotnet format",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "CSharpier",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Fantomas",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "FSharpLint",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Brakeman",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Reek",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Sorbet",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Steep",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Flog",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Flay",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "RubyCritic",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "StandardRB",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Fasterer",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "bundler-audit",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "ERB Lint",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "HAML-Lint",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Psalm",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "PHP_CodeSniffer",
+      "aliases": [
+        "phpcs",
+        "codesniffer"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "PHP CS Fixer",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "PHPMD",
+      "aliases": [
+        "php mess detector"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Phan",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Rector",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Pint",
+      "aliases": [
+        "laravel pint"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Larastan",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Deptrac",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Mago",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Exakat",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "RIPS",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Perl::Critic",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "perltidy",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "SwiftLint",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "SwiftFormat",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Tailor",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Periphery",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Credo",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Dialyzer",
+      "aliases": [
+        "dialyxir"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Sobelow",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Elvis",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "HLint",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "LiquidHaskell",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Weeder",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "clj-kondo",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Eastwood",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Kibit",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Luacheck",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Selene",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "StyLua",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "lintr",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "styler",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "JET.jl",
+      "aliases": [
+        "jet"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "dart analyze",
+      "aliases": [
+        "dart analyzer",
+        "flutter analyze"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "elm-review",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "D-Scanner",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "GNATprove",
+      "aliases": [
+        "spark",
+        "gnatcheck"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "CodePeer",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Vint",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Verilator",
+      "aliases": [
+        "verible"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "SpyGlass",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "fprettify",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "MATLAB Code Analyzer",
+      "aliases": [
+        "mlint",
+        "checkcode"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "abaplint",
+      "aliases": [
+        "abap test cockpit"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "yamllint",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "jsonlint",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "markdownlint",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "remark-lint",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Vale",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "write-good",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "proselint",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "textlint",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "alex",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "codespell",
+      "aliases": [
+        "cspell",
+        "typos",
+        "misspell"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "LanguageTool",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Hadolint",
+      "aliases": [
+        "dockerfile lint"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Dockle",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Trivy",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Grype",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Clair",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Snyk",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "TFLint",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "tfsec",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Terrascan",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Checkov",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "KICS",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "terraform validate",
+      "aliases": [
+        "terraform fmt"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "cfn-lint",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "cfn-nag",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "cdk-nag",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "ansible-lint",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "puppet-lint",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Foodcritic",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Cookstyle",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "actionlint",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "zizmor",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "kube-linter",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "kubeval",
+      "aliases": [
+        "kubeconform"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "kube-score",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Polaris",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Datree",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Conftest",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "helm lint",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "checkbashisms",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "shfmt",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "bashate",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "SQLFluff",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "sqlfmt",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "SQLint",
+      "aliases": [
+        "sql lint"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Squawk",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "dotenv-linter",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "editorconfig-checker",
+      "aliases": [
+        "editorconfig"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "commitlint",
+      "aliases": [
+        "gitlint"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "MegaLinter",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Super-Linter",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "pre-commit",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "reviewdog",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Trunk",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "statix",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Gitleaks",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "TruffleHog",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "detect-secrets",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "OWASP Dependency-Check",
+      "aliases": [
+        "dependency check"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Dependabot",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "npm audit",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Slither",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Mythril",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Solhint",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Solium",
+      "aliases": [
+        "ethlint"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Aderyn",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Checkmarx",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Veracode",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Fortify",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "AppScan",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Codacy",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Code Climate",
+      "aliases": [
+        "qlty"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "DeepSource",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "CodeFactor",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "CodeScene",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Embold",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "DeepCode",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "CAST Highlight",
+      "aliases": [
+        "cast"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Kiuwan",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Mend",
+      "aliases": [
+        "whitesource"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Bearer",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Horusec",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "NodeJsScan",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "MobSF",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Graudit",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "GitGuardian",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Amazon CodeGuru",
+      "aliases": [
+        "codeguru"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "CodeRabbit",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Moose",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Ghidra",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "IDA Pro",
+      "aliases": [
+        "ida"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Binary Ninja",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "BinSkim",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "angr",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Androguard",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "FlowDroid",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Dafny",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "TLA+",
+      "aliases": [
+        "tlc"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Alloy",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Why3",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Boogie",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "F*",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "VeriFast",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "KeY",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "OpenJML",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "ESC/Java",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "SPIN",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Z3",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Zoncolan",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "RacerD",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Tricorder",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Hack",
+      "aliases": [
+        "hhvm"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "ast-grep",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Comby",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "GritQL",
+      "aliases": [],
+      "prior": 0.0004
+    }
+  ],
+  "pearl": "ShellCheck",
+  "sources": [
+    "Wikipedia: List of tools for static code analysis",
+    "analysis-tools.dev"
+  ],
+  "funFact": "The original lint was written by Stephen Johnson at Bell Labs in 1978 to check C code."
+}

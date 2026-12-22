@@ -9,6 +9,6 @@ export async function GET(req: Request) {
     return json(await buildToday(getDb(), playerId, requestNow(req)));
   } catch (e) {
     console.error("today failed", e);
-    return error("The trench is closed for maintenance.", 503);
+    return error("Down for maintenance. The database is not answering.", 503);
   }
 }

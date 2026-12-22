@@ -3,11 +3,12 @@ import { MAX_DEPTH_M } from "@/src/config/game";
 import { pointsForShare, scoreAnswer, smoothedShare, tierForShare, zoneForDepth } from "@/src/engine/rarity";
 
 describe("rarity", () => {
-  it("log points: 50% → 20, 25% → 40, 10% → 66, 3% → 100", () => {
-    expect(pointsForShare(0.5)).toBe(20);
-    expect(pointsForShare(0.25)).toBe(40);
-    expect(pointsForShare(0.1)).toBe(66);
-    expect(pointsForShare(0.03)).toBe(100);
+  it("log points: 50% → 11, 25% → 22, 10% → 37, 3% → 56, 0.1% → 100", () => {
+    expect(pointsForShare(0.5)).toBe(11);
+    expect(pointsForShare(0.25)).toBe(22);
+    expect(pointsForShare(0.1)).toBe(37);
+    expect(pointsForShare(0.03)).toBe(56);
+    expect(pointsForShare(0.001)).toBe(100);
     expect(pointsForShare(1)).toBe(1);
   });
 
@@ -15,9 +16,9 @@ describe("rarity", () => {
     const bubble = scoreAnswer({ count: 0, players: 0, prior: 0.2, isPearl: false });
     const tim = scoreAnswer({ count: 0, players: 0, prior: 0.02, isPearl: false });
     expect(bubble.points).toBeLessThan(50);
-    expect(tim.points).toBeGreaterThanOrEqual(90);
-    // first player's own answer counted
-    expect(scoreAnswer({ count: 1, players: 1, prior: 0.2, isPearl: false }).points).toBeLessThan(50);
+    expect(tim.points).toBeGreaterThanOrEqual(60);
+    // the first player is scored on the prior alone: their own answer doesn't count against them
+    expect(scoreAnswer({ count: 1, players: 1, prior: 0.002, isPearl: false }).points).toBe(99);
   });
 
   it("with N = 1000 the prior moves no realistic score by more than 15 points", () => {
@@ -31,7 +32,7 @@ describe("rarity", () => {
       [150, 0.05],
     ] as const) {
       const withK = scoreAnswer({ count: c, players: 1000, prior: p, isPearl: false }).points;
-      const noK = scoreAnswer({ count: c, players: 1000, prior: p, isPearl: false, k: 0 }).points;
+      const noK = scoreAnswer({ count: c, players: 1000, prior: p, isPearl: false, k: 1e-6 }).points;
       expect(Math.abs(withK - noK)).toBeLessThanOrEqual(15);
     }
   });
@@ -58,15 +59,15 @@ describe("rarity", () => {
   });
 
   it("zones at every boundary", () => {
-    expect(zoneForDepth(0)).toBe("shallows");
-    expect(zoneForDepth(1999)).toBe("shallows");
-    expect(zoneForDepth(2000)).toBe("twilight");
-    expect(zoneForDepth(3999)).toBe("twilight");
-    expect(zoneForDepth(4000)).toBe("midnight");
-    expect(zoneForDepth(6499)).toBe("midnight");
-    expect(zoneForDepth(6500)).toBe("abyssal");
-    expect(zoneForDepth(8999)).toBe("abyssal");
-    expect(zoneForDepth(9000)).toBe("hadal");
-    expect(zoneForDepth(MAX_DEPTH_M)).toBe("hadal");
+    expect(zoneForDepth(0)).toBe("apps");
+    expect(zoneForDepth(1999)).toBe("apps");
+    expect(zoneForDepth(2000)).toBe("kernel");
+    expect(zoneForDepth(3999)).toBe("kernel");
+    expect(zoneForDepth(4000)).toBe("memory");
+    expect(zoneForDepth(6499)).toBe("memory");
+    expect(zoneForDepth(6500)).toBe("logic");
+    expect(zoneForDepth(8999)).toBe("logic");
+    expect(zoneForDepth(9000)).toBe("silicon");
+    expect(zoneForDepth(MAX_DEPTH_M)).toBe("silicon");
   });
 });

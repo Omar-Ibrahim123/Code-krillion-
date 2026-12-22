@@ -1,0 +1,2977 @@
+{
+  "id": "swe-0022",
+  "text": "Name a file extension",
+  "category": "cs-basics",
+  "difficulty": "easy",
+  "answerKind": "file-extension",
+  "validationRules": "A filename extension in real use, with or without the dot. Any file type counts. Program names and format descriptions without an extension do not.",
+  "forbidden": [
+    "file",
+    "extension",
+    "file extension",
+    "filename"
+  ],
+  "seedAnswers": [
+    {
+      "canonical": ".txt",
+      "aliases": [
+        "text",
+        "text file"
+      ],
+      "prior": 0.0919
+    },
+    {
+      "canonical": ".pdf",
+      "aliases": [],
+      "prior": 0.0842
+    },
+    {
+      "canonical": ".js",
+      "aliases": [
+        "javascript"
+      ],
+      "prior": 0.0536
+    },
+    {
+      "canonical": ".py",
+      "aliases": [
+        "python"
+      ],
+      "prior": 0.0536
+    },
+    {
+      "canonical": ".exe",
+      "aliases": [
+        "executable"
+      ],
+      "prior": 0.0459
+    },
+    {
+      "canonical": ".jpg",
+      "aliases": [
+        "jpeg",
+        "jpe",
+        "jfif"
+      ],
+      "prior": 0.0459
+    },
+    {
+      "canonical": ".png",
+      "aliases": [],
+      "prior": 0.0459
+    },
+    {
+      "canonical": ".docx",
+      "aliases": [],
+      "prior": 0.023
+    },
+    {
+      "canonical": ".doc",
+      "aliases": [],
+      "prior": 0.0153
+    },
+    {
+      "canonical": ".mp3",
+      "aliases": [],
+      "prior": 0.023
+    },
+    {
+      "canonical": ".mp4",
+      "aliases": [],
+      "prior": 0.023
+    },
+    {
+      "canonical": ".html",
+      "aliases": [
+        "htm"
+      ],
+      "prior": 0.023
+    },
+    {
+      "canonical": ".css",
+      "aliases": [],
+      "prior": 0.0115
+    },
+    {
+      "canonical": ".ts",
+      "aliases": [
+        "typescript"
+      ],
+      "prior": 0.0115
+    },
+    {
+      "canonical": ".json",
+      "aliases": [],
+      "prior": 0.0153
+    },
+    {
+      "canonical": ".csv",
+      "aliases": [],
+      "prior": 0.0115
+    },
+    {
+      "canonical": ".zip",
+      "aliases": [],
+      "prior": 0.0153
+    },
+    {
+      "canonical": ".gif",
+      "aliases": [],
+      "prior": 0.0115
+    },
+    {
+      "canonical": ".xlsx",
+      "aliases": [],
+      "prior": 0.0092
+    },
+    {
+      "canonical": ".xls",
+      "aliases": [],
+      "prior": 0.0038
+    },
+    {
+      "canonical": ".java",
+      "aliases": [],
+      "prior": 0.0077
+    },
+    {
+      "canonical": ".c",
+      "aliases": [],
+      "prior": 0.0061
+    },
+    {
+      "canonical": ".cpp",
+      "aliases": [
+        "c++",
+        "cxx",
+        "cc"
+      ],
+      "prior": 0.0077
+    },
+    {
+      "canonical": ".md",
+      "aliases": [
+        "markdown",
+        "mdown",
+        "mkd"
+      ],
+      "prior": 0.0061
+    },
+    {
+      "canonical": ".sh",
+      "aliases": [],
+      "prior": 0.0061
+    },
+    {
+      "canonical": ".xml",
+      "aliases": [],
+      "prior": 0.0046
+    },
+    {
+      "canonical": ".pptx",
+      "aliases": [],
+      "prior": 0.0031
+    },
+    {
+      "canonical": ".ppt",
+      "aliases": [],
+      "prior": 0.0023
+    },
+    {
+      "canonical": ".svg",
+      "aliases": [
+        "svgz"
+      ],
+      "prior": 0.0046
+    },
+    {
+      "canonical": ".go",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": ".rs",
+      "aliases": [
+        "rust"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": ".rb",
+      "aliases": [
+        "ruby"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": ".cs",
+      "aliases": [
+        "csharp"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": ".php",
+      "aliases": [
+        "phtml",
+        "php3",
+        "php5"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": ".tar.gz",
+      "aliases": [
+        "tgz"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": ".tar.bz2",
+      "aliases": [
+        "tbz2",
+        "tbz"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": ".tar.xz",
+      "aliases": [
+        "txz"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": ".tif",
+      "aliases": [
+        "tiff"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": ".mpg",
+      "aliases": [
+        "mpeg",
+        "mpe"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": ".yaml",
+      "aliases": [
+        "yml"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": ".h",
+      "aliases": [
+        "header"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": ".hpp",
+      "aliases": [
+        "hxx",
+        "hh"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": ".bat",
+      "aliases": [
+        "batch"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": ".kt",
+      "aliases": [
+        "kts",
+        "kotlin"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": ".pl",
+      "aliases": [
+        "perl"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": ".ps1",
+      "aliases": [
+        "psm1",
+        "psd1",
+        "powershell"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": ".mid",
+      "aliases": [
+        "midi"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": ".aif",
+      "aliases": [
+        "aiff"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": ".f90",
+      "aliases": [
+        "f95",
+        "f03"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": ".f",
+      "aliases": [
+        "for",
+        "fortran"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": ".hs",
+      "aliases": [
+        "lhs",
+        "haskell"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": ".ex",
+      "aliases": [
+        "exs",
+        "elixir"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": ".erl",
+      "aliases": [
+        "hrl",
+        "erlang"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": ".clj",
+      "aliases": [
+        "cljs",
+        "cljc",
+        "clojure"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": ".fs",
+      "aliases": [
+        "fsx",
+        "fsi",
+        "fsharp"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": ".ml",
+      "aliases": [
+        "mli",
+        "ocaml"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": ".lisp",
+      "aliases": [
+        "lsp"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": ".scm",
+      "aliases": [
+        "scheme"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": ".asm",
+      "aliases": [
+        "assembly"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": ".cob",
+      "aliases": [
+        "cbl",
+        "cobol"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": ".pas",
+      "aliases": [
+        "pascal"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": ".jl",
+      "aliases": [
+        "julia"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": ".ipynb",
+      "aliases": [
+        "notebook",
+        "jupyter notebook"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": ".hbs",
+      "aliases": [
+        "handlebars"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": ".pub",
+      "aliases": [
+        "publisher"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": ".erb",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": ".mjs",
+      "aliases": [
+        "cjs",
+        "cts"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": ".sass",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": ".styl",
+      "aliases": [
+        "stylus"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": ".coffee",
+      "aliases": [
+        "coffeescript"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": ".gql",
+      "aliases": [
+        "graphql"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": ".pyc",
+      "aliases": [
+        "pyo",
+        "pyd"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": ".lock",
+      "aliases": [
+        "lockfile"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": ".conf",
+      "aliases": [
+        "config"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": ".cfg",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": ".pem",
+      "aliases": [
+        "crt",
+        "cer",
+        "der"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": ".p12",
+      "aliases": [
+        "pfx"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": ".vsdx",
+      "aliases": [
+        "vsd"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": ".accdb",
+      "aliases": [
+        "mdb"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": ".sqlite",
+      "aliases": [
+        "sqlite3",
+        "db3"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": ".odt",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": ".torrent",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": ".wad",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": ".jsx",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": ".tsx",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": ".vue",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": ".svelte",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": ".astro",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": ".less",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": ".scss",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": ".wasm",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": ".wat",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": ".map",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": ".swift",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": ".m",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": ".mm",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": ".scala",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": ".sc",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": ".groovy",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": ".gradle",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": ".lua",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": ".r",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": ".rmd",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": ".dart",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": ".zig",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": ".nim",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": ".v",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": ".vhd",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": ".vhdl",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": ".sv",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": ".d",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": ".elm",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": ".cr",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": ".rkt",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": ".el",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": ".vim",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": ".tcl",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": ".awk",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": ".sed",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": ".fish",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": ".zsh",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": ".bash",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": ".csh",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": ".ksh",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": ".cmd",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": ".vbs",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": ".vb",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": ".vba",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": ".bas",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": ".sol",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": ".pro",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": ".sql",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": ".db",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": ".dbf",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": ".toml",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": ".ini",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": ".env",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": ".properties",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": ".plist",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": ".proto",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": ".thrift",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": ".avro",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": ".parquet",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": ".orc",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": ".arrow",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": ".feather",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": ".hdf5",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": ".h5",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": ".npy",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": ".npz",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": ".pkl",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": ".pickle",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": ".pt",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": ".pth",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": ".onnx",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": ".safetensors",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": ".gguf",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": ".mat",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": ".tsv",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": ".ndjson",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": ".jsonl",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": ".geojson",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": ".xsd",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": ".xsl",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": ".xslt",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": ".dtd",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": ".rss",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": ".atom",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": ".wsdl",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": ".log",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": ".bak",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": ".tmp",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": ".temp",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": ".old",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": ".orig",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": ".swp",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": ".part",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": ".crdownload",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": ".dat",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": ".bin",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": ".hex",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": ".out",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": ".o",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": ".obj",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": ".a",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": ".so",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": ".dll",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": ".lib",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": ".dylib",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": ".ko",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": ".sys",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": ".drv",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": ".class",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": ".jar",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": ".war",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": ".ear",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": ".apk",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": ".aab",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": ".ipa",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": ".app",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": ".msi",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": ".msix",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": ".appx",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": ".com",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": ".scr",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": ".cpl",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": ".deb",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": ".rpm",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": ".snap",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": ".flatpak",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": ".appimage",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": ".pkg",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": ".dmg",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": ".iso",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": ".img",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": ".vmdk",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": ".vdi",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": ".vhdx",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": ".qcow2",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": ".ova",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": ".ovf",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": ".cab",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": ".rar",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": ".7z",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": ".tar",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": ".gz",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": ".bz2",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": ".xz",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": ".zst",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": ".lz",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": ".lz4",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": ".lzma",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": ".z",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": ".br",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": ".arj",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": ".ace",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": ".lha",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": ".lzh",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": ".sit",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": ".hqx",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": ".gem",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": ".whl",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": ".egg",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": ".nupkg",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": ".crate",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": ".vsix",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": ".xpi",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": ".crx",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": ".rtf",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": ".tex",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": ".bib",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": ".cls",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": ".sty",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": ".dvi",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": ".ps",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": ".eps",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": ".epub",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": ".mobi",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": ".azw",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": ".azw3",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": ".djvu",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": ".fb2",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": ".cbz",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": ".cbr",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": ".ods",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": ".odp",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": ".odg",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": ".odb",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": ".pages",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": ".numbers",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": ".key",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": ".xlsm",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": ".xlsb",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": ".xltx",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": ".dotx",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": ".dot",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": ".docm",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": ".pptm",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": ".pps",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": ".ppsx",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": ".potx",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": ".xps",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": ".oxps",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": ".one",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": ".msg",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": ".eml",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": ".pst",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": ".ost",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": ".mbox",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": ".vcf",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": ".ics",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": ".wps",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": ".wpd",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": ".adoc",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": ".rst",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": ".org",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": ".textile",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": ".wav",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": ".flac",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": ".ogg",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": ".oga",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": ".ogv",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": ".opus",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": ".aac",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": ".m4a",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": ".m4b",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": ".m4p",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": ".wma",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": ".amr",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": ".au",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": ".ape",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": ".alac",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": ".mod",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": ".xm",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": ".s3m",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": ".it",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": ".sf2",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": ".flp",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": ".als",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": ".aup",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": ".m3u",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": ".m3u8",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": ".pls",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": ".ra",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": ".rm",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": ".mkv",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": ".avi",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": ".mov",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": ".wmv",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": ".webm",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": ".flv",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": ".swf",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": ".fla",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": ".m4v",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": ".3gp",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": ".vob",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": ".mts",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": ".m2ts",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": ".mxf",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": ".divx",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": ".srt",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": ".vtt",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": ".sub",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": ".ass",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": ".bmp",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": ".webp",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": ".avif",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": ".heic",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": ".heif",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": ".ico",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": ".cur",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": ".icns",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": ".psd",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": ".psb",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": ".ai",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": ".indd",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": ".xcf",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": ".kra",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": ".cdr",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": ".sketch",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": ".fig",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": ".xd",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": ".raw",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": ".cr2",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": ".cr3",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": ".nef",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": ".arw",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": ".dng",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": ".orf",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": ".raf",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": ".tga",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": ".pcx",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": ".pbm",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": ".pgm",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": ".ppm",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": ".xpm",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": ".xbm",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": ".dds",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": ".exr",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": ".hdr",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": ".jp2",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": ".jxl",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": ".jxr",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": ".emf",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": ".wmf",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": ".dcm",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": ".ttf",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": ".otf",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": ".woff",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": ".woff2",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": ".eot",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": ".fon",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": ".pfb",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": ".bdf",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": ".blend",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": ".fbx",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": ".gltf",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": ".glb",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": ".stl",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": ".3ds",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": ".max",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": ".mtl",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": ".dae",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": ".ply",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": ".step",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": ".stp",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": ".iges",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": ".dwg",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": ".dxf",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": ".skp",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": ".usd",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": ".usdz",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": ".3mf",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": ".gcode",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": ".scad",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": ".f3d",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": ".sldprt",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": ".unity",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": ".prefab",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": ".uasset",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": ".umap",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": ".tscn",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": ".gd",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": ".godot",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": ".pak",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": ".bsp",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": ".vpk",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": ".vtf",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": ".sav",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": ".rom",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": ".nes",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": ".sfc",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": ".smc",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": ".gb",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": ".gbc",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": ".gba",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": ".nds",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": ".n64",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": ".cue",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": ".nrg",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": ".pck",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": ".lnk",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": ".url",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": ".webloc",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": ".desktop",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": ".reg",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": ".inf",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": ".nfo",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": ".chm",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": ".hlp",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": ".cat",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": ".theme",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": ".ani",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": ".pdb",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": ".dmp",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": ".sln",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": ".csproj",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": ".vbproj",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": ".vcxproj",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": ".xaml",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": ".resx",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": ".cshtml",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": ".razor",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": ".aspx",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": ".asp",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": ".ashx",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": ".asmx",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": ".jsp",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": ".jspx",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": ".cfm",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": ".cgi",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": ".do",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": ".ejs",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": ".pug",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": ".haml",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": ".slim",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": ".mustache",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": ".njk",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": ".liquid",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": ".twig",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": ".jinja",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": ".j2",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": ".htaccess",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": ".gitignore",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": ".editorconfig",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": ".dockerfile",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": ".tf",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": ".tfvars",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": ".tfstate",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": ".hcl",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": ".nix",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": ".service",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": ".patch",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": ".diff",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": ".rej",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": ".mk",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": ".cmake",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": ".in",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": ".am",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": ".ac",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": ".bazel",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": ".bzl",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": ".podspec",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": ".pbxproj",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": ".xcodeproj",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": ".xcworkspace",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": ".storyboard",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": ".xib",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": ".ino",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": ".cu",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": ".glsl",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": ".hlsl",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": ".vert",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": ".frag",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": ".shader",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": ".wgsl",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": ".comp",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": ".cl",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": ".s",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": ".inc",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": ".csr",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": ".p7b",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": ".jks",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": ".keystore",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": ".asc",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": ".sig",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": ".gpg",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": ".kdbx",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": ".ovpn",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": ".pcap",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": ".pcapng",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": ".shp",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": ".kml",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": ".kmz",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": ".gpx",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": ".las",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": ".sas7bdat",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": ".dta",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": ".rds",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": ".rdata",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": ".mdx",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": ".har",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": ".http",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": ".cast",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": ".ink",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": ".st",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": ".abap",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": ".apl",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": ".f77",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": ".bf",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": ".lol",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": ".ws",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": ".p8",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": ".ahk",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": ".applescript",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": ".scpt",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": ".workflow",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": ".action",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": ".cdxml",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": ".sb3",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": ".sb2",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": ".sb",
+      "aliases": [],
+      "prior": 0.0004
+    }
+  ],
+  "pearl": ".wad",
+  "sources": [
+    "Wikipedia: List of filename extensions"
+  ],
+  "funFact": "A .docx file is a zip archive full of XML."
+}

@@ -1,0 +1,1913 @@
+{
+  "id": "swe-0115",
+  "text": "Name a CSS framework or component library",
+  "category": "web",
+  "difficulty": "medium",
+  "answerKind": "css-framework",
+  "validationRules": "A named CSS framework, utility framework, CSS reset or UI component library for the web, including React, Vue, Angular, Svelte and web component libraries. CSS preprocessors and CSS-in-JS tools are accepted because players commonly name them. JavaScript frameworks alone (React, Vue) do not count.",
+  "forbidden": [
+    "css",
+    "framework",
+    "library",
+    "html",
+    "javascript",
+    "react",
+    "vue",
+    "angular",
+    "component library"
+  ],
+  "seedAnswers": [
+    {
+      "canonical": "Tailwind CSS",
+      "aliases": [
+        "tailwind",
+        "tw"
+      ],
+      "prior": 0.2514
+    },
+    {
+      "canonical": "Bootstrap",
+      "aliases": [
+        "twitter bootstrap",
+        "bootstrap 5",
+        "bootstrap css",
+        "bootstrap 4",
+        "twitter blueprint"
+      ],
+      "prior": 0.2065
+    },
+    {
+      "canonical": "Material UI",
+      "aliases": [
+        "mui",
+        "mui core",
+        "material ui react",
+        "joy ui",
+        "mui joy",
+        "mui base",
+        "base mui"
+      ],
+      "prior": 0.0718
+    },
+    {
+      "canonical": "shadcn/ui",
+      "aliases": [
+        "shadcn",
+        "shadcdn",
+        "shad"
+      ],
+      "prior": 0.0539
+    },
+    {
+      "canonical": "Bulma",
+      "aliases": [
+        "bulma css"
+      ],
+      "prior": 0.0359
+    },
+    {
+      "canonical": "Chakra UI",
+      "aliases": [
+        "chakra"
+      ],
+      "prior": 0.0269
+    },
+    {
+      "canonical": "Foundation",
+      "aliases": [
+        "zurb foundation",
+        "zurb",
+        "foundation css"
+      ],
+      "prior": 0.018
+    },
+    {
+      "canonical": "Ant Design",
+      "aliases": [
+        "antd",
+        "ant",
+        "ant design react",
+        "ant design vue"
+      ],
+      "prior": 0.018
+    },
+    {
+      "canonical": "Radix UI",
+      "aliases": [
+        "radix",
+        "radix primitives",
+        "radix themes"
+      ],
+      "prior": 0.0135
+    },
+    {
+      "canonical": "Semantic UI",
+      "aliases": [
+        "semantic",
+        "fomantic",
+        "fomantic ui",
+        "semantic ui react"
+      ],
+      "prior": 0.0108
+    },
+    {
+      "canonical": "Materialize",
+      "aliases": [
+        "materialize css"
+      ],
+      "prior": 0.009
+    },
+    {
+      "canonical": "DaisyUI",
+      "aliases": [
+        "daisy"
+      ],
+      "prior": 0.0108
+    },
+    {
+      "canonical": "Sass",
+      "aliases": [
+        "scss",
+        "sass/scss",
+        "dart sass"
+      ],
+      "prior": 0.0063
+    },
+    {
+      "canonical": "styled-components",
+      "aliases": [
+        "styled component"
+      ],
+      "prior": 0.0054
+    },
+    {
+      "canonical": "Mantine",
+      "aliases": [
+        "mantine ui"
+      ],
+      "prior": 0.0063
+    },
+    {
+      "canonical": "Headless UI",
+      "aliases": [],
+      "prior": 0.0045
+    },
+    {
+      "canonical": "Less",
+      "aliases": [
+        "less css",
+        "less.js"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Stylus",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "PostCSS",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Emotion",
+      "aliases": [
+        "emotion css",
+        "emotion.js"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "CSS Modules",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Vanilla Extract",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Linaria",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "JSS",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Stitches",
+      "aliases": [
+        "stitches.js",
+        "stitches css"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Panda CSS",
+      "aliases": [
+        "panda"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "StyleX",
+      "aliases": [
+        "meta stylex"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Styled System",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Styled JSX",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Theme UI",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Compiled",
+      "aliases": [
+        "atlassian compiled"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Twin.macro",
+      "aliases": [
+        "twin"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "NativeWind",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Tamagui",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Gluestack UI",
+      "aliases": [
+        "gluestack",
+        "nativebase"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "React Native Paper",
+      "aliases": [
+        "rn paper"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "React Native Elements",
+      "aliases": [
+        "rneui"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Angular Material",
+      "aliases": [
+        "material angular",
+        "angular cdk",
+        "ng material"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Material Design",
+      "aliases": [
+        "material design components",
+        "mdc",
+        "material components web",
+        "mdc web",
+        "material components",
+        "google material"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Material Web",
+      "aliases": [
+        "material web components",
+        "mwc"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Material Design Lite",
+      "aliases": [
+        "mdl",
+        "getmdl"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "MDBootstrap",
+      "aliases": [
+        "mdb",
+        "material design for bootstrap",
+        "mdb ui kit"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Fluent UI",
+      "aliases": [
+        "office ui fabric",
+        "microsoft fluent",
+        "fluent design",
+        "fabric ui",
+        "fluent",
+        "office fabric ui"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Carbon",
+      "aliases": [
+        "carbon design system",
+        "ibm carbon",
+        "ibm carbon design system",
+        "carbon components"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Lightning Design System",
+      "aliases": [
+        "salesforce lightning",
+        "slds",
+        "salesforce lightning design system",
+        "lightning web components"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Polaris",
+      "aliases": [
+        "shopify polaris"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Atlaskit",
+      "aliases": [
+        "atlassian design system",
+        "atlassian"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Primer",
+      "aliases": [
+        "github primer",
+        "primer css",
+        "primer react"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Spectrum",
+      "aliases": [
+        "adobe spectrum",
+        "react spectrum",
+        "spectrum web components",
+        "adobe react spectrum",
+        "spectrum css"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "React Aria",
+      "aliases": [
+        "react aria components"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Base UI",
+      "aliases": [
+        "baseui components"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Base Web",
+      "aliases": [
+        "uber base web",
+        "uber base"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Blueprint",
+      "aliases": [
+        "blueprintjs",
+        "palantir blueprint"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Blueprint CSS",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Evergreen",
+      "aliases": [
+        "evergreen ui",
+        "segment evergreen"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Grommet",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Rebass",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "React Bootstrap",
+      "aliases": [
+        "reactstrap"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "BootstrapVue",
+      "aliases": [
+        "bootstrapvuenext"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "ng-bootstrap",
+      "aliases": [
+        "ngx-bootstrap"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "React Suite",
+      "aliases": [
+        "rsuite"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Elastic UI",
+      "aliases": [
+        "eui",
+        "elastic eui"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Ring UI",
+      "aliases": [
+        "jetbrains ring ui"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Garden",
+      "aliases": [
+        "zendesk garden"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Gestalt",
+      "aliases": [
+        "pinterest gestalt"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Cloudscape",
+      "aliases": [
+        "aws cloudscape",
+        "cloudscape design system"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Amplify UI",
+      "aliases": [
+        "aws amplify ui"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Backpack",
+      "aliases": [
+        "skyscanner backpack"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Orbit",
+      "aliases": [
+        "kiwi orbit",
+        "orbit kiwi"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "PatternFly",
+      "aliases": [
+        "red hat patternfly"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Clarity",
+      "aliases": [
+        "vmware clarity",
+        "clarity design system",
+        "clarity design"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Pajamas",
+      "aliases": [
+        "gitlab pajamas",
+        "gitlab ui"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Paste",
+      "aliases": [
+        "twilio paste"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Photon",
+      "aliases": [
+        "firefox photon"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Lion",
+      "aliases": [
+        "ing lion"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Mozilla Protocol",
+      "aliases": [
+        "protocol"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "GOV.UK Frontend",
+      "aliases": [
+        "gov.uk design system",
+        "gov uk"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "USWDS",
+      "aliases": [
+        "us web design system",
+        "united states web design system"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "NHS.UK frontend",
+      "aliases": [
+        "nhs design system"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Hero UI",
+      "aliases": [
+        "nextui"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Geist",
+      "aliases": [
+        "geist ui",
+        "vercel geist"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Park UI",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Ark UI",
+      "aliases": [
+        "ark"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Ariakit",
+      "aliases": [
+        "reakit",
+        "reach ui",
+        "reach"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Kobalte",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Zag.js",
+      "aliases": [
+        "zag"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Melt UI",
+      "aliases": [
+        "melt"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Bits UI",
+      "aliases": [
+        "bits"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Skeleton",
+      "aliases": [
+        "skeleton css",
+        "getskeleton"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Skeleton UI",
+      "aliases": [
+        "skeleton labs",
+        "skeleton svelte"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Flowbite",
+      "aliases": [
+        "flowbite react"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Preline",
+      "aliases": [
+        "preline ui"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "HyperUI",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Tailwind UI",
+      "aliases": [
+        "tailwind plus",
+        "catalyst",
+        "tailwind catalyst"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Tremor",
+      "aliases": [
+        "tremor ui"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Magic UI",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Aceternity UI",
+      "aliases": [
+        "aceternity"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Origin UI",
+      "aliases": [
+        "coss ui"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Cult UI",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Animate UI",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "React Bits",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Meraki UI",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Float UI",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Kokonut UI",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Tailwind Elements",
+      "aliases": [
+        "tw elements"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Material Tailwind",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Sail UI",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Keep React",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Konsta UI",
+      "aliases": [
+        "konsta"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Vuetify",
+      "aliases": [
+        "vuetify.js"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Quasar",
+      "aliases": [
+        "quasar framework"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Element UI",
+      "aliases": [
+        "element plus",
+        "element"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "PrimeVue",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "PrimeReact",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "PrimeNG",
+      "aliases": [
+        "primeng angular",
+        "primefaces"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "PrimeFlex",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Naive UI",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Buefy",
+      "aliases": [
+        "oruga"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Vuesax",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Nuxt UI",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Reka UI",
+      "aliases": [
+        "radix vue",
+        "reka"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "shadcn-vue",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "shadcn-svelte",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Inspira UI",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Vant",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "iView",
+      "aliases": [
+        "view ui",
+        "view design"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "TDesign",
+      "aliases": [
+        "tencent tdesign"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Arco Design",
+      "aliases": [
+        "arco",
+        "bytedance arco"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Semi Design",
+      "aliases": [
+        "semi",
+        "semi ui",
+        "douyin semi"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "NutUI",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "WeUI",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "BalmUI",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Vuestic UI",
+      "aliases": [
+        "vuestic"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Varlet",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Inkline",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Wave UI",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "CoreUI",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "AdminLTE",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Tabler",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "NG-ZORRO",
+      "aliases": [
+        "ng-zorro-antd"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Taiga UI",
+      "aliases": [
+        "taiga"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Nebular",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Spartan UI",
+      "aliases": [
+        "spartan",
+        "spartan ng"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Kendo UI",
+      "aliases": [
+        "kendo",
+        "telerik kendo ui",
+        "progress kendo ui",
+        "kendoreact"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Syncfusion",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "DevExtreme",
+      "aliases": [
+        "devexpress"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Wijmo",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Ignite UI",
+      "aliases": [
+        "infragistics"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Webix",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Ext JS",
+      "aliases": [
+        "sencha",
+        "sencha ext js",
+        "ext"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "AG Grid",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "jQuery UI",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "jQuery Mobile",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "YUI",
+      "aliases": [
+        "yahoo ui",
+        "yahoo user interface library",
+        "yui grids"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Dojo",
+      "aliases": [
+        "dijit",
+        "dojo toolkit"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Ionic",
+      "aliases": [
+        "ionic framework"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Framework7",
+      "aliases": [
+        "f7"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Onsen UI",
+      "aliases": [
+        "onsen"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Mobile Angular UI",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Ratchet",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Topcoat",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Shoelace",
+      "aliases": [
+        "web awesome",
+        "shoelace.style"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Lit",
+      "aliases": [
+        "lit element",
+        "polymer"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "FAST",
+      "aliases": [
+        "microsoft fast",
+        "fast element"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Vaadin",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "UI5 Web Components",
+      "aliases": [
+        "ui5",
+        "openui5",
+        "sapui5",
+        "sap fiori",
+        "fiori"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Stencil",
+      "aliases": [
+        "stencil.js"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Smelte",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Svelte Material UI",
+      "aliases": [
+        "smui",
+        "svelte material"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "SvelteStrap",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Attractions",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Flowbite Svelte",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "SolidUI",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Hope UI",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "SUID",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Pico CSS",
+      "aliases": [
+        "pico"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Water.css",
+      "aliases": [
+        "water"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "MVP.css",
+      "aliases": [
+        "mvp"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Milligram",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Pure.css",
+      "aliases": [
+        "pure",
+        "yahoo pure"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Spectre.css",
+      "aliases": [
+        "spectre"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Tachyons",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "UIkit",
+      "aliases": [
+        "getuikit"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "UnoCSS",
+      "aliases": [
+        "uno"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Windi CSS",
+      "aliases": [
+        "windi"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Twind",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Master CSS",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Atomic CSS",
+      "aliases": [
+        "acss",
+        "atomizer",
+        "yahoo atomizer"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Basscss",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Open Props",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Every Layout",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "CUBE CSS",
+      "aliases": [
+        "cube"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "BEM",
+      "aliases": [
+        "block element modifier"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "OOCSS",
+      "aliases": [
+        "object oriented css"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "SMACSS",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "ITCSS",
+      "aliases": [
+        "inverted triangle css"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Inuit.css",
+      "aliases": [
+        "inuit"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Halfmoon",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Cirrus",
+      "aliases": [
+        "cirrus css",
+        "cirrus ui"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Chota",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Mini.css",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Picnic CSS",
+      "aliases": [
+        "picnic",
+        "picnicss"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Mustard UI",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Turret CSS",
+      "aliases": [
+        "turret"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Vanilla Framework",
+      "aliases": [
+        "canonical vanilla",
+        "vanilla css framework"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Sakura",
+      "aliases": [
+        "sakura css"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Simple.css",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "new.css",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Tufte CSS",
+      "aliases": [
+        "tufte"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "LaTeX.css",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Paper CSS",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "98.css",
+      "aliases": [
+        "windows 98 css"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "XP.css",
+      "aliases": [
+        "windows xp css"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "7.css",
+      "aliases": [
+        "windows 7 css"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "System.css",
+      "aliases": [
+        "system 6 css"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "NES.css",
+      "aliases": [
+        "nes",
+        "8bit css"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "PSone.css",
+      "aliases": [
+        "ps1 css"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Augmented UI",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Arwes",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "RPGUI",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Terminal CSS",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Hack.css",
+      "aliases": [
+        "hacker css"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Normalize.css",
+      "aliases": [
+        "normalize",
+        "modern-normalize"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Reset CSS",
+      "aliases": [
+        "css reset",
+        "eric meyer reset",
+        "meyer reset",
+        "eric meyer's reset"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Sanitize.css",
+      "aliases": [
+        "sanitize"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "HTML5 Boilerplate",
+      "aliases": [
+        "h5bp",
+        "html5bp"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "960 Grid System",
+      "aliases": [
+        "960 grid",
+        "960gs"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Unsemantic",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Susy",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Gridlex",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Flexbox Grid",
+      "aliases": [
+        "flexbox grid css"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Simple Grid",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Responsive Grid System",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Bourbon",
+      "aliases": [
+        "bourbon neat",
+        "neat",
+        "bitters"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Compass",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Gumby",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Kube",
+      "aliases": [
+        "kube css",
+        "imperavi kube"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Kickstart",
+      "aliases": [
+        "html kickstart"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Ink",
+      "aliases": [
+        "zurb ink",
+        "foundation for emails"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Concise CSS",
+      "aliases": [
+        "concise"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Base CSS",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Animate.css",
+      "aliases": [
+        "animate"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Hover.css",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Beer CSS",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Franken UI",
+      "aliases": [
+        "franken"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Basecoat",
+      "aliases": [
+        "basecoat ui"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Blaze UI",
+      "aliases": [
+        "blaze css",
+        "blaze"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Metro UI",
+      "aliases": [
+        "metro 4",
+        "metro ui css"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Wing CSS",
+      "aliases": [
+        "wing"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Siimple",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Shorthand",
+      "aliases": [
+        "shorthand css"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Stacks",
+      "aliases": [
+        "stack overflow stacks"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Schema UI",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Cutestrap",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Lost Grid",
+      "aliases": [
+        "lost"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Missing.css",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Classless CSS",
+      "aliases": [
+        "classless"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Bamboo CSS",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Holiday.css",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Awsm.css",
+      "aliases": [
+        "awsm"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Marx CSS",
+      "aliases": [
+        "marx"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Bonsai.css",
+      "aliases": [
+        "bonsai"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Matcha CSS",
+      "aliases": [
+        "matcha"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Oat",
+      "aliases": [
+        "oat ui"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "MudBlazor",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Radzen",
+      "aliases": [
+        "radzen blazor"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Blazorise",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Ant Design Blazor",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Livewire Flux",
+      "aliases": [
+        "flux",
+        "flux ui",
+        "laravel flux"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Mary UI",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "TallStackUI",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Filament",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "WireUI",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Petal Components",
+      "aliases": [
+        "petal"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "ViewComponent",
+      "aliases": [
+        "rails view component"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Storybook",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Yamada UI",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "SmartHR UI",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "React Toolbox",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "React Desktop",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Elemental UI",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Belle",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Sanity UI",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Reshaped",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Once UI",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Untitled UI",
+      "aliases": [],
+      "prior": 0.0004
+    }
+  ],
+  "pearl": "98.css",
+  "sources": [
+    "State of CSS survey",
+    "Awesome CSS Frameworks (GitHub)",
+    "npm package documentation"
+  ],
+  "funFact": "Bootstrap began at Twitter as an internal tool called Twitter Blueprint."
+}

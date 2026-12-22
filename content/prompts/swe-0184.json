@@ -1,0 +1,618 @@
+{
+  "id": "swe-0184",
+  "text": "Name a consistency model or transaction isolation level",
+  "category": "databases",
+  "difficulty": "hard",
+  "answerKind": "consistency-model",
+  "validationRules": "A named data consistency model, session guarantee, memory consistency model or transaction isolation level, from the SQL standard, a database product or the research literature. Anomalies (dirty read, phantom) and generic words do not count.",
+  "forbidden": [
+    "consistency",
+    "isolation",
+    "isolation level",
+    "consistency model",
+    "transaction",
+    "database"
+  ],
+  "seedAnswers": [
+    {
+      "canonical": "Serializable",
+      "aliases": [
+        "serializability",
+        "serialisable",
+        "serialisability",
+        "serializable isolation",
+        "serialized",
+        "conflict serializability",
+        "view serializability"
+      ],
+      "prior": 0.169
+    },
+    {
+      "canonical": "Eventual consistency",
+      "aliases": [
+        "eventual",
+        "eventually consistent"
+      ],
+      "prior": 0.169
+    },
+    {
+      "canonical": "Read committed",
+      "aliases": [
+        "read commited",
+        "committed read",
+        "RC"
+      ],
+      "prior": 0.1126
+    },
+    {
+      "canonical": "Strong consistency",
+      "aliases": [
+        "strong",
+        "strongly consistent",
+        "strong consistent"
+      ],
+      "prior": 0.0845
+    },
+    {
+      "canonical": "Repeatable read",
+      "aliases": [
+        "repeatable reads",
+        "repeatable",
+        "RR"
+      ],
+      "prior": 0.0751
+    },
+    {
+      "canonical": "Read uncommitted",
+      "aliases": [
+        "uncommitted read",
+        "read uncommited",
+        "dirty read isolation",
+        "RU",
+        "UR",
+        "nolock"
+      ],
+      "prior": 0.0657
+    },
+    {
+      "canonical": "Snapshot isolation",
+      "aliases": [
+        "snapshot",
+        "SI",
+        "snapshot consistency"
+      ],
+      "prior": 0.047
+    },
+    {
+      "canonical": "Linearizability",
+      "aliases": [
+        "linearizable",
+        "linearisability",
+        "linearisable",
+        "atomic consistency",
+        "linearizable consistency"
+      ],
+      "prior": 0.0281
+    },
+    {
+      "canonical": "Causal consistency",
+      "aliases": [
+        "causal",
+        "causally consistent",
+        "causal memory"
+      ],
+      "prior": 0.0234
+    },
+    {
+      "canonical": "Sequential consistency",
+      "aliases": [
+        "sequential",
+        "sequentially consistent",
+        "seq cst",
+        "memory_order_seq_cst"
+      ],
+      "prior": 0.0141
+    },
+    {
+      "canonical": "Read your writes",
+      "aliases": [
+        "read your own writes",
+        "read after write",
+        "read-after-write consistency",
+        "read your writes consistency",
+        "read my writes",
+        "RYW"
+      ],
+      "prior": 0.0094
+    },
+    {
+      "canonical": "Strict serializability",
+      "aliases": [
+        "strict serializable",
+        "strictly serializable",
+        "strong serializability",
+        "strict 1SR",
+        "external consistency",
+        "externally consistent"
+      ],
+      "prior": 0.0094
+    },
+    {
+      "canonical": "Monotonic reads",
+      "aliases": [
+        "monotonic read",
+        "monotonic read consistency"
+      ],
+      "prior": 0.0056
+    },
+    {
+      "canonical": "Monotonic writes",
+      "aliases": [
+        "monotonic write",
+        "monotonic write consistency"
+      ],
+      "prior": 0.0037
+    },
+    {
+      "canonical": "Writes follow reads",
+      "aliases": [
+        "write follows read",
+        "session causality",
+        "writes follow reads consistency"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Bounded staleness",
+      "aliases": [
+        "bounded stale",
+        "bounded staleness consistency"
+      ],
+      "prior": 0.0047
+    },
+    {
+      "canonical": "Session consistency",
+      "aliases": [
+        "session",
+        "session guarantees"
+      ],
+      "prior": 0.0047
+    },
+    {
+      "canonical": "Consistent prefix",
+      "aliases": [
+        "prefix consistency",
+        "consistent prefix reads"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Serializable snapshot isolation",
+      "aliases": [
+        "SSI",
+        "serializable snapshot"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Read committed snapshot isolation",
+      "aliases": [
+        "RCSI",
+        "read committed snapshot"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Strong eventual consistency",
+      "aliases": [
+        "SEC",
+        "strong eventual"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Real-time causal consistency",
+      "aliases": [
+        "real time causal",
+        "RTC"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Strict consistency",
+      "aliases": [
+        "strict"
+      ],
+      "prior": 0.0075
+    },
+    {
+      "canonical": "Weak consistency",
+      "aliases": [
+        "weak",
+        "weakly consistent",
+        "weak isolation",
+        "weak ordering"
+      ],
+      "prior": 0.0094
+    },
+    {
+      "canonical": "Tunable consistency",
+      "aliases": [
+        "tunable",
+        "quorum consistency",
+        "quorum",
+        "quorum reads"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Release consistency",
+      "aliases": [
+        "release",
+        "acquire release",
+        "release acquire",
+        "memory_order_acq_rel",
+        "acquire-release consistency"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Lazy release consistency",
+      "aliases": [
+        "LRC"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Eager release consistency",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Entry consistency",
+      "aliases": [
+        "entry"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Scope consistency",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Location consistency",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Processor consistency",
+      "aliases": [
+        "processor",
+        "PC"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "PRAM consistency",
+      "aliases": [
+        "PRAM",
+        "pipelined RAM",
+        "FIFO consistency",
+        "FIFO"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Cache consistency",
+      "aliases": [
+        "cache coherence",
+        "coherence",
+        "cache coherency"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Slow memory",
+      "aliases": [
+        "slow consistency"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Total store order",
+      "aliases": [
+        "TSO",
+        "total store ordering",
+        "x86-TSO"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Partial store order",
+      "aliases": [
+        "PSO",
+        "partial store ordering"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Relaxed memory order",
+      "aliases": [
+        "RMO",
+        "relaxed",
+        "relaxed consistency",
+        "relaxed memory",
+        "memory_order_relaxed",
+        "relaxed ordering"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Delta consistency",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Fork consistency",
+      "aliases": [
+        "fork linearizability",
+        "fork-linearizable"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "One-copy serializability",
+      "aliases": [
+        "1SR",
+        "one copy serializable",
+        "one copy serialisability"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Parallel snapshot isolation",
+      "aliases": [
+        "PSI"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Non-monotonic snapshot isolation",
+      "aliases": [
+        "NMSI"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Strong snapshot isolation",
+      "aliases": [
+        "strong SI"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Generalized snapshot isolation",
+      "aliases": [
+        "GSI"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Strong session snapshot isolation",
+      "aliases": [
+        "session snapshot isolation",
+        "strong session SI"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Strong session serializability",
+      "aliases": [
+        "session serializability",
+        "strong session serializable"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Write snapshot isolation",
+      "aliases": [
+        "WSI"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Cursor stability",
+      "aliases": [
+        "CS"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Read stability",
+      "aliases": [
+        "RS"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Read only",
+      "aliases": [
+        "read only transaction",
+        "read-only isolation"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Monotonic atomic view",
+      "aliases": [
+        "MAV"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Read atomic",
+      "aliases": [
+        "read atomic isolation",
+        "RAMP"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Update serializability",
+      "aliases": [
+        "PL-3U",
+        "update serializable"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Update atomic",
+      "aliases": [
+        "UA"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Chaos",
+      "aliases": [
+        "chaos isolation",
+        "degree 0"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Red-blue consistency",
+      "aliases": [
+        "redblue"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Timeline consistency",
+      "aliases": [
+        "per-record timeline consistency",
+        "per-record timeline",
+        "PNUTS consistency"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "View consistency",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Close-to-open consistency",
+      "aliases": [
+        "close to open"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Regular register",
+      "aliases": [
+        "regular semantics",
+        "regularity",
+        "regular register semantics"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Safe register",
+      "aliases": [
+        "safe semantics",
+        "safe register semantics"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Atomic register",
+      "aliases": [
+        "atomic register semantics"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Regular sequential consistency",
+      "aliases": [
+        "RSC",
+        "regular sequential serializability",
+        "RSS"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Quiescent consistency",
+      "aliases": [
+        "quiescent"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "k-atomicity",
+      "aliases": [
+        "k-linearizability"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Continuous consistency",
+      "aliases": [
+        "TACT",
+        "conit"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Causal serializability",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Prefix-consistent snapshot isolation",
+      "aliases": [
+        "prefix consistent SI",
+        "PCSI"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Local consistency",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Opacity",
+      "aliases": [
+        "opaque transactions"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Immediate consistency",
+      "aliases": [
+        "immediate"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Data-race-free",
+      "aliases": [
+        "DRF",
+        "DRF0",
+        "SC-DRF",
+        "data race free zero"
+      ],
+      "prior": 0.0005
+    }
+  ],
+  "pearl": "Red-blue consistency",
+  "sources": [
+    "Jepsen: Consistency Models",
+    "ANSI SQL-92 isolation levels",
+    "Berenson et al., A Critique of ANSI SQL Isolation Levels",
+    "Wikipedia: Consistency model"
+  ],
+  "funFact": "PostgreSQL accepts READ UNCOMMITTED but treats it as READ COMMITTED."
+}

@@ -1,0 +1,937 @@
+{
+  "id": "swe-0172",
+  "text": "Name a dialect of Lisp",
+  "category": "languages",
+  "difficulty": "hard",
+  "answerKind": "language",
+  "validationRules": "A programming language in the Lisp family, past or present, or a named implementation of Common Lisp or Scheme (SBCL, Guile). Languages merely influenced by Lisp (JavaScript, Ruby, Haskell) do not count.",
+  "forbidden": [
+    "lisp",
+    "dialect",
+    "list processing",
+    "javascript",
+    "python",
+    "haskell"
+  ],
+  "seedAnswers": [
+    {
+      "canonical": "Common Lisp",
+      "aliases": [
+        "cl",
+        "ansi common lisp"
+      ],
+      "prior": 0.2218
+    },
+    {
+      "canonical": "Clojure",
+      "aliases": [],
+      "prior": 0.2033
+    },
+    {
+      "canonical": "Scheme",
+      "aliases": [],
+      "prior": 0.1848
+    },
+    {
+      "canonical": "Racket",
+      "aliases": [
+        "plt scheme",
+        "drracket",
+        "drscheme",
+        "typed racket"
+      ],
+      "prior": 0.0739
+    },
+    {
+      "canonical": "Emacs Lisp",
+      "aliases": [
+        "elisp",
+        "emacs"
+      ],
+      "prior": 0.0554
+    },
+    {
+      "canonical": "AutoLISP",
+      "aliases": [
+        "autocad lisp"
+      ],
+      "prior": 0.0111
+    },
+    {
+      "canonical": "ClojureScript",
+      "aliases": [
+        "cljs"
+      ],
+      "prior": 0.0111
+    },
+    {
+      "canonical": "Hy",
+      "aliases": [
+        "hylang"
+      ],
+      "prior": 0.0074
+    },
+    {
+      "canonical": "SBCL",
+      "aliases": [
+        "steel bank common lisp"
+      ],
+      "prior": 0.0092
+    },
+    {
+      "canonical": "Guile",
+      "aliases": [
+        "gnu guile"
+      ],
+      "prior": 0.0074
+    },
+    {
+      "canonical": "Fennel",
+      "aliases": [],
+      "prior": 0.0046
+    },
+    {
+      "canonical": "Arc",
+      "aliases": [],
+      "prior": 0.0046
+    },
+    {
+      "canonical": "Janet",
+      "aliases": [],
+      "prior": 0.0037
+    },
+    {
+      "canonical": "Chicken Scheme",
+      "aliases": [
+        "chicken"
+      ],
+      "prior": 0.0037
+    },
+    {
+      "canonical": "MacLisp",
+      "aliases": [],
+      "prior": 0.0028
+    },
+    {
+      "canonical": "Interlisp",
+      "aliases": [
+        "interlisp-d",
+        "medley",
+        "medley interlisp"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Franz Lisp",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Lisp Machine Lisp",
+      "aliases": [
+        "zetalisp",
+        "lisp machine"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Lisp 1.5",
+      "aliases": [
+        "lisp 1",
+        "lisp i",
+        "original lisp"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Lisp 2",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Stanford LISP 1.6",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "UCI Lisp",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "BBN LISP",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Standard Lisp",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Portable Standard Lisp",
+      "aliases": [
+        "psl"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Cambridge Lisp",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "MultiLisp",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "MDL",
+      "aliases": [
+        "muddle"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "NIL",
+      "aliases": [
+        "new implementation of lisp"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Spice Lisp",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "T",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Le Lisp",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "EuLisp",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "ISLISP",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "XLISP",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "XLISP-STAT",
+      "aliases": [
+        "lisp-stat"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Nyquist",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "muLISP",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "LispWorks",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Visual LISP",
+      "aliases": [
+        "vlisp"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "SKILL",
+      "aliases": [
+        "cadence skill"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Allegro Common Lisp",
+      "aliases": [
+        "allegro cl",
+        "allegro"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "CLISP",
+      "aliases": [
+        "gnu clisp"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "CMUCL",
+      "aliases": [
+        "cmu common lisp"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Clozure CL",
+      "aliases": [
+        "ccl",
+        "clozure",
+        "clozure common lisp",
+        "openmcl"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "ECL",
+      "aliases": [
+        "embeddable common lisp",
+        "embedded common lisp"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "ABCL",
+      "aliases": [
+        "armed bear common lisp"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "GNU Common Lisp",
+      "aliases": [
+        "gcl",
+        "kyoto common lisp",
+        "kcl"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Macintosh Common Lisp",
+      "aliases": [
+        "mcl",
+        "coral common lisp"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Clasp",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Corman Lisp",
+      "aliases": [
+        "corman common lisp"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Symbolics Common Lisp",
+      "aliases": [
+        "symbolics"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Lucid Common Lisp",
+      "aliases": [
+        "lucid"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Golden Common Lisp",
+      "aliases": [
+        "gclisp"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Mezzano",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Movitz",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "JSCL",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Parenscript",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Scieneer Common Lisp",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "CLOS",
+      "aliases": [
+        "common lisp object system"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Flavors",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "ACL2",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Coalton",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "MIT/GNU Scheme",
+      "aliases": [
+        "mit scheme",
+        "gnu scheme"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Chez Scheme",
+      "aliases": [
+        "chez"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Gambit",
+      "aliases": [
+        "gambit scheme",
+        "gambit-c"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Gerbil",
+      "aliases": [
+        "gerbil scheme"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Bigloo",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Gauche",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Chibi-Scheme",
+      "aliases": [
+        "chibi"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Kawa",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "MzScheme",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Ikarus",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Larceny",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Scheme 48",
+      "aliases": [
+        "scsh"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "TinyScheme",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "SCM",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "SIOD",
+      "aliases": [
+        "scheme in one defun"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "STklos",
+      "aliases": [
+        "stk"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Stalin",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Sagittarius",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Cyclone",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "JScheme",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "SISC",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "BiwaScheme",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "LIPS",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Loko Scheme",
+      "aliases": [
+        "loko"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Ypsilon",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Mosh",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "IronScheme",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "s7",
+      "aliases": [
+        "s7 scheme"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Script-Fu",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "PC Scheme",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Oaklisp",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Hoot",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Whalesong",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Schism",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Ribbit",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Babashka",
+      "aliases": [
+        "bb"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "ClojureCLR",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "ClojureDart",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Jank",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Joker",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Basilisp",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Squint",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Cherry",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Phel",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Carp",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "LFE",
+      "aliases": [
+        "lisp flavored erlang",
+        "lisp flavoured erlang"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Clojerl",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Shen",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Qi",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "NewLISP",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "PicoLisp",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "uLisp",
+      "aliases": [
+        "micro lisp"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "femtolisp",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Dylan",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Logo",
+      "aliases": [
+        "ucb logo",
+        "berkeley logo"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Kernel",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Bel",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Anarki",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Pixie",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Ferret",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Lux",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Extempore",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Impromptu",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "OpenLisp",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Owl Lisp",
+      "aliases": [
+        "owl"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Wisp",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Sibilant",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "LispyScript",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Lumen",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Ketos",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Steel",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Rhombus",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Pie",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Lispkit",
+      "aliases": [
+        "lispkit lisp"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Game Oriented Assembly Lisp",
+      "aliases": [
+        "goal",
+        "opengoal"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "GOOL",
+      "aliases": [
+        "game oriented object lisp"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Liskell",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Axel",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Hackett",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Lush",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "StarLisp",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "TXR Lisp",
+      "aliases": [
+        "txr"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Lispy",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Mal",
+      "aliases": [
+        "make a lisp"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "RLISP",
+      "aliases": [
+        "reduce"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Conniver",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Planner",
+      "aliases": [
+        "micro-planner"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "CGOL",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Calcit",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "eslisp",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Venice",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Yuck",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "WebAssembly text format",
+      "aliases": [
+        "wat",
+        "wast"
+      ],
+      "prior": 0.0005
+    }
+  ],
+  "pearl": "Fennel",
+  "sources": [
+    "Wikipedia: Lisp (programming language)",
+    "Wikipedia: Scheme (programming language)",
+    "Project documentation"
+  ],
+  "funFact": "Lisp first ran on an IBM 704, whose word layout gave car and cdr their names."
+}

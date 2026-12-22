@@ -1,0 +1,1315 @@
+{
+  "id": "swe-0196",
+  "text": "Name a functional programming concept",
+  "category": "languages",
+  "difficulty": "hard",
+  "answerKind": "concept",
+  "validationRules": "A concept, technique, abstraction or standard higher-order function associated with functional programming, including lambda calculus and type-class vocabulary. Language names and object-oriented concepts do not count.",
+  "forbidden": [
+    "functional",
+    "functional programming",
+    "function",
+    "programming",
+    "fp",
+    "haskell",
+    "concept"
+  ],
+  "seedAnswers": [
+    {
+      "canonical": "Pure functions",
+      "aliases": [
+        "pure function",
+        "purity",
+        "pure",
+        "functional purity"
+      ],
+      "prior": 0.1315
+    },
+    {
+      "canonical": "Monad",
+      "aliases": [
+        "monads",
+        "monadic",
+        "monadic composition"
+      ],
+      "prior": 0.1052
+    },
+    {
+      "canonical": "Higher-order functions",
+      "aliases": [
+        "higher order function",
+        "HOF",
+        "higher order"
+      ],
+      "prior": 0.0877
+    },
+    {
+      "canonical": "Immutability",
+      "aliases": [
+        "immutable",
+        "immutable data",
+        "immutable state",
+        "immutable variables",
+        "immutable data structures"
+      ],
+      "prior": 0.0877
+    },
+    {
+      "canonical": "Currying",
+      "aliases": [
+        "curry",
+        "curried functions",
+        "curried function",
+        "uncurry"
+      ],
+      "prior": 0.0789
+    },
+    {
+      "canonical": "Map",
+      "aliases": [
+        "mapping",
+        "fmap"
+      ],
+      "prior": 0.0526
+    },
+    {
+      "canonical": "Recursion",
+      "aliases": [
+        "recursive functions",
+        "recursive"
+      ],
+      "prior": 0.0438
+    },
+    {
+      "canonical": "Lambda",
+      "aliases": [
+        "lambdas",
+        "anonymous function",
+        "anonymous functions",
+        "lambda function",
+        "lambda expression",
+        "arrow function",
+        "function literal"
+      ],
+      "prior": 0.0351
+    },
+    {
+      "canonical": "Closure",
+      "aliases": [
+        "closures",
+        "lexical closure"
+      ],
+      "prior": 0.0219
+    },
+    {
+      "canonical": "First-class functions",
+      "aliases": [
+        "first class function",
+        "functions as first class citizens",
+        "first class citizens",
+        "first class",
+        "functions as values"
+      ],
+      "prior": 0.0176
+    },
+    {
+      "canonical": "Fold",
+      "aliases": [
+        "reduce",
+        "folding",
+        "foldr",
+        "foldl",
+        "accumulate",
+        "reducer",
+        "left fold",
+        "right fold",
+        "aggregate",
+        "foldable"
+      ],
+      "prior": 0.0263
+    },
+    {
+      "canonical": "Functor",
+      "aliases": [
+        "functors"
+      ],
+      "prior": 0.0131
+    },
+    {
+      "canonical": "Filter",
+      "aliases": [
+        "filtering"
+      ],
+      "prior": 0.0131
+    },
+    {
+      "canonical": "Lazy evaluation",
+      "aliases": [
+        "laziness",
+        "lazy",
+        "non-strict evaluation",
+        "call by need",
+        "non-strictness",
+        "lazy loading"
+      ],
+      "prior": 0.0131
+    },
+    {
+      "canonical": "Function composition",
+      "aliases": [
+        "composition",
+        "compose",
+        "composing functions",
+        "composability"
+      ],
+      "prior": 0.0176
+    },
+    {
+      "canonical": "Referential transparency",
+      "aliases": [
+        "referentially transparent"
+      ],
+      "prior": 0.0105
+    },
+    {
+      "canonical": "Partial application",
+      "aliases": [
+        "partial function application",
+        "partial",
+        "partially applied function"
+      ],
+      "prior": 0.0088
+    },
+    {
+      "canonical": "Pattern matching",
+      "aliases": [
+        "pattern match",
+        "destructuring"
+      ],
+      "prior": 0.0105
+    },
+    {
+      "canonical": "Side effects",
+      "aliases": [
+        "no side effects",
+        "side effect free",
+        "side-effect",
+        "effects",
+        "avoiding side effects"
+      ],
+      "prior": 0.0105
+    },
+    {
+      "canonical": "Tail recursion",
+      "aliases": [
+        "tail call optimization",
+        "tail call",
+        "TCO",
+        "tail call elimination",
+        "tail recursive"
+      ],
+      "prior": 0.0061
+    },
+    {
+      "canonical": "Applicative functor",
+      "aliases": [
+        "applicative",
+        "applicatives",
+        "ap"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Monoid",
+      "aliases": [
+        "monoids"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Semigroup",
+      "aliases": [
+        "semigroups"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Lambda calculus",
+      "aliases": [
+        "untyped lambda calculus",
+        "simply typed lambda calculus",
+        "typed lambda calculus"
+      ],
+      "prior": 0.0053
+    },
+    {
+      "canonical": "Monad transformer",
+      "aliases": [
+        "monad transformers",
+        "transformer stack",
+        "mtl"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Algebraic data types",
+      "aliases": [
+        "algebraic data type",
+        "ADT"
+      ],
+      "prior": 0.0043
+    },
+    {
+      "canonical": "Sum type",
+      "aliases": [
+        "tagged union",
+        "discriminated union",
+        "variant",
+        "coproduct",
+        "sum types",
+        "union types",
+        "disjoint union"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Product type",
+      "aliases": [
+        "product types",
+        "tuple",
+        "tuples",
+        "record"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Generalized algebraic data type",
+      "aliases": [
+        "GADT",
+        "GADTs"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Option type",
+      "aliases": [
+        "maybe",
+        "option",
+        "maybe monad",
+        "optional",
+        "maybe type"
+      ],
+      "prior": 0.0053
+    },
+    {
+      "canonical": "Either",
+      "aliases": [
+        "either monad",
+        "result",
+        "result type",
+        "either type"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "IO monad",
+      "aliases": [
+        "IO",
+        "IO type"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "State monad",
+      "aliases": [
+        "state"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Reader monad",
+      "aliases": [
+        "reader",
+        "environment monad"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Writer monad",
+      "aliases": [
+        "writer"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "List monad",
+      "aliases": [
+        "nondeterminism monad"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Continuation monad",
+      "aliases": [
+        "cont"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Free monad",
+      "aliases": [
+        "free monads",
+        "freer monad"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Comonad",
+      "aliases": [
+        "comonads",
+        "cobind"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Bind",
+      "aliases": [
+        "flatMap",
+        "concatMap",
+        "monadic bind",
+        "chain",
+        "andThen",
+        "selectMany"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Join",
+      "aliases": [
+        "flatten"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Return",
+      "aliases": [
+        "unit",
+        "pure operation"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Do notation",
+      "aliases": [
+        "monad comprehension",
+        "computation expression",
+        "for comprehension"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Kleisli composition",
+      "aliases": [
+        "kleisli arrow",
+        "kleisli",
+        "kleisli category",
+        "fish operator"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Railway-oriented programming",
+      "aliases": [
+        "railway oriented",
+        "ROP"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Lens",
+      "aliases": [
+        "lenses",
+        "optics",
+        "functional lens"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Prism",
+      "aliases": [
+        "prisms"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Traversal",
+      "aliases": [
+        "traversals",
+        "traversable",
+        "traverse",
+        "sequence"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Zipper",
+      "aliases": [
+        "zippers",
+        "huet zipper"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Zip",
+      "aliases": [
+        "zipWith"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Unfold",
+      "aliases": [
+        "unfoldr",
+        "anamorphism",
+        "ana"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Catamorphism",
+      "aliases": [
+        "cata",
+        "catamorphisms"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Hylomorphism",
+      "aliases": [
+        "hylo"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Paramorphism",
+      "aliases": [
+        "para"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Apomorphism",
+      "aliases": [
+        "apo"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Zygomorphism",
+      "aliases": [
+        "zygo"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Histomorphism",
+      "aliases": [
+        "histo"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Futumorphism",
+      "aliases": [
+        "futu"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Zygohistomorphic prepromorphism",
+      "aliases": [
+        "zygohistomorphic"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Recursion schemes",
+      "aliases": [
+        "recursion scheme",
+        "bananas lenses envelopes and barbed wire"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "F-algebra",
+      "aliases": [
+        "initial algebra",
+        "f-coalgebra",
+        "coalgebra",
+        "algebra"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Fixed-point combinator",
+      "aliases": [
+        "y combinator",
+        "fix",
+        "fixpoint",
+        "fixed point",
+        "z combinator",
+        "fixpoint combinator"
+      ],
+      "prior": 0.0061
+    },
+    {
+      "canonical": "Combinator",
+      "aliases": [
+        "combinators",
+        "combinatory logic",
+        "SKI combinator calculus",
+        "SKI",
+        "combinator library",
+        "S combinator",
+        "K combinator"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Parser combinator",
+      "aliases": [
+        "parser combinators",
+        "monadic parser"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Church encoding",
+      "aliases": [
+        "church numerals",
+        "church numeral",
+        "scott encoding"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Beta reduction",
+      "aliases": [
+        "beta equivalence"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Eta conversion",
+      "aliases": [
+        "eta reduction",
+        "eta expansion"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Alpha conversion",
+      "aliases": [
+        "alpha equivalence",
+        "alpha renaming"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Point-free style",
+      "aliases": [
+        "point free",
+        "tacit programming",
+        "pointless style",
+        "tacit"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Continuation-passing style",
+      "aliases": [
+        "CPS",
+        "continuation passing"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Continuation",
+      "aliases": [
+        "continuations",
+        "call/cc",
+        "call with current continuation",
+        "delimited continuations",
+        "delimited continuation",
+        "shift reset"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Trampolining",
+      "aliases": [
+        "trampoline",
+        "trampolines"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Defunctionalization",
+      "aliases": [
+        "defunctionalisation"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Memoization",
+      "aliases": [
+        "memoisation",
+        "memoize",
+        "caching",
+        "memo"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Thunk",
+      "aliases": [
+        "thunks",
+        "promise",
+        "delayed evaluation"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Weak head normal form",
+      "aliases": [
+        "WHNF",
+        "normal form"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Strict evaluation",
+      "aliases": [
+        "eager evaluation",
+        "strictness",
+        "eager",
+        "call by value",
+        "seq",
+        "strict"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Call by name",
+      "aliases": [
+        "normal order evaluation",
+        "applicative order"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Infinite list",
+      "aliases": [
+        "infinite lists",
+        "streams",
+        "lazy list",
+        "infinite stream",
+        "stream",
+        "lazy sequence",
+        "infinite data structures",
+        "corecursion",
+        "codata"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "List comprehension",
+      "aliases": [
+        "list comprehensions",
+        "comprehension",
+        "comprehensions"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Cons",
+      "aliases": [
+        "cons cell",
+        "cons list",
+        "car",
+        "cdr",
+        "head and tail",
+        "linked list",
+        "head",
+        "tail",
+        "cons cells"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Transducer",
+      "aliases": [
+        "transducers"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Pipeline",
+      "aliases": [
+        "pipe",
+        "pipe operator",
+        "pipelining",
+        "method chaining",
+        "piping",
+        "threading macro",
+        "data pipeline"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Persistent data structure",
+      "aliases": [
+        "persistent data structures",
+        "structural sharing",
+        "persistence",
+        "purely functional data structure",
+        "hash array mapped trie",
+        "HAMT",
+        "finger tree"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Copy on write",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Type class",
+      "aliases": [
+        "type classes",
+        "ad hoc polymorphism",
+        "traits"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Type inference",
+      "aliases": [
+        "hindley-milner",
+        "algorithm w",
+        "HM"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Parametric polymorphism",
+      "aliases": [
+        "polymorphism",
+        "generics",
+        "parametricity",
+        "let polymorphism",
+        "theorems for free"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Higher-kinded types",
+      "aliases": [
+        "higher kinded type",
+        "HKT",
+        "higher-kinded",
+        "kinds",
+        "type constructor",
+        "kind"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Higher-rank types",
+      "aliases": [
+        "rank-n types",
+        "rank-n polymorphism",
+        "existential types",
+        "existential type"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Dependent types",
+      "aliases": [
+        "dependent type",
+        "dependent typing"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Linear types",
+      "aliases": [
+        "linear type",
+        "affine types",
+        "uniqueness types",
+        "substructural types"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Refinement types",
+      "aliases": [
+        "refinement type",
+        "liquid types"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Phantom types",
+      "aliases": [
+        "phantom type"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Newtype",
+      "aliases": [
+        "newtypes"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Tagless final",
+      "aliases": [
+        "final tagless",
+        "finally tagless"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Algebraic effects",
+      "aliases": [
+        "algebraic effect",
+        "effect handlers",
+        "effect system",
+        "effect systems",
+        "effect handler"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Arrow",
+      "aliases": [
+        "arrows"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Category theory",
+      "aliases": [
+        "category",
+        "categories",
+        "morphism"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Natural transformation",
+      "aliases": [
+        "natural transformations"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Endofunctor",
+      "aliases": [
+        "endofunctors"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Contravariant functor",
+      "aliases": [
+        "contravariant",
+        "contramap"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Bifunctor",
+      "aliases": [
+        "bifunctors",
+        "bimap"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Profunctor",
+      "aliases": [
+        "profunctors",
+        "dimap"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Adjunction",
+      "aliases": [
+        "adjunctions"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Yoneda lemma",
+      "aliases": [
+        "yoneda",
+        "coyoneda"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Kan extension",
+      "aliases": [
+        "kan extensions",
+        "codensity",
+        "codensity monad"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Day convolution",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Isomorphism",
+      "aliases": [
+        "iso",
+        "homomorphism"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Curry-Howard correspondence",
+      "aliases": [
+        "curry howard",
+        "curry-howard isomorphism",
+        "propositions as types"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Alternative",
+      "aliases": [
+        "alternative functor",
+        "monadplus",
+        "alternative typeclass"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Identity function",
+      "aliases": [
+        "identity",
+        "id",
+        "identity functor",
+        "identity monad"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Constant function",
+      "aliases": [
+        "const"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Predicate",
+      "aliases": [
+        "predicates"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Unary function",
+      "aliases": [
+        "arity",
+        "function arity"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Total function",
+      "aliases": [
+        "totality",
+        "total functions",
+        "total functional programming",
+        "partial function",
+        "partial functions"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Idempotence",
+      "aliases": [
+        "idempotency",
+        "idempotent"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Declarative programming",
+      "aliases": [
+        "declarative",
+        "declarative style",
+        "expressions over statements",
+        "expression-oriented",
+        "expression based"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Equational reasoning",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Statelessness",
+      "aliases": [
+        "stateless",
+        "no shared state",
+        "no state",
+        "no mutable state",
+        "shared nothing"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Guards",
+      "aliases": [
+        "guard",
+        "pattern guards",
+        "guard clauses"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Let binding",
+      "aliases": [
+        "let bindings",
+        "let expression",
+        "where clause",
+        "let"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Lexical scoping",
+      "aliases": [
+        "lexical scope",
+        "static scoping",
+        "free variable",
+        "bound variable",
+        "free variables"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Lambda lifting",
+      "aliases": [
+        "closure conversion"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Deforestation",
+      "aliases": [
+        "stream fusion",
+        "fusion",
+        "list fusion"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Scan",
+      "aliases": [
+        "scanl",
+        "scanr",
+        "prefix sum"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Function application",
+      "aliases": [
+        "apply",
+        "application"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "ForEach",
+      "aliases": [
+        "iterate",
+        "iteration"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Any and all",
+      "aliases": [
+        "some",
+        "every",
+        "any",
+        "all",
+        "find"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Take and drop",
+      "aliases": [
+        "take",
+        "drop",
+        "takeWhile",
+        "dropWhile",
+        "group by",
+        "partition",
+        "sort by"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Functional reactive programming",
+      "aliases": [
+        "FRP",
+        "reactive",
+        "signals",
+        "reactive programming"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Software transactional memory",
+      "aliases": [
+        "STM"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Homoiconicity",
+      "aliases": [
+        "homoiconic",
+        "code as data",
+        "macros",
+        "macro",
+        "quoting",
+        "metaprogramming",
+        "s-expressions"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Typed holes",
+      "aliases": [
+        "hole",
+        "holes"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Lifting",
+      "aliases": [
+        "lift",
+        "liftA2"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Nested functions",
+      "aliases": [
+        "nested function",
+        "inner function",
+        "inner functions",
+        "local function"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Callback",
+      "aliases": [
+        "callbacks",
+        "function as argument",
+        "passing functions",
+        "function pointer"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Decorator function",
+      "aliases": [
+        "function decorator",
+        "higher-order component",
+        "wrapper function"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Mutual recursion",
+      "aliases": [
+        "mutually recursive functions"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Structural recursion",
+      "aliases": [
+        "structural induction",
+        "induction"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Bottom",
+      "aliases": [
+        "bottom type",
+        "void type",
+        "undefined",
+        "unit type"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Difference list",
+      "aliases": [
+        "dlist"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Free theorem",
+      "aliases": [
+        "free applicative",
+        "free monoid"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Functional core, imperative shell",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Data-last",
+      "aliases": [
+        "data transformation",
+        "data first"
+      ],
+      "prior": 0.0005
+    }
+  ],
+  "pearl": "Zygohistomorphic prepromorphism",
+  "sources": [
+    "Wikipedia: Functional programming",
+    "Haskell Typeclassopedia",
+    "Meijer et al., Functional Programming with Bananas, Lenses, Envelopes and Barbed Wire"
+  ],
+  "funFact": "Currying is named after Haskell Curry, although Moses Schönfinkel described the idea earlier."
+}

@@ -1,0 +1,1119 @@
+{
+  "id": "swe-0178",
+  "text": "Name a probabilistic data structure or algorithm",
+  "category": "cs-basics",
+  "difficulty": "hard",
+  "answerKind": "data-structure",
+  "validationRules": "A named data structure or algorithm that relies on randomness or returns approximate or probably correct answers, including sketches, filters, Monte Carlo and Las Vegas algorithms and randomised tests. Deterministic structures (B-tree) and generic words (random) do not count.",
+  "forbidden": [
+    "probabilistic",
+    "random",
+    "data structure",
+    "algorithm",
+    "probability",
+    "btree",
+    "binary search"
+  ],
+  "seedAnswers": [
+    {
+      "canonical": "Bloom filter",
+      "aliases": [
+        "bloom",
+        "bloom filters"
+      ],
+      "prior": 0.3185
+    },
+    {
+      "canonical": "Skip list",
+      "aliases": [
+        "skip lists"
+      ],
+      "prior": 0.1062
+    },
+    {
+      "canonical": "HyperLogLog",
+      "aliases": [
+        "hll"
+      ],
+      "prior": 0.1062
+    },
+    {
+      "canonical": "Count-min sketch",
+      "aliases": [
+        "count min",
+        "cms"
+      ],
+      "prior": 0.0579
+    },
+    {
+      "canonical": "Monte Carlo",
+      "aliases": [
+        "monte carlo method",
+        "monte carlo algorithm",
+        "monte carlo simulation",
+        "monte carlo integration"
+      ],
+      "prior": 0.0483
+    },
+    {
+      "canonical": "Cuckoo filter",
+      "aliases": [],
+      "prior": 0.029
+    },
+    {
+      "canonical": "Treap",
+      "aliases": [],
+      "prior": 0.0193
+    },
+    {
+      "canonical": "Miller-Rabin",
+      "aliases": [
+        "miller rabin primality test",
+        "rabin miller",
+        "primality test"
+      ],
+      "prior": 0.0193
+    },
+    {
+      "canonical": "MinHash",
+      "aliases": [
+        "min-wise hashing"
+      ],
+      "prior": 0.0193
+    },
+    {
+      "canonical": "Randomized quicksort",
+      "aliases": [
+        "random quicksort",
+        "quicksort"
+      ],
+      "prior": 0.0145
+    },
+    {
+      "canonical": "Locality-sensitive hashing",
+      "aliases": [
+        "lsh"
+      ],
+      "prior": 0.0116
+    },
+    {
+      "canonical": "Reservoir sampling",
+      "aliases": [
+        "reservoir",
+        "algorithm r"
+      ],
+      "prior": 0.0116
+    },
+    {
+      "canonical": "Markov chain Monte Carlo",
+      "aliases": [
+        "mcmc"
+      ],
+      "prior": 0.0097
+    },
+    {
+      "canonical": "Las Vegas algorithm",
+      "aliases": [
+        "las vegas"
+      ],
+      "prior": 0.0077
+    },
+    {
+      "canonical": "Simulated annealing",
+      "aliases": [],
+      "prior": 0.0077
+    },
+    {
+      "canonical": "t-digest",
+      "aliases": [],
+      "prior": 0.0039
+    },
+    {
+      "canonical": "Quotient filter",
+      "aliases": [],
+      "prior": 0.0039
+    },
+    {
+      "canonical": "Counting Bloom filter",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Scalable Bloom filter",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Blocked Bloom filter",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Stable Bloom filter",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Invertible Bloom lookup table",
+      "aliases": [
+        "iblt",
+        "invertible bloom filter"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Bloomier filter",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Spectral Bloom filter",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Counting quotient filter",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Xor filter",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Binary fuse filter",
+      "aliases": [
+        "fuse filter"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Ribbon filter",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Vector quotient filter",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Morton filter",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "SuRF",
+      "aliases": [
+        "succinct range filter"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Golomb-coded set",
+      "aliases": [
+        "gcs"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Cuckoo hashing",
+      "aliases": [
+        "cuckoo hash",
+        "cuckoo hash table"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Universal hashing",
+      "aliases": [
+        "universal hash"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Perfect hashing",
+      "aliases": [
+        "fks hashing"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Tabulation hashing",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Zobrist hashing",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Consistent hashing",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Rendezvous hashing",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Feature hashing",
+      "aliases": [
+        "hashing trick"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "SimHash",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Rolling hash",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Rabin-Karp",
+      "aliases": [
+        "karp rabin"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Hash table",
+      "aliases": [
+        "hash map"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Randomized binary search tree",
+      "aliases": [
+        "random binary search tree",
+        "rbst"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Zip tree",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Randomized meldable heap",
+      "aliases": [
+        "random heap",
+        "meldable heap"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Skip graph",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Rapidly exploring random tree",
+      "aliases": [
+        "rrt"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Probabilistic roadmap",
+      "aliases": [
+        "prm"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "LogLog",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "SuperLogLog",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Flajolet-Martin",
+      "aliases": [
+        "probabilistic counting",
+        "pcsa",
+        "fm sketch"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Linear counting",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "K-minimum values",
+      "aliases": [
+        "kmv",
+        "theta sketch",
+        "bottom-k sketch"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "CPC sketch",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "UltraLogLog",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Morris counter",
+      "aliases": [
+        "approximate counting",
+        "morris algorithm"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Count sketch",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Space-saving",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Misra-Gries",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Lossy counting",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Sticky sampling",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Heavy hitters",
+      "aliases": [
+        "top-k",
+        "heavykeeper"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "AMS sketch",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Quantile sketch",
+      "aliases": [
+        "quantile digest",
+        "q-digest"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "KLL sketch",
+      "aliases": [
+        "kll"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "DDSketch",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Greenwald-Khanna",
+      "aliases": [
+        "gk summary"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "REQ sketch",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Johnson-Lindenstrauss",
+      "aliases": [
+        "random projection",
+        "random projections"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "TinyLFU",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Exponential histogram",
+      "aliases": [
+        "dgim"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Frequent directions",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "HNSW",
+      "aliases": [
+        "hierarchical navigable small world"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Annoy",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Approximate nearest neighbor",
+      "aliases": [
+        "ann",
+        "approximate nearest neighbour"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Bitstate hashing",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Fermat primality test",
+      "aliases": [
+        "fermat test"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Solovay-Strassen",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Baillie-PSW",
+      "aliases": [
+        "bpsw"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Pollard's rho",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Pollard's kangaroo",
+      "aliases": [
+        "pollard lambda"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Quadratic sieve",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Elliptic curve factorization",
+      "aliases": [
+        "ecm",
+        "lenstra elliptic curve"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Shor's algorithm",
+      "aliases": [
+        "shor"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Grover's algorithm",
+      "aliases": [
+        "grover"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Simon's algorithm",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Quantum phase estimation",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Freivalds' algorithm",
+      "aliases": [
+        "freivalds"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Schwartz-Zippel",
+      "aliases": [
+        "polynomial identity testing"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Karger's algorithm",
+      "aliases": [
+        "karger",
+        "karger min cut",
+        "randomized min cut"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Karger-Stein",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Karger-Klein-Tarjan",
+      "aliases": [
+        "expected linear time mst"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Randomized rounding",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Color coding",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Quickselect",
+      "aliases": [
+        "randomized quickselect",
+        "randomized select"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Floyd-Rivest",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Random sampling",
+      "aliases": [
+        "sampling"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Bogosort",
+      "aliases": [
+        "random sort"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Bozosort",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Fisher-Yates shuffle",
+      "aliases": [
+        "fisher-yates",
+        "knuth shuffle",
+        "shuffle"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Randomized incremental construction",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Welzl's algorithm",
+      "aliases": [
+        "welzl",
+        "smallest enclosing circle"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Seidel's algorithm",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Clarkson's algorithm",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Random walk",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "WalkSAT",
+      "aliases": [
+        "gsat"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Schöning's algorithm",
+      "aliases": [
+        "schoning's algorithm"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "PageRank",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Metropolis-Hastings",
+      "aliases": [
+        "metropolis",
+        "metropolis algorithm"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Gibbs sampling",
+      "aliases": [
+        "gibbs"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Hamiltonian Monte Carlo",
+      "aliases": [
+        "hmc"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Rejection sampling",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Importance sampling",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Inverse transform sampling",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Alias method",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Slice sampling",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Box-Muller",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Latin hypercube sampling",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Quasi-Monte Carlo",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Particle filter",
+      "aliases": [
+        "sequential monte carlo"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Monte Carlo tree search",
+      "aliases": [
+        "mcts"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Atlantic City algorithm",
+      "aliases": [
+        "atlantic city"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Buffon's needle",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Stochastic gradient descent",
+      "aliases": [
+        "sgd"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Genetic algorithm",
+      "aliases": [
+        "genetic algorithms"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Evolutionary algorithm",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Particle swarm optimization",
+      "aliases": [
+        "pso"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Ant colony optimization",
+      "aliases": [
+        "aco"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Random search",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Stochastic hill climbing",
+      "aliases": [
+        "random restart hill climbing"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Cross-entropy method",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Random forest",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Extra trees",
+      "aliases": [
+        "extremely randomized trees"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Isolation forest",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Dropout",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Bagging",
+      "aliases": [
+        "bootstrap aggregating",
+        "bootstrap",
+        "bootstrapping"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Naive Bayes",
+      "aliases": [
+        "naive bayes classifier"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Bayesian network",
+      "aliases": [
+        "belief network",
+        "bayes net"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Hidden Markov model",
+      "aliases": [
+        "hmm"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Markov chain",
+      "aliases": [
+        "markov chains"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Markov random field",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Gaussian mixture model",
+      "aliases": [
+        "gmm"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Expectation-maximization",
+      "aliases": [
+        "em algorithm",
+        "em"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Boltzmann machine",
+      "aliases": [
+        "restricted boltzmann machine",
+        "rbm"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Variational autoencoder",
+      "aliases": [
+        "vae"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Diffusion model",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Gaussian process",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Latent Dirichlet allocation",
+      "aliases": [
+        "lda"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Kalman filter",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Thompson sampling",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Epsilon-greedy",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "K-means++",
+      "aliases": [
+        "k means plus plus"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "RANSAC",
+      "aliases": [
+        "random sample consensus"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Randomized SVD",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Randomized Kaczmarz",
+      "aliases": [
+        "kaczmarz"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Conditional random field",
+      "aliases": [
+        "crf"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Power of two choices",
+      "aliases": [
+        "power of two random choices",
+        "two choices"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Exponential backoff",
+      "aliases": [
+        "csma/cd"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Random early detection",
+      "aliases": [
+        "red"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Gossip protocol",
+      "aliases": [
+        "gossip",
+        "epidemic protocol"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Ben-Or consensus",
+      "aliases": [
+        "randomized consensus"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Nakamoto consensus",
+      "aliases": [
+        "proof of work"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Probabilistic encryption",
+      "aliases": [
+        "goldwasser-micali"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Zero-knowledge proof",
+      "aliases": [
+        "interactive proof"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Gillespie algorithm",
+      "aliases": [
+        "gillespie"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Path tracing",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Wilson's algorithm",
+      "aliases": [
+        "aldous-broder"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Randomized response",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Differential privacy",
+      "aliases": [
+        "laplace mechanism"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Random replacement",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Random number generator",
+      "aliases": [
+        "prng",
+        "mersenne twister"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Luby's algorithm",
+      "aliases": [
+        "luby"
+      ],
+      "prior": 0.0005
+    }
+  ],
+  "pearl": "HyperLogLog",
+  "sources": [
+    "Wikipedia: Category: Probabilistic data structures",
+    "Wikipedia: Randomized algorithm"
+  ],
+  "funFact": "HyperLogLog can estimate cardinalities beyond a billion with about 2 percent error in 1.5 KB of memory."
+}

@@ -13,7 +13,7 @@ export const LlmVerdictSchema = z.object({
   confidence: z.number(),
 });
 
-export const VALIDATOR_SYSTEM = `You judge answers in Trench, a trivia game for software engineers.
+export const VALIDATOR_SYSTEM = `You judge answers in Bare Metal, a trivia game for software engineers.
 Each prompt asks the player to name one thing (for example "Name a sorting algorithm").
 Decide whether the player's answer is a real, recognized, valid answer to that prompt under its validation rules.
 

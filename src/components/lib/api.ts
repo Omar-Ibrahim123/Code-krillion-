@@ -18,7 +18,7 @@ export async function apiFetch<S extends z.ZodType>(
   try {
     res = await fetch(url, { cache: "no-store", ...init });
   } catch {
-    return { ok: false, status: 0, error: "Sonar is down. Try again." };
+    return { ok: false, status: 0, error: "Lost the connection. Try again." };
   }
   let body: unknown = null;
   try {
@@ -37,7 +37,7 @@ export async function apiFetch<S extends z.ZodType>(
     };
   }
   const parsed = schema.safeParse(body);
-  if (!parsed.success) return { ok: false, status: res.status, error: "Garbled sonar reply.", body };
+  if (!parsed.success) return { ok: false, status: res.status, error: "The server said something odd. Try again.", body };
   return { ok: true, status: res.status, data: parsed.data };
 }
 

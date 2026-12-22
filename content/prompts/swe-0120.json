@@ -1,0 +1,1222 @@
+{
+  "id": "swe-0120",
+  "text": "Name a SQL data type",
+  "category": "databases",
+  "difficulty": "medium",
+  "answerKind": "sql-type",
+  "validationRules": "A column or value data type in the SQL standard or in any widely used SQL database or warehouse (PostgreSQL, MySQL, SQL Server, Oracle, SQLite, Db2, Snowflake, BigQuery, ClickHouse and similar). Length and precision may be included or left out. Constraints, keywords and null do not count.",
+  "forbidden": [
+    "sql",
+    "null",
+    "type",
+    "data type",
+    "primary key",
+    "column",
+    "table"
+  ],
+  "seedAnswers": [
+    {
+      "canonical": "VARCHAR",
+      "aliases": [
+        "character varying",
+        "varchar(255)",
+        "varchar(n)",
+        "varchar(max)",
+        "char varying",
+        "varchar(50)",
+        "variable character",
+        "varchar(100)"
+      ],
+      "prior": 0.2156
+    },
+    {
+      "canonical": "INTEGER",
+      "aliases": [
+        "int",
+        "int4",
+        "int32",
+        "int(11)",
+        "whole number",
+        "integers",
+        "signed integer"
+      ],
+      "prior": 0.1983
+    },
+    {
+      "canonical": "BOOLEAN",
+      "aliases": [
+        "bool"
+      ],
+      "prior": 0.0603
+    },
+    {
+      "canonical": "TEXT",
+      "aliases": [
+        "long varchar text"
+      ],
+      "prior": 0.0603
+    },
+    {
+      "canonical": "DATE",
+      "aliases": [
+        "sql date",
+        "date32"
+      ],
+      "prior": 0.0345
+    },
+    {
+      "canonical": "CHAR",
+      "aliases": [
+        "character",
+        "char(n)",
+        "char(1)",
+        "fixed length character",
+        "bpchar"
+      ],
+      "prior": 0.0345
+    },
+    {
+      "canonical": "TIMESTAMP",
+      "aliases": [
+        "timestamp without time zone",
+        "timestamp_ntz"
+      ],
+      "prior": 0.0258
+    },
+    {
+      "canonical": "DECIMAL",
+      "aliases": [
+        "dec",
+        "decimal(10,2)",
+        "decimal(18,2)",
+        "fixed"
+      ],
+      "prior": 0.0258
+    },
+    {
+      "canonical": "FLOAT",
+      "aliases": [
+        "float4",
+        "float32",
+        "floating point",
+        "float(n)"
+      ],
+      "prior": 0.0258
+    },
+    {
+      "canonical": "BIGINT",
+      "aliases": [
+        "int8",
+        "int64",
+        "big integer",
+        "long integer"
+      ],
+      "prior": 0.0172
+    },
+    {
+      "canonical": "DATETIME",
+      "aliases": [
+        "date and time"
+      ],
+      "prior": 0.0172
+    },
+    {
+      "canonical": "BLOB",
+      "aliases": [
+        "binary large object",
+        "blobs"
+      ],
+      "prior": 0.0086
+    },
+    {
+      "canonical": "UUID",
+      "aliases": [
+        "guid"
+      ],
+      "prior": 0.0086
+    },
+    {
+      "canonical": "JSON",
+      "aliases": [
+        "json object"
+      ],
+      "prior": 0.0086
+    },
+    {
+      "canonical": "JSONB",
+      "aliases": [
+        "json binary",
+        "binary json"
+      ],
+      "prior": 0.0069
+    },
+    {
+      "canonical": "NVARCHAR",
+      "aliases": [
+        "nvarchar(max)",
+        "national character varying",
+        "national varchar",
+        "nvarchar(255)",
+        "nchar varying"
+      ],
+      "prior": 0.0086
+    },
+    {
+      "canonical": "NUMERIC",
+      "aliases": [
+        "num",
+        "numeric(10,2)"
+      ],
+      "prior": 0.0086
+    },
+    {
+      "canonical": "DOUBLE PRECISION",
+      "aliases": [
+        "double",
+        "float8",
+        "float64"
+      ],
+      "prior": 0.0069
+    },
+    {
+      "canonical": "SMALLINT",
+      "aliases": [
+        "int2",
+        "int16",
+        "small integer"
+      ],
+      "prior": 0.0061
+    },
+    {
+      "canonical": "TINYINT",
+      "aliases": [
+        "tiny integer",
+        "uint8 int1",
+        "int1"
+      ],
+      "prior": 0.0051
+    },
+    {
+      "canonical": "TIME",
+      "aliases": [
+        "time without time zone",
+        "timetz",
+        "time with time zone",
+        "time of day"
+      ],
+      "prior": 0.0051
+    },
+    {
+      "canonical": "REAL",
+      "aliases": [
+        "real number"
+      ],
+      "prior": 0.0034
+    },
+    {
+      "canonical": "BIT",
+      "aliases": [
+        "bit(1)",
+        "bits"
+      ],
+      "prior": 0.0034
+    },
+    {
+      "canonical": "ENUM",
+      "aliases": [
+        "enumeration",
+        "enumerated",
+        "enum8",
+        "enum16"
+      ],
+      "prior": 0.0034
+    },
+    {
+      "canonical": "SERIAL",
+      "aliases": [
+        "serial4",
+        "auto increment",
+        "autoincrement integer"
+      ],
+      "prior": 0.0026
+    },
+    {
+      "canonical": "BIGSERIAL",
+      "aliases": [
+        "serial8"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "SMALLSERIAL",
+      "aliases": [
+        "serial2"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "MONEY",
+      "aliases": [
+        "currency"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "SMALLMONEY",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "ARRAY",
+      "aliases": [
+        "array type",
+        "int array",
+        "text array",
+        "integer array"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "XML",
+      "aliases": [
+        "xmltype"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "BINARY",
+      "aliases": [
+        "binary(n)",
+        "fixed length binary"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "VARBINARY",
+      "aliases": [
+        "varbinary(max)",
+        "binary varying"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "CLOB",
+      "aliases": [
+        "character large object",
+        "char large object"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "NCLOB",
+      "aliases": [
+        "national character large object"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "NCHAR",
+      "aliases": [
+        "national character",
+        "national char"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "NTEXT",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "IMAGE",
+      "aliases": [
+        "sql server image"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "UNIQUEIDENTIFIER",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "DATETIME2",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "SMALLDATETIME",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "DATETIMEOFFSET",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "TIMESTAMPTZ",
+      "aliases": [
+        "timestamp with time zone"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "TIMESTAMP WITH LOCAL TIME ZONE",
+      "aliases": [
+        "timestamp_ltz"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "ROWVERSION",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "SQL_VARIANT",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "HIERARCHYID",
+      "aliases": [
+        "hierarchy"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "GEOMETRY",
+      "aliases": [
+        "geom",
+        "st_geometry",
+        "spatial",
+        "postgis geometry",
+        "sdo_geometry"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "GEOGRAPHY",
+      "aliases": [
+        "geo",
+        "postgis geography"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "CURSOR",
+      "aliases": [
+        "ref cursor",
+        "sys_refcursor"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "TABLE TYPE",
+      "aliases": [
+        "table variable",
+        "table-valued parameter",
+        "nested table"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "SYSNAME",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "TINYTEXT",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "MEDIUMTEXT",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "LONGTEXT",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "TINYBLOB",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "MEDIUMBLOB",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "LONGBLOB",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "MEDIUMINT",
+      "aliases": [
+        "int24",
+        "int3"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "YEAR",
+      "aliases": [
+        "year(4)"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "SET",
+      "aliases": [
+        "mysql set"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "POINT",
+      "aliases": [
+        "geometry point",
+        "st_point"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "LINESTRING",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "POLYGON",
+      "aliases": [
+        "geometry polygon"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "MULTIPOINT",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "MULTILINESTRING",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "MULTIPOLYGON",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "GEOMETRYCOLLECTION",
+      "aliases": [
+        "geomcollection"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "VECTOR",
+      "aliases": [
+        "pgvector",
+        "embedding"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "HALFVEC",
+      "aliases": [
+        "half vector"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "SPARSEVEC",
+      "aliases": [
+        "sparse vector"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "INTERVAL",
+      "aliases": [
+        "interval year to month",
+        "interval day to second",
+        "time interval"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "BYTEA",
+      "aliases": [
+        "byte array",
+        "bytes"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "CIDR",
+      "aliases": [
+        "ip range"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "INET",
+      "aliases": [
+        "ip address",
+        "ip",
+        "inet address"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "IPv4",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "IPv6",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "MACADDR",
+      "aliases": [
+        "mac address"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "MACADDR8",
+      "aliases": [
+        "mac address 8",
+        "eui-64"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "LINE",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "LSEG",
+      "aliases": [
+        "line segment"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "BOX",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "PATH",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "CIRCLE",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "TSVECTOR",
+      "aliases": [
+        "full text vector"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "TSQUERY",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "PG_LSN",
+      "aliases": [
+        "log sequence number",
+        "lsn"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "PG_SNAPSHOT",
+      "aliases": [
+        "txid_snapshot"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "OID",
+      "aliases": [
+        "object identifier"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "REGCLASS",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "REGPROC",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "REGTYPE",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "NAME",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "XID",
+      "aliases": [
+        "transaction id",
+        "xid8"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "CTID",
+      "aliases": [
+        "tid"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "INT4RANGE",
+      "aliases": [
+        "range",
+        "range type",
+        "integer range"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "INT8RANGE",
+      "aliases": [
+        "bigint range"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "NUMRANGE",
+      "aliases": [
+        "numeric range"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "DATERANGE",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "TSRANGE",
+      "aliases": [
+        "timestamp range"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "TSTZRANGE",
+      "aliases": [
+        "timestamptz range"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "MULTIRANGE",
+      "aliases": [
+        "int4multirange",
+        "datemultirange",
+        "tstzmultirange",
+        "nummultirange",
+        "int8multirange",
+        "tsmultirange"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "BIT VARYING",
+      "aliases": [
+        "varbit",
+        "bit string"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "hstore",
+      "aliases": [
+        "key value"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "CITEXT",
+      "aliases": [
+        "case insensitive text"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "LTREE",
+      "aliases": [
+        "label tree"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "CUBE",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "ISBN",
+      "aliases": [
+        "isbn13",
+        "ean13"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "JSONPATH",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "RECORD",
+      "aliases": [
+        "record type",
+        "anonymous record"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "COMPOSITE TYPE",
+      "aliases": [
+        "composite",
+        "user defined type",
+        "udt",
+        "row type"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "DOMAIN",
+      "aliases": [
+        "domain type"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "ROW",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "MULTISET",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "VARCHAR2",
+      "aliases": [
+        "varchar2(255)"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "NVARCHAR2",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "NUMBER",
+      "aliases": [
+        "number(10)",
+        "oracle number",
+        "number(p,s)"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "LONG",
+      "aliases": [
+        "oracle long"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "LONG RAW",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "RAW",
+      "aliases": [
+        "raw(16)"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "BFILE",
+      "aliases": [
+        "binary file"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "ROWID",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "UROWID",
+      "aliases": [
+        "universal rowid"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "BINARY_FLOAT",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "BINARY_DOUBLE",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "BINARY_INTEGER",
+      "aliases": [
+        "pls_integer"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "VARRAY",
+      "aliases": [
+        "var array",
+        "varying array"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "ANYDATA",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "OBJECT",
+      "aliases": [
+        "object type",
+        "oracle object"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "STRING",
+      "aliases": [
+        "str",
+        "fixedstring"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "STRUCT",
+      "aliases": [
+        "structure"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "VARIANT",
+      "aliases": [
+        "snowflake variant"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "MAP",
+      "aliases": [
+        "map type"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "BYTEINT",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "BIGNUMERIC",
+      "aliases": [
+        "bigdecimal"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "HUGEINT",
+      "aliases": [
+        "int128"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "UHUGEINT",
+      "aliases": [
+        "uint128"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "UNION",
+      "aliases": [
+        "union type"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "UTINYINT",
+      "aliases": [
+        "uint8",
+        "unsigned tinyint"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "USMALLINT",
+      "aliases": [
+        "uint16",
+        "unsigned smallint"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "UINTEGER",
+      "aliases": [
+        "uint32",
+        "unsigned int",
+        "unsigned integer",
+        "unsigned",
+        "uint"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "UBIGINT",
+      "aliases": [
+        "uint64",
+        "unsigned bigint"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "INT256",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "UINT256",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "DATETIME64",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "TIMESTAMP_NS",
+      "aliases": [
+        "timestamp nanoseconds",
+        "timestamp_s",
+        "timestamp_ms"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "DECIMAL128",
+      "aliases": [
+        "decimal32",
+        "decimal64",
+        "decimal256"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "DECFLOAT",
+      "aliases": [
+        "decimal floating point"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "DBCLOB",
+      "aliases": [
+        "double byte character large object"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "GRAPHIC",
+      "aliases": [
+        "db2 graphic"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "VARGRAPHIC",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "LONG VARCHAR",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "LONG VARBINARY",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "LVARCHAR",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "LOWCARDINALITY",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "AGGREGATEFUNCTION",
+      "aliases": [
+        "simpleaggregatefunction"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "NESTED",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "TUPLE",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "SUPER",
+      "aliases": [
+        "redshift super"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "HLLSKETCH",
+      "aliases": [
+        "hyperloglog",
+        "hll",
+        "hll_sketch_agg"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "QDIGEST",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "TDIGEST",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "BITMAP",
+      "aliases": [
+        "roaring bitmap"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "FLOAT16",
+      "aliases": [
+        "half float",
+        "bfloat16"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "ALPHANUM",
+      "aliases": [
+        "sap alphanum"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "SHORTTEXT",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "SECONDDATE",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "SMALLDECIMAL",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "DATALINK",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "REFERENCE TYPE",
+      "aliases": [
+        "ref"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "VOID",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "PERIOD",
+      "aliases": [
+        "period(date)",
+        "teradata period"
+      ],
+      "prior": 0.0005
+    }
+  ],
+  "pearl": "hstore",
+  "sources": [
+    "PostgreSQL documentation: Data Types",
+    "MySQL Reference Manual: Data Types",
+    "Microsoft Learn: Transact-SQL data types",
+    "Oracle Database SQL Language Reference"
+  ],
+  "funFact": "Oracle stores an empty VARCHAR2 string as NULL."
+}

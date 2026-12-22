@@ -1,14 +1,16 @@
-# CLAUDE.md — Trench
+# CLAUDE.md — Bare Metal
 
-Trench is a desktop-first daily rarest-answer web game for software engineers with a deep-sea theme. Each day everyone gets the same 6 coding prompts in the same order (2 easy, 2 medium, 2 hard). A player locks one answer per prompt. Each valid answer scores 1 to 100 points by how rare it is among today's answers to that prompt, and points become depth (1 point = 18 m), so every good answer sinks the diver deeper (max 10,800 m). Each prompt has one hand-picked "pearl" answer that always scores 100.
+Bare Metal is a desktop-first daily rarest-answer web game for programmers, drawn as pixel art. Everyone gets the same 6 coding questions a day (2 easy, 2 medium, 2 hard), 20 seconds and one answer each. A valid answer scores 1 to 100 by how rare it is, and points become depth (1 point = 18 layers), so a bug (a moth) falls further down through a computer: Applications, Kernel, Memory, Logic, Silicon. Each question has one hand-picked easter egg that always scores 100.
+
+In code the first draft's names survive: run = `dive`, easter egg = `pearl`, skip = `surfaced`, depth = `depthM`.
 
 ## Originality (non-negotiable)
 
-Trench is an original game in the rarest-answer genre. Never copy another game's name, logo, characters, art, copy text or exact layout. All creatures, logos and wording are made in this repo.
+An original game in the rarest-answer genre. Never copy another game's name, logo, characters, art, copy text or exact layout.
 
 ## Stack
 
-Next.js (App Router) + React + TypeScript (strict) · Tailwind + CSS variables · Framer Motion · PostgreSQL via Drizzle · Zod · `@anthropic-ai/sdk` · Upstash Redis (optional) · Vitest · Playwright · Vercel + Vercel Cron.
+Next.js (App Router) + React + TypeScript (strict) · Tailwind · canvas 2D · PostgreSQL via Drizzle · Zod · `@anthropic-ai/sdk` (optional) · Upstash Redis (optional) · Vitest · Playwright · Vercel + Vercel Cron.
 
 ## Commands
 
@@ -35,7 +37,7 @@ npx tsx scripts/simulate-day.ts <date>   # fake 500 players through a day's 6 pr
 - `src/db/` Drizzle schema, client, queries, migrations
 - `src/config/` `models.ts`, `game.ts` (prompts per day, K, tier and zone cutoffs, meters per point), `env.ts`
 - `src/game/` day math, streaks, share text · `src/player/` signed anonymous cookie
-- `src/components/` UI · `src/theme/` tokens, ocean background, creature SVGs
+- `src/components/` UI · `src/world/` the pixel world and sprites · `src/audio/` sounds
 - `content/prompts/*.json` prompt bank · `content/global-aliases.json` · `content/schedule.json`
 - `docs/ARCHITECTURE.md`, `docs/DECISIONS.md` (append one line per decision)
 
@@ -46,13 +48,13 @@ Order: guard → normalize to key → exact/alias lookup → verdict cache → a
 - Replace protected tokens (`c++`, `c#`, `f#`, `.net`, `node.js`, `a*` …) before stripping punctuation. C, C++, C# and F# must stay distinct.
 - Keys: NFKC, lowercase, drop leading articles, remove spaces, hyphens, underscores, dots, slashes, quotes.
 - Autocorrect distance (Damerau-Levenshtein): 0 for keys ≤ 4 chars, 1 for 5–8, 2 for 9+. Ties → Jaro-Winkler → Double Metaphone. Several equal matches → ask the player to choose.
-- Invalid, ambiguous and LLM-down results never lock a prompt. One locked answer (or Surface, 0 m) per player per slot; no going back.
+- Invalid, ambiguous and LLM-down results never lock a prompt. One locked answer (or a skip, 0) per player per slot; no going back.
 - The LLM sees the answer only inside `<answer>` tags and treats it as data. Validate its JSON with Zod. Cache every verdict in `verdict_cache`; never call the LLM twice for the same prompt + key. Don't cache errors.
 - Confidence < 0.75 or `review` → reject for now and queue for admin.
 - Counts and rarity are per (date, slot). The answer insert, `answer_counts` upsert, `slot_totals` update and `dive_results` depth update happen in one transaction.
-- Rarity: `s = (c + K·p) / (N + K)`, `points = clamp(round(-20·log2 s), 1, 100)`, K = 100. Priors per prompt sum to ≤ 0.9. Rollover recomputes final scores and must be idempotent.
+- Rarity: `s = (c + K·p) / (N + K)`, `points = clamp(round(-11·log2 s), 1, 100)`, K = 100, with the scored player left out of c and N. Priors per prompt sum to ≤ 0.9. Rollover recomputes final scores and must be idempotent.
 - The prompt's pearl answer always scores 100 (live and final) and sets `is_pearl`.
-- Depth = points × 18 m; a dive's depth is the sum of its 6 answers. Depth zones: Shallows < 2,000 m, Twilight < 4,000, Midnight < 6,500, Abyssal < 9,000, Hadal ≥ 9,000.
+- Depth = points × 18 layers; a run's depth is the sum of its 6 answers. Zones start at 0, 2,000, 4,000, 6,500 and 9,000.
 - Keep K, tier cutoffs, zone cutoffs, meters per point and prompts per day (6) in `src/config/game.ts`, never inline.
 
 ## Models
@@ -67,14 +69,13 @@ Check the Anthropic docs before changing SDK usage or model IDs.
 ## Conventions
 
 - TypeScript strict, no `any`. Named exports. Server-only code imports `server-only`.
-- The Anthropic key and all secrets are read only on the server. Never trust a player id from a request body; use the signed `trench_pid` cookie.
+- The Anthropic key and all secrets are read only on the server. Never trust a player id from a request body; use the signed `bm_pid` cookie.
 - Every engine change comes with table tests in `tests/unit/engine/`. Add a row for every bug you fix.
-- UI: desktop first (designed at 1440 × 900, minimal centred Today screen with no past answers shown, two-column Results, keyboard shortcuts; single column below 1024 px, no horizontal scroll down to 360 px), visible focus, contrast ≥ 4.5:1, all motion off under `prefers-reduced-motion`.
-- Copy voice: short, dry, nerdy. Share text shows depth, zone and one tier emoji per prompt, never answers.
-- Atmosphere: one CSS variable `--light` (1.0 at 0 m → 0.04 at 10,800 m) drives background brightness, surface light rays, caustics and vignette. Deeper = darker; text contrast must still pass at every depth.
-- Fish (`src/theme/FishSchool.tsx`) swim behind the UI, change species by zone, scatter on submit, pause when the tab is hidden, and stand still under reduced motion.
-- Sounds (`src/theme/audio/`) are original Web Audio synths, one per answer outcome (submit, sink, tier, pearl, invalid, zone change, surface). Unlock on first Dive press; a header mute toggle is remembered in `localStorage`. Deeper zones sound more muffled.
-- Results show a bell-shaped curve of everyone's final depth today (300 m bins, Gaussian-smoothed) with a marker and "Deeper than X% of divers".
+- UI: desktop first (1440 × 900), works down to 360 px wide with no sideways scroll. The play screen shows one question and never past answers. Visible focus, contrast ≥ 4.5:1, all motion off under `prefers-reduced-motion`.
+- Art: everything is flat pixels from `src/world/palette.ts` at whole-number scales. No gradients, blur, glow, rounded corners, stock icons or emoji in the UI. Shade with dithering. UI is beige plastic (`.plate`, `.inset`, `.btn` in `app/globals.css`), and movement goes in steps.
+- Copy voice: short, plain, dry. Share text shows depth, zone and one tier emoji per question, never answers.
+- Sounds are original Web Audio chip effects, one per outcome, unlocked on the first key or click. The mute choice is kept in `localStorage`.
+- Results show a bell curve of everyone's depth. Under 20 finishers it is an estimate and must say so.
 - After a failing test run, re-run only the failing tests while fixing.
 - Don't deploy to production or push to `main` without the owner's go-ahead.
 

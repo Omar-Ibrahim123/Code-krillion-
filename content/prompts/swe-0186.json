@@ -1,0 +1,1096 @@
+{
+  "id": "swe-0186",
+  "text": "Name a logic gate or digital circuit building block",
+  "category": "systems",
+  "difficulty": "hard",
+  "answerKind": "digital-component",
+  "validationRules": "A logic gate or a standard building block of digital hardware: combinational blocks, latches, flip-flops, registers, memory cells and the basic components they are made from. Whole products and software do not count.",
+  "forbidden": [
+    "gate",
+    "logic gate",
+    "circuit",
+    "digital circuit",
+    "logic",
+    "chip"
+  ],
+  "seedAnswers": [
+    {
+      "canonical": "AND",
+      "aliases": [
+        "AND gate"
+      ],
+      "prior": 0.1623
+    },
+    {
+      "canonical": "NAND",
+      "aliases": [
+        "NAND gate",
+        "not and"
+      ],
+      "prior": 0.1241
+    },
+    {
+      "canonical": "XOR",
+      "aliases": [
+        "XOR gate",
+        "exclusive or",
+        "EOR",
+        "exclusive or gate",
+        "EXOR"
+      ],
+      "prior": 0.1145
+    },
+    {
+      "canonical": "OR",
+      "aliases": [
+        "OR gate",
+        "inclusive or"
+      ],
+      "prior": 0.0954
+    },
+    {
+      "canonical": "NOT",
+      "aliases": [
+        "NOT gate",
+        "inverter",
+        "invertor"
+      ],
+      "prior": 0.0764
+    },
+    {
+      "canonical": "NOR",
+      "aliases": [
+        "NOR gate",
+        "not or"
+      ],
+      "prior": 0.0573
+    },
+    {
+      "canonical": "XNOR",
+      "aliases": [
+        "XNOR gate",
+        "exclusive nor",
+        "NXOR",
+        "equivalence gate",
+        "ENOR",
+        "exnor"
+      ],
+      "prior": 0.0286
+    },
+    {
+      "canonical": "Multiplexer",
+      "aliases": [
+        "mux",
+        "multiplexor",
+        "data selector"
+      ],
+      "prior": 0.0334
+    },
+    {
+      "canonical": "Flip-flop",
+      "aliases": [
+        "bistable",
+        "bistable multivibrator"
+      ],
+      "prior": 0.0286
+    },
+    {
+      "canonical": "Full adder",
+      "aliases": [
+        "1-bit full adder",
+        "one bit adder"
+      ],
+      "prior": 0.0191
+    },
+    {
+      "canonical": "Half adder",
+      "aliases": [],
+      "prior": 0.0143
+    },
+    {
+      "canonical": "Adder",
+      "aliases": [
+        "binary adder",
+        "summer"
+      ],
+      "prior": 0.0095
+    },
+    {
+      "canonical": "Latch",
+      "aliases": [
+        "transparent latch"
+      ],
+      "prior": 0.0095
+    },
+    {
+      "canonical": "Transistor",
+      "aliases": [
+        "MOSFET",
+        "BJT",
+        "FET",
+        "CMOS transistor",
+        "NMOS",
+        "PMOS",
+        "bipolar junction transistor",
+        "field effect transistor"
+      ],
+      "prior": 0.0115
+    },
+    {
+      "canonical": "Decoder",
+      "aliases": [
+        "binary decoder",
+        "address decoder",
+        "3 to 8 decoder",
+        "line decoder",
+        "2 to 4 decoder"
+      ],
+      "prior": 0.0067
+    },
+    {
+      "canonical": "ALU",
+      "aliases": [
+        "arithmetic logic unit"
+      ],
+      "prior": 0.0067
+    },
+    {
+      "canonical": "D flip-flop",
+      "aliases": [
+        "D type flip flop",
+        "DFF",
+        "data flip flop",
+        "delay flip flop"
+      ],
+      "prior": 0.0057
+    },
+    {
+      "canonical": "Register",
+      "aliases": [
+        "D register",
+        "parallel register"
+      ],
+      "prior": 0.0057
+    },
+    {
+      "canonical": "Encoder",
+      "aliases": [
+        "binary encoder"
+      ],
+      "prior": 0.0048
+    },
+    {
+      "canonical": "Demultiplexer",
+      "aliases": [
+        "demux",
+        "demultiplexor",
+        "data distributor"
+      ],
+      "prior": 0.0048
+    },
+    {
+      "canonical": "Buffer",
+      "aliases": [
+        "buffer gate",
+        "digital buffer",
+        "driver",
+        "line driver",
+        "YES gate",
+        "repeater"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Tri-state buffer",
+      "aliases": [
+        "tristate",
+        "three-state buffer",
+        "three state logic"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "SR latch",
+      "aliases": [
+        "RS latch",
+        "set reset latch",
+        "NOR latch",
+        "NAND latch"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "D latch",
+      "aliases": [
+        "data latch",
+        "gated D latch",
+        "gated latch"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Gated SR latch",
+      "aliases": [
+        "clocked SR latch"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Earle latch",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "JK flip-flop",
+      "aliases": [
+        "JK",
+        "jack kilby flip flop",
+        "JK latch"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "T flip-flop",
+      "aliases": [
+        "toggle flip flop",
+        "toggle",
+        "TFF"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "SR flip-flop",
+      "aliases": [
+        "RS flip-flop",
+        "set reset flip flop"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Master-slave flip-flop",
+      "aliases": [
+        "master slave",
+        "primary-secondary flip-flop"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Shift register",
+      "aliases": [
+        "shifter register",
+        "SIPO",
+        "PISO",
+        "SISO",
+        "PIPO"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Linear-feedback shift register",
+      "aliases": [
+        "LFSR"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Barrel shifter",
+      "aliases": [
+        "shifter",
+        "bit shifter",
+        "logarithmic shifter",
+        "funnel shifter"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Ripple-carry adder",
+      "aliases": [
+        "ripple adder",
+        "RCA",
+        "carry ripple adder"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Carry-lookahead adder",
+      "aliases": [
+        "CLA",
+        "carry look ahead",
+        "look ahead carry",
+        "carry lookahead unit",
+        "carry lookahead generator"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Carry-save adder",
+      "aliases": [
+        "CSA",
+        "3:2 compressor",
+        "compressor"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Carry-select adder",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Carry-skip adder",
+      "aliases": [
+        "carry bypass adder"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Kogge-Stone adder",
+      "aliases": [
+        "Kogge-Stone",
+        "prefix adder",
+        "parallel prefix adder"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Brent-Kung adder",
+      "aliases": [
+        "Brent-Kung"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Half subtractor",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Full subtractor",
+      "aliases": [
+        "subtractor"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Adder-subtractor",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Incrementer",
+      "aliases": [
+        "half adder chain",
+        "decrementer"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Multiplier",
+      "aliases": [
+        "binary multiplier",
+        "array multiplier",
+        "hardware multiplier"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Wallace tree",
+      "aliases": [
+        "Wallace multiplier",
+        "Wallace tree multiplier"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Dadda multiplier",
+      "aliases": [
+        "Dadda tree"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Booth multiplier",
+      "aliases": [
+        "Booth encoder",
+        "booth recoder"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Divider",
+      "aliases": [
+        "hardware divider",
+        "division unit"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Multiply-accumulate unit",
+      "aliases": [
+        "MAC",
+        "MAC unit",
+        "multiplier accumulator",
+        "multiply accumulate"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Comparator",
+      "aliases": [
+        "digital comparator",
+        "magnitude comparator",
+        "equality comparator",
+        "identity comparator"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Priority encoder",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Counter",
+      "aliases": [
+        "binary counter",
+        "up counter",
+        "down counter",
+        "up/down counter",
+        "program counter"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Ripple counter",
+      "aliases": [
+        "asynchronous counter"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Synchronous counter",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Decade counter",
+      "aliases": [
+        "BCD counter",
+        "mod 10 counter"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Ring counter",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Johnson counter",
+      "aliases": [
+        "twisted ring counter",
+        "mobius counter",
+        "switch-tail ring counter"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Gray code counter",
+      "aliases": [
+        "gray counter",
+        "gray code encoder"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Frequency divider",
+      "aliases": [
+        "clock divider",
+        "prescaler",
+        "divide by two"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Parity generator",
+      "aliases": [
+        "parity checker",
+        "parity tree",
+        "parity circuit",
+        "parity bit generator"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Seven-segment decoder",
+      "aliases": [
+        "BCD to 7 segment decoder",
+        "7 segment decoder",
+        "seven segment driver",
+        "BCD decoder",
+        "BCD to seven segment"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Register file",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Accumulator",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Lookup table",
+      "aliases": [
+        "LUT"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Schmitt trigger",
+      "aliases": [
+        "schmidt trigger",
+        "schmitt"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Transmission gate",
+      "aliases": [
+        "pass gate",
+        "analog switch",
+        "transfer gate"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Pass transistor",
+      "aliases": [
+        "pass transistor logic"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Muller C-element",
+      "aliases": [
+        "C-element",
+        "C gate",
+        "Muller C gate",
+        "hysteresis flip flop",
+        "coincident flip-flop"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Arbiter",
+      "aliases": [
+        "mutex element",
+        "mutual exclusion element"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Synchronizer",
+      "aliases": [
+        "two flip flop synchronizer",
+        "double flop synchronizer",
+        "2FF synchronizer"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Edge detector",
+      "aliases": [
+        "pulse detector",
+        "rising edge detector",
+        "pulse generator"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Monostable multivibrator",
+      "aliases": [
+        "one shot",
+        "monostable"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Astable multivibrator",
+      "aliases": [
+        "astable",
+        "multivibrator"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Ring oscillator",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Clock",
+      "aliases": [
+        "clock generator",
+        "oscillator",
+        "crystal oscillator",
+        "clock signal",
+        "crystal"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Phase-locked loop",
+      "aliases": [
+        "PLL"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Delay-locked loop",
+      "aliases": [
+        "DLL"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Delay line",
+      "aliases": [
+        "delay element"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Clock gate",
+      "aliases": [
+        "clock gating",
+        "clock gating cell",
+        "integrated clock gating cell",
+        "ICG"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "SRAM cell",
+      "aliases": [
+        "SRAM",
+        "6T cell",
+        "static RAM",
+        "6T SRAM cell",
+        "bitcell",
+        "memory cell"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "DRAM cell",
+      "aliases": [
+        "DRAM",
+        "dynamic RAM",
+        "1T1C cell"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "RAM",
+      "aliases": [
+        "random access memory",
+        "memory"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "ROM",
+      "aliases": [
+        "read only memory",
+        "PROM",
+        "EPROM",
+        "EEPROM",
+        "mask ROM"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Floating-gate transistor",
+      "aliases": [
+        "flash cell",
+        "floating gate",
+        "flash memory cell",
+        "flash memory"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Content-addressable memory",
+      "aliases": [
+        "CAM",
+        "TCAM",
+        "associative memory"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "FIFO",
+      "aliases": [
+        "FIFO buffer",
+        "queue",
+        "asynchronous FIFO",
+        "elastic buffer"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Sense amplifier",
+      "aliases": [
+        "sense amp"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Finite-state machine",
+      "aliases": [
+        "FSM",
+        "state machine",
+        "Mealy machine",
+        "Moore machine",
+        "sequencer"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Programmable logic array",
+      "aliases": [
+        "PLA"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Programmable array logic",
+      "aliases": [
+        "PAL",
+        "GAL",
+        "generic array logic",
+        "PLD",
+        "programmable logic device"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "FPGA",
+      "aliases": [
+        "field programmable gate array",
+        "CPLD",
+        "configurable logic block",
+        "CLB"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Bus",
+      "aliases": [
+        "data bus",
+        "address bus",
+        "bus transceiver",
+        "transceiver"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Crossbar switch",
+      "aliases": [
+        "crossbar"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Majority gate",
+      "aliases": [
+        "majority",
+        "voter",
+        "MAJ",
+        "majority voter"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "AND-OR-invert",
+      "aliases": [
+        "AOI",
+        "AND-OR-inverter",
+        "AOI gate",
+        "and or invert gate"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "OR-AND-invert",
+      "aliases": [
+        "OAI",
+        "OAI gate"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "IMPLY gate",
+      "aliases": [
+        "imply",
+        "implication gate",
+        "implies",
+        "material implication"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "NIMPLY gate",
+      "aliases": [
+        "nimply",
+        "inhibit gate",
+        "inhibit",
+        "inhibition gate",
+        "nonimplication"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Toffoli gate",
+      "aliases": [
+        "Toffoli",
+        "CCNOT",
+        "controlled controlled not",
+        "CCX"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Fredkin gate",
+      "aliases": [
+        "Fredkin",
+        "controlled swap",
+        "CSWAP"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "CNOT gate",
+      "aliases": [
+        "CNOT",
+        "controlled not",
+        "Feynman gate",
+        "CX"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Hadamard gate",
+      "aliases": [
+        "Hadamard",
+        "H gate"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Pauli-X gate",
+      "aliases": [
+        "Pauli gate",
+        "pauli X",
+        "pauli Y",
+        "pauli Z",
+        "X gate"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "SWAP gate",
+      "aliases": [
+        "SWAP"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Wired AND",
+      "aliases": [
+        "open collector",
+        "open drain",
+        "wired OR",
+        "wired logic",
+        "dotted AND"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Diode",
+      "aliases": [
+        "diode logic"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Resistor",
+      "aliases": [
+        "pull-up resistor",
+        "pull-down resistor",
+        "pullup"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Capacitor",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Relay",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Vacuum tube",
+      "aliases": [
+        "valve",
+        "triode"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Memristor",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Level shifter",
+      "aliases": [
+        "voltage level translator",
+        "level translator"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Analog-to-digital converter",
+      "aliases": [
+        "ADC",
+        "A/D converter",
+        "analog to digital"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Digital-to-analog converter",
+      "aliases": [
+        "DAC",
+        "D/A converter",
+        "digital to analog"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Leading zero counter",
+      "aliases": [
+        "count leading zeros",
+        "leading zero detector",
+        "population counter",
+        "popcount",
+        "leading one detector"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Zero detector",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Sign extender",
+      "aliases": [
+        "sign extension unit",
+        "sign extend"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Code converter",
+      "aliases": [
+        "binary to BCD converter",
+        "binary to gray converter",
+        "gray code converter"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Serializer",
+      "aliases": [
+        "serdes",
+        "deserializer",
+        "parallel to serial converter",
+        "UART"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Switch",
+      "aliases": [
+        "DIP switch",
+        "button"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Control unit",
+      "aliases": [
+        "instruction decoder",
+        "microcode sequencer"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Domino logic gate",
+      "aliases": [
+        "domino logic",
+        "dynamic logic",
+        "dynamic gate"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Scan flip-flop",
+      "aliases": [
+        "scan cell",
+        "scan chain"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Dual-edge flip-flop",
+      "aliases": [
+        "dual edge triggered flip flop",
+        "double edge triggered flip flop"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Debouncer",
+      "aliases": [
+        "debounce circuit",
+        "switch debouncer"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Watchdog timer",
+      "aliases": [
+        "timer",
+        "555 timer"
+      ],
+      "prior": 0.0005
+    }
+  ],
+  "pearl": "Muller C-element",
+  "sources": [
+    "Wikipedia: Logic gate",
+    "Harris and Harris, Digital Design and Computer Architecture",
+    "Texas Instruments 7400-series logic"
+  ],
+  "funFact": "The Apollo Guidance Computer's logic was built almost entirely from three-input NOR gates."
+}

@@ -3,7 +3,7 @@ import { createHmac, randomUUID, timingSafeEqual } from "node:crypto";
 import { cookies } from "next/headers";
 import { env } from "@/src/config/env";
 
-export const PLAYER_COOKIE = "trench_pid";
+export const PLAYER_COOKIE = "bm_pid";
 const ONE_YEAR_S = 60 * 60 * 24 * 400;
 const UUID_RE = /^[0-9a-f]{8}-[0-9a-f]{4}-[1-8][0-9a-f]{3}-[89ab][0-9a-f]{3}-[0-9a-f]{12}$/;
 

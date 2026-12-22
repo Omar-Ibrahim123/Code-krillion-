@@ -19,9 +19,9 @@ export const REASONS = {
   tooManyWords: `Keep it under ${INPUT_MAX_WORDS + 1} words.`,
   abusive: "Not an answer we can take.",
   forbidden: "Too generic. Name a specific one.",
-  notOnList: "Not on our charts. Try another.",
+  notOnList: "Not on our list. Try another.",
   review: "We couldn't verify that one.",
-  sonarDown: "Sonar is down. Try again.",
+  sonarDown: "The answer checker is down. Try again.",
 } as const;
 
 /**

@@ -1,0 +1,2018 @@
+{
+  "id": "swe-0113",
+  "text": "Name a code editor colour theme",
+  "category": "tools",
+  "difficulty": "medium",
+  "answerKind": "editor-theme",
+  "validationRules": "A named colour scheme available for a code editor, IDE or terminal, including built-in defaults and named variants of a theme family. Icon themes and fonts do not count, nor do the plain words dark and light.",
+  "forbidden": [
+    "theme",
+    "colour theme",
+    "color theme",
+    "dark",
+    "light",
+    "dark mode",
+    "light mode",
+    "dark theme",
+    "light theme",
+    "vs code",
+    "vim"
+  ],
+  "seedAnswers": [
+    {
+      "canonical": "Dracula",
+      "aliases": [
+        "dracula official",
+        "dracula pro",
+        "dracula theme",
+        "dracula soft",
+        "dracula at night"
+      ],
+      "prior": 0.1825
+    },
+    {
+      "canonical": "Monokai",
+      "aliases": [
+        "monokai pro",
+        "monokai dimmed",
+        "monokai extended",
+        "monokai classic",
+        "monokai soda",
+        "monokai night",
+        "sublime monokai"
+      ],
+      "prior": 0.1161
+    },
+    {
+      "canonical": "One Dark Pro",
+      "aliases": [
+        "one dark",
+        "atom one dark",
+        "atom one",
+        "one half dark",
+        "one dark vivid",
+        "onehalf"
+      ],
+      "prior": 0.083
+    },
+    {
+      "canonical": "Solarized",
+      "aliases": [
+        "solarized dark",
+        "solarized light",
+        "solarized osaka",
+        "selenized"
+      ],
+      "prior": 0.0663
+    },
+    {
+      "canonical": "Nord",
+      "aliases": [
+        "nordic",
+        "nord deep",
+        "nordfox"
+      ],
+      "prior": 0.0415
+    },
+    {
+      "canonical": "Gruvbox",
+      "aliases": [
+        "gruvbox dark",
+        "gruvbox light",
+        "gruvbox material"
+      ],
+      "prior": 0.0415
+    },
+    {
+      "canonical": "Catppuccin",
+      "aliases": [
+        "catppuccin mocha",
+        "catppuccin latte",
+        "catppuccin frappe",
+        "catppuccin macchiato",
+        "catpuccin",
+        "cappuccin",
+        "catppucin",
+        "catppuccin theme",
+        "mocha",
+        "macchiato",
+        "frappe",
+        "latte"
+      ],
+      "prior": 0.0415
+    },
+    {
+      "canonical": "Tokyo Night",
+      "aliases": [
+        "tokyo night storm",
+        "tokyo night light",
+        "tokyo night moon"
+      ],
+      "prior": 0.0332
+    },
+    {
+      "canonical": "GitHub Dark",
+      "aliases": [
+        "github",
+        "github theme",
+        "github light",
+        "github dark dimmed",
+        "github dimmed",
+        "github dark default",
+        "github light default",
+        "github dark high contrast"
+      ],
+      "prior": 0.0249
+    },
+    {
+      "canonical": "Night Owl",
+      "aliases": [
+        "light owl",
+        "night owl light"
+      ],
+      "prior": 0.0166
+    },
+    {
+      "canonical": "VS Code Dark+",
+      "aliases": [
+        "dark+",
+        "dark plus",
+        "default dark",
+        "dark modern",
+        "visual studio dark",
+        "default dark modern",
+        "vs dark",
+        "dark 2026"
+      ],
+      "prior": 0.0166
+    },
+    {
+      "canonical": "VS Code Light+",
+      "aliases": [
+        "light+",
+        "light plus",
+        "light modern",
+        "default light",
+        "visual studio light",
+        "vs light",
+        "light 2026"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Darcula",
+      "aliases": [
+        "intellij darcula",
+        "jetbrains darcula",
+        "intellij dark",
+        "new ui dark",
+        "islands dark",
+        "jetbrains dark"
+      ],
+      "prior": 0.0083
+    },
+    {
+      "canonical": "Material Theme",
+      "aliases": [
+        "material",
+        "material palenight",
+        "palenight",
+        "material ocean",
+        "material oceanic",
+        "material darker",
+        "material dark",
+        "oceanic",
+        "material deep ocean",
+        "community material theme",
+        "vsc material theme",
+        "material ui"
+      ],
+      "prior": 0.01
+    },
+    {
+      "canonical": "Synthwave '84",
+      "aliases": [
+        "synthwave",
+        "outrun",
+        "outrun electric",
+        "synthwave 84 theme"
+      ],
+      "prior": 0.0125
+    },
+    {
+      "canonical": "Cobalt",
+      "aliases": [
+        "cobalt2",
+        "cobalt 2 theme"
+      ],
+      "prior": 0.01
+    },
+    {
+      "canonical": "Shades of Purple",
+      "aliases": [],
+      "prior": 0.0049
+    },
+    {
+      "canonical": "Ayu",
+      "aliases": [
+        "ayu dark",
+        "ayu mirage",
+        "ayu light"
+      ],
+      "prior": 0.01
+    },
+    {
+      "canonical": "Rosé Pine",
+      "aliases": [
+        "rose pine",
+        "rose pine moon",
+        "rose pine dawn"
+      ],
+      "prior": 0.0083
+    },
+    {
+      "canonical": "Kanagawa",
+      "aliases": [
+        "kanagawa wave",
+        "kanagawa dragon",
+        "kanagawa lotus"
+      ],
+      "prior": 0.0042
+    },
+    {
+      "canonical": "Everforest",
+      "aliases": [
+        "everforest dark",
+        "everforest light"
+      ],
+      "prior": 0.0049
+    },
+    {
+      "canonical": "Tomorrow Night",
+      "aliases": [
+        "tomorrow",
+        "tomorrow night blue",
+        "tomorrow night bright",
+        "tomorrow night eighties",
+        "tomorrow theme"
+      ],
+      "prior": 0.0042
+    },
+    {
+      "canonical": "High Contrast",
+      "aliases": [
+        "high contrast dark",
+        "high contrast light",
+        "dark high contrast",
+        "hc black",
+        "abyss high contrast"
+      ],
+      "prior": 0.0042
+    },
+    {
+      "canonical": "Abyss",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Kimbie Dark",
+      "aliases": [
+        "kimbie"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Quiet Light",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Red",
+      "aliases": [
+        "vscode red"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Panda",
+      "aliases": [
+        "panda syntax",
+        "panda theme"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Horizon",
+      "aliases": [
+        "horizon dark",
+        "horizon theme"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Andromeda",
+      "aliases": [
+        "andromeda italic",
+        "andromeda theme"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Vitesse",
+      "aliases": [
+        "vitesse dark",
+        "vitesse light",
+        "vitesse black"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Min",
+      "aliases": [
+        "min dark",
+        "min light",
+        "min theme"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Winter is Coming",
+      "aliases": [
+        "winter is coming dark"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Poimandres",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Moonlight",
+      "aliases": [
+        "moonlight ii",
+        "moonlight 2"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Atom One Light",
+      "aliases": [
+        "one light",
+        "one half light"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Zenburn",
+      "aliases": [
+        "zenburned"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Molokai",
+      "aliases": [
+        "molokai dark"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Badwolf",
+      "aliases": [
+        "good wolf"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Jellybeans",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Desert",
+      "aliases": [
+        "desert256",
+        "desert vim"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Wombat",
+      "aliases": [
+        "wombat256"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "PaperColor",
+      "aliases": [
+        "papercolor light",
+        "papercolor dark",
+        "paper colour"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Iceberg",
+      "aliases": [
+        "iceberg dark",
+        "iceberg light"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Nightfox",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Carbonfox",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Dayfox",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Dawnfox",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Duskfox",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Terafox",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Oxocarbon",
+      "aliases": [
+        "oxocarbon dark",
+        "ibm carbon"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Nightfly",
+      "aliases": [
+        "vim nightfly"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Moonfly",
+      "aliases": [
+        "vim moonfly"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Nightflyer",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Onenord",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Doom One",
+      "aliases": [
+        "doom emacs one"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Doom Vibrant",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Modus",
+      "aliases": [
+        "modus themes",
+        "modus operandi",
+        "modus vivendi"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Ef themes",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Leuven",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Tango",
+      "aliases": [
+        "tango dark"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Tsdh dark",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Wheatgrass",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Misterioso",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Manoj dark",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Adwaita",
+      "aliases": [
+        "adwaita dark",
+        "adwaita theme"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Spacemacs",
+      "aliases": [
+        "spacemacs dark",
+        "spacemacs light",
+        "space vim dark",
+        "spaceduck"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Sonokai",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Edge",
+      "aliases": [
+        "edge theme",
+        "edge dark",
+        "edge light"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Bamboo",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Melange",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Mellow",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Oxide",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Tender",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Hybrid",
+      "aliases": [
+        "vim hybrid",
+        "hybrid material",
+        "hybrid reverse"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Railscasts",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Twilight",
+      "aliases": [
+        "twilight theme"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Vibrant Ink",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Mac Classic",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "iPlastic",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Sunburst",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Blackboard",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Clouds",
+      "aliases": [
+        "clouds midnight"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Dawn",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Espresso",
+      "aliases": [
+        "espresso libre",
+        "espresso soda"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "IDLE",
+      "aliases": [
+        "idlefingers"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "krTheme",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "LAZY",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Slush and Poppies",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "SpaceCadet",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Zenburnesque",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Amy",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "All Hallow's Eve",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Active4D",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Brilliance Black",
+      "aliases": [
+        "brilliance dull",
+        "brilliance"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Eiffel",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Merbivore",
+      "aliases": [
+        "merbivore soft"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Pastel on Dark",
+      "aliases": [
+        "pastels on dark"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Mariana",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Breakers",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Celeste",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Sixteen",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Base16",
+      "aliases": [
+        "base16 ocean",
+        "base16 tomorrow",
+        "base16 default",
+        "base16 eighties"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Ocean",
+      "aliases": [
+        "ocean dark"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Oceanic Next",
+      "aliases": [
+        "oceanic next dark"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Afterglow",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Spacegray",
+      "aliases": [
+        "space grey"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Agila",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Seti",
+      "aliases": [
+        "seti black",
+        "seti ui"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Boxy",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Predawn",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Flatland",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Afterdark",
+      "aliases": [
+        "after dark theme"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Arc Dark",
+      "aliases": [
+        "arc",
+        "arc theme"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Vim default",
+      "aliases": [
+        "default vim",
+        "vim default colorscheme"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Blue",
+      "aliases": [
+        "vim blue"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Darkblue",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Delek",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Elflord",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Evening",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Habamax",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Industry",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Koehler",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Lunaperche",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Morning",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Murphy",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Pablo",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Peachpuff",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Quiet",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Retrobox",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Ron",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Shine",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Slate",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Sorbet",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Torte",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Unokai",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Wildcharm",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Zaibatsu",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Zellner",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Inkpot",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Lucius",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Distinguished",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Herald",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Ir_black",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Mustang",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Peaksea",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Railscasts Extended",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Candy",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Xoria256",
+      "aliases": [
+        "xoria"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Apprentice",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Seoul256",
+      "aliases": [
+        "seoul"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Srcery",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Spacecamp",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Lucario",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Hopscotch",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Alduin",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Challenger Deep",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Deus",
+      "aliases": [
+        "vim deus"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Dogrun",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Focuspoint",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Gotham",
+      "aliases": [
+        "gotham256"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Falcon",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Material Palenight High Contrast",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Miramare",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Embark",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Aurora",
+      "aliases": [
+        "aurora theme",
+        "aurora x"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Tokyo Hack",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Cyberdream",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Cyberpunk",
+      "aliases": [
+        "cyberpunk scarlet",
+        "cyberpunk theme",
+        "cyberpunk umbra",
+        "cyberpunk 2077"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Bluloco",
+      "aliases": [
+        "bluloco dark",
+        "bluloco light"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Noctis",
+      "aliases": [
+        "noctis minimus",
+        "noctis lux",
+        "noctis obscuro",
+        "noctis azureus",
+        "noctis bordo",
+        "noctis uva",
+        "noctis viola",
+        "noctis hibernus",
+        "noctis lilac",
+        "noctis sereno"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Palenight Italic",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Eva",
+      "aliases": [
+        "eva dark",
+        "eva light",
+        "eva theme"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Snazzy",
+      "aliases": [
+        "hyper snazzy"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Hyper Term Theme",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Laserwave",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Radical",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Fairy Floss",
+      "aliases": [
+        "fairy floss theme"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Beautiful UI",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Houston",
+      "aliases": [
+        "astro houston"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Lucy",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Omni",
+      "aliases": [
+        "omni theme"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Mayukai",
+      "aliases": [
+        "mayukai dark",
+        "mayukai mirage"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Bearded Theme",
+      "aliases": [
+        "bearded",
+        "bearded theme arc",
+        "bearded theme monokai"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Sweet Dracula",
+      "aliases": [
+        "sweet",
+        "sweet mars"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "City Lights",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Cosmic Latte",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Field Lights",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Firefly Pro",
+      "aliases": [
+        "firefly"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Hack the Box",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Just Black",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Tinacious Design",
+      "aliases": [
+        "tinacious"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Pitch Black",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Pink Cat Boo",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Popping and Locking",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Halcyon",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Hopper",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Slack Theme",
+      "aliases": [
+        "slack aubergine",
+        "slack ochin"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Vesper",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Flexoki",
+      "aliases": [
+        "flexoki dark",
+        "flexoki light"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Alabaster",
+      "aliases": [
+        "alabaster dark"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Ariake Dark",
+      "aliases": [
+        "ariake"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Atomize",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Evondev Dracula",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Gatito",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Linear Dark",
+      "aliases": [
+        "linear"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Lunar",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "2077",
+      "aliases": [
+        "2077 theme"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Serendipity",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Learn with Sumit",
+      "aliases": [
+        "sumit"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Yonce",
+      "aliases": [
+        "yoncé"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "An Old Hope",
+      "aliases": [
+        "an old hope theme"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Batman",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Relaxed",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "SnazzyLight",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Default Dark Visual Studio 2019",
+      "aliases": [
+        "visual studio 2019 dark"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Aura",
+      "aliases": [
+        "aura dark",
+        "aura theme",
+        "aura soft dark"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Apathy",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Ubuntu",
+      "aliases": [
+        "yaru"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Homebrew",
+      "aliases": [
+        "homebrew terminal"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Red Sands",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Grass",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Novel",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Man Page",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Silver Aerogel",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Campbell",
+      "aliases": [
+        "campbell powershell",
+        "windows terminal campbell"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Vintage",
+      "aliases": [
+        "windows vintage"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Xcode Default Dark",
+      "aliases": [
+        "xcode",
+        "xcode dark",
+        "xcode default",
+        "xcode light",
+        "xcode civic",
+        "civic"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Xcode Dusk",
+      "aliases": [
+        "dusk"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Xcode Midnight",
+      "aliases": [
+        "midnight"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Xcode Presentation",
+      "aliases": [
+        "presentation dark",
+        "presentation light"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Xcode Low Key",
+      "aliases": [
+        "low key"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "IntelliJ Light",
+      "aliases": [
+        "intellij",
+        "intellij default",
+        "jetbrains light"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Eclipse Classic",
+      "aliases": [
+        "eclipse",
+        "eclipse default",
+        "eclipse dark"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Notepad++ Default",
+      "aliases": [
+        "notepad++"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Deep Black",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Obsidian",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Bespin",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Choco",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Hello Kitty",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Khaki",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Navajo",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Plastic Code Wrap",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Ruby Blue",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Vim Dark Blue",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Mono Industrial",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Borland",
+      "aliases": [
+        "turbo pascal",
+        "turbo c",
+        "borland blue",
+        "turbo vision"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Hot Dog Stand",
+      "aliases": [
+        "windows hot dog stand"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Neon",
+      "aliases": [
+        "neon night"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Matrix",
+      "aliases": [
+        "green screen",
+        "matrix theme"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Amber",
+      "aliases": [
+        "amber terminal"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Phosphor",
+      "aliases": [
+        "green phosphor"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Naysayer",
+      "aliases": [
+        "jonathan blow theme"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Gruber Darker",
+      "aliases": [
+        "gruber darker theme",
+        "gruber"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Grayscale",
+      "aliases": [
+        "greyscale",
+        "monochrome",
+        "mono"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Lackluster",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Zenbones",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Nofrils",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Acme",
+      "aliases": [
+        "plan 9 acme",
+        "acme theme"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Ashen",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Bogster",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Boo Berry",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Ferra",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Fleet Dark",
+      "aliases": [
+        "fleet",
+        "jetbrains fleet"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Heisenberg",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Hex",
+      "aliases": [
+        "hex toxic",
+        "hex poison",
+        "hex steel"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Meliora",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Monokai Aqua",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Mellow Dark",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Night Vision",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Penumbra",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Pop Dark",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Rasmus",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Starlight",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Sunset",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Term16",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Varua",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Voxed",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Yellowed",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Yo",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Zed One Dark",
+      "aliases": [
+        "zed",
+        "zed one light"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Cursor Dark",
+      "aliases": [
+        "cursor",
+        "anysphere",
+        "cursor dark midnight"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Sublime Default",
+      "aliases": [
+        "sublime"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Atom Dark",
+      "aliases": [
+        "atom dark syntax",
+        "atom light"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Base2Tone",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Duotone",
+      "aliases": [
+        "duotone dark",
+        "duotone sea",
+        "duotone light",
+        "duotone forest",
+        "duotone space"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Nova",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Rainglow",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Earthsong",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Gloom",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Super One Dark",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Dobri Next",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Darktooth",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Sanityinc Tomorrow",
+      "aliases": [
+        "color-theme-sanityinc-tomorrow"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Cyberpunk Emacs",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Flatui",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Apropospriate",
+      "aliases": [
+        "apropospriate dark"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Afternoon",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Moe",
+      "aliases": [
+        "moe dark"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Ample",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Grandshell",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Creamsody",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Kaolin",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Poet",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Nano",
+      "aliases": [
+        "nano theme"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Srcery Emacs",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Tron Legacy",
+      "aliases": [
+        "tron"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Afterglow Remastered",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Moonokai",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Vscode.nvim",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Bluish",
+      "aliases": [],
+      "prior": 0.0004
+    }
+  ],
+  "pearl": "Hot Dog Stand",
+  "sources": [
+    "Visual Studio Code Marketplace: Themes",
+    "vimcolorschemes.com",
+    "base16 scheme list"
+  ],
+  "funFact": "Solarized was designed by Ethan Schoonover and released in 2011 with eight monotones and eight accent colours."
+}

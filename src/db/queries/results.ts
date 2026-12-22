@@ -113,7 +113,7 @@ export async function playerStats(db: Db, playerId: string, today: string): Prom
   );
   const done = dives.rows.filter((d) => Number(d.slots_done) >= PROMPTS_PER_DAY);
   const depthOf = (d: { depth_live_m: number; depth_final_m: number | null }) => Number(d.depth_final_m ?? d.depth_live_m);
-  const zoneCounts: Record<Zone, number> = { shallows: 0, twilight: 0, midnight: 0, abyssal: 0, hadal: 0 };
+  const zoneCounts: Record<Zone, number> = { apps: 0, kernel: 0, memory: 0, logic: 0, silicon: 0 };
   for (const d of done) zoneCounts[zoneForDepth(depthOf(d))]++;
 
   const tierCounts: Record<Tier | "pearl" | "surfaced", number> = {
@@ -169,7 +169,8 @@ export async function practiceScore(db: Db, date: string, slot: number, canonica
            (select players from slot_totals where puzzle_date = ${date} and slot = ${slot}) as players`);
   const count = Number(r.rows[0]?.count ?? 0);
   const players = Number(r.rows[0]?.players ?? 0);
-  const s = scoreAnswer({ count, players, prior, isPearl });
+  // the practising player is not in that day's counts
+  const s = scoreAnswer({ count: count + 1, players: players + 1, prior, isPearl });
   return { ...s, actualShare: players ? count / players : 0, depthM: s.points * METERS_PER_POINT };
 }
 

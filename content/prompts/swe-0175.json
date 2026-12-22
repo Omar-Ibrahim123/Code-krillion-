@@ -1,0 +1,1566 @@
+{
+  "id": "swe-0175",
+  "text": "Name a CNCF project",
+  "category": "cloud-devops",
+  "difficulty": "hard",
+  "answerKind": "project",
+  "validationRules": "A project hosted by the Cloud Native Computing Foundation at any level: graduated, incubating, sandbox or archived. Well-known subprojects (Argo CD, Fluent Bit) are accepted. Popular tools outside the CNCF (Docker, Terraform, Grafana, Ansible) do not count.",
+  "forbidden": [
+    "cncf",
+    "cloud",
+    "docker",
+    "terraform",
+    "grafana",
+    "ansible",
+    "jenkins"
+  ],
+  "seedAnswers": [
+    {
+      "canonical": "Kubernetes",
+      "aliases": [
+        "k8s",
+        "kube"
+      ],
+      "prior": 0.2642
+    },
+    {
+      "canonical": "Prometheus",
+      "aliases": [],
+      "prior": 0.1233
+    },
+    {
+      "canonical": "Helm",
+      "aliases": [],
+      "prior": 0.0616
+    },
+    {
+      "canonical": "Argo",
+      "aliases": [
+        "argo cd",
+        "argo workflows",
+        "argo rollouts",
+        "argo events"
+      ],
+      "prior": 0.044
+    },
+    {
+      "canonical": "Envoy",
+      "aliases": [
+        "envoy proxy"
+      ],
+      "prior": 0.0352
+    },
+    {
+      "canonical": "etcd",
+      "aliases": [],
+      "prior": 0.0264
+    },
+    {
+      "canonical": "Istio",
+      "aliases": [],
+      "prior": 0.0264
+    },
+    {
+      "canonical": "OpenTelemetry",
+      "aliases": [
+        "otel"
+      ],
+      "prior": 0.0264
+    },
+    {
+      "canonical": "containerd",
+      "aliases": [],
+      "prior": 0.022
+    },
+    {
+      "canonical": "Fluentd",
+      "aliases": [],
+      "prior": 0.0132
+    },
+    {
+      "canonical": "Linkerd",
+      "aliases": [],
+      "prior": 0.0106
+    },
+    {
+      "canonical": "Jaeger",
+      "aliases": [],
+      "prior": 0.0106
+    },
+    {
+      "canonical": "Flux",
+      "aliases": [
+        "fluxcd"
+      ],
+      "prior": 0.0088
+    },
+    {
+      "canonical": "gRPC",
+      "aliases": [],
+      "prior": 0.0088
+    },
+    {
+      "canonical": "Cilium",
+      "aliases": [
+        "hubble",
+        "tetragon"
+      ],
+      "prior": 0.0088
+    },
+    {
+      "canonical": "CoreDNS",
+      "aliases": [],
+      "prior": 0.007
+    },
+    {
+      "canonical": "Harbor",
+      "aliases": [],
+      "prior": 0.0053
+    },
+    {
+      "canonical": "Open Policy Agent",
+      "aliases": [
+        "opa",
+        "gatekeeper",
+        "opa gatekeeper",
+        "rego"
+      ],
+      "prior": 0.0053
+    },
+    {
+      "canonical": "Backstage",
+      "aliases": [],
+      "prior": 0.0053
+    },
+    {
+      "canonical": "NATS",
+      "aliases": [],
+      "prior": 0.0044
+    },
+    {
+      "canonical": "Vitess",
+      "aliases": [],
+      "prior": 0.0044
+    },
+    {
+      "canonical": "Knative",
+      "aliases": [],
+      "prior": 0.0044
+    },
+    {
+      "canonical": "Crossplane",
+      "aliases": [],
+      "prior": 0.0044
+    },
+    {
+      "canonical": "KEDA",
+      "aliases": [
+        "kubernetes event driven autoscaling"
+      ],
+      "prior": 0.0035
+    },
+    {
+      "canonical": "cert-manager",
+      "aliases": [],
+      "prior": 0.0035
+    },
+    {
+      "canonical": "Kyverno",
+      "aliases": [],
+      "prior": 0.0035
+    },
+    {
+      "canonical": "CRI-O",
+      "aliases": [],
+      "prior": 0.0035
+    },
+    {
+      "canonical": "Falco",
+      "aliases": [],
+      "prior": 0.0035
+    },
+    {
+      "canonical": "Thanos",
+      "aliases": [],
+      "prior": 0.0035
+    },
+    {
+      "canonical": "Keycloak",
+      "aliases": [],
+      "prior": 0.0035
+    },
+    {
+      "canonical": "CNI",
+      "aliases": [
+        "container network interface"
+      ],
+      "prior": 0.0026
+    },
+    {
+      "canonical": "Fluent Bit",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "minikube",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "kind",
+      "aliases": [
+        "kubernetes in docker"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "kubeadm",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Kustomize",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Cluster API",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Karpenter",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Kueue",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Gateway API",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "kOps",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Ingress NGINX",
+      "aliases": [
+        "nginx ingress controller"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Metrics Server",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "kube-state-metrics",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "ExternalDNS",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Alertmanager",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Node Exporter",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Buildpacks",
+      "aliases": [
+        "cloud native buildpacks"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "CloudEvents",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "CubeFS",
+      "aliases": [
+        "chubaofs"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Dapr",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Dragonfly",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Karmada",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "KubeEdge",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "KubeVirt",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Kubeflow",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Rook",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "SPIFFE",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "SPIRE",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "TUF",
+      "aliases": [
+        "the update framework"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "TiKV",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "in-toto",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Artifact Hub",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Chaos Mesh",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Cloud Custodian",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Confidential Containers",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Contour",
+      "aliases": [
+        "project contour"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Cortex",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Emissary-Ingress",
+      "aliases": [
+        "ambassador",
+        "emissary"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Flatcar",
+      "aliases": [
+        "flatcar container linux",
+        "flatcar linux"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Fluid",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "HAMi",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "KServe",
+      "aliases": [
+        "kfserving"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "KubeVela",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Kubescape",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Lima",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "LitmusChaos",
+      "aliases": [
+        "litmus"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Longhorn",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Meshery",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Microcks",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Notary",
+      "aliases": [
+        "notary project",
+        "notation"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Open Cluster Management",
+      "aliases": [
+        "ocm"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "OpenCost",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "OpenFGA",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "OpenFeature",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "OpenKruise",
+      "aliases": [
+        "kruise"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "OpenYurt",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Operator Framework",
+      "aliases": [
+        "operator sdk",
+        "olm"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Strimzi",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Tekton",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Volcano",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "k8gb",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Metal3",
+      "aliases": [
+        "metal3-io"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "wasmCloud",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "AI Runway",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Aeraki Mesh",
+      "aliases": [
+        "aeraki"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Agent Substrate",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Agones",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Akri",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Antrea",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Apicurio Registry",
+      "aliases": [
+        "apicurio"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Armada",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Athenz",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Atlantis",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "BFE",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Bank-Vaults",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "CAIPE",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "cdk8s",
+      "aliases": [
+        "cdk for kubernetes"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Cadence",
+      "aliases": [
+        "cadence workflow"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Capsule",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Carina",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Cartography",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Carvel",
+      "aliases": [
+        "ytt",
+        "kapp"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Cedar",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "ChaosBlade",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Clusternet",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Clusterpedia",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "CoHDI",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Connect RPC",
+      "aliases": [
+        "connect"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "ContainerSSH",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Copa",
+      "aliases": [
+        "copacetic"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Cozystack",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Curvine",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Dalec",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "DevSpace",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Devfile",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Dex",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Distribution",
+      "aliases": [
+        "cncf distribution",
+        "docker registry"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Drasi",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Easegress",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Eraser",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Headlamp",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Higress",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Hive Commons",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "HolmesGPT",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "HwameiStor",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Hyperlight",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Inclavare Containers",
+      "aliases": [
+        "inclavare"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Inspektor Gadget",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "interLink",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "K2s",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "K8sGPT",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "K8up",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "KAI Scheduler",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "KAITO",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "KCL",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "KUDO",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Kairos",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Kanister",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Kepler",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Keylime",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "kgateway",
+      "aliases": [
+        "gloo"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "KitOps",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Kmesh",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Konveyor",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Koordinator",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Krkn",
+      "aliases": [
+        "kraken"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Kuadrant",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Kuasar",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Kube-OVN",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "kube-burner",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "KubeArmor",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "KubeClipper",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "KubeElasti",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "KubeFleet",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "KubeRay",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "KubeSlice",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "KubeStellar",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Kubean",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Kuberhealthy",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Kubewarden",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Kuma",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "kured",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "KusionStack",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Logging Operator",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "LoxiLB",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "MatrixHub",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "MetalLB",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "ModelPack",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Monocle",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "NMstate",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Network Service Mesh",
+      "aliases": [
+        "nsm"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "OAuth2 Proxy",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "ORAS",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "OSCAL-COMPASS",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "OVN-Kubernetes",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Open Policy Containers",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Serverless Workflow",
+      "aliases": [
+        "open workflow specification"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "OpenEBS",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "OpenEverest",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "OpenFunction",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "OpenGitOps",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "OpenRL",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "OpenChoreo",
+      "aliases": [
+        "openriti"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "OpenShell",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "OpenTofu",
+      "aliases": [
+        "tofu"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Oxia",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Paralus",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Parsec",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Perses",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "PipeCD",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Piraeus Datastore",
+      "aliases": [
+        "piraeus"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Pixie",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Podman",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Podman Desktop",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Porter",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Praxis",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Radius",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Ratify",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Runme",
+      "aliases": [
+        "runme notebooks"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "SDC",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "SOPS",
+      "aliases": [
+        "mozilla sops"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "SchemaHero",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Score",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Sermant",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Serverless Devs",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Shipwright",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "SlimFaaS",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "SlimToolkit",
+      "aliases": [
+        "dockerslim",
+        "slim"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Spiderpool",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Spin",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "SpinKube",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Stacker",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Submariner",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Telepresence",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Tinkerbell",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Tokenetes",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Tremor",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Trickster",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "vmapi",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Velero",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Virtual Kubelet",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "VS Code Kubernetes Tools",
+      "aliases": [
+        "visual studio code kubernetes tools"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "WasmEdge",
+      "aliases": [
+        "wasmedge runtime"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "agentregistry",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "bootc",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "bpfman",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "composefs",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "container2wasm",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "External Secrets",
+      "aliases": [
+        "external secrets operator",
+        "eso"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "gVisor",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "k0s",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "k3s",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "kagent",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "kbind",
+      "aliases": [
+        "kube-bind"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "kcp",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "ko",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "kpt",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "kube-rs",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "kube-vip",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "llm-d",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "openGemini",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "urunc",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "werf",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "xRegistry",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "youki",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "zot",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Brigade",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "CNI-Genie",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Curiefense",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Curve",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "DevStream",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "FabEdge",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Fonio",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Hexa",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Keptn",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Krator",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Krustlet",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "KubeDL",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Merbridge",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Nocalhost",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Open Service Mesh",
+      "aliases": [
+        "osm"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "OpenELB",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "OpenMetrics",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "OpenTracing",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Pravega",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Service Mesh Interface",
+      "aliases": [
+        "smi"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Service Mesh Performance",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Skooner",
+      "aliases": [
+        "k8dash"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "SuperEdge",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Teller",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Vineyard",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Xline",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "rkt",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "sealer",
+      "aliases": [],
+      "prior": 0.0004
+    }
+  ],
+  "pearl": "Falco",
+  "sources": [
+    "CNCF landscape",
+    "cncf.io/projects"
+  ],
+  "funFact": "Prometheus was the second project to join the CNCF, after Kubernetes."
+}

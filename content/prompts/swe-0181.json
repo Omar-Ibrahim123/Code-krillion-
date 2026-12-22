@@ -1,0 +1,1551 @@
+{
+  "id": "swe-0181",
+  "text": "Name a build system",
+  "category": "tools",
+  "difficulty": "hard",
+  "answerKind": "tool",
+  "validationRules": "A tool that automates building software from source: make-likes, build-file generators, language build tools, bundlers, monorepo task runners and distribution build systems. CI servers (Jenkins, GitHub Actions) and plain compilers (gcc) do not count.",
+  "forbidden": [
+    "build",
+    "build system",
+    "build tool",
+    "compiler",
+    "gcc",
+    "jenkins",
+    "github actions"
+  ],
+  "seedAnswers": [
+    {
+      "canonical": "Make",
+      "aliases": [
+        "makefile",
+        "gnu make",
+        "gmake",
+        "unix make"
+      ],
+      "prior": 0.1717
+    },
+    {
+      "canonical": "CMake",
+      "aliases": [],
+      "prior": 0.1459
+    },
+    {
+      "canonical": "Gradle",
+      "aliases": [],
+      "prior": 0.103
+    },
+    {
+      "canonical": "Bazel",
+      "aliases": [
+        "blaze",
+        "bazelisk"
+      ],
+      "prior": 0.0858
+    },
+    {
+      "canonical": "Maven",
+      "aliases": [
+        "apache maven",
+        "mvn"
+      ],
+      "prior": 0.0773
+    },
+    {
+      "canonical": "Ninja",
+      "aliases": [
+        "ninja build"
+      ],
+      "prior": 0.0344
+    },
+    {
+      "canonical": "Webpack",
+      "aliases": [],
+      "prior": 0.0171
+    },
+    {
+      "canonical": "Cargo",
+      "aliases": [
+        "rust cargo",
+        "cargo build"
+      ],
+      "prior": 0.0171
+    },
+    {
+      "canonical": "Vite",
+      "aliases": [],
+      "prior": 0.0128
+    },
+    {
+      "canonical": "MSBuild",
+      "aliases": [
+        "microsoft build engine"
+      ],
+      "prior": 0.0128
+    },
+    {
+      "canonical": "npm",
+      "aliases": [
+        "npm run build",
+        "npm scripts"
+      ],
+      "prior": 0.0103
+    },
+    {
+      "canonical": "Meson",
+      "aliases": [
+        "meson build"
+      ],
+      "prior": 0.0103
+    },
+    {
+      "canonical": "Ant",
+      "aliases": [
+        "apache ant"
+      ],
+      "prior": 0.0103
+    },
+    {
+      "canonical": "Buck",
+      "aliases": [
+        "buck2",
+        "facebook buck"
+      ],
+      "prior": 0.0086
+    },
+    {
+      "canonical": "Gulp",
+      "aliases": [
+        "gulp.js"
+      ],
+      "prior": 0.0052
+    },
+    {
+      "canonical": "Turborepo",
+      "aliases": [
+        "turbo"
+      ],
+      "prior": 0.0052
+    },
+    {
+      "canonical": "sbt",
+      "aliases": [
+        "simple build tool",
+        "scala build tool"
+      ],
+      "prior": 0.0052
+    },
+    {
+      "canonical": "Autotools",
+      "aliases": [
+        "autoconf",
+        "gnu autotools",
+        "automake",
+        "gnu build system",
+        "configure"
+      ],
+      "prior": 0.0052
+    },
+    {
+      "canonical": "SCons",
+      "aliases": [],
+      "prior": 0.0043
+    },
+    {
+      "canonical": "Nx",
+      "aliases": [
+        "nrwl nx"
+      ],
+      "prior": 0.0043
+    },
+    {
+      "canonical": "esbuild",
+      "aliases": [],
+      "prior": 0.0043
+    },
+    {
+      "canonical": "Rollup",
+      "aliases": [
+        "rollup.js"
+      ],
+      "prior": 0.0034
+    },
+    {
+      "canonical": "Grunt",
+      "aliases": [
+        "grunt.js"
+      ],
+      "prior": 0.0034
+    },
+    {
+      "canonical": "Nix",
+      "aliases": [
+        "nix build",
+        "nixpkgs"
+      ],
+      "prior": 0.0034
+    },
+    {
+      "canonical": "Rake",
+      "aliases": [],
+      "prior": 0.0034
+    },
+    {
+      "canonical": "Pants",
+      "aliases": [
+        "pantsbuild"
+      ],
+      "prior": 0.0026
+    },
+    {
+      "canonical": "NMake",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "BSD Make",
+      "aliases": [
+        "bmake",
+        "pmake"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "mk",
+      "aliases": [
+        "plan 9 mk"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "imake",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Jam",
+      "aliases": [
+        "perforce jam"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Boost.Build",
+      "aliases": [
+        "b2",
+        "bjam"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "GYP",
+      "aliases": [
+        "node-gyp",
+        "generate your projects"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "GN",
+      "aliases": [
+        "generate ninja"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Premake",
+      "aliases": [
+        "premake5"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "xmake",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Waf",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "build2",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Tup",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "redo",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Shake",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "tundra",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "FASTBuild",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "IncrediBuild",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "qmake",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Qbs",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Please",
+      "aliases": [
+        "please build",
+        "plz"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Soong",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Kati",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Blueprint",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Mill",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Bleep",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Leiningen",
+      "aliases": [
+        "lein"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Boot",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "tools.build",
+      "aliases": [
+        "clojure cli",
+        "deps.edn"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Kobalt",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Amper",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Buildr",
+      "aliases": [
+        "apache buildr"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Gant",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Ivy",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Bnd",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Jib",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "JBang",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "bld",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "JeKa",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "makepp",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Cons",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "icmake",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "smake",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Cook",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "A-A-P",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "ClearMake",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Electric Make",
+      "aliases": [
+        "emake",
+        "electricaccelerator"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Vesta",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "OMake",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Ekam",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Reggae",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "nob.h",
+      "aliases": [
+        "nob",
+        "nobuild"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "NAnt",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Cake",
+      "aliases": [
+        "cake build"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "FAKE",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "NUKE",
+      "aliases": [
+        "nuke build"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Psake",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Bullseye",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Invoke-Build",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "xbuild",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Paket",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "NuGet",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "dotnet CLI",
+      "aliases": [
+        "dotnet",
+        "dotnet build",
+        "dotnet publish"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Visual Studio",
+      "aliases": [
+        "devenv",
+        "vcbuild"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Xcode",
+      "aliases": [
+        "xcodebuild",
+        "xcode build system"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Swift Package Manager",
+      "aliases": [
+        "swiftpm",
+        "spm",
+        "swift build"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Tuist",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "XcodeGen",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "CocoaPods",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Fastlane",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "llbuild",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Unreal Build Tool",
+      "aliases": [
+        "ubt"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Unity",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Go build",
+      "aliases": [
+        "go",
+        "go command"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Mage",
+      "aliases": [
+        "magefile"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Task",
+      "aliases": [
+        "taskfile",
+        "go-task"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "just",
+      "aliases": [
+        "justfile"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "mise",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Earthly",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Dagger",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "GoReleaser",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Zig build",
+      "aliases": [
+        "zig",
+        "build.zig"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "DUB",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Nimble",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Shards",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Mix",
+      "aliases": [
+        "elixir mix"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Rebar3",
+      "aliases": [
+        "rebar"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "erlang.mk",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Cabal",
+      "aliases": [
+        "haskell cabal"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Stack",
+      "aliases": [
+        "haskell stack"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Hadrian",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Dune",
+      "aliases": [
+        "jbuilder"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "ocamlbuild",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "opam",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Spago",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Pulp",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Elm make",
+      "aliases": [
+        "elm"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "ASDF",
+      "aliases": [
+        "another system definition facility"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Pkg.jl",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "fpm",
+      "aliases": [
+        "fortran package manager"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "GPRbuild",
+      "aliases": [
+        "gnatmake"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Alire",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "setuptools",
+      "aliases": [
+        "setup.py",
+        "distutils"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Poetry",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Hatch",
+      "aliases": [
+        "hatchling"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Flit",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "PDM",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "uv",
+      "aliases": [
+        "uv build"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "PyBuilder",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "pip",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "pypa build",
+      "aliases": [
+        "python -m build"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "scikit-build",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Maturin",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "meson-python",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "doit",
+      "aliases": [
+        "pydoit"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Invoke",
+      "aliases": [
+        "pyinvoke"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Paver",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Snakemake",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Nox",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "tox",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "conda-build",
+      "aliases": [
+        "conda"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Nuitka",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "PyInstaller",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Cython",
+      "aliases": [
+        "cythonize"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "CMake.js",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Bundler",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Composer",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Phing",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Robo",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "ExtUtils::MakeMaker",
+      "aliases": [
+        "makemaker"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Module::Build",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Dist::Zilla",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "R CMD build",
+      "aliases": [
+        "devtools"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "targets",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "LuaRocks",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Lake",
+      "aliases": [
+        "lean lake"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Yarn",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "pnpm",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Bun",
+      "aliases": [
+        "bun build"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Lerna",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Rush",
+      "aliases": [
+        "rushjs",
+        "heft"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Lage",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Bit",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "moon",
+      "aliases": [
+        "moonrepo"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Wireit",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Parcel",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Rspack",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Rsbuild",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Turbopack",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Snowpack",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Rolldown",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Browserify",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Brunch",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Broccoli",
+      "aliases": [
+        "broccoli.js"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Metro",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "FuseBox",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Babel",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "SWC",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "tsc",
+      "aliases": [
+        "typescript compiler"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "tsup",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "tsdown",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "unbuild",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Microbundle",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "ncc",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Closure Compiler",
+      "aliases": [
+        "google closure compiler"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "RequireJS",
+      "aliases": [
+        "r.js"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Jake",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Angular CLI",
+      "aliases": [
+        "ng build"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Webpack Encore",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Laravel Mix",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Farm",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Mako",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "wasm-pack",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Trunk",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Emscripten",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "cargo-make",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "xtask",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Yocto",
+      "aliases": [
+        "yocto project",
+        "poky",
+        "openembedded"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "BitBake",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Buildroot",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "OpenWrt build system",
+      "aliases": [
+        "openwrt"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "PTXdist",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Kbuild",
+      "aliases": [
+        "kconfig",
+        "linux kernel build system"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Guix",
+      "aliases": [
+        "gnu guix"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Portage",
+      "aliases": [
+        "ebuild",
+        "emerge",
+        "gentoo portage"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Docker",
+      "aliases": [
+        "docker build",
+        "dockerfile",
+        "buildkit",
+        "buildx",
+        "docker bake"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Kaniko",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Buildah",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Buildpacks",
+      "aliases": [
+        "cloud native buildpacks"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "ko",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Skaffold",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Tilt",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "BuildStream",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Flatpak Builder",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Snapcraft",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "rpmbuild",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "dpkg-buildpackage",
+      "aliases": [
+        "debhelper",
+        "debuild"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "makepkg",
+      "aliases": [
+        "pkgbuild"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Open Build Service",
+      "aliases": [
+        "obs"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Koji",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Homebrew",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Spack",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "EasyBuild",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Conan",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "vcpkg",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Hunter",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "CPM",
+      "aliases": [
+        "cpm.cmake"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Colcon",
+      "aliases": [
+        "catkin",
+        "ament"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "PlatformIO",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Arduino CLI",
+      "aliases": [
+        "arduino"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "ESP-IDF",
+      "aliases": [
+        "idf.py"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "West",
+      "aliases": [
+        "zephyr west"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Mbed CLI",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "ndk-build",
+      "aliases": [
+        "android.mk"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Brazil",
+      "aliases": [
+        "amazon brazil"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "CloudBuild",
+      "aliases": [
+        "microsoft cloudbuild"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "BuildXL",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "latexmk",
+      "aliases": [
+        "arara"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Tectonic",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "ccache",
+      "aliases": [
+        "sccache"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "distcc",
+      "aliases": [
+        "icecream"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Shell script",
+      "aliases": [
+        "build.sh",
+        "bash",
+        "shell"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Garden",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "werf",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Siso",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Reclient",
+      "aliases": [
+        "goma"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "kdesrc-build",
+      "aliases": [
+        "kde-builder"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "JHBuild",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "mach",
+      "aliases": [
+        "mozbuild"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Hvigor",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Habitat",
+      "aliases": [
+        "chef habitat"
+      ],
+      "prior": 0.0004
+    }
+  ],
+  "pearl": "Tup",
+  "sources": [
+    "Wikipedia: List of build automation software",
+    "Project documentation"
+  ],
+  "funFact": "Make was written by Stuart Feldman at Bell Labs in 1976 and still expects tab characters by default."
+}

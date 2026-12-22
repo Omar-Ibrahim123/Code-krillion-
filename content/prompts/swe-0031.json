@@ -1,0 +1,1117 @@
+{
+  "id": "swe-0031",
+  "text": "Name a job title on a software team",
+  "category": "practice",
+  "difficulty": "easy",
+  "answerKind": "job-title",
+  "validationRules": "A job title or recognised role found in teams that build, run or sell software, at any seniority. Company names and personal names do not count.",
+  "forbidden": [
+    "job",
+    "title",
+    "employee",
+    "worker",
+    "boss",
+    "team",
+    "team member"
+  ],
+  "seedAnswers": [
+    {
+      "canonical": "Software engineer",
+      "aliases": [
+        "swe",
+        "software developer",
+        "developer",
+        "engineer",
+        "dev",
+        "software dev",
+        "sde",
+        "software development engineer",
+        "software eng",
+        "coder",
+        "software engineer ii"
+      ],
+      "prior": 0.1801
+    },
+    {
+      "canonical": "Project manager",
+      "aliases": [
+        "pm",
+        "project lead",
+        "technical project manager"
+      ],
+      "prior": 0.0811
+    },
+    {
+      "canonical": "Product manager",
+      "aliases": [
+        "product",
+        "product lead",
+        "group product manager",
+        "senior product manager",
+        "associate product manager",
+        "apm",
+        "technical product manager"
+      ],
+      "prior": 0.072
+    },
+    {
+      "canonical": "Product owner",
+      "aliases": [
+        "po"
+      ],
+      "prior": 0.045
+    },
+    {
+      "canonical": "Scrum master",
+      "aliases": [],
+      "prior": 0.063
+    },
+    {
+      "canonical": "Tech lead",
+      "aliases": [
+        "technical lead",
+        "team lead",
+        "tl",
+        "lead",
+        "team leader",
+        "tech team lead",
+        "tlm"
+      ],
+      "prior": 0.054
+    },
+    {
+      "canonical": "Senior developer",
+      "aliases": [
+        "senior engineer",
+        "senior",
+        "senior software engineer",
+        "senior dev",
+        "sr engineer",
+        "senior swe",
+        "sr developer"
+      ],
+      "prior": 0.027
+    },
+    {
+      "canonical": "QA engineer",
+      "aliases": [
+        "qa",
+        "tester",
+        "quality assurance",
+        "test engineer",
+        "software tester",
+        "quality assurance engineer",
+        "qa tester",
+        "qa analyst",
+        "quality engineer",
+        "sdet",
+        "software development engineer in test",
+        "qa lead",
+        "test lead",
+        "test analyst",
+        "test manager",
+        "manual tester"
+      ],
+      "prior": 0.054
+    },
+    {
+      "canonical": "Frontend developer",
+      "aliases": [
+        "frontend",
+        "frontend engineer",
+        "frontend dev"
+      ],
+      "prior": 0.027
+    },
+    {
+      "canonical": "Backend developer",
+      "aliases": [
+        "backend",
+        "backend engineer",
+        "backend dev"
+      ],
+      "prior": 0.027
+    },
+    {
+      "canonical": "Full-stack developer",
+      "aliases": [
+        "full stack",
+        "full stack engineer",
+        "fullstack dev"
+      ],
+      "prior": 0.018
+    },
+    {
+      "canonical": "DevOps engineer",
+      "aliases": [
+        "devops",
+        "devops specialist"
+      ],
+      "prior": 0.027
+    },
+    {
+      "canonical": "UX designer",
+      "aliases": [
+        "ux",
+        "ui ux designer",
+        "user experience designer",
+        "ui ux",
+        "ux ui designer",
+        "interaction designer",
+        "experience designer"
+      ],
+      "prior": 0.0225
+    },
+    {
+      "canonical": "UI designer",
+      "aliases": [
+        "ui",
+        "user interface designer",
+        "interface designer"
+      ],
+      "prior": 0.009
+    },
+    {
+      "canonical": "Designer",
+      "aliases": [
+        "design lead",
+        "design manager",
+        "design",
+        "creative director",
+        "art director"
+      ],
+      "prior": 0.0135
+    },
+    {
+      "canonical": "CTO",
+      "aliases": [
+        "chief technology officer",
+        "chief technical officer"
+      ],
+      "prior": 0.0135
+    },
+    {
+      "canonical": "Junior developer",
+      "aliases": [
+        "junior",
+        "junior engineer",
+        "junior software engineer",
+        "graduate developer",
+        "entry level developer",
+        "junior dev",
+        "graduate engineer",
+        "associate engineer",
+        "associate software engineer"
+      ],
+      "prior": 0.0108
+    },
+    {
+      "canonical": "Engineering manager",
+      "aliases": [
+        "em",
+        "software engineering manager",
+        "development manager",
+        "dev manager",
+        "software manager",
+        "software development manager",
+        "sdm"
+      ],
+      "prior": 0.018
+    },
+    {
+      "canonical": "Programmer",
+      "aliases": [
+        "computer programmer",
+        "software programmer",
+        "analyst programmer"
+      ],
+      "prior": 0.0108
+    },
+    {
+      "canonical": "Software architect",
+      "aliases": [
+        "architect",
+        "solution architect",
+        "solutions architect",
+        "system architect",
+        "enterprise architect",
+        "technical architect",
+        "application architect"
+      ],
+      "prior": 0.018
+    },
+    {
+      "canonical": "Data scientist",
+      "aliases": [
+        "data science",
+        "applied scientist"
+      ],
+      "prior": 0.0072
+    },
+    {
+      "canonical": "Business analyst",
+      "aliases": [
+        "ba",
+        "systems analyst",
+        "system analyst",
+        "business systems analyst",
+        "requirements analyst"
+      ],
+      "prior": 0.0108
+    },
+    {
+      "canonical": "Intern",
+      "aliases": [
+        "software engineering intern",
+        "swe intern",
+        "internship",
+        "trainee",
+        "apprentice",
+        "student",
+        "placement student",
+        "working student",
+        "co op"
+      ],
+      "prior": 0.0072
+    },
+    {
+      "canonical": "Data engineer",
+      "aliases": [
+        "analytics engineer",
+        "big data engineer",
+        "etl developer"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Data analyst",
+      "aliases": [
+        "analyst",
+        "bi analyst",
+        "business intelligence analyst",
+        "bi developer"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Data architect",
+      "aliases": [
+        "data modeler",
+        "data modeller"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Machine learning engineer",
+      "aliases": [
+        "ml engineer",
+        "mle",
+        "machine learning",
+        "ai engineer",
+        "mlops engineer",
+        "mlops"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Research scientist",
+      "aliases": [
+        "researcher",
+        "ai researcher",
+        "research engineer",
+        "machine learning researcher"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Prompt engineer",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Site reliability engineer",
+      "aliases": [
+        "sre",
+        "production engineer",
+        "reliability engineer"
+      ],
+      "prior": 0.0072
+    },
+    {
+      "canonical": "Platform engineer",
+      "aliases": [
+        "infrastructure engineer",
+        "infra engineer",
+        "platform lead"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Cloud engineer",
+      "aliases": [
+        "cloud architect",
+        "cloud developer"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Systems administrator",
+      "aliases": [
+        "sysadmin",
+        "system administrator",
+        "system admin",
+        "it administrator",
+        "admin"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Systems engineer",
+      "aliases": [
+        "system engineer"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Network engineer",
+      "aliases": [
+        "network administrator",
+        "network architect"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Database administrator",
+      "aliases": [
+        "dba",
+        "database admin",
+        "database engineer",
+        "database developer",
+        "sql developer"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Security engineer",
+      "aliases": [
+        "security",
+        "security analyst",
+        "cybersecurity engineer",
+        "cyber security",
+        "application security engineer",
+        "appsec engineer",
+        "infosec engineer",
+        "devsecops",
+        "security architect",
+        "devsecops engineer"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Penetration tester",
+      "aliases": [
+        "pen tester",
+        "ethical hacker",
+        "red teamer"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Chief information security officer",
+      "aliases": [
+        "ciso"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Staff engineer",
+      "aliases": [
+        "staff software engineer",
+        "staff",
+        "senior staff engineer"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Principal engineer",
+      "aliases": [
+        "principal",
+        "principal software engineer",
+        "principal developer"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Distinguished engineer",
+      "aliases": [
+        "fellow",
+        "technical fellow",
+        "distinguished"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Founding engineer",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Lead developer",
+      "aliases": [
+        "lead engineer",
+        "lead programmer",
+        "lead software engineer",
+        "lead dev"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Mobile developer",
+      "aliases": [
+        "app developer",
+        "mobile engineer",
+        "mobile app developer",
+        "application developer"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "iOS developer",
+      "aliases": [
+        "ios engineer"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Android developer",
+      "aliases": [
+        "android engineer"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Web developer",
+      "aliases": [
+        "web dev",
+        "web engineer"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Web designer",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Webmaster",
+      "aliases": [
+        "web administrator"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Game developer",
+      "aliases": [
+        "game dev",
+        "game programmer",
+        "gameplay programmer",
+        "game engineer",
+        "engine programmer",
+        "graphics programmer"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Game designer",
+      "aliases": [
+        "level designer"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Embedded engineer",
+      "aliases": [
+        "embedded software engineer",
+        "firmware engineer",
+        "embedded developer",
+        "embedded systems engineer",
+        "firmware developer"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Hardware engineer",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Build engineer",
+      "aliases": [
+        "release engineer",
+        "build and release engineer",
+        "build master",
+        "ci engineer"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Release manager",
+      "aliases": [
+        "release train engineer",
+        "rte"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Test automation engineer",
+      "aliases": [
+        "automation engineer",
+        "automation tester",
+        "qa automation engineer"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Performance engineer",
+      "aliases": [
+        "performance tester"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Java developer",
+      "aliases": [
+        "java engineer"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Python developer",
+      "aliases": [
+        "python engineer"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "C++ developer",
+      "aliases": [
+        "c++ engineer"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": ".NET developer",
+      "aliases": [
+        "c# developer",
+        ".net engineer"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "JavaScript developer",
+      "aliases": [
+        "react developer",
+        "typescript developer",
+        "node developer",
+        "node.js developer",
+        "angular developer"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "PHP developer",
+      "aliases": [
+        "wordpress developer",
+        "laravel developer"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Ruby developer",
+      "aliases": [
+        "rails developer"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Salesforce developer",
+      "aliases": [
+        "salesforce administrator",
+        "crm developer",
+        "sap consultant"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Blockchain developer",
+      "aliases": [
+        "smart contract developer",
+        "blockchain engineer"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Technical writer",
+      "aliases": [
+        "tech writer",
+        "documentation engineer",
+        "documentation writer",
+        "docs",
+        "technical author",
+        "documentation specialist"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "UX researcher",
+      "aliases": [
+        "user researcher",
+        "design researcher",
+        "user experience researcher"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "UX writer",
+      "aliases": [
+        "content designer",
+        "content strategist",
+        "copywriter"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Product designer",
+      "aliases": [
+        "senior product designer"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Graphic designer",
+      "aliases": [
+        "visual designer"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Motion designer",
+      "aliases": [
+        "animator",
+        "3d artist",
+        "artist"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Accessibility specialist",
+      "aliases": [
+        "accessibility engineer",
+        "a11y engineer"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Localization engineer",
+      "aliases": [
+        "localisation engineer",
+        "translator"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Program manager",
+      "aliases": [
+        "programme manager",
+        "technical program manager",
+        "tpm",
+        "technical programme manager"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Delivery manager",
+      "aliases": [
+        "delivery lead",
+        "service delivery manager",
+        "technical delivery manager"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Agile coach",
+      "aliases": [
+        "scrum coach"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Product marketing manager",
+      "aliases": [
+        "pmm",
+        "marketing manager",
+        "marketing",
+        "marketer"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Growth engineer",
+      "aliases": [
+        "growth hacker",
+        "growth lead"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Developer advocate",
+      "aliases": [
+        "devrel",
+        "developer relations",
+        "developer evangelist",
+        "developer relations engineer",
+        "tech evangelist",
+        "technical evangelist",
+        "dev advocate",
+        "evangelist"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Community manager",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Sales engineer",
+      "aliases": [
+        "solutions engineer",
+        "solution engineer",
+        "pre sales engineer",
+        "presales",
+        "sales"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Forward deployed engineer",
+      "aliases": [
+        "fde",
+        "implementation engineer",
+        "field engineer",
+        "deployment engineer"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Customer success manager",
+      "aliases": [
+        "csm",
+        "customer success",
+        "account manager"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Support engineer",
+      "aliases": [
+        "technical support engineer",
+        "customer support",
+        "tech support",
+        "technical support",
+        "support",
+        "it support",
+        "help desk",
+        "application support",
+        "customer support engineer",
+        "support technician",
+        "it technician"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Consultant",
+      "aliases": [
+        "it consultant",
+        "software consultant",
+        "technical consultant"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Contractor",
+      "aliases": [
+        "freelancer",
+        "freelance developer"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Integration engineer",
+      "aliases": [
+        "integration specialist"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Tools engineer",
+      "aliases": [
+        "tooling engineer",
+        "developer experience engineer",
+        "dx engineer",
+        "developer productivity engineer",
+        "devex engineer"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Configuration manager",
+      "aliases": [
+        "change manager"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Incident manager",
+      "aliases": [
+        "incident commander",
+        "on call engineer"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Operations engineer",
+      "aliases": [
+        "ops",
+        "operations",
+        "it operations",
+        "operations manager"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "VP of Engineering",
+      "aliases": [
+        "vp engineering",
+        "vp",
+        "vice president of engineering",
+        "vpe"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Director of Engineering",
+      "aliases": [
+        "director",
+        "engineering director",
+        "head of engineering",
+        "software director",
+        "technical director"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Head of product",
+      "aliases": [
+        "vp of product",
+        "vp product",
+        "product director",
+        "director of product"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Chief product officer",
+      "aliases": [
+        "cpo"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "CEO",
+      "aliases": [
+        "chief executive officer",
+        "chief executive",
+        "founder",
+        "cofounder"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "CIO",
+      "aliases": [
+        "chief information officer"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "COO",
+      "aliases": [
+        "chief operating officer"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Chief architect",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Chief data officer",
+      "aliases": [
+        "cdo",
+        "head of data",
+        "chief ai officer"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "IT manager",
+      "aliases": [
+        "it director"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Technical recruiter",
+      "aliases": [
+        "recruiter",
+        "hr",
+        "hr manager",
+        "talent acquisition"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Code reviewer",
+      "aliases": [
+        "reviewer"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Maintainer",
+      "aliases": [
+        "open source maintainer",
+        "committer"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Subject matter expert",
+      "aliases": [
+        "sme",
+        "domain expert"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Stakeholder",
+      "aliases": [
+        "customer",
+        "client",
+        "sponsor",
+        "project sponsor"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Mentor",
+      "aliases": [
+        "onboarding buddy"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Member of technical staff",
+      "aliases": [
+        "mts"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Mid-level developer",
+      "aliases": [
+        "mid level engineer",
+        "intermediate developer",
+        "mid level",
+        "mid developer",
+        "mid level software engineer"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Compiler engineer",
+      "aliases": [
+        "compiler developer",
+        "kernel engineer",
+        "kernel developer"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Computer scientist",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Robotics engineer",
+      "aliases": [
+        "controls engineer"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Computer vision engineer",
+      "aliases": [
+        "nlp engineer"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Low-code developer",
+      "aliases": [
+        "no code developer",
+        "rpa developer"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Legacy developer",
+      "aliases": [
+        "cobol developer",
+        "mainframe developer"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Compliance officer",
+      "aliases": [
+        "privacy engineer",
+        "data protection officer",
+        "dpo"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Project coordinator",
+      "aliases": [
+        "project administrator",
+        "pmo",
+        "delivery coordinator"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Vibe coder",
+      "aliases": [],
+      "prior": 0.0005
+    }
+  ],
+  "pearl": "Developer advocate",
+  "sources": [
+    "Wikipedia: Software development roles",
+    "Stack Overflow Developer Survey: developer types"
+  ],
+  "funFact": "Margaret Hamilton popularised the title software engineer while working on Apollo."
+}

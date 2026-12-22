@@ -1,4 +1,4 @@
-# Trench architecture
+# Bare Metal architecture
 
 ## Shape
 
@@ -21,13 +21,16 @@ browser ──► /api/today ─┐
 - `src/engine` — `normalize`, `protected-tokens`, `fuzzy`, `aliases`, `autocorrect`, `moderation`, `rarity`, `validate-llm`, `pipeline`
 - `src/db` — `schema.ts`, `client.ts`, `queries/` (content sync, dive transactions, results/stats, rollover, admin)
 - `src/game` — day math, schedule, streaks, share text, distribution maths
-- `src/player/cookie.ts` — signed anonymous `trench_pid` cookie (HMAC-SHA256)
-- `src/theme` — tokens, ocean background, light, fish, creatures, Web Audio sfx
+- `src/player/cookie.ts` — signed anonymous `bm_pid` cookie (HMAC-SHA256)
+- `src/world` — the pixel world: `palette`, `sprites` and `font` (hand-drawn), `paint` (paints the whole column once), `World` (camera, bug, lamp, locals), `Sprite` (sprites in the DOM)
+- `src/audio` — Web Audio chip sounds
 - `src/components` — UI pieces; `app/**/page.tsx` — screens
 - `content/` — prompt bank (`prompts/*.json`, bundled to `bank.generated.json`), global aliases, schedule overrides
 - `scripts/` — build-bank, migrate, seed-prompts, check-content, simulate-day, build-schedule, generate-priors
 
-## A dive, end to end
+Code names from the first draft survive in the engine and database: a run is a `dive`, the easter egg is the `pearl`, a skip is `surfaced`.
+
+## A run, end to end
 
 1. `GET /api/today` ensures the day exists (6 prompts from the schedule, prompt content synced into the db), expires a running clock if the player left, and returns progress. Only already-answered prompts and the running prompt have their text.
 2. `POST /api/start {slot}` starts the 20 s clock (`dive_results.slot_started_at`) and returns the text and deadline.
@@ -39,7 +42,9 @@ browser ──► /api/today ─┐
 
 ## Scoring
 
-`s = (c + K·p) / (N + K)`, K = 100; `points = clamp(round(-20·log2 s), 1, 100)`; depth = points × 18 m. Pearl always 100. Tier from `s` (common ≥ 25 %, uncommon ≥ 10 %, rare ≥ 3 %, deep ≥ 1 %, unique below). Zones: Shallows < 2,000, Twilight < 4,000, Midnight < 6,500, Abyssal < 9,000, Hadal.
+`s = (c + K·p) / (N + K)`, K = 100, where c and N leave out the player being scored; `points = clamp(round(-11·log2 s), 1, 100)`; depth = points × 18 layers. Pearl always 100. Tier from `s` (common ≥ 25 %, uncommon ≥ 10 %, rare ≥ 3 %, deep ≥ 1 %, unique below). Zones: Applications, Kernel from 2,000, Memory from 4,000, Logic from 6,500, Silicon from 9,000.
+
+Until 20 people finish a day, `src/game/projection.ts` works out an estimated curve from the priors and the results say so (`estimated: true`).
 
 ## Rollover
 

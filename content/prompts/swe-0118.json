@@ -1,0 +1,574 @@
+{
+  "id": "swe-0118",
+  "text": "Name a programming language named after a person",
+  "category": "history",
+  "difficulty": "medium",
+  "answerKind": "programming-language",
+  "validationRules": "A programming language, query language or language-centred system named after a person, by first name, surname or initials, including dialects that keep the person's name and languages named after a fictional character. Languages whose names only look like a person's name (Julia, Ruby, Dylan, Perl) do not count.",
+  "forbidden": [
+    "person",
+    "language",
+    "programming language",
+    "scientist",
+    "mathematician"
+  ],
+  "seedAnswers": [
+    {
+      "canonical": "Ada",
+      "aliases": [
+        "ada lovelace",
+        "ada 95",
+        "ada 83",
+        "ada 2012"
+      ],
+      "prior": 0.27
+    },
+    {
+      "canonical": "Pascal",
+      "aliases": [
+        "blaise pascal"
+      ],
+      "prior": 0.24
+    },
+    {
+      "canonical": "Haskell",
+      "aliases": [
+        "haskell curry"
+      ],
+      "prior": 0.17
+    },
+    {
+      "canonical": "Erlang",
+      "aliases": [
+        "agner erlang",
+        "erlang otp"
+      ],
+      "prior": 0.06
+    },
+    {
+      "canonical": "Curry",
+      "aliases": [],
+      "prior": 0.03
+    },
+    {
+      "canonical": "Turing",
+      "aliases": [
+        "alan turing",
+        "turing language",
+        "turing programming language"
+      ],
+      "prior": 0.02
+    },
+    {
+      "canonical": "Eiffel",
+      "aliases": [
+        "gustave eiffel"
+      ],
+      "prior": 0.015
+    },
+    {
+      "canonical": "AWK",
+      "aliases": [
+        "gawk",
+        "nawk",
+        "mawk",
+        "aho weinberger kernighan"
+      ],
+      "prior": 0.01
+    },
+    {
+      "canonical": "Euler",
+      "aliases": [
+        "leonhard euler"
+      ],
+      "prior": 0.007
+    },
+    {
+      "canonical": "Occam",
+      "aliases": [
+        "william of ockham",
+        "occam pi",
+        "occam 2"
+      ],
+      "prior": 0.008
+    },
+    {
+      "canonical": "Gödel",
+      "aliases": [
+        "godel",
+        "goedel",
+        "kurt godel"
+      ],
+      "prior": 0.005
+    },
+    {
+      "canonical": "Euclid",
+      "aliases": [
+        "euclid language"
+      ],
+      "prior": 0.004
+    },
+    {
+      "canonical": "Wolfram Language",
+      "aliases": [
+        "wolfram",
+        "stephen wolfram",
+        "mathematica"
+      ],
+      "prior": 0.008
+    },
+    {
+      "canonical": "Object Pascal",
+      "aliases": [
+        "delphi pascal",
+        "delphi"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Turbo Pascal",
+      "aliases": [
+        "borland pascal"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Free Pascal",
+      "aliases": [
+        "lazarus"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "UCSD Pascal",
+      "aliases": [
+        "ucsd p-system"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Concurrent Pascal",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "SuperPascal",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Extended Pascal",
+      "aliases": [
+        "iso pascal",
+        "vax pascal",
+        "apple pascal"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Concurrent Haskell",
+      "aliases": [
+        "parallel haskell",
+        "glasgow parallel haskell"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Liquid Haskell",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Object-Oriented Turing",
+      "aliases": [
+        "turing plus"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Turing.jl",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Hedy",
+      "aliases": [
+        "hedy lamarr"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Grace",
+      "aliases": [
+        "grace hopper",
+        "grace language"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Stan",
+      "aliases": [
+        "stanislaw ulam",
+        "stan language"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Church",
+      "aliases": [
+        "alonzo church",
+        "webchurch"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Frege",
+      "aliases": [
+        "gottlob frege"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Hume",
+      "aliases": [
+        "david hume"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Hope",
+      "aliases": [
+        "thomas hope",
+        "hope language"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Russell",
+      "aliases": [
+        "bertrand russell",
+        "russell language"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Orwell",
+      "aliases": [
+        "george orwell"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Miranda",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Babbage",
+      "aliases": [
+        "charles babbage"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Escher",
+      "aliases": [
+        "mc escher"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Piet",
+      "aliases": [
+        "piet mondrian"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Mondrian",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Linda",
+      "aliases": [
+        "linda lovelace",
+        "linda language"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Karel",
+      "aliases": [
+        "karel the robot",
+        "karel capek",
+        "karel j robot"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Guido van Robot",
+      "aliases": [
+        "guido van robot language",
+        "gvr",
+        "guido"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "ArnoldC",
+      "aliases": [
+        "arnold",
+        "arnold schwarzenegger"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Shakespeare Programming Language",
+      "aliases": [
+        "shakespeare",
+        "spl",
+        "william shakespeare"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "TrumpScript",
+      "aliases": [
+        "trump"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Coq",
+      "aliases": [
+        "rocq",
+        "thierry coquand",
+        "coquand"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Isabelle",
+      "aliases": [
+        "isabelle/hol",
+        "isar",
+        "isabelle isar"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Gauss",
+      "aliases": [
+        "gauss language",
+        "aptech gauss",
+        "carl friedrich gauss"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Cayley",
+      "aliases": [
+        "arthur cayley"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Macaulay2",
+      "aliases": [
+        "macaulay"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "NewtonScript",
+      "aliases": [
+        "newton"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Sather",
+      "aliases": [
+        "jane sather"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Franz Lisp",
+      "aliases": [
+        "franz",
+        "allegro common lisp franz"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Mozart/Oz",
+      "aliases": [
+        "mozart"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Edward",
+      "aliases": [
+        "edward ppl",
+        "edward2"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Marlowe",
+      "aliases": [
+        "christopher marlowe"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Michelson",
+      "aliases": [
+        "albert michelson"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Aiken",
+      "aliases": [
+        "howard aiken"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Galileo",
+      "aliases": [
+        "galileo galilei"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Machiavelli",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Napier88",
+      "aliases": [
+        "napier",
+        "john napier"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Fibonacci",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Kleisli",
+      "aliases": [
+        "heinrich kleisli"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Nemerle",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Alice",
+      "aliases": [
+        "alice ml"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Cypher",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Blaise",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Bertrand",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "SmartEiffel",
+      "aliases": [
+        "small eiffel"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Brook",
+      "aliases": [
+        "brookgpu"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Fermat",
+      "aliases": [
+        "pierre de fermat"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Thue",
+      "aliases": [
+        "axel thue"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Fourier",
+      "aliases": [
+        "fourier language"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Pascal-S",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Pascal-P",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Oxygene Pascal",
+      "aliases": [
+        "oxygene"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "PascalABC.NET",
+      "aliases": [
+        "pascalabc"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Pascal Script",
+      "aliases": [
+        "inno setup pascal script"
+      ],
+      "prior": 0.0005
+    }
+  ],
+  "pearl": "Hedy",
+  "sources": [
+    "Wikipedia: List of programming languages",
+    "Wikipedia: List of computer term etymologies",
+    "Hedy project website"
+  ],
+  "funFact": "Haskell, Brook and Curry are all programming languages, and all three names belonged to logician Haskell Brooks Curry."
+}

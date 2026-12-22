@@ -11,12 +11,12 @@ export function error(message: string, status: number, extra: Record<string, unk
 }
 
 /**
- * The request's notion of "now". Tests can pin it with the x-trench-now header,
- * but only when TRENCH_TEST_CLOCK=1 is set on the server.
+ * The request's notion of "now". Tests can pin it with the x-game-now header,
+ * but only when GAME_TEST_CLOCK=1 is set on the server.
  */
 export function requestNow(req: Request): Date {
-  if (process.env.TRENCH_TEST_CLOCK === "1") {
-    const h = req.headers.get("x-trench-now");
+  if (process.env.GAME_TEST_CLOCK === "1") {
+    const h = req.headers.get("x-game-now");
     if (h && !Number.isNaN(Date.parse(h))) return new Date(h);
   }
   return new Date();

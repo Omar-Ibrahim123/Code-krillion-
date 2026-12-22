@@ -10,9 +10,10 @@ export default defineConfig({
   reporter: [["list"]],
   use: {
     baseURL: `http://localhost:${PORT}`,
+    ...devices["Desktop Chrome"],
     viewport: { width: 1440, height: 900 },
     trace: "off",
-    ...devices["Desktop Chrome"],
+    launchOptions: { executablePath: process.env.CHROMIUM_PATH || undefined },
   },
   webServer: {
     command: `npx next start -p ${PORT}`,
@@ -21,8 +22,8 @@ export default defineConfig({
     timeout: 120_000,
     env: {
       DATABASE_URL: process.env.E2E_DATABASE_URL || "postgres://trench:trench@localhost:5432/trench_e2e",
-      TRENCH_TEST_CLOCK: "1",
-      TRENCH_DISABLE_RATELIMIT: "1",
+      GAME_TEST_CLOCK: "1",
+      GAME_DISABLE_RATELIMIT: "1",
       ADMIN_TOKEN: "e2e-admin",
       CRON_SECRET: "e2e-cron",
     },

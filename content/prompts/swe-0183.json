@@ -1,0 +1,1689 @@
+{
+  "id": "swe-0183",
+  "text": "Name a compression algorithm or format",
+  "category": "algorithms",
+  "difficulty": "hard",
+  "answerKind": "compression",
+  "validationRules": "A named lossless or lossy compression algorithm, entropy coder, or a file format, codec or tool that is defined by its compression (ZIP, JPEG, MP3, H.264). Uncompressed containers (tar, WAV) and generic words do not count.",
+  "forbidden": [
+    "compression",
+    "algorithm",
+    "format",
+    "lossless",
+    "lossy",
+    "tar",
+    "encryption",
+    "base64",
+    "wav"
+  ],
+  "seedAnswers": [
+    {
+      "canonical": "gzip",
+      "aliases": [
+        "gz",
+        "gnu zip",
+        "tar.gz",
+        "tgz"
+      ],
+      "prior": 0.1193
+    },
+    {
+      "canonical": "ZIP",
+      "aliases": [
+        "pkzip",
+        "zip file",
+        "winzip"
+      ],
+      "prior": 0.1193
+    },
+    {
+      "canonical": "Huffman coding",
+      "aliases": [
+        "huffman",
+        "huffman encoding",
+        "huffman code",
+        "huffman tree"
+      ],
+      "prior": 0.1193
+    },
+    {
+      "canonical": "LZW",
+      "aliases": [
+        "lempel-ziv-welch"
+      ],
+      "prior": 0.0426
+    },
+    {
+      "canonical": "Zstandard",
+      "aliases": [
+        "zstd",
+        "facebook zstd"
+      ],
+      "prior": 0.0426
+    },
+    {
+      "canonical": "Run-length encoding",
+      "aliases": [
+        "rle",
+        "run length",
+        "run length coding"
+      ],
+      "prior": 0.0426
+    },
+    {
+      "canonical": "Brotli",
+      "aliases": [
+        "br"
+      ],
+      "prior": 0.0341
+    },
+    {
+      "canonical": "JPEG",
+      "aliases": [
+        "jpg",
+        "jpeg compression"
+      ],
+      "prior": 0.0341
+    },
+    {
+      "canonical": "LZ77",
+      "aliases": [
+        "lempel-ziv 77",
+        "lempel ziv",
+        "lz1"
+      ],
+      "prior": 0.0341
+    },
+    {
+      "canonical": "DEFLATE",
+      "aliases": [
+        "deflate64"
+      ],
+      "prior": 0.0256
+    },
+    {
+      "canonical": "MP3",
+      "aliases": [
+        "mpeg-1 audio layer 3",
+        "mpeg layer 3"
+      ],
+      "prior": 0.017
+    },
+    {
+      "canonical": "RAR",
+      "aliases": [
+        "winrar"
+      ],
+      "prior": 0.017
+    },
+    {
+      "canonical": "LZ4",
+      "aliases": [],
+      "prior": 0.017
+    },
+    {
+      "canonical": "bzip2",
+      "aliases": [
+        "bzip",
+        "bz2"
+      ],
+      "prior": 0.0128
+    },
+    {
+      "canonical": "7z",
+      "aliases": [
+        "7-zip",
+        "seven zip"
+      ],
+      "prior": 0.0128
+    },
+    {
+      "canonical": "LZMA",
+      "aliases": [
+        "lempel-ziv-markov chain"
+      ],
+      "prior": 0.0102
+    },
+    {
+      "canonical": "PNG",
+      "aliases": [
+        "portable network graphics",
+        "apng"
+      ],
+      "prior": 0.0102
+    },
+    {
+      "canonical": "Snappy",
+      "aliases": [
+        "google snappy"
+      ],
+      "prior": 0.0102
+    },
+    {
+      "canonical": "xz",
+      "aliases": [
+        "xz utils"
+      ],
+      "prior": 0.0085
+    },
+    {
+      "canonical": "H.264",
+      "aliases": [
+        "avc",
+        "mpeg-4 avc",
+        "x264"
+      ],
+      "prior": 0.0085
+    },
+    {
+      "canonical": "Arithmetic coding",
+      "aliases": [
+        "arithmetic encoding"
+      ],
+      "prior": 0.0068
+    },
+    {
+      "canonical": "MPEG",
+      "aliases": [
+        "mpg"
+      ],
+      "prior": 0.0043
+    },
+    {
+      "canonical": "GIF",
+      "aliases": [
+        "graphics interchange format"
+      ],
+      "prior": 0.0043
+    },
+    {
+      "canonical": "FLAC",
+      "aliases": [
+        "free lossless audio codec"
+      ],
+      "prior": 0.0043
+    },
+    {
+      "canonical": "LZ78",
+      "aliases": [
+        "lempel-ziv 78",
+        "lz2"
+      ],
+      "prior": 0.0043
+    },
+    {
+      "canonical": "zlib",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "H.265",
+      "aliases": [
+        "hevc",
+        "x265",
+        "high efficiency video coding"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "AV1",
+      "aliases": [
+        "aomedia video 1"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "WebP",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Burrows-Wheeler transform",
+      "aliases": [
+        "bwt",
+        "burrows wheeler"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Move-to-front",
+      "aliases": [
+        "mtf",
+        "move to front transform"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Delta encoding",
+      "aliases": [
+        "delta",
+        "delta coding",
+        "delta compression"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Dictionary coding",
+      "aliases": [
+        "dictionary",
+        "dictionary encoding",
+        "dictionary compression"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Shannon-Fano",
+      "aliases": [
+        "shannon fano coding",
+        "shannon coding"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Golomb coding",
+      "aliases": [
+        "golomb"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Rice coding",
+      "aliases": [
+        "golomb-rice",
+        "rice"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Elias gamma coding",
+      "aliases": [
+        "elias gamma",
+        "elias"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Elias delta coding",
+      "aliases": [
+        "elias delta"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Elias omega coding",
+      "aliases": [
+        "elias omega"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Elias-Fano",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Fibonacci coding",
+      "aliases": [
+        "fibonacci"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Unary coding",
+      "aliases": [
+        "unary"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Tunstall coding",
+      "aliases": [
+        "tunstall"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Range coding",
+      "aliases": [
+        "range coder",
+        "range encoding"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "ANS",
+      "aliases": [
+        "asymmetric numeral systems"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "tANS",
+      "aliases": [
+        "finite state entropy",
+        "fse"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "rANS",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "CABAC",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "CAVLC",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Adaptive Huffman",
+      "aliases": [
+        "adaptive huffman coding",
+        "dynamic huffman"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Entropy coding",
+      "aliases": [
+        "entropy encoding"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Context mixing",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "PPM",
+      "aliases": [
+        "prediction by partial matching",
+        "ppmd"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "DMC",
+      "aliases": [
+        "dynamic markov compression"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Context tree weighting",
+      "aliases": [
+        "ctw"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "PAQ",
+      "aliases": [
+        "paq8"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "ZPAQ",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "cmix",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Byte pair encoding",
+      "aliases": [
+        "bpe"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Re-Pair",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Sequitur",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "LZSS",
+      "aliases": [
+        "lempel-ziv-storer-szymanski"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "LZO",
+      "aliases": [
+        "lempel-ziv-oberhumer"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "LZF",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "LZFSE",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "LZVN",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "LZJB",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "LZRW",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "LZX",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "LZMA2",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "LZHAM",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "LZH",
+      "aliases": [
+        "lha",
+        "lharc"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "LZS",
+      "aliases": [
+        "stac",
+        "stacker"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "LZP",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "LZNT1",
+      "aliases": [
+        "ntfs compression"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Zopfli",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "pigz",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "QuickLZ",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "FastLZ",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Lizard",
+      "aliases": [
+        "lz5"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Oodle",
+      "aliases": [
+        "kraken",
+        "oodle kraken",
+        "leviathan",
+        "mermaid"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "S2",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "OpenZL",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Smaz",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Shoco",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "FSST",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Blosc",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "aPLib",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "UPX",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Crinkler",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "kkrunchy",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Exomizer",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "PKLite",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Yaz0",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Heatshrink",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "SCSU",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "bsc",
+      "aliases": [
+        "libbsc"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "lrzip",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "lzip",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "pbzip2",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "bzip3",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "rzip",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "pack",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "compress",
+      "aliases": [
+        "unix compress",
+        ".z"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "ARJ",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "ARC",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "ZOO",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "ACE",
+      "aliases": [
+        "winace"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "CAB",
+      "aliases": [
+        "cabinet"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "StuffIt",
+      "aliases": [
+        "sit"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Compact Pro",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "KGB Archiver",
+      "aliases": [
+        "kgb"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "FreeArc",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "PeaZip",
+      "aliases": [
+        "pea"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "SquashFS",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "cramfs",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "EROFS",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "DMG",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "JAR",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "DoubleSpace",
+      "aliases": [
+        "drivespace"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "SDCH",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "VCDIFF",
+      "aliases": [
+        "xdelta"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "bsdiff",
+      "aliases": [
+        "courgette"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "HPACK",
+      "aliases": [
+        "qpack"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Discrete cosine transform",
+      "aliases": [
+        "dct"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Wavelet compression",
+      "aliases": [
+        "wavelet",
+        "wavelet transform",
+        "discrete wavelet transform"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Fractal compression",
+      "aliases": [
+        "fractal"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Vector quantization",
+      "aliases": [
+        "vq"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Quantization",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Product quantization",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Chroma subsampling",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Transform coding",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Linear predictive coding",
+      "aliases": [
+        "lpc"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "DPCM",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "ADPCM",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "CELP",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Principal component analysis",
+      "aliases": [
+        "pca"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Singular value decomposition",
+      "aliases": [
+        "svd"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Autoencoder",
+      "aliases": [
+        "neural compression"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Zero suppression",
+      "aliases": [
+        "null suppression"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Bit packing",
+      "aliases": [
+        "frame of reference"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Varint",
+      "aliases": [
+        "variable byte",
+        "variable length quantity",
+        "leb128"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Simple8b",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Gorilla",
+      "aliases": [
+        "gorilla compression",
+        "xor compression"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Delta of delta",
+      "aliases": [
+        "double delta"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Roaring bitmap",
+      "aliases": [
+        "roaring",
+        "roaring bitmaps"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "WAH",
+      "aliases": [
+        "word aligned hybrid"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "EWAH",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Parquet",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "ORC",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "CRAM",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "FM-index",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Draco",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Basis Universal",
+      "aliases": [
+        "basis",
+        "ktx2"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "S3TC",
+      "aliases": [
+        "dxt",
+        "dxt1",
+        "dxt5",
+        "bc1",
+        "bc3"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "BC7",
+      "aliases": [
+        "bptc"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "ETC2",
+      "aliases": [
+        "etc1"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "ASTC",
+      "aliases": [
+        "adaptive scalable texture compression"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "PVRTC",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Crunch",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "JPEG 2000",
+      "aliases": [
+        "jp2",
+        "j2k"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "JPEG XL",
+      "aliases": [
+        "jxl"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "JPEG XR",
+      "aliases": [
+        "hd photo"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "JPEG XS",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "JPEG LS",
+      "aliases": [
+        "loco-i"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Lossless JPEG",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Lepton",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "MozJPEG",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Guetzli",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Jpegli",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "HEIF",
+      "aliases": [
+        "heic"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "AVIF",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "QOI",
+      "aliases": [
+        "quite ok image format"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "FLIF",
+      "aliases": [
+        "free lossless image format"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "BPG",
+      "aliases": [
+        "better portable graphics"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "JBIG",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "JBIG2",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "CCITT Group 4",
+      "aliases": [
+        "group 4",
+        "ccitt"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "CCITT Group 3",
+      "aliases": [
+        "group 3",
+        "modified huffman"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "PCX",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "TIFF",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "PackBits",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "DjVu",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "ICER",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "EZW",
+      "aliases": [
+        "embedded zerotree wavelet"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "SPIHT",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "MrSID",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "ECW",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "SVGZ",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "WOFF2",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "WOFF",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "OpenEXR",
+      "aliases": [
+        "exr"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "PDF",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "AAC",
+      "aliases": [
+        "advanced audio coding",
+        "m4a"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Ogg Vorbis",
+      "aliases": [
+        "vorbis",
+        "ogg"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Opus",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "ALAC",
+      "aliases": [
+        "apple lossless"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "WMA",
+      "aliases": [
+        "windows media audio"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "AC-3",
+      "aliases": [
+        "dolby digital"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "E-AC-3",
+      "aliases": [
+        "dolby digital plus"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Dolby TrueHD",
+      "aliases": [
+        "mlp",
+        "meridian lossless packing"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "DTS",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "ATRAC",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Monkey's Audio",
+      "aliases": [
+        "ape"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "WavPack",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "TTA",
+      "aliases": [
+        "true audio"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "TAK",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "OptimFROG",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Shorten",
+      "aliases": [
+        "shn"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Musepack",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "MP2",
+      "aliases": [
+        "mpeg-1 audio layer 2"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "LAME",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Speex",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Codec 2",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Lyra",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "SILK",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "SBC",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "aptX",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "LDAC",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "LC3",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "AMR",
+      "aliases": [
+        "adaptive multi-rate"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "EVS",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "GSM",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "iLBC",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "G.711",
+      "aliases": [
+        "mu-law",
+        "a-law",
+        "u-law"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "G.722",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "G.726",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "G.729",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "EnCodec",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "SoundStream",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "QOA",
+      "aliases": [
+        "quite ok audio"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "RealAudio",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "MQA",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "MPEG-1",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "MPEG-2",
+      "aliases": [
+        "h.262"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "MPEG-4",
+      "aliases": [
+        "mp4",
+        "m4v"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "H.261",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "H.263",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "H.266",
+      "aliases": [
+        "vvc",
+        "versatile video coding"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "VP8",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "VP9",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "VP6",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "VP3",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Theora",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "AV2",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Daala",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Dirac",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "DivX",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Xvid",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "WMV",
+      "aliases": [
+        "windows media video"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "VC-1",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "RealVideo",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Sorenson",
+      "aliases": [
+        "sorenson video",
+        "sorenson spark"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Cinepak",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Indeo",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Motion JPEG",
+      "aliases": [
+        "mjpeg"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Apple ProRes",
+      "aliases": [
+        "prores"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "DNxHD",
+      "aliases": [
+        "dnxhr"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "CineForm",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "FFV1",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "HuffYUV",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Lagarith",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Bink",
+      "aliases": [
+        "bink video"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Smacker",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "AVS",
+      "aliases": [
+        "avs2",
+        "avs3"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "LCEVC",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "DV",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "REDCODE",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Hap",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "WebM",
+      "aliases": [],
+      "prior": 0.0004
+    }
+  ],
+  "pearl": "Zstandard",
+  "sources": [
+    "Wikipedia: Lossless compression",
+    "Wikipedia: List of codecs",
+    "IETF RFC 1951 and RFC 8878"
+  ],
+  "funFact": "David Huffman devised his code in 1951 for an MIT term paper that let him skip the final exam."
+}

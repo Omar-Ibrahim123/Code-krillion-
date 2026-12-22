@@ -1,5 +1,5 @@
 {
-  "name": "trench",
+  "name": "bare-metal",
   "version": "0.1.0",
   "private": true,
   "scripts": {
@@ -19,11 +19,14 @@
   },
   "dependencies": {
     "@anthropic-ai/sdk": "1.16.0",
+    "@fontsource/departure-mono": "^5.2.2",
+    "@fontsource/jersey-10": "^5.3.1",
+    "@fontsource/jersey-15": "^5.3.1",
+    "@fontsource/jersey-20": "^5.3.1",
     "@upstash/ratelimit": "2.2.4",
     "@upstash/redis": "1.41.1",
     "double-metaphone": "2.0.1",
     "drizzle-orm": "0.45.4",
-    "framer-motion": "14.14.0",
     "next": "16.5.0",
     "pg": "8.23.1",
     "react": "19.3.1",

@@ -42,7 +42,7 @@ export async function POST(req: Request) {
     if (input.practiceDate >= today) return error("Practice is for past dives.", 400);
     const day = await getDay(db, input.practiceDate);
     const entry = day?.find((d) => d.slot === input.slot);
-    if (!entry) return error("No dive that day.", 404);
+    if (!entry) return error("No run on that date.", 404);
     const index = await loadIndex(db, entry.prompt);
     const r = await processDive({ text: input.text, noAutocorrect: input.noAutocorrect, choice: input.choice }, dbEngineCtx(db, index));
     if (r.kind === "choose") return respond({ status: "choose", options: r.options });

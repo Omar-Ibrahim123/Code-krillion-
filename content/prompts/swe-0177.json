@@ -1,0 +1,1257 @@
+{
+  "id": "swe-0177",
+  "text": "Name a distributed systems design pattern",
+  "category": "design",
+  "difficulty": "hard",
+  "answerKind": "pattern",
+  "validationRules": "A named, reusable pattern or technique for building distributed systems, cloud services or microservices, including resilience, data, messaging and consensus. Products (Kafka, Redis) and in-process object patterns such as Visitor or Decorator do not count.",
+  "forbidden": [
+    "pattern",
+    "distributed system",
+    "microservices pattern",
+    "design pattern",
+    "kafka",
+    "redis",
+    "singleton",
+    "factory"
+  ],
+  "seedAnswers": [
+    {
+      "canonical": "Circuit breaker",
+      "aliases": [],
+      "prior": 0.1286
+    },
+    {
+      "canonical": "Saga",
+      "aliases": [
+        "saga pattern",
+        "sagas"
+      ],
+      "prior": 0.1102
+    },
+    {
+      "canonical": "CQRS",
+      "aliases": [
+        "command query responsibility segregation"
+      ],
+      "prior": 0.0735
+    },
+    {
+      "canonical": "Pub/sub",
+      "aliases": [
+        "publish subscribe",
+        "publisher subscriber"
+      ],
+      "prior": 0.0735
+    },
+    {
+      "canonical": "Event sourcing",
+      "aliases": [],
+      "prior": 0.0551
+    },
+    {
+      "canonical": "Sharding",
+      "aliases": [
+        "shard",
+        "horizontal partitioning",
+        "database sharding"
+      ],
+      "prior": 0.0459
+    },
+    {
+      "canonical": "Leader election",
+      "aliases": [
+        "master election"
+      ],
+      "prior": 0.0413
+    },
+    {
+      "canonical": "Sidecar",
+      "aliases": [],
+      "prior": 0.0367
+    },
+    {
+      "canonical": "Load balancing",
+      "aliases": [
+        "load balancer"
+      ],
+      "prior": 0.0367
+    },
+    {
+      "canonical": "Microservices",
+      "aliases": [
+        "microservice",
+        "microservice architecture"
+      ],
+      "prior": 0.0276
+    },
+    {
+      "canonical": "Message queue",
+      "aliases": [
+        "queue",
+        "message broker",
+        "messaging",
+        "asynchronous messaging",
+        "job queue",
+        "task queue"
+      ],
+      "prior": 0.023
+    },
+    {
+      "canonical": "API gateway",
+      "aliases": [
+        "gateway"
+      ],
+      "prior": 0.0184
+    },
+    {
+      "canonical": "Consistent hashing",
+      "aliases": [
+        "hash ring"
+      ],
+      "prior": 0.0138
+    },
+    {
+      "canonical": "Bulkhead",
+      "aliases": [],
+      "prior": 0.011
+    },
+    {
+      "canonical": "Two-phase commit",
+      "aliases": [
+        "2pc"
+      ],
+      "prior": 0.011
+    },
+    {
+      "canonical": "Retry",
+      "aliases": [
+        "retry with backoff",
+        "exponential backoff",
+        "retries",
+        "backoff",
+        "retry with exponential backoff"
+      ],
+      "prior": 0.011
+    },
+    {
+      "canonical": "Replication",
+      "aliases": [
+        "data replication"
+      ],
+      "prior": 0.011
+    },
+    {
+      "canonical": "Rate limiting",
+      "aliases": [
+        "rate limiter",
+        "throttling",
+        "throttle"
+      ],
+      "prior": 0.0092
+    },
+    {
+      "canonical": "MapReduce",
+      "aliases": [],
+      "prior": 0.0092
+    },
+    {
+      "canonical": "Outbox",
+      "aliases": [
+        "transactional outbox",
+        "outbox pattern"
+      ],
+      "prior": 0.0092
+    },
+    {
+      "canonical": "Leader-follower",
+      "aliases": [
+        "leader and followers",
+        "master-slave",
+        "primary replica",
+        "primary secondary",
+        "leader based replication",
+        "single leader replication",
+        "primary backup"
+      ],
+      "prior": 0.0092
+    },
+    {
+      "canonical": "Service discovery",
+      "aliases": [
+        "service registry",
+        "client-side discovery",
+        "server-side discovery"
+      ],
+      "prior": 0.0073
+    },
+    {
+      "canonical": "Service mesh",
+      "aliases": [],
+      "prior": 0.0055
+    },
+    {
+      "canonical": "Event-driven architecture",
+      "aliases": [
+        "event driven",
+        "eda",
+        "event bus"
+      ],
+      "prior": 0.0092
+    },
+    {
+      "canonical": "Strangler fig",
+      "aliases": [
+        "strangler"
+      ],
+      "prior": 0.0055
+    },
+    {
+      "canonical": "Backend for frontend",
+      "aliases": [
+        "bff",
+        "backends for frontends"
+      ],
+      "prior": 0.0046
+    },
+    {
+      "canonical": "Ambassador",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Anti-corruption layer",
+      "aliases": [
+        "acl"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Asynchronous request-reply",
+      "aliases": [
+        "request reply"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Cache-aside",
+      "aliases": [
+        "lazy loading",
+        "caching",
+        "cache"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Read-through cache",
+      "aliases": [
+        "read through"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Write-through cache",
+      "aliases": [
+        "write through"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Write-behind cache",
+      "aliases": [
+        "write back",
+        "write behind"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Choreography",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Orchestration",
+      "aliases": [
+        "orchestrator"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Claim check",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Compensating transaction",
+      "aliases": [
+        "compensation"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Competing consumers",
+      "aliases": [
+        "worker pool",
+        "consumer group"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Deployment stamps",
+      "aliases": [
+        "cell-based architecture",
+        "cellular architecture"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "External configuration store",
+      "aliases": [
+        "externalized configuration",
+        "centralized configuration",
+        "config server"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Federated identity",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Gatekeeper",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Gateway aggregation",
+      "aliases": [
+        "api composition",
+        "aggregator"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Gateway offloading",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Gateway routing",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Geode",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Health endpoint monitoring",
+      "aliases": [
+        "health check",
+        "health checks",
+        "health check api"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Index table",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Materialized view",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Messaging bridge",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Pipes and filters",
+      "aliases": [
+        "pipeline"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Priority queue",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Quarantine",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Queue-based load leveling",
+      "aliases": [
+        "load leveling"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Leaky bucket",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Token bucket",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Scheduler agent supervisor",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Sequential convoy",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Static content hosting",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Valet key",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Backpressure",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Load shedding",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Timeout",
+      "aliases": [
+        "timeouts"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Fail fast",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Fallback",
+      "aliases": [
+        "graceful degradation"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Hedged requests",
+      "aliases": [
+        "hedging",
+        "request hedging"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Request coalescing",
+      "aliases": [
+        "singleflight",
+        "request collapsing"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Batching",
+      "aliases": [
+        "request batching",
+        "request batch"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Request pipeline",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Idempotency key",
+      "aliases": [
+        "idempotency",
+        "idempotent receiver",
+        "idempotent consumer",
+        "idempotent",
+        "inbox"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Dead letter queue",
+      "aliases": [
+        "dlq",
+        "dead letter channel"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Exactly-once delivery",
+      "aliases": [
+        "exactly once",
+        "at least once delivery"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Change data capture",
+      "aliases": [
+        "cdc",
+        "transaction log tailing",
+        "log tailing"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Polling publisher",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Event-carried state transfer",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Event notification",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Domain event",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Database per service",
+      "aliases": [
+        "database per microservice"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Shared database",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Scatter-gather",
+      "aliases": [
+        "fan-out fan-in",
+        "fan out"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Fork-join",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Work stealing",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Master-worker",
+      "aliases": [
+        "leader worker",
+        "work queue"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Peer-to-peer",
+      "aliases": [
+        "p2p"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Client-server",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Three-tier architecture",
+      "aliases": [
+        "n-tier",
+        "3 tier"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Service-oriented architecture",
+      "aliases": [
+        "soa"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Serverless",
+      "aliases": [
+        "function as a service"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Lambda architecture",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Kappa architecture",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Space-based architecture",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Shared nothing",
+      "aliases": [
+        "shared nothing architecture"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Actor model",
+      "aliases": [
+        "actors"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Data mesh",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Reverse proxy",
+      "aliases": [
+        "proxy"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Adapter",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Init container",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Distributed tracing",
+      "aliases": [
+        "correlation id"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Log aggregation",
+      "aliases": [
+        "centralized logging"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Microservice chassis",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Blue-green deployment",
+      "aliases": [
+        "blue green"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Canary release",
+      "aliases": [
+        "canary",
+        "canary deployment"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Rolling update",
+      "aliases": [
+        "rolling deployment"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Feature toggle",
+      "aliases": [
+        "feature flag",
+        "feature flags"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Shadow traffic",
+      "aliases": [
+        "traffic mirroring",
+        "dark launch",
+        "shadowing"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Branch by abstraction",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Decompose by business capability",
+      "aliases": [
+        "decompose by subdomain"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Quorum",
+      "aliases": [
+        "majority quorum",
+        "quorum consensus",
+        "sloppy quorum"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Consensus",
+      "aliases": [
+        "distributed consensus"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Paxos",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Raft",
+      "aliases": [
+        "replicated log"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Write-ahead log",
+      "aliases": [
+        "wal",
+        "write ahead logging",
+        "commit log"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Segmented log",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Low-water mark",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "High-water mark",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Heartbeat",
+      "aliases": [
+        "heartbeats"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Lease",
+      "aliases": [
+        "leases",
+        "leasing"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Distributed lock",
+      "aliases": [
+        "distributed locking",
+        "lock service"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Fencing token",
+      "aliases": [
+        "fencing",
+        "generation clock",
+        "epoch"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Split-brain resolution",
+      "aliases": [
+        "split brain"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Gossip protocol",
+      "aliases": [
+        "gossip",
+        "gossip dissemination",
+        "epidemic protocol"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Failure detector",
+      "aliases": [
+        "phi accrual",
+        "phi accrual failure detector",
+        "failure detection"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Hinted handoff",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Read repair",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Anti-entropy",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Merkle tree",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Vector clock",
+      "aliases": [
+        "vector clocks",
+        "version vector"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Lamport clock",
+      "aliases": [
+        "lamport timestamp",
+        "logical clock"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Hybrid logical clock",
+      "aliases": [
+        "hybrid clock"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Clock-bound wait",
+      "aliases": [
+        "truetime",
+        "commit wait"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Versioned value",
+      "aliases": [
+        "mvcc"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Follower reads",
+      "aliases": [
+        "read replica",
+        "read replicas"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Consistent core",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "State watch",
+      "aliases": [
+        "watch"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Singular update queue",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Emergent leader",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Fixed partitions",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Partitioning",
+      "aliases": [
+        "data partitioning",
+        "partition",
+        "range partitioning",
+        "hash partitioning"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Virtual nodes",
+      "aliases": [
+        "vnodes"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Rendezvous hashing",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Three-phase commit",
+      "aliases": [
+        "3pc"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Try-Confirm/Cancel",
+      "aliases": [
+        "tcc"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Distributed transaction",
+      "aliases": [
+        "xa",
+        "xa transactions"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Multi-leader replication",
+      "aliases": [
+        "active-active",
+        "multi master",
+        "multi leader"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Leaderless replication",
+      "aliases": [
+        "leaderless"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Active-passive",
+      "aliases": [
+        "failover",
+        "hot standby",
+        "warm standby"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Chain replication",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "State machine replication",
+      "aliases": [
+        "replicated state machine"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Erasure coding",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "CRDT",
+      "aliases": [
+        "conflict free replicated data type",
+        "crdts"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Operational transformation",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Last write wins",
+      "aliases": [
+        "lww"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Eventual consistency",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Distributed snapshot",
+      "aliases": [
+        "snapshot",
+        "chandy-lamport",
+        "checkpointing"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Bloom filter",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Redundancy",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Geo-replication",
+      "aliases": [
+        "multi region"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "CDN",
+      "aliases": [
+        "content delivery network",
+        "edge caching"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Auto scaling",
+      "aliases": [
+        "horizontal scaling"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Shuffle sharding",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Chaos engineering",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Supervisor",
+      "aliases": [
+        "let it crash",
+        "supervision tree"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Durable execution",
+      "aliases": [
+        "workflow"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Remote procedure call",
+      "aliases": [
+        "rpc"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Message router",
+      "aliases": [
+        "content-based router"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Message filter",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Splitter",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Resequencer",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Enterprise service bus",
+      "aliases": [
+        "esb",
+        "message bus"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Observer",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Webhook",
+      "aliases": [
+        "webhooks"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Long polling",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Unique ID generator",
+      "aliases": [
+        "snowflake",
+        "snowflake id"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Blackboard",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Broker",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Optimistic concurrency",
+      "aliases": [
+        "optimistic locking"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Pessimistic locking",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Hexagonal architecture",
+      "aliases": [
+        "ports and adapters"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Domain-driven design",
+      "aliases": [
+        "ddd",
+        "bounded context"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Control plane / data plane",
+      "aliases": [
+        "control plane",
+        "data plane"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Reconciliation loop",
+      "aliases": [
+        "operator",
+        "operator pattern",
+        "control loop"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Tombstone",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Stateless service",
+      "aliases": [
+        "stateless",
+        "stateless services"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Sticky sessions",
+      "aliases": [
+        "session affinity"
+      ],
+      "prior": 0.0005
+    }
+  ],
+  "pearl": "Strangler fig",
+  "sources": [
+    "Microsoft Azure Architecture Center: Cloud design patterns",
+    "Unmesh Joshi: Patterns of Distributed Systems",
+    "microservices.io"
+  ],
+  "funFact": "The strangler fig pattern is named after fig vines Martin Fowler saw growing over trees in Queensland."
+}

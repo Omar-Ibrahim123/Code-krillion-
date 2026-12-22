@@ -1,0 +1,1602 @@
+{
+  "id": "swe-0198",
+  "text": "Name a monitoring or observability tool",
+  "category": "cloud-devops",
+  "difficulty": "hard",
+  "answerKind": "tool",
+  "validationRules": "A named product, project or built-in service for metrics, logs, traces, profiling, uptime, error tracking, network or infrastructure monitoring, including common command-line monitors. Generic words (logs, metrics) do not count.",
+  "forbidden": [
+    "monitoring",
+    "observability",
+    "logs",
+    "metrics",
+    "tracing",
+    "alerts",
+    "tool",
+    "dashboard"
+  ],
+  "seedAnswers": [
+    {
+      "canonical": "Datadog",
+      "aliases": [
+        "DD"
+      ],
+      "prior": 0.172
+    },
+    {
+      "canonical": "Grafana",
+      "aliases": [
+        "grafana cloud",
+        "graphana",
+        "grafana labs"
+      ],
+      "prior": 0.163
+    },
+    {
+      "canonical": "Prometheus",
+      "aliases": [
+        "prom",
+        "promethius",
+        "prometheus.io"
+      ],
+      "prior": 0.1448
+    },
+    {
+      "canonical": "Splunk",
+      "aliases": [
+        "splunk enterprise",
+        "splunk observability cloud"
+      ],
+      "prior": 0.0543
+    },
+    {
+      "canonical": "New Relic",
+      "aliases": [],
+      "prior": 0.0453
+    },
+    {
+      "canonical": "Sentry",
+      "aliases": [
+        "sentry.io"
+      ],
+      "prior": 0.0362
+    },
+    {
+      "canonical": "CloudWatch",
+      "aliases": [
+        "amazon cloudwatch",
+        "aws cloudwatch"
+      ],
+      "prior": 0.0272
+    },
+    {
+      "canonical": "Kibana",
+      "aliases": [],
+      "prior": 0.0226
+    },
+    {
+      "canonical": "ELK Stack",
+      "aliases": [
+        "ELK",
+        "elastic stack",
+        "elastic",
+        "elastic observability",
+        "elasticsearch",
+        "elastic apm"
+      ],
+      "prior": 0.0181
+    },
+    {
+      "canonical": "OpenTelemetry",
+      "aliases": [
+        "otel",
+        "opentelemetry collector"
+      ],
+      "prior": 0.0136
+    },
+    {
+      "canonical": "Nagios",
+      "aliases": [
+        "nagios core",
+        "nagios xi"
+      ],
+      "prior": 0.0181
+    },
+    {
+      "canonical": "Zabbix",
+      "aliases": [],
+      "prior": 0.0091
+    },
+    {
+      "canonical": "Dynatrace",
+      "aliases": [],
+      "prior": 0.0109
+    },
+    {
+      "canonical": "Jaeger",
+      "aliases": [
+        "jaeger tracing"
+      ],
+      "prior": 0.0072
+    },
+    {
+      "canonical": "Honeycomb",
+      "aliases": [
+        "honeycomb.io"
+      ],
+      "prior": 0.0054
+    },
+    {
+      "canonical": "Zipkin",
+      "aliases": [
+        "openzipkin"
+      ],
+      "prior": 0.0036
+    },
+    {
+      "canonical": "PagerDuty",
+      "aliases": [],
+      "prior": 0.0063
+    },
+    {
+      "canonical": "Loki",
+      "aliases": [
+        "grafana loki"
+      ],
+      "prior": 0.0045
+    },
+    {
+      "canonical": "Tempo",
+      "aliases": [
+        "grafana tempo"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Mimir",
+      "aliases": [
+        "grafana mimir"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Pyroscope",
+      "aliases": [
+        "grafana pyroscope"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Grafana Alloy",
+      "aliases": [
+        "alloy",
+        "grafana agent"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Grafana OnCall",
+      "aliases": [
+        "grafana faro",
+        "faro",
+        "grafana beyla",
+        "beyla"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "k6",
+      "aliases": [
+        "grafana k6"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "AppDynamics",
+      "aliases": [
+        "appd"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Logstash",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Beats",
+      "aliases": [
+        "filebeat",
+        "metricbeat",
+        "packetbeat",
+        "heartbeat",
+        "auditbeat",
+        "elastic beats"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Fluentd",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Fluent Bit",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Vector",
+      "aliases": [
+        "datadog vector",
+        "vector.dev"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Graylog",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Loggly",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Papertrail",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Logz.io",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Sumo Logic",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "LogDNA",
+      "aliases": [
+        "mezmo"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Better Stack",
+      "aliases": [
+        "logtail",
+        "better uptime"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Coralogix",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Axiom",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Logentries",
+      "aliases": [
+        "insightops"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Seq",
+      "aliases": [
+        "datalust seq"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Azure Monitor",
+      "aliases": [
+        "application insights",
+        "app insights",
+        "azure application insights",
+        "log analytics",
+        "azure log analytics"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Google Cloud Monitoring",
+      "aliases": [
+        "stackdriver",
+        "google cloud operations suite",
+        "google cloud logging",
+        "cloud monitoring",
+        "cloud logging",
+        "google cloud observability",
+        "cloud trace"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "AWS X-Ray",
+      "aliases": [
+        "x-ray"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "AWS CloudTrail",
+      "aliases": [
+        "cloudtrail"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Amazon Managed Grafana",
+      "aliases": [
+        "amazon managed service for prometheus"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "VPC Flow Logs",
+      "aliases": [
+        "aws config",
+        "aws health dashboard"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "OCI Monitoring",
+      "aliases": [
+        "oracle cloud monitoring",
+        "oracle enterprise manager"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "IBM Instana",
+      "aliases": [
+        "instana"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "IBM Tivoli Monitoring",
+      "aliases": [
+        "tivoli",
+        "ibm tivoli"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Netdata",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Icinga",
+      "aliases": [
+        "icinga 2"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Checkmk",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Sensu",
+      "aliases": [
+        "sensu go"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Centreon",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "PRTG",
+      "aliases": [
+        "prtg network monitor",
+        "paessler",
+        "paessler prtg"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "SolarWinds",
+      "aliases": [
+        "orion",
+        "solarwinds orion"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "LibreNMS",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Observium",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "OpenNMS",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Cacti",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "MRTG",
+      "aliases": [
+        "multi router traffic grapher"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "RRDtool",
+      "aliases": [
+        "rrd"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Munin",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Ganglia",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Smokeping",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Monit",
+      "aliases": [
+        "m/monit"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Zenoss",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Hyperic",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Big Brother",
+      "aliases": [
+        "xymon",
+        "hobbit"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Pandora FMS",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "NetXMS",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "WhatsUp Gold",
+      "aliases": [
+        "whatsup"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "ManageEngine OpManager",
+      "aliases": [
+        "opmanager",
+        "manageengine",
+        "site24x7"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "LogicMonitor",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Auvik",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Domotz",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "ThousandEyes",
+      "aliases": [
+        "cisco thousandeyes"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Kentik",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "ntopng",
+      "aliases": [
+        "ntop"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Wireshark",
+      "aliases": [
+        "tshark"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "tcpdump",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Nmap",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "NetFlow Analyzer",
+      "aliases": [
+        "sflow",
+        "netflow",
+        "nfdump"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "SNMP",
+      "aliases": [
+        "snmpwalk",
+        "net-snmp"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Graphite",
+      "aliases": [
+        "carbon",
+        "whisper"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "StatsD",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "collectd",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Telegraf",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "InfluxDB",
+      "aliases": [
+        "influx",
+        "tick stack"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Chronograf",
+      "aliases": [
+        "kapacitor"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "TimescaleDB",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "OpenTSDB",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "VictoriaMetrics",
+      "aliases": [
+        "victorialogs"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Thanos",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Cortex",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "M3",
+      "aliases": [
+        "m3db"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Alertmanager",
+      "aliases": [
+        "prometheus alertmanager"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Node Exporter",
+      "aliases": [
+        "prometheus node exporter",
+        "blackbox exporter"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Pushgateway",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "cAdvisor",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "kube-state-metrics",
+      "aliases": [
+        "metrics server",
+        "kubernetes dashboard"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Kiali",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Hubble",
+      "aliases": [
+        "cilium hubble"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Pixie",
+      "aliases": [
+        "px"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Lens",
+      "aliases": [
+        "k9s",
+        "kubernetes lens"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Kubecost",
+      "aliases": [
+        "opencost"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Falco",
+      "aliases": [
+        "sysdig falco"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Sysdig",
+      "aliases": [
+        "sysdig monitor"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Tetragon",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Parca",
+      "aliases": [
+        "polar signals"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "SigNoz",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Uptrace",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "HyperDX",
+      "aliases": [
+        "clickstack"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Highlight.io",
+      "aliases": [
+        "highlight"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "OpenObserve",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Coroot",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Groundcover",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Odigos",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Apache SkyWalking",
+      "aliases": [
+        "skywalking"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Pinpoint",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Scouter",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "OpenTracing",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "OpenCensus",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Lightstep",
+      "aliases": [
+        "servicenow cloud observability"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Chronosphere",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "SignalFx",
+      "aliases": [
+        "splunk signalfx"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Wavefront",
+      "aliases": [
+        "vmware aria operations for applications",
+        "tanzu observability"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "vRealize Operations",
+      "aliases": [
+        "vrops",
+        "aria operations"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Observe",
+      "aliases": [
+        "observe inc"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Cribl",
+      "aliases": [
+        "cribl stream"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Edge Delta",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Epsagon",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Lumigo",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Thundra",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Dashbird",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Scout APM",
+      "aliases": [
+        "scout"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Skylight",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "AppSignal",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Raygun",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Rollbar",
+      "aliases": [],
+      "prior": 0.0036
+    },
+    {
+      "canonical": "Bugsnag",
+      "aliases": [
+        "insight hub"
+      ],
+      "prior": 0.0027
+    },
+    {
+      "canonical": "Airbrake",
+      "aliases": [
+        "errbit"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Honeybadger",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "GlitchTip",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "TrackJS",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Crashlytics",
+      "aliases": [
+        "firebase crashlytics",
+        "firebase performance monitoring"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Embrace",
+      "aliases": [
+        "instabug",
+        "luciq"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "LogRocket",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "FullStory",
+      "aliases": [
+        "hotjar",
+        "microsoft clarity"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "SpeedCurve",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Lighthouse",
+      "aliases": [
+        "webpagetest",
+        "google lighthouse",
+        "pagespeed insights"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Pingdom",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "UptimeRobot",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Uptime Kuma",
+      "aliases": [
+        "kuma"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Statuspage",
+      "aliases": [
+        "atlassian statuspage"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "StatusCake",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Checkly",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Healthchecks.io",
+      "aliases": [
+        "healthchecks",
+        "cronitor",
+        "dead man's snitch"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Gatus",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Catchpoint",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Oh Dear",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Freshping",
+      "aliases": [
+        "hetrixtools",
+        "hetrix"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Opsgenie",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "VictorOps",
+      "aliases": [
+        "splunk on-call"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "incident.io",
+      "aliases": [
+        "firehydrant",
+        "rootly",
+        "squadcast"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "BigPanda",
+      "aliases": [
+        "moogsoft"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Atlas",
+      "aliases": [
+        "netflix atlas"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Hystrix Dashboard",
+      "aliases": [
+        "hystrix",
+        "netflix vector"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Dropwizard Metrics",
+      "aliases": [
+        "dropwizard",
+        "codahale metrics"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Micrometer",
+      "aliases": [
+        "spring boot actuator",
+        "actuator"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "JMX",
+      "aliases": [
+        "jconsole",
+        "visualvm",
+        "java mission control",
+        "jdk mission control",
+        "java flight recorder",
+        "JFR"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Glowroot",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Stagemonitor",
+      "aliases": [
+        "javamelody"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "PM2",
+      "aliases": [
+        "pm2 plus",
+        "keymetrics"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Performance Co-Pilot",
+      "aliases": [
+        "PCP"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Glances",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "top",
+      "aliases": [
+        "unix top"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "htop",
+      "aliases": [],
+      "prior": 0.0054
+    },
+    {
+      "canonical": "btop",
+      "aliases": [
+        "bpytop",
+        "bashtop"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "atop",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "iotop",
+      "aliases": [
+        "iftop",
+        "nethogs",
+        "nload",
+        "bmon"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "nvtop",
+      "aliases": [
+        "nvidia-smi",
+        "DCGM",
+        "dcgm exporter"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "vmstat",
+      "aliases": [
+        "iostat",
+        "mpstat"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "sar",
+      "aliases": [
+        "sysstat"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "perf",
+      "aliases": [
+        "linux perf"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "strace",
+      "aliases": [
+        "ltrace",
+        "dtruss"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "eBPF",
+      "aliases": [
+        "bpftrace",
+        "bcc"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "DTrace",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "SystemTap",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Task Manager",
+      "aliases": [
+        "windows task manager",
+        "activity monitor"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Perfmon",
+      "aliases": [
+        "performance monitor",
+        "windows performance monitor"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Event Viewer",
+      "aliases": [
+        "windows event viewer"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Process Explorer",
+      "aliases": [
+        "procmon",
+        "process monitor",
+        "sysinternals"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Conky",
+      "aliases": [
+        "gkrellm"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "SCOM",
+      "aliases": [
+        "system center operations manager",
+        "microsoft scom"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "syslog",
+      "aliases": [
+        "rsyslog",
+        "syslog-ng",
+        "journalctl",
+        "journald"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "GoAccess",
+      "aliases": [
+        "awstats"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Lnav",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Wazuh",
+      "aliases": [
+        "ossec"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Security Onion",
+      "aliases": [
+        "zeek",
+        "suricata"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Metabase",
+      "aliases": [
+        "apache superset"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Matomo",
+      "aliases": [
+        "google analytics",
+        "plausible"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "PMM",
+      "aliases": [
+        "percona monitoring and management"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "pganalyze",
+      "aliases": [
+        "pgbadger",
+        "pghero",
+        "pg_stat_statements"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "SolarWinds Database Performance Analyzer",
+      "aliases": [
+        "vividcortex",
+        "redgate monitor",
+        "sql monitor"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Arize Phoenix",
+      "aliases": [
+        "arize",
+        "phoenix",
+        "arize ai"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "LangSmith",
+      "aliases": [
+        "langfuse",
+        "helicone"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Weights & Biases",
+      "aliases": [
+        "wandb",
+        "mlflow",
+        "evidently"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "WhyLabs",
+      "aliases": [
+        "fiddler"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Monte Carlo",
+      "aliases": [
+        "bigeye",
+        "great expectations"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Vercel Analytics",
+      "aliases": [
+        "vercel speed insights",
+        "vercel observability"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Cloudflare Analytics",
+      "aliases": [
+        "cloudflare radar"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Heroku Metrics",
+      "aliases": [
+        "librato",
+        "solarwinds appoptics",
+        "appoptics"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Circonus",
+      "aliases": [
+        "irondb"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Hosted Graphite",
+      "aliases": [
+        "metricfire"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Scalyr",
+      "aliases": [
+        "dataset",
+        "sentinelone dataset"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Humio",
+      "aliases": [
+        "falcon logscale",
+        "logscale"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Perses",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Dash0",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Last9",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Middleware",
+      "aliases": [
+        "middleware.io"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Riemann",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Shinken",
+      "aliases": [
+        "naemon"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Bosun",
+      "aliases": [
+        "scollector"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Netcool",
+      "aliases": [
+        "omnibus"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "HP OpenView",
+      "aliases": [
+        "openview",
+        "hp operations manager"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "BMC Patrol",
+      "aliases": [
+        "bmc helix",
+        "truesight",
+        "nimsoft",
+        "ca uim"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Nexthink",
+      "aliases": [
+        "steelcentral",
+        "netscout",
+        "exabeam"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Beszel",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Dozzle",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Arthas",
+      "aliases": [
+        "apache arthas",
+        "alibaba arthas",
+        "cat dianping"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Nightingale",
+      "aliases": [
+        "open-falcon"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Superset",
+      "aliases": [],
+      "prior": 0.002
+    },
+    {
+      "canonical": "Riverbed",
+      "aliases": [],
+      "prior": 0.002
+    },
+    {
+      "canonical": "ExtraHop",
+      "aliases": [],
+      "prior": 0.002
+    }
+  ],
+  "pearl": "Smokeping",
+  "sources": [
+    "CNCF Landscape: Observability",
+    "Wikipedia: Comparison of network monitoring systems"
+  ],
+  "funFact": "Prometheus began at SoundCloud in 2012 and joined the CNCF in 2016 as its second project, after Kubernetes."
+}

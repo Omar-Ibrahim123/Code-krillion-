@@ -1,0 +1,1089 @@
+{
+  "id": "swe-0200",
+  "text": "Name a software development methodology",
+  "category": "practice",
+  "difficulty": "hard",
+  "answerKind": "methodology",
+  "validationRules": "A named methodology, framework, process model or established practice for developing software, including agile scaling frameworks and historical methods. Individual ceremonies (stand-up, retro), tools and job titles do not count.",
+  "forbidden": [
+    "methodology",
+    "software",
+    "development",
+    "software development",
+    "process",
+    "sdlc",
+    "framework",
+    "coding"
+  ],
+  "seedAnswers": [
+    {
+      "canonical": "Agile",
+      "aliases": [
+        "agile development",
+        "agile software development",
+        "agile methodology",
+        "agile manifesto"
+      ],
+      "prior": 0.2293
+    },
+    {
+      "canonical": "Scrum",
+      "aliases": [
+        "scrum framework"
+      ],
+      "prior": 0.1499
+    },
+    {
+      "canonical": "Waterfall",
+      "aliases": [
+        "waterfall model",
+        "waterfall method"
+      ],
+      "prior": 0.1499
+    },
+    {
+      "canonical": "Kanban",
+      "aliases": [],
+      "prior": 0.0617
+    },
+    {
+      "canonical": "Test-driven development",
+      "aliases": [
+        "TDD",
+        "test driven",
+        "test first",
+        "test-first development",
+        "ATDD",
+        "acceptance test-driven development"
+      ],
+      "prior": 0.0441
+    },
+    {
+      "canonical": "Extreme programming",
+      "aliases": [
+        "XP",
+        "extreme"
+      ],
+      "prior": 0.0353
+    },
+    {
+      "canonical": "DevOps",
+      "aliases": [
+        "devsecops",
+        "secdevops"
+      ],
+      "prior": 0.022
+    },
+    {
+      "canonical": "Lean",
+      "aliases": [
+        "lean software development",
+        "lean development",
+        "lean startup",
+        "lean manufacturing"
+      ],
+      "prior": 0.0176
+    },
+    {
+      "canonical": "Spiral model",
+      "aliases": [
+        "spiral"
+      ],
+      "prior": 0.0132
+    },
+    {
+      "canonical": "Behavior-driven development",
+      "aliases": [
+        "BDD",
+        "behaviour driven development",
+        "behavior driven",
+        "behaviour driven"
+      ],
+      "prior": 0.0088
+    },
+    {
+      "canonical": "Scrumban",
+      "aliases": [],
+      "prior": 0.0062
+    },
+    {
+      "canonical": "Domain-driven design",
+      "aliases": [
+        "DDD",
+        "domain driven development",
+        "domain driven"
+      ],
+      "prior": 0.0071
+    },
+    {
+      "canonical": "SAFe",
+      "aliases": [
+        "scaled agile framework",
+        "scaled agile"
+      ],
+      "prior": 0.0088
+    },
+    {
+      "canonical": "Rapid application development",
+      "aliases": [
+        "RAD",
+        "rapid development",
+        "rapid"
+      ],
+      "prior": 0.0088
+    },
+    {
+      "canonical": "V-model",
+      "aliases": [
+        "vee model",
+        "verification and validation model",
+        "v-shaped model"
+      ],
+      "prior": 0.0071
+    },
+    {
+      "canonical": "Feature-driven development",
+      "aliases": [
+        "FDD",
+        "feature driven"
+      ],
+      "prior": 0.0053
+    },
+    {
+      "canonical": "Iterative development",
+      "aliases": [
+        "iterative",
+        "iterative model",
+        "iterative and incremental development",
+        "IID"
+      ],
+      "prior": 0.0062
+    },
+    {
+      "canonical": "Incremental development",
+      "aliases": [
+        "incremental",
+        "incremental model",
+        "incremental build model"
+      ],
+      "prior": 0.0044
+    },
+    {
+      "canonical": "Prototyping",
+      "aliases": [
+        "prototype model",
+        "software prototyping",
+        "evolutionary prototyping",
+        "throwaway prototyping",
+        "rapid prototyping",
+        "prototype"
+      ],
+      "prior": 0.0053
+    },
+    {
+      "canonical": "Pair programming",
+      "aliases": [
+        "pairing",
+        "pair"
+      ],
+      "prior": 0.0053
+    },
+    {
+      "canonical": "Mob programming",
+      "aliases": [
+        "mobbing",
+        "ensemble programming",
+        "software teaming",
+        "swarming"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Continuous integration",
+      "aliases": [
+        "CI",
+        "CI/CD"
+      ],
+      "prior": 0.0053
+    },
+    {
+      "canonical": "Continuous delivery",
+      "aliases": [
+        "CD",
+        "continuous deployment"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Trunk-based development",
+      "aliases": [
+        "trunk based",
+        "TBD",
+        "trunk"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Gitflow",
+      "aliases": [
+        "github flow",
+        "feature branching",
+        "gitlab flow"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Crystal",
+      "aliases": [
+        "crystal methods",
+        "crystal methodology",
+        "crystal family"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Crystal Clear",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Crystal Orange",
+      "aliases": [
+        "crystal yellow",
+        "crystal red"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "DSDM",
+      "aliases": [
+        "dynamic systems development method",
+        "atern",
+        "dsdm atern",
+        "agile project framework"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Rational Unified Process",
+      "aliases": [
+        "RUP",
+        "IBM RUP"
+      ],
+      "prior": 0.0035
+    },
+    {
+      "canonical": "Unified Process",
+      "aliases": [
+        "UP",
+        "unified software development process",
+        "USDP"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Agile Unified Process",
+      "aliases": [
+        "AUP"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Open Unified Process",
+      "aliases": [
+        "openup"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Enterprise Unified Process",
+      "aliases": [
+        "EUP"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Essential Unified Process",
+      "aliases": [
+        "essup",
+        "essence",
+        "semat"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Disciplined Agile",
+      "aliases": [
+        "DAD",
+        "disciplined agile delivery"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Agile modeling",
+      "aliases": [
+        "agile modelling",
+        "AMDD",
+        "agile model driven development"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Adaptive software development",
+      "aliases": [
+        "ASD",
+        "adaptive"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Large-Scale Scrum",
+      "aliases": [
+        "LeSS"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Nexus",
+      "aliases": [
+        "nexus framework",
+        "scaled professional scrum"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Scrum@Scale",
+      "aliases": [
+        "scrum at scale",
+        "scrum of scrums"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Spotify model",
+      "aliases": [
+        "spotify",
+        "squads",
+        "squads and tribes"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Shape Up",
+      "aliases": [
+        "basecamp shape up",
+        "shape up method"
+      ],
+      "prior": 0.0044
+    },
+    {
+      "canonical": "FAST Agile",
+      "aliases": [
+        "fluid scaling technology"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Scrum XP",
+      "aliases": [
+        "xp scrum hybrid",
+        "water-scrum-fall",
+        "wagile",
+        "agifall",
+        "hybrid",
+        "agile-waterfall hybrid",
+        "hybrid agile"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Modern Agile",
+      "aliases": [
+        "heart of agile"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Programmer Anarchy",
+      "aliases": [
+        "programmer anarchy method",
+        "anarchy",
+        "developer anarchy"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Extreme Project Management",
+      "aliases": [
+        "xpm"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Evo",
+      "aliases": [
+        "evolutionary project management",
+        "evolutionary development",
+        "evolutionary delivery"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Big bang model",
+      "aliases": [
+        "big bang",
+        "big bang development"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Code and fix",
+      "aliases": [
+        "cowboy coding",
+        "cowboy",
+        "ad hoc"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Big design up front",
+      "aliases": [
+        "BDUF",
+        "design up front",
+        "no design up front"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Sashimi model",
+      "aliases": [
+        "sashimi",
+        "modified waterfall"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Dual Vee Model",
+      "aliases": [
+        "w-model",
+        "dual v"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Chaos model",
+      "aliases": [
+        "chaos"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Model-driven development",
+      "aliases": [
+        "MDD",
+        "model driven engineering",
+        "MDE",
+        "model driven architecture",
+        "MDA",
+        "model driven"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Type-driven development",
+      "aliases": [
+        "TyDD",
+        "type driven"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Data-driven development",
+      "aliases": [
+        "data driven",
+        "hypothesis-driven development",
+        "hypothesis driven"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Documentation-driven development",
+      "aliases": [
+        "readme-driven development",
+        "docs driven",
+        "readme driven",
+        "RDD"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Spec-driven development",
+      "aliases": [
+        "SDD",
+        "specification-driven development",
+        "spec driven",
+        "specification by example",
+        "example mapping"
+      ],
+      "prior": 0.0044
+    },
+    {
+      "canonical": "Contract-driven development",
+      "aliases": [
+        "design by contract",
+        "contract first",
+        "api-first development",
+        "api first",
+        "schema first",
+        "design first"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Component-driven development",
+      "aliases": [
+        "CDD",
+        "component driven",
+        "component-based development",
+        "component-based software engineering",
+        "CBSE"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Use case driven development",
+      "aliases": [
+        "use-case driven",
+        "ICONIX",
+        "iconix process"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "User-centered design",
+      "aliases": [
+        "UCD",
+        "human-centered design",
+        "design thinking",
+        "user centered",
+        "design sprint"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Dual-track agile",
+      "aliases": [
+        "dual track",
+        "dual track scrum",
+        "continuous discovery"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Joint application development",
+      "aliases": [
+        "JAD",
+        "joint application design"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "SSADM",
+      "aliases": [
+        "structured systems analysis and design method"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Structured programming",
+      "aliases": [
+        "structured design",
+        "structured analysis",
+        "structured analysis and design",
+        "yourdon",
+        "jackson structured programming",
+        "JSP",
+        "jackson system development",
+        "JSD",
+        "SADT"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Information engineering",
+      "aliases": [
+        "james martin information engineering"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Object-oriented analysis and design",
+      "aliases": [
+        "OOAD",
+        "booch method",
+        "booch",
+        "object modeling technique",
+        "OMT",
+        "objectory",
+        "OOSE",
+        "object-oriented software engineering"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Shlaer-Mellor",
+      "aliases": [
+        "shlaer mellor method"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Coad-Yourdon",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Fusion method",
+      "aliases": [
+        "fusion"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Merise",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Multiview",
+      "aliases": [
+        "ETHICS",
+        "soft systems methodology",
+        "SSM"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Catalysis",
+      "aliases": [
+        "syntropy"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Responsibility-driven design",
+      "aliases": [
+        "responsibility driven"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "PRINCE2",
+      "aliases": [
+        "prince2 agile"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "PMBOK",
+      "aliases": [
+        "PMI",
+        "critical path",
+        "critical path method",
+        "CPM",
+        "critical chain"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Six Sigma",
+      "aliases": [
+        "lean six sigma",
+        "DMAIC"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "CMMI",
+      "aliases": [
+        "CMM",
+        "capability maturity model"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Personal Software Process",
+      "aliases": [
+        "PSP"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Team Software Process",
+      "aliases": [
+        "TSP"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Cleanroom software engineering",
+      "aliases": [
+        "cleanroom",
+        "cleanroom process"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Formal methods",
+      "aliases": [
+        "formal verification",
+        "b-method",
+        "vienna development method",
+        "VDM",
+        "correct by construction"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Microsoft Solutions Framework",
+      "aliases": [
+        "MSF"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Microsoft Security Development Lifecycle",
+      "aliases": [
+        "SDL",
+        "security development lifecycle",
+        "microsoft SDL"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Synch and stabilize",
+      "aliases": [
+        "sync and stabilize",
+        "synchronize and stabilize",
+        "daily build"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Stage-gate",
+      "aliases": [
+        "phase gate",
+        "phase-gate process"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "V-Modell XT",
+      "aliases": [
+        "v-modell"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "ISO/IEC 12207",
+      "aliases": [
+        "iso 12207"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "DoD-STD-2167A",
+      "aliases": [
+        "dod-std-2167",
+        "mil-std-498"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Open source development",
+      "aliases": [
+        "open source",
+        "bazaar model",
+        "cathedral and bazaar",
+        "cathedral",
+        "bazaar",
+        "inner source"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Egoless programming",
+      "aliases": [
+        "egoless"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Chief programmer team",
+      "aliases": [
+        "surgical team",
+        "chief programmer"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Literate programming",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Exploratory programming",
+      "aliases": [
+        "live coding",
+        "repl driven development",
+        "REPL-driven",
+        "spike and stabilize",
+        "spike"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Opportunistic development",
+      "aliases": [
+        "software reuse"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "End-user development",
+      "aliases": [
+        "low-code development",
+        "low code",
+        "no code"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Software product line",
+      "aliases": [
+        "product line engineering",
+        "software product lines",
+        "feature-oriented programming",
+        "FODA"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Aspect-oriented software development",
+      "aliases": [
+        "aspect oriented",
+        "AOSD"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Service-oriented modeling",
+      "aliases": [
+        "SOMA"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "GitOps",
+      "aliases": [
+        "platform engineering"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Site reliability engineering",
+      "aliases": [
+        "SRE",
+        "chaos engineering"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "DataOps",
+      "aliases": [
+        "mlops",
+        "aiops",
+        "finops"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Test-commit-revert",
+      "aliases": [
+        "TCR"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Story test-driven development",
+      "aliases": [
+        "STDD",
+        "story driven"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Outside-in development",
+      "aliases": [
+        "outside in",
+        "london school tdd",
+        "double loop tdd"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Observability-driven development",
+      "aliases": [
+        "ODD",
+        "error driven development",
+        "stackoverflow-driven development"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Resume-driven development",
+      "aliases": [
+        "resume driven",
+        "conference driven development",
+        "hype driven development"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Deadline-driven development",
+      "aliases": [
+        "crunch",
+        "asshole driven development",
+        "panic driven development",
+        "bug driven development"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Move fast and break things",
+      "aliases": [
+        "ship it",
+        "mvp",
+        "minimum viable product"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Vibe coding",
+      "aliases": [
+        "vibe",
+        "vibe code",
+        "ai-assisted development",
+        "ai pair programming",
+        "agentic coding",
+        "agentic engineering"
+      ],
+      "prior": 0.0088
+    },
+    {
+      "canonical": "Worse is better",
+      "aliases": [
+        "new jersey style"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Goal-driven software development",
+      "aliases": [
+        "goal driven",
+        "GDP",
+        "value driven development",
+        "impact mapping",
+        "outcome driven development",
+        "jobs to be done"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Slow programming",
+      "aliases": [
+        "sustainable development"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Twelve-factor app",
+      "aliases": [
+        "12 factor app",
+        "twelve factor"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "CRISP-DM",
+      "aliases": [
+        "TDSP",
+        "SEMMA",
+        "KDD process"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "BMAD method",
+      "aliases": [
+        "bmad",
+        "ralph loop",
+        "ralph wiggum loop",
+        "ralph"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Software craftsmanship",
+      "aliases": [
+        "craftsmanship",
+        "clean code"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "User story mapping",
+      "aliases": [
+        "story mapping"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "AgilePM",
+      "aliases": [
+        "agile project management"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Wheel and spoke model",
+      "aliases": [
+        "wheel and spoke",
+        "fountain model",
+        "star model"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Kaizen",
+      "aliases": [
+        "continuous improvement",
+        "PDCA",
+        "total quality management",
+        "TQM",
+        "toyota production system",
+        "TPS",
+        "just in time",
+        "JIT"
+      ],
+      "prior": 0.0005
+    }
+  ],
+  "pearl": "Crystal Clear",
+  "sources": [
+    "Wikipedia: Software development process",
+    "Wikipedia: List of software development philosophies",
+    "Agile Manifesto"
+  ],
+  "funFact": "The Agile Manifesto was signed by 17 people at a ski resort in Snowbird, Utah, in February 2001."
+}

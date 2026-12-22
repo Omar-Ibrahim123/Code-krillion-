@@ -1,0 +1,2097 @@
+{
+  "id": "swe-0029",
+  "text": "Name an AI model or chatbot",
+  "category": "data-ai",
+  "difficulty": "easy",
+  "answerKind": "ai-model",
+  "validationRules": "A named AI model, model family, chatbot or assistant, past or present: language, image, video, speech, vision or game-playing. Companies count only where the product shares the name. Generic terms (LLM, neural network) do not.",
+  "forbidden": [
+    "ai",
+    "model",
+    "chatbot",
+    "llm",
+    "bot",
+    "gpt model",
+    "artificial intelligence",
+    "neural network",
+    "large language model"
+  ],
+  "seedAnswers": [
+    {
+      "canonical": "ChatGPT",
+      "aliases": [
+        "gpt",
+        "openai",
+        "chat",
+        "chatgbt"
+      ],
+      "prior": 0.2415
+    },
+    {
+      "canonical": "Claude",
+      "aliases": [
+        "claude ai",
+        "anthropic",
+        "claude 3",
+        "claude 2",
+        "claude 4",
+        "claude code",
+        "claude 5",
+        "claude instant",
+        "claude 1"
+      ],
+      "prior": 0.1521
+    },
+    {
+      "canonical": "Gemini",
+      "aliases": [
+        "google gemini",
+        "gemini pro",
+        "gemini flash",
+        "gemini ultra",
+        "gemini 2.5 pro",
+        "gemini 1.5",
+        "gemini 2",
+        "gemini 2.5",
+        "gemini 3",
+        "gemini 3 pro",
+        "gemini 2.5 flash",
+        "gemini nano",
+        "gemini 3.1",
+        "gemini 3.1 pro"
+      ],
+      "prior": 0.1163
+    },
+    {
+      "canonical": "Grok",
+      "aliases": [
+        "grok ai",
+        "xai",
+        "grok 3",
+        "grok 4",
+        "grok 2",
+        "grok 1",
+        "grok 4.1"
+      ],
+      "prior": 0.0447
+    },
+    {
+      "canonical": "Copilot",
+      "aliases": [
+        "microsoft copilot",
+        "github copilot",
+        "bing chat",
+        "bing",
+        "bing ai",
+        "gh copilot"
+      ],
+      "prior": 0.0313
+    },
+    {
+      "canonical": "DeepSeek",
+      "aliases": [
+        "deepseek v3",
+        "deepseek ai",
+        "deepseek v2",
+        "deepseek v4"
+      ],
+      "prior": 0.0268
+    },
+    {
+      "canonical": "Llama",
+      "aliases": [
+        "llama 2",
+        "llama 3",
+        "llama 4",
+        "meta llama",
+        "llama 3.1",
+        "code llama",
+        "llama 1"
+      ],
+      "prior": 0.0268
+    },
+    {
+      "canonical": "Siri",
+      "aliases": [
+        "apple siri"
+      ],
+      "prior": 0.0179
+    },
+    {
+      "canonical": "Alexa",
+      "aliases": [
+        "amazon alexa",
+        "alexa plus"
+      ],
+      "prior": 0.0107
+    },
+    {
+      "canonical": "Mistral",
+      "aliases": [
+        "mistral ai",
+        "mistral large",
+        "mistral 7b",
+        "mistral small",
+        "mistral medium",
+        "mistral nemo",
+        "ministral"
+      ],
+      "prior": 0.0134
+    },
+    {
+      "canonical": "Perplexity",
+      "aliases": [
+        "perplexity ai",
+        "sonar"
+      ],
+      "prior": 0.0089
+    },
+    {
+      "canonical": "GPT-4",
+      "aliases": [
+        "gpt 4 turbo"
+      ],
+      "prior": 0.0089
+    },
+    {
+      "canonical": "Midjourney",
+      "aliases": [],
+      "prior": 0.0072
+    },
+    {
+      "canonical": "DALL-E",
+      "aliases": [
+        "dall e 2",
+        "dall e 3"
+      ],
+      "prior": 0.0072
+    },
+    {
+      "canonical": "Qwen",
+      "aliases": [
+        "tongyi qianwen",
+        "qwen 2",
+        "qwen 3",
+        "alibaba qwen",
+        "qwen 2.5",
+        "qwen coder",
+        "qwq",
+        "qwen 3.5",
+        "tongyi"
+      ],
+      "prior": 0.0054
+    },
+    {
+      "canonical": "Cortana",
+      "aliases": [
+        "microsoft cortana"
+      ],
+      "prior": 0.0036
+    },
+    {
+      "canonical": "Bard",
+      "aliases": [
+        "google bard"
+      ],
+      "prior": 0.0045
+    },
+    {
+      "canonical": "Meta AI",
+      "aliases": [],
+      "prior": 0.0036
+    },
+    {
+      "canonical": "Claude Opus",
+      "aliases": [
+        "opus",
+        "claude 3 opus",
+        "claude opus 3",
+        "opus 3",
+        "claude opus 4",
+        "opus 4",
+        "claude opus 4.1",
+        "opus 4.1",
+        "claude opus 4.5",
+        "opus 4.5",
+        "claude opus 4.6",
+        "opus 4.6",
+        "claude opus 4.7",
+        "opus 4.7",
+        "claude opus 4.8",
+        "opus 4.8",
+        "claude opus 5",
+        "opus 5",
+        "claude opus 5.5",
+        "opus 5.5",
+        "claude opus 5.6",
+        "opus 5.6"
+      ],
+      "prior": 0.0054
+    },
+    {
+      "canonical": "Claude Sonnet",
+      "aliases": [
+        "sonnet",
+        "claude 3 sonnet",
+        "claude sonnet 3",
+        "sonnet 3",
+        "claude sonnet 3.5",
+        "sonnet 3.5",
+        "claude sonnet 3.7",
+        "sonnet 3.7",
+        "claude sonnet 4",
+        "sonnet 4",
+        "claude sonnet 4.5",
+        "sonnet 4.5",
+        "claude sonnet 4.6",
+        "sonnet 4.6",
+        "claude sonnet 5",
+        "sonnet 5",
+        "claude 3.5 sonnet",
+        "claude 3.7 sonnet"
+      ],
+      "prior": 0.0054
+    },
+    {
+      "canonical": "Claude Haiku",
+      "aliases": [
+        "haiku",
+        "claude haiku 3",
+        "haiku 3",
+        "claude haiku 3.5",
+        "haiku 3.5",
+        "claude haiku 4.5",
+        "haiku 4.5",
+        "claude 3 haiku",
+        "claude 3.5 haiku"
+      ],
+      "prior": 0.0018
+    },
+    {
+      "canonical": "Claude Fable",
+      "aliases": [
+        "fable"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Claude Mythos",
+      "aliases": [
+        "mythos",
+        "mythos preview"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "GPT-1",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "GPT-2",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "GPT-3",
+      "aliases": [
+        "gpt 3 davinci",
+        "davinci",
+        "text davinci 003"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "GPT-3.5",
+      "aliases": [
+        "gpt 3.5 turbo"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "GPT-4o",
+      "aliases": [
+        "gpt 4 omni",
+        "4o",
+        "gpt 4o mini"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "GPT-4.1",
+      "aliases": [
+        "gpt 4.1 mini"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "GPT-4.5",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "GPT-5",
+      "aliases": [
+        "gpt 5 mini",
+        "gpt 5 pro"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "GPT-5.1",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "GPT-5.2",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "GPT-5.3",
+      "aliases": [
+        "gpt 5.3 codex"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "GPT-5.4",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "GPT-5.5",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "gpt-oss",
+      "aliases": [
+        "gpt oss 120b",
+        "gpt oss 20b"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "o1",
+      "aliases": [
+        "openai o1",
+        "o1 mini",
+        "o1 preview",
+        "o1 pro"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "o3",
+      "aliases": [
+        "openai o3",
+        "o3 mini",
+        "o3 pro"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "o4-mini",
+      "aliases": [
+        "o4",
+        "openai o4 mini"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Codex",
+      "aliases": [
+        "openai codex"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "InstructGPT",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Sora",
+      "aliases": [
+        "sora 2",
+        "openai sora"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Whisper",
+      "aliases": [
+        "openai whisper"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "CLIP",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "GPT Image",
+      "aliases": [
+        "gpt image 1",
+        "gpt image 2"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "DeepSeek R1",
+      "aliases": [
+        "r1",
+        "deepseek r1 zero"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "DeepSeek Coder",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Janus",
+      "aliases": [
+        "janus pro"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Mixtral",
+      "aliases": [
+        "mixtral 8x7b"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Codestral",
+      "aliases": [
+        "devstral"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Magistral",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Pixtral",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Le Chat",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Gemma",
+      "aliases": [
+        "gemma 2",
+        "gemma 3",
+        "google gemma",
+        "gemma 4",
+        "codegemma"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Nano Banana",
+      "aliases": [
+        "gemini 2.5 flash image",
+        "nano banana pro"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "PaLM",
+      "aliases": [
+        "palm 2",
+        "pathways language model"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "LaMDA",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "BERT",
+      "aliases": [
+        "google bert"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "RoBERTa",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "ALBERT",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "DistilBERT",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "DeBERTa",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "ELECTRA",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "ModernBERT",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "XLNet",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "ELMo",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "ERNIE",
+      "aliases": [
+        "ernie bot",
+        "baidu ernie",
+        "wenxin yiyan",
+        "wenxin"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "T5",
+      "aliases": [
+        "flan t5",
+        "mt5",
+        "text to text transfer transformer"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "BART",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Transformer-XL",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Meena",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Chinchilla",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Gopher",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Flamingo",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Gato",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Sparrow",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Imagen",
+      "aliases": [
+        "google imagen",
+        "imagen 3",
+        "imagen 4"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Veo",
+      "aliases": [
+        "veo 2",
+        "veo 3",
+        "google veo",
+        "veo 3.1"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Lyria",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Genie",
+      "aliases": [
+        "genie 3",
+        "genie 2"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "AlphaGo",
+      "aliases": [
+        "alphago zero",
+        "alphago master"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "AlphaZero",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "AlphaFold",
+      "aliases": [
+        "alphafold 2",
+        "alphafold 3"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "AlphaStar",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "AlphaCode",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "AlphaGeometry",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "AlphaProof",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "AlphaEvolve",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "AlphaTensor",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "MuZero",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Dreamer",
+      "aliases": [
+        "dreamerv3"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "WaveNet",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Tacotron",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Deep Dream",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Deep Blue",
+      "aliases": [
+        "ibm deep blue"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Watson",
+      "aliases": [
+        "ibm watson",
+        "watsonx"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Granite",
+      "aliases": [
+        "ibm granite"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Stockfish",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Leela Chess Zero",
+      "aliases": [
+        "leela",
+        "lc0",
+        "leela zero"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Pluribus",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Libratus",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Cicero",
+      "aliases": [
+        "meta cicero"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "OpenAI Five",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Stable Diffusion",
+      "aliases": [
+        "sdxl",
+        "stable diffusion 3",
+        "sd",
+        "stable diffusion xl",
+        "stability ai"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Flux",
+      "aliases": [
+        "flux 1",
+        "black forest labs",
+        "flux 2",
+        "flux kontext"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Ideogram",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Firefly",
+      "aliases": [
+        "adobe firefly"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Leonardo",
+      "aliases": [
+        "leonardo ai"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Recraft",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Craiyon",
+      "aliases": [
+        "dall e mini"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Runway",
+      "aliases": [
+        "runway gen 3",
+        "runwayml",
+        "runway gen 4",
+        "gen 4",
+        "gen 3",
+        "gen 2"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Pika",
+      "aliases": [
+        "pika labs"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Kling",
+      "aliases": [
+        "kling ai"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Hailuo",
+      "aliases": [
+        "hailuo ai",
+        "minimax hailuo"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "MiniMax",
+      "aliases": [
+        "minimax m2",
+        "minimax m1",
+        "minimax m2.5"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Luma",
+      "aliases": [
+        "dream machine",
+        "luma dream machine",
+        "luma ai"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Seedance",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Seedream",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "HunyuanVideo",
+      "aliases": [
+        "hunyuan",
+        "tencent hunyuan"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Wan",
+      "aliases": [
+        "wan 2.1",
+        "wan 2.2"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Mochi",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "LTX Video",
+      "aliases": [
+        "ltx"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Suno",
+      "aliases": [
+        "suno ai"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Udio",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "ElevenLabs",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Bark",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Kokoro",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "MusicGen",
+      "aliases": [
+        "audiocraft"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Jukebox",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "MuseNet",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Kimi",
+      "aliases": [
+        "moonshot",
+        "kimi k2",
+        "moonshot ai",
+        "kimi k1.5",
+        "kimi k2.5"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Doubao",
+      "aliases": [
+        "cici"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Seed-OSS",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "GLM",
+      "aliases": [
+        "chatglm",
+        "glm 4",
+        "glm 4.5",
+        "zhipu",
+        "z ai",
+        "glm 5",
+        "glm 4.6",
+        "glm 4.7"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Yi",
+      "aliases": [
+        "yi 34b",
+        "01 ai"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Baichuan",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "InternLM",
+      "aliases": [
+        "internvl"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Manus",
+      "aliases": [
+        "manus ai"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Falcon",
+      "aliases": [
+        "falcon 180b",
+        "falcon 40b"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Jais",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "K2 Think",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "BLOOM",
+      "aliases": [
+        "bloomz"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "OPT",
+      "aliases": [
+        "opt 175b"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Galactica",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "NLLB",
+      "aliases": [
+        "no language left behind"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "SeamlessM4T",
+      "aliases": [
+        "seamless"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Segment Anything",
+      "aliases": [
+        "sam",
+        "segment anything model",
+        "sam 2",
+        "sam 3"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "DINO",
+      "aliases": [
+        "dinov2",
+        "dinov3"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Llava",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Vicuna",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Alpaca",
+      "aliases": [
+        "stanford alpaca"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Guanaco",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Koala",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Orca",
+      "aliases": [
+        "orca 2"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "WizardLM",
+      "aliases": [
+        "wizardcoder"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "OpenHermes",
+      "aliases": [
+        "hermes",
+        "nous hermes",
+        "hermes 3",
+        "hermes 4"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Zephyr",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Dolphin",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "MPT",
+      "aliases": [
+        "mpt 7b",
+        "mosaic mpt"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "DBRX",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Dolly",
+      "aliases": [
+        "databricks dolly"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Pythia",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "GPT-J",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "GPT-Neo",
+      "aliases": [
+        "gpt neox",
+        "gpt neox 20b"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "StableLM",
+      "aliases": [
+        "stable beluga"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "StarCoder",
+      "aliases": [
+        "starcoder 2"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "SantaCoder",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "CodeGen",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "CodeBERT",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "OLMo",
+      "aliases": [
+        "olmo 2",
+        "olmo 3"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Tulu",
+      "aliases": [
+        "tülu"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "SmolLM",
+      "aliases": [
+        "smollm2",
+        "smollm3"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "TinyLlama",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Phi",
+      "aliases": [
+        "phi 3",
+        "phi 4",
+        "microsoft phi",
+        "phi 2",
+        "phi 1",
+        "phi 3.5"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "MAI",
+      "aliases": [
+        "mai 1",
+        "mai 1 preview"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Kosmos",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "VALL-E",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Turing-NLG",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Megatron",
+      "aliases": [
+        "megatron turing",
+        "megatron lm",
+        "megatron turing nlg",
+        "mt nlg"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Nemotron",
+      "aliases": [
+        "nvidia nemotron",
+        "nemotron 3"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "StyleGAN",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "BigGAN",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "CycleGAN",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "pix2pix",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Command R",
+      "aliases": [
+        "cohere",
+        "command",
+        "cohere command",
+        "command r plus",
+        "command a"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Aya",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Jurassic",
+      "aliases": [
+        "jurassic 1",
+        "jurassic 2",
+        "ai21"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Jamba",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Arctic",
+      "aliases": [
+        "snowflake arctic"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Reka",
+      "aliases": [
+        "reka flash",
+        "reka core"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Inflection",
+      "aliases": [
+        "inflection 1",
+        "inflection 2",
+        "inflection 2.5"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Pi",
+      "aliases": [
+        "inflection pi",
+        "pi ai",
+        "heypi"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Nova",
+      "aliases": [
+        "amazon nova",
+        "nova pro"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Titan",
+      "aliases": [
+        "amazon titan"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Amazon Q",
+      "aliases": [
+        "q",
+        "amazon q developer"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Rufus",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Apple Intelligence",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "OpenELM",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Bixby",
+      "aliases": [
+        "samsung bixby"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Google Assistant",
+      "aliases": [
+        "ok google",
+        "hey google",
+        "assistant"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Google Now",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Duplex",
+      "aliases": [
+        "google duplex"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "NotebookLM",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Clippy",
+      "aliases": [
+        "clippit",
+        "office assistant"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "ELIZA",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "PARRY",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "A.L.I.C.E.",
+      "aliases": [
+        "alicebot",
+        "artificial linguistic internet computer entity"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Yandex Alice",
+      "aliases": [
+        "yandexgpt",
+        "alisa"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "GigaChat",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Racter",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Dr. Sbaitso",
+      "aliases": [
+        "sbaitso"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Jabberwacky",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Cleverbot",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "SmarterChild",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "SHRDLU",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "MYCIN",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Mitsuku",
+      "aliases": [
+        "kuki"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Eugene Goostman",
+      "aliases": [
+        "goostman"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Tay",
+      "aliases": [
+        "tay ai",
+        "microsoft tay"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Zo",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Xiaoice",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "BlenderBot",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Replika",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Character.AI",
+      "aliases": [
+        "c ai"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Poe",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "You.com",
+      "aliases": [
+        "you"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Jasper",
+      "aliases": [
+        "jasper ai"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "YouChat",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "HuggingChat",
+      "aliases": [
+        "hugging face"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "DialoGPT",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Rasa",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Dialogflow",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "My AI",
+      "aliases": [
+        "snapchat ai",
+        "snapchat my ai"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Ada",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Lumo",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Lex",
+      "aliases": [
+        "amazon lex"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "M365 Copilot",
+      "aliases": [
+        "office copilot",
+        "microsoft 365 copilot"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Cursor",
+      "aliases": [
+        "composer",
+        "cursor composer",
+        "cursor ai"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Windsurf",
+      "aliases": [
+        "swe 1",
+        "codeium",
+        "swe 1 5"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Devin",
+      "aliases": [
+        "devin ai"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Tabnine",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "CodeWhisperer",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Cody",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Replit Agent",
+      "aliases": [
+        "ghostwriter",
+        "replit"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "v0",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Bolt",
+      "aliases": [
+        "bolt new"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Lovable",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "ResNet",
+      "aliases": [
+        "resnet 50"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "AlexNet",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "VGG",
+      "aliases": [
+        "vgg16",
+        "vgg19"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "GoogLeNet",
+      "aliases": [
+        "inception",
+        "inceptionv3"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "LeNet",
+      "aliases": [
+        "lenet 5"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "MobileNet",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "EfficientNet",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "DenseNet",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "YOLO",
+      "aliases": [
+        "you only look once",
+        "yolov8",
+        "yolov5",
+        "yolov3",
+        "yolo11"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Faster R-CNN",
+      "aliases": [
+        "r cnn",
+        "mask r cnn"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "U-Net",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "ViT",
+      "aliases": [
+        "vision transformer"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Word2vec",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "GloVe",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "fastText",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Mamba",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "RWKV",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Perceptron",
+      "aliases": [
+        "mark 1 perceptron"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "DeepL",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "wav2vec",
+      "aliases": [
+        "wav2vec 2"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Parakeet",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Point-E",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Shap-E",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "ControlNet",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Make-A-Video",
+      "aliases": [
+        "emu"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Movie Gen",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Grok Imagine",
+      "aliases": [
+        "grok aurora"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Sana",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "PixArt",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "CogVideo",
+      "aliases": [
+        "cogvideox",
+        "cogview"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Playground",
+      "aliases": [
+        "playground ai"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "NovelAI",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "AI Dungeon",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Sydney",
+      "aliases": [
+        "bing sydney"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "GraphCast",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Robotics Transformer",
+      "aliases": [
+        "rt 2",
+        "rt 1",
+        "rt x"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Helix",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "MedPaLM",
+      "aliases": [
+        "med palm 2"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "AlphaChip",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "BloombergGPT",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Sarvam",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Apertus",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "EXAONE",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "HyperCLOVA",
+      "aliases": [
+        "hyperclova x",
+        "clova x"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Solar",
+      "aliases": [
+        "upstage solar"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Step",
+      "aliases": [
+        "step 3",
+        "stepfun"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "MiMo",
+      "aliases": [
+        "xiaomi mimo"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "LongCat",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Trinity",
+      "aliases": [
+        "arcee trinity"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Merlin",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "ChatSonic",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Khanmigo",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Ernie-ViLG",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Muse Spark",
+      "aliases": [
+        "muse"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Mercury",
+      "aliases": [
+        "mercury coder"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Liquid LFM",
+      "aliases": [
+        "lfm",
+        "liquid ai",
+        "lfm2"
+      ],
+      "prior": 0.0004
+    }
+  ],
+  "pearl": "ELIZA",
+  "sources": [
+    "Wikipedia: List of large language models",
+    "Wikipedia: List of chatbots"
+  ],
+  "funFact": "ELIZA was running at MIT in 1966 and mostly turned your statements back into questions."
+}

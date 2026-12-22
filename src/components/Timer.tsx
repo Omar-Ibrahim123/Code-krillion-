@@ -1,94 +1,67 @@
 "use client";
 
 import { useEffect, useRef, useState } from "react";
-import { fmtClock } from "./lib/format";
 
-const WARN_MS = 5_000;
+const WARN_S = 5;
 
 /**
- * Minimal countdown: a thin centred line that shrinks to nothing, plus a small 0:14.
- * Turns coral in the last 5 s. `deadline` is a local epoch ms (already skew-corrected).
- * Calls onWarnSecond once per whole second inside the warning window, and onExpire once.
+ * One block per second, going out one at a time; the last five are red.
+ * `deadline` is a local epoch ms (already skew-corrected). Calls onWarnSecond once per whole
+ * second at the end, and onExpire once.
  */
 export function Timer({
   deadline,
   totalMs,
-  frozen,
   onWarnSecond,
   onExpire,
 }: {
   deadline: number | null;
   totalMs: number;
-  frozen?: boolean;
   onWarnSecond?: (secondsLeft: number) => void;
   onExpire?: () => void;
 }) {
-  const lineRef = useRef<HTMLDivElement>(null);
-  const [left, setLeft] = useState<number>(totalMs);
+  const total = Math.round(totalMs / 1000);
+  const [left, setLeft] = useState(total);
   const cb = useRef({ onWarnSecond, onExpire });
   useEffect(() => {
     cb.current = { onWarnSecond, onExpire };
   });
 
   useEffect(() => {
-    if (deadline === null || frozen) return;
-    let raf = 0;
-    let lastSec = -1;
+    if (deadline === null) return;
+    let shown = -1;
     let fired = false;
-    let lastState = -1;
-    const step = () => {
-      const remaining = Math.max(0, deadline - Date.now());
-      if (lineRef.current) lineRef.current.style.transform = `scaleX(${Math.min(1, remaining / totalMs)})`;
-      const sec = Math.ceil(remaining / 1000);
-      if (sec !== lastState) {
-        lastState = sec;
-        setLeft(remaining);
+    const tick = () => {
+      const s = Math.max(0, Math.min(total, Math.ceil((deadline - Date.now()) / 1000)));
+      if (s !== shown) {
+        shown = s;
+        setLeft(s);
+        if (s > 0 && s <= WARN_S) cb.current.onWarnSecond?.(s);
       }
-      if (remaining > 0 && remaining <= WARN_MS && sec !== lastSec) {
-        lastSec = sec;
-        cb.current.onWarnSecond?.(sec);
-      }
-      if (remaining <= 0) {
-        if (!fired) {
-          fired = true;
-          cb.current.onExpire?.();
-        }
-        return;
-      }
-      raf = requestAnimationFrame(step);
-    };
-    raf = requestAnimationFrame(step);
-    // rAF stalls in hidden tabs; a slow interval still catches expiry.
-    const backup = window.setInterval(() => {
-      if (!fired && Date.now() >= deadline) {
+      if (s <= 0 && !fired) {
         fired = true;
-        setLeft(0);
         cb.current.onExpire?.();
       }
-    }, 500);
-    return () => {
-      cancelAnimationFrame(raf);
-      window.clearInterval(backup);
     };
-  }, [deadline, totalMs, frozen]);
+    tick();
+    const id = window.setInterval(tick, 100);
+    return () => window.clearInterval(id);
+  }, [deadline, total]);
 
-  const shown = deadline === null ? totalMs : left;
-  const warn = deadline !== null && shown <= WARN_MS;
+  const warn = left <= WARN_S;
   return (
-    <div className="flex w-full items-center gap-3" data-testid="timer" data-remaining-ms={Math.round(shown)}>
-      <div className="relative h-[2px] flex-1 overflow-hidden rounded-full bg-ink-dim/10">
-        <div
-          ref={lineRef}
-          className={"absolute inset-0 origin-center rounded-full " + (warn ? "bg-coral" : "bg-ink-dim/45")}
-          style={{ transform: `scaleX(${Math.min(1, shown / totalMs)})` }}
-        />
+    <div className="flex items-center gap-3" data-testid="timer" data-seconds={left}>
+      <div className="inset grid h-6 flex-1 gap-[3px] p-[6px]" style={{ gridTemplateColumns: `repeat(${total}, 1fr)` }} aria-hidden="true">
+        {Array.from({ length: total }, (_, i) => (
+          <span key={i} className={i < left ? (warn ? "bg-red" : "bg-blue") : ""} />
+        ))}
       </div>
       <span
         role="timer"
-        aria-label={`${Math.ceil(shown / 1000)} seconds left`}
-        className={"w-10 text-right font-mono text-[13px] tabular-nums " + (warn ? "text-coral" : "text-ink-dim/80")}
+        aria-label={`${left} seconds left`}
+        className={"w-8 text-right font-display text-[26px] leading-none " + (warn ? "text-red" : "")}
       >
-        {fmtClock(shown)}
+        {left}
       </span>
     </div>
   );

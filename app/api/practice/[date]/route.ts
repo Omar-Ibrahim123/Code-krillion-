@@ -9,7 +9,7 @@ export async function GET(req: Request, ctx: { params: Promise<{ date: string }>
   const { date } = await ctx.params;
   if (!isValidDate(date) || date >= utcDate(requestNow(req))) return error("Practice is for past dives.", 404);
   const day = await getDay(getDb(), date);
-  if (!day) return error("No dive that day.", 404);
+  if (!day) return error("No run on that date.", 404);
   const body: PracticeResponse = {
     date,
     number: diveNumber(date),

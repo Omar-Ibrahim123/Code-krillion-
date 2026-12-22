@@ -3,13 +3,12 @@
 import Link from "next/link";
 import { useEffect, useState } from "react";
 import { ArchiveResponseSchema, type ArchiveResponse } from "@/src/contracts/api";
-import { zoneForDepth } from "@/src/engine/rarity";
-import { NavHeader } from "./Header";
+import { Header } from "./Header";
 import { apiFetch } from "./lib/api";
-import { fmtDate, fmtM, ZONE_ACCENT, zoneInfo } from "./lib/format";
+import { fmtDate, fmtNum } from "./lib/format";
 import { Scene } from "./Scene";
 
-/** Past dives, newest first. Each can be replayed as practice. */
+/** Past runs, newest first. Each can be replayed as practice. */
 export function ArchiveView() {
   const [data, setData] = useState<ArchiveResponse | null>(null);
   const [err, setErr] = useState<string | null>(null);
@@ -23,68 +22,39 @@ export function ArchiveView() {
   }, []);
 
   return (
-    <Scene depthM={1200}>
-      <NavHeader sub="archive" />
-      <main className="mx-auto w-full max-w-[1000px] px-4 pt-10 pb-16 sm:px-8">
-        <h1 className="font-display text-4xl font-bold text-ink">Old dives</h1>
-        <p className="mt-2 text-ink-dim">Replay any past dive against that day&apos;s crowd. Practice runs are never stored.</p>
-
-        {err ? (
-          <p role="alert" className="mt-10 text-coral">
-            {err}
-          </p>
-        ) : !data ? (
-          <p className="mt-10 text-ink-dim" role="status">
-            Dredging the archive…
-          </p>
-        ) : data.days.length === 0 ? (
-          <p className="mt-10 text-lg text-ink-dim">Nothing down here yet. Today is dive #1. Come back tomorrow.</p>
-        ) : (
-          <ul className="mt-8 grid gap-4" data-testid="archive-list">
-            {data.days.map((d) => {
-              const z = d.depthM === null ? null : zoneInfo(zoneForDepth(d.depthM));
-              return (
-                <li key={d.date} className="rounded-2xl border border-[#2b3160]/80 bg-[#0a0d22]/72 p-5 sm:p-6">
-                  <div className="flex flex-wrap items-baseline justify-between gap-x-6 gap-y-2">
-                    <h2 className="font-display text-xl font-semibold text-ink">
-                      Dive #{d.number} <span className="ml-2 text-base font-normal text-ink-dim">{fmtDate(d.date)}</span>
+    <Scene depth={5200} hideBug>
+      <Header />
+      <main className="mx-auto w-full max-w-[820px] px-3 pb-12">
+        <div className="plate p-5 sm:p-8">
+          <h1 className="text-[42px]">Archive</h1>
+          <p className="mt-2">Replay a past run. Practice runs don&apos;t count towards anything.</p>
+          {err ? (
+            <p role="alert" className="mt-8 text-red">
+              {err}
+            </p>
+          ) : !data ? null : data.days.length === 0 ? (
+            <p className="mt-8">Nothing here yet. The first run turns up tomorrow, once today&apos;s is over.</p>
+          ) : (
+            <ul className="mt-6 list-none p-0" data-testid="archive-list">
+              {data.days.map((d) => (
+                <li key={d.date} className="flex flex-wrap items-center gap-x-4 gap-y-2 border-t-[3px] border-plate-lo py-4">
+                  <div className="min-w-[14rem] flex-1">
+                    <h2 className="text-[24px]">
+                      #{d.number}, {fmtDate(d.date)}
                     </h2>
-                    <p className="font-mono text-ink">
-                      {d.depthM === null ? (
-                        <span className="text-ink-dim">not dived</span>
-                      ) : (
-                        <>
-                          {fmtM(d.depthM)}{" "}
-                          <span className="font-display text-sm" style={{ color: z ? ZONE_ACCENT[z.zone] : undefined }}>
-                            {z?.name}
-                          </span>
-                        </>
-                      )}
-                    </p>
+                    <p className="mt-1 text-ink-2">{d.depthM === null ? "Not played" : `${fmtNum(d.depthM)} layers down`}</p>
                   </div>
-                  <ol className="mt-3 grid gap-x-6 gap-y-1 text-sm text-ink-dim sm:grid-cols-2">
-                    {d.prompts.map((p, i) => (
-                      <li key={i} className="truncate" title={p}>
-                        <span className="font-mono text-ink-dim/80">{i + 1}</span> · {p}
-                      </li>
-                    ))}
-                  </ol>
-                  <div className="mt-4 flex flex-wrap gap-3">
-                    <Link
-                      href={`/archive/${d.date}`}
-                      className="rounded-xl bg-cyan/90 px-4 py-2 font-semibold text-[#03201d] transition hover:bg-cyan"
-                    >
-                      Practice dive
-                    </Link>
-                    <Link href={`/results/${d.date}`} className="rounded-xl border border-ink-dim/30 px-4 py-2 text-ink transition hover:border-ink-dim/60">
-                      Results
-                    </Link>
-                  </div>
+                  <Link href={`/results/${d.date}`} className="btn btn-sm">
+                    Results
+                  </Link>
+                  <Link href={`/archive/${d.date}`} className="btn btn-sm">
+                    Practise
+                  </Link>
                 </li>
-              );
-            })}
-          </ul>
-        )}
+              ))}
+            </ul>
+          )}
+        </div>
       </main>
     </Scene>
   );

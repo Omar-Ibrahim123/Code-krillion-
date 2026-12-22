@@ -1,4 +1,4 @@
-# Trench prompt bank
+# Prompt bank
 
 One JSON file per prompt in `content/prompts/`, named `<id>.json` (for example `swe-0001.json`). Validated by `src/contracts/prompt.ts` and by `npm run check:content`.
 

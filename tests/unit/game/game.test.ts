@@ -2,6 +2,8 @@ import { describe, expect, it } from "vitest";
 import { addDays, diveNumber, isValidDate, nextRollover, utcDate } from "@/src/game/day";
 import { histogram, median, percentile, smooth } from "@/src/game/distribution";
 import { scheduleForDate, type SchedulablePrompt } from "@/src/game/schedule";
+import { projectDay } from "@/src/game/projection";
+import { promptIdsForDate, getPromptFile } from "@/src/content/bank";
 import { shareText } from "@/src/game/share";
 import { applyCompletedDive, visibleStreak } from "@/src/game/streaks";
 
@@ -10,7 +12,7 @@ describe("day math", () => {
     expect(utcDate(new Date("2026-12-04T23:59:59Z"))).toBe("2026-12-04");
     expect(nextRollover(new Date("2026-12-04T10:00:00Z")).toISOString()).toBe("2026-12-05T00:00:00.000Z");
     expect(addDays("2026-12-31", 1)).toBe("2027-01-01");
-    expect(diveNumber("2026-12-03")).toBe(1);
+    expect(diveNumber("2026-12-22")).toBe(1);
     expect(isValidDate("2026-02-30")).toBe(false);
   });
 });
@@ -58,9 +60,9 @@ describe("share text", () => {
         { status: "valid", tier: "deep" },
         { status: "valid", tier: "unique" },
       ],
-      "https://trench.example",
+      "https://game.example",
     );
-    expect(t).toBe("Trench #142 · 8,496 m · Abyssal Plain\n🐠 🦑 🦐 🦪 🐙 🪼\nhttps://trench.example");
+    expect(t).toBe("Bare Metal #142 · 8,496 layers down · Logic\n📄 🔧 📘 🥚 🧙 💎\nhttps://game.example");
   });
 });
 
@@ -85,5 +87,17 @@ describe("schedule", () => {
         seen.add(id);
       }
     }
+  });
+});
+
+describe("estimated curve", () => {
+  it("adds up to everyone, and deeper always beats more people", () => {
+    const p = projectDay(promptIdsForDate("2026-12-22").map((id) => getPromptFile(id)!));
+    expect(p.counts.length).toBe(36);
+    expect(p.counts.reduce((a, b) => a + b, 0)).toBeCloseTo(1000, 3);
+    expect(p.percentileOf(0)).toBeLessThan(5);
+    expect(p.percentileOf(p.medianM)).toBeGreaterThan(40);
+    expect(p.percentileOf(p.medianM)).toBeLessThan(60);
+    expect(p.percentileOf(10800)).toBeGreaterThan(99);
   });
 });

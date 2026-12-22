@@ -3,7 +3,7 @@ import { z } from "zod";
 export const TierSchema = z.enum(["common", "uncommon", "rare", "deep", "unique"]);
 export const AnswerTierSchema = z.union([TierSchema, z.literal("pearl"), z.literal("surfaced")]);
 export const CorrectionSchema = z.enum(["none", "alias", "autocorrect", "llm"]);
-export const ZoneSchema = z.enum(["shallows", "twilight", "midnight", "abyssal", "hadal"]);
+export const ZoneSchema = z.enum(["apps", "kernel", "memory", "logic", "silicon"]);
 
 export const AnswerSchema = z.object({
   slot: z.number().int().min(1).max(6),
@@ -125,7 +125,9 @@ export const ResultsResponseSchema = z.object({
   percentile: z.number().nullable(),
   players: z.number().int(),
   medianM: z.number().int().nullable(),
-  distribution: z.object({ binStartM: z.number(), binSizeM: z.number(), counts: z.array(z.number().int()) }),
+  distribution: z.object({ binStartM: z.number(), binSizeM: z.number(), counts: z.array(z.number()) }),
+  /** True while too few people have finished: curve, median and percentile are an estimate from the answer priors. */
+  estimated: z.boolean(),
   rows: z.array(ResultsRowSchema),
   currentStreak: z.number().int(),
   nextRolloverAt: z.string(),

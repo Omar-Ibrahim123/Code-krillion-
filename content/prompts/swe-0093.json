@@ -8,8 +8,7 @@
   "forbidden": [
     "hook",
     "hooks",
-    "react",
-    "use"
+    "react"
   ],
   "seedAnswers": [
     {

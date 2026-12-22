@@ -1,0 +1,1244 @@
+{
+  "id": "swe-0189",
+  "text": "Name a Unix or Unix-like OS that isn't a Linux distro",
+  "category": "systems",
+  "difficulty": "hard",
+  "answerKind": "operating-system",
+  "validationRules": "A Unix, BSD, System V derivative, or Unix-like or POSIX-oriented operating system that is not a Linux distribution. Discontinued systems count. Windows and Linux distributions do not.",
+  "forbidden": [
+    "unix",
+    "linux",
+    "windows",
+    "os",
+    "operating system",
+    "ubuntu",
+    "debian",
+    "fedora",
+    "arch",
+    "red hat",
+    "android"
+  ],
+  "seedAnswers": [
+    {
+      "canonical": "macOS",
+      "aliases": [
+        "mac",
+        "OS X",
+        "mac os x"
+      ],
+      "prior": 0.2012
+    },
+    {
+      "canonical": "FreeBSD",
+      "aliases": [],
+      "prior": 0.1737
+    },
+    {
+      "canonical": "OpenBSD",
+      "aliases": [],
+      "prior": 0.0914
+    },
+    {
+      "canonical": "Solaris",
+      "aliases": [
+        "sun solaris",
+        "oracle solaris",
+        "solaris 10",
+        "solaris 11"
+      ],
+      "prior": 0.0823
+    },
+    {
+      "canonical": "NetBSD",
+      "aliases": [],
+      "prior": 0.0366
+    },
+    {
+      "canonical": "BSD",
+      "aliases": [
+        "berkeley software distribution",
+        "berkeley unix",
+        "BSD unix",
+        "4.3BSD",
+        "4.4BSD",
+        "4.2BSD",
+        "2BSD",
+        "1BSD",
+        "3BSD",
+        "4BSD",
+        "2.11BSD"
+      ],
+      "prior": 0.0457
+    },
+    {
+      "canonical": "AIX",
+      "aliases": [
+        "IBM AIX",
+        "advanced interactive executive"
+      ],
+      "prior": 0.032
+    },
+    {
+      "canonical": "Minix",
+      "aliases": [
+        "minix 3"
+      ],
+      "prior": 0.0274
+    },
+    {
+      "canonical": "HP-UX",
+      "aliases": [
+        "hewlett packard unix"
+      ],
+      "prior": 0.0183
+    },
+    {
+      "canonical": "iOS",
+      "aliases": [
+        "iphone os",
+        "ipados",
+        "apple ios"
+      ],
+      "prior": 0.0183
+    },
+    {
+      "canonical": "IRIX",
+      "aliases": [
+        "SGI IRIX"
+      ],
+      "prior": 0.0091
+    },
+    {
+      "canonical": "Darwin",
+      "aliases": [
+        "puredarwin",
+        "opendarwin",
+        "XNU"
+      ],
+      "prior": 0.011
+    },
+    {
+      "canonical": "Plan 9",
+      "aliases": [
+        "plan 9 from bell labs",
+        "9front"
+      ],
+      "prior": 0.0091
+    },
+    {
+      "canonical": "SunOS",
+      "aliases": [],
+      "prior": 0.0055
+    },
+    {
+      "canonical": "DragonFly BSD",
+      "aliases": [
+        "dragonfly",
+        "dfly"
+      ],
+      "prior": 0.0073
+    },
+    {
+      "canonical": "Xenix",
+      "aliases": [
+        "microsoft xenix",
+        "SCO xenix"
+      ],
+      "prior": 0.0055
+    },
+    {
+      "canonical": "NeXTSTEP",
+      "aliases": [
+        "nextos",
+        "openstep"
+      ],
+      "prior": 0.0073
+    },
+    {
+      "canonical": "QNX",
+      "aliases": [
+        "qnx neutrino",
+        "neutrino",
+        "blackberry qnx"
+      ],
+      "prior": 0.0064
+    },
+    {
+      "canonical": "GNU Hurd",
+      "aliases": [
+        "hurd",
+        "GNU",
+        "GNU mach",
+        "debian GNU/hurd"
+      ],
+      "prior": 0.0073
+    },
+    {
+      "canonical": "System V",
+      "aliases": [
+        "unix system v",
+        "SysV",
+        "SVR4",
+        "SVR3",
+        "system 5",
+        "SVR2",
+        "SVR1",
+        "system v release 4",
+        "system 5 release 4"
+      ],
+      "prior": 0.0055
+    },
+    {
+      "canonical": "tvOS",
+      "aliases": [
+        "apple tvos"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "watchOS",
+      "aliases": [
+        "apple watchos"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "visionOS",
+      "aliases": [
+        "apple visionos"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "audioOS",
+      "aliases": [
+        "homepod os"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "bridgeOS",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "illumos",
+      "aliases": [
+        "illumian"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "OpenSolaris",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "OpenIndiana",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "OmniOS",
+      "aliases": [
+        "omnios ce"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "SmartOS",
+      "aliases": [
+        "joyent smartos"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Nexenta OS",
+      "aliases": [
+        "nexenta",
+        "nexentastor"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Tribblix",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Schillix",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "BeleniX",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "DilOS",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "MilaX",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "UnixWare",
+      "aliases": [
+        "SCO unixware",
+        "novell unixware"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "SCO OpenServer",
+      "aliases": [
+        "openserver",
+        "SCO unix",
+        "SCO",
+        "open desktop"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Tru64 UNIX",
+      "aliases": [
+        "tru64",
+        "digital unix",
+        "DEC OSF/1",
+        "OSF/1",
+        "compaq tru64"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Ultrix",
+      "aliases": [
+        "DEC ultrix"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "A/UX",
+      "aliases": [
+        "apple unix",
+        "apple A/UX"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Amiga Unix",
+      "aliases": [
+        "AMIX"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Atari System V",
+      "aliases": [
+        "atari unix",
+        "ASV"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "MiNT",
+      "aliases": [
+        "FreeMiNT",
+        "atari mint"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Coherent",
+      "aliases": [
+        "mark williams coherent",
+        "coherent os"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Idris",
+      "aliases": [
+        "whitesmiths idris"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Unix V7",
+      "aliases": [
+        "version 7 unix",
+        "seventh edition unix",
+        "V7",
+        "research unix",
+        "version 7",
+        "7th edition",
+        "v7 unix"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Unix V6",
+      "aliases": [
+        "version 6 unix",
+        "sixth edition unix",
+        "V6",
+        "6th edition"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Unix V5",
+      "aliases": [
+        "version 5 unix",
+        "V5",
+        "fifth edition unix"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Unix V4",
+      "aliases": [
+        "version 4 unix",
+        "V4",
+        "fourth edition unix"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Unix V1",
+      "aliases": [
+        "first edition unix",
+        "version 1 unix",
+        "V1"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Unix V8",
+      "aliases": [
+        "version 8 unix",
+        "eighth edition unix",
+        "V8"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Unix V9",
+      "aliases": [
+        "version 9 unix",
+        "V9"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Unix V10",
+      "aliases": [
+        "version 10 unix",
+        "tenth edition unix",
+        "V10"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "System III",
+      "aliases": [
+        "unix system iii",
+        "system 3"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "PWB/UNIX",
+      "aliases": [
+        "PWB",
+        "programmer's workbench"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "UNIX/32V",
+      "aliases": [
+        "32V"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "CB UNIX",
+      "aliases": [
+        "columbus unix"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "MERT",
+      "aliases": [
+        "unix-rt"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "xv6",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Inferno",
+      "aliases": [
+        "inferno os",
+        "plan 9 inferno"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Redox",
+      "aliases": [
+        "redox os"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "SerenityOS",
+      "aliases": [
+        "serenity"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "ToaruOS",
+      "aliases": [
+        "toaru"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Managarm",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Haiku",
+      "aliases": [
+        "haiku os"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "BeOS",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "386BSD",
+      "aliases": [
+        "jolix"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "BSD/OS",
+      "aliases": [
+        "BSDi",
+        "BSD/386"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "GhostBSD",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "MidnightBSD",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "TrueOS",
+      "aliases": [
+        "PC-BSD",
+        "trueos desktop"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "HardenedBSD",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "NomadBSD",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "DesktopBSD",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "helloSystem",
+      "aliases": [
+        "hellosystem bsd"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "FreeSBIE",
+      "aliases": [
+        "frenzy"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "FuryBSD",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "MirBSD",
+      "aliases": [
+        "MirOS",
+        "mirbsd os"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Bitrig",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "ekkoBSD",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "PicoBSD",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "NanoBSD",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "RetroBSD",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "LiteBSD",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "TrustedBSD",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "CheriBSD",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "AdJ",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "FuguIta",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "pfSense",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "OPNsense",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "m0n0wall",
+      "aliases": [
+        "monowall"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "TrueNAS CORE",
+      "aliases": [
+        "FreeNAS",
+        "TrueNAS"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "XigmaNAS",
+      "aliases": [
+        "NAS4Free"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "BSD Router Project",
+      "aliases": [
+        "BSDRP"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Orbis OS",
+      "aliases": [
+        "playstation 4 os",
+        "orbis",
+        "PS4 OS"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "PlayStation 3 system software",
+      "aliases": [
+        "cellos",
+        "ps3 os"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Junos",
+      "aliases": [
+        "junos os",
+        "juniper junos"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Data ONTAP",
+      "aliases": [
+        "ONTAP",
+        "netapp ontap"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Isilon OneFS",
+      "aliases": [
+        "onefs"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Dynix",
+      "aliases": [
+        "dynix/ptx",
+        "ptx",
+        "sequent dynix"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "UNICOS",
+      "aliases": [
+        "cray unicos",
+        "UNICOS/mp",
+        "UNICOS/lc"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "UTS",
+      "aliases": [
+        "amdahl uts"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "AT&T UNIX PC",
+      "aliases": [
+        "unix pc",
+        "3B1"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "DG/UX",
+      "aliases": [
+        "data general unix"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Domain/OS",
+      "aliases": [
+        "apollo domain/os",
+        "aegis"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "RISC/os",
+      "aliases": [
+        "riscos mips",
+        "mips risc/os",
+        "UMIPS"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "RISC iX",
+      "aliases": [
+        "acorn risc ix"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "SINIX",
+      "aliases": [
+        "reliant unix",
+        "siemens sinix"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "NonStop-UX",
+      "aliases": [
+        "NonStop OSS",
+        "nonstop unix"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "ConvexOS",
+      "aliases": [
+        "convex unix"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "EP/IX",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "EWS-UX",
+      "aliases": [
+        "UP-UX",
+        "NEC EWS-UX"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "SUPER-UX",
+      "aliases": [
+        "NEC super-ux"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "HI-UX",
+      "aliases": [
+        "hitachi hi-ux"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "NEWS-OS",
+      "aliases": [
+        "sony news-os"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "CTIX",
+      "aliases": [
+        "convergent ctix",
+        "CTOS unix"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Venix",
+      "aliases": [
+        "venturcom venix"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Interactive Unix",
+      "aliases": [
+        "interactive systems unix",
+        "PC/IX",
+        "IS/1",
+        "386/ix"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Eunice",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Uniplus+",
+      "aliases": [
+        "unisoft uniplus"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Zeus",
+      "aliases": [
+        "zilog zeus"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Microport",
+      "aliases": [
+        "microport system v"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "ESIX",
+      "aliases": [
+        "esix system v"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Dell UNIX",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "IBM AOS",
+      "aliases": [
+        "academic operating system",
+        "IBM AOS bsd"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "AIX/ESA",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "AIX PS/2",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Mach",
+      "aliases": [
+        "mach kernel",
+        "mach 3",
+        "carnegie mellon mach"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "MachTen",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Lites",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "OSF/1 AD",
+      "aliases": [
+        "OSF/1 MK"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "OS-9",
+      "aliases": [
+        "microware os-9"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "LynxOS",
+      "aliases": [
+        "lynxos-178"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "VxWorks",
+      "aliases": [
+        "wind river vxworks"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "RTEMS",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "NuttX",
+      "aliases": [
+        "apache nuttx"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "INTEGRITY",
+      "aliases": [
+        "green hills integrity",
+        "integrity-178b"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "PikeOS",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Fuchsia",
+      "aliases": [
+        "google fuchsia",
+        "zircon"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Phoenix-RTOS",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "z/OS UNIX System Services",
+      "aliases": [
+        "z/OS",
+        "USS",
+        "MVS open edition",
+        "openedition",
+        "unix system services"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "z/OS OpenEdition MVS",
+      "aliases": [
+        "OS/390",
+        "OS/390 unix"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "MPE/iX",
+      "aliases": [
+        "MPE"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "BS2000",
+      "aliases": [
+        "BS2000/OSD"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Cygwin",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "MSYS2",
+      "aliases": [
+        "msys",
+        "mingw"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Interix",
+      "aliases": [
+        "windows services for unix",
+        "SFU",
+        "subsystem for unix-based applications",
+        "openNT",
+        "SUA"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "UWIN",
+      "aliases": [
+        "AT&T uwin"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "MKS Toolkit",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Tunis",
+      "aliases": [
+        "toronto university system"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "XINU",
+      "aliases": [
+        "xinu is not unix"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "UZI",
+      "aliases": [
+        "uzi180",
+        "unix z80 implementation"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "FUZIX",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "LUnix",
+      "aliases": [
+        "little unix",
+        "lunix c64"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Sortix",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Unikraft",
+      "aliases": [
+        "osv",
+        "osv unikernel"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "HarmonyOS NEXT",
+      "aliases": [
+        "harmonyos",
+        "openharmony"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Syllable",
+      "aliases": [
+        "syllable desktop",
+        "atheos"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Sprite",
+      "aliases": [
+        "sprite os"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Amoeba",
+      "aliases": [
+        "amoeba os"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Chorus",
+      "aliases": [
+        "ChorusOS",
+        "chorus/mix"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Spring",
+      "aliases": [
+        "sun spring"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Trusted Solaris",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Trusted Xenix",
+      "aliases": [
+        "secure xenix"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "SkyOS",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Visopsys",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Whitix",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "DNIX",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "TNIX",
+      "aliases": [
+        "tektronix tnix",
+        "UTek"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Pyramid OSx",
+      "aliases": [
+        "pyramid",
+        "DC/OSx",
+        "pyramid technology osx"
+      ],
+      "prior": 0.0005
+    }
+  ],
+  "pearl": "Xenix",
+  "sources": [
+    "Wikipedia: List of Unix systems",
+    "Wikipedia: Unix-like",
+    "Éric Lévénez: Unix History"
+  ],
+  "funFact": "Microsoft licensed Unix from AT&T and sold its own version, Xenix, from 1980."
+}

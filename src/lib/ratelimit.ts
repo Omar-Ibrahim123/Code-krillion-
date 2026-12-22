@@ -32,7 +32,7 @@ function upstashLimiter(limit: number): Ratelimit | null {
   const k = String(limit);
   let rl = upstash.get(k);
   if (!rl) {
-    rl = new Ratelimit({ redis: new Redis({ url, token }), limiter: Ratelimit.slidingWindow(limit, "60 s"), prefix: `trench:rl:${k}` });
+    rl = new Ratelimit({ redis: new Redis({ url, token }), limiter: Ratelimit.slidingWindow(limit, "60 s"), prefix: `baremetal:rl:${k}` });
     upstash.set(k, rl);
   }
   return rl;
@@ -40,7 +40,7 @@ function upstashLimiter(limit: number): Ratelimit | null {
 
 /** Sliding-window limit per minute. Upstash when configured, in-memory otherwise. */
 export async function rateLimit(key: string, perMinute: number): Promise<LimitResult> {
-  if (process.env.TRENCH_DISABLE_RATELIMIT === "1") return { ok: true, retryAfterMs: 0 };
+  if (process.env.GAME_DISABLE_RATELIMIT === "1") return { ok: true, retryAfterMs: 0 };
   const rl = upstashLimiter(perMinute);
   if (rl) {
     try {

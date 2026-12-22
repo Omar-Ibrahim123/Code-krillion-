@@ -1,2034 +1,1368 @@
 {
   "id": "swe-0167",
-  "text": "Name a Linux system call",
+  "text": "Name a CPU architecture or instruction set",
   "category": "systems",
   "difficulty": "hard",
-  "answerKind": "syscall",
-  "validationRules": "A system call in the mainline Linux kernel syscall table on any architecture. libc wrappers count when they map to a syscall of the same name. Library functions that are not syscalls (printf, malloc, fopen) do not count.",
+  "answerKind": "instruction-set",
+  "validationRules": "A named CPU architecture or instruction set, including versions (ARMv8), extensions (AVX, NEON), historical ones (VAX) and named processor families or microarchitectures (Zen, Skylake). Virtual instruction sets such as WebAssembly are accepted. Companies on their own and generic words (CPU) do not count.",
   "forbidden": [
-    "syscall",
-    "system call",
-    "printf",
-    "malloc",
-    "fopen",
-    "free"
+    "cpu",
+    "architecture",
+    "instruction set",
+    "isa",
+    "processor",
+    "intel",
+    "amd",
+    "apple"
   ],
   "seedAnswers": [
     {
-      "canonical": "read",
+      "canonical": "x86",
       "aliases": [
-        "sys_read"
+        "ia-32",
+        "i386",
+        "i686",
+        "x86-32",
+        "80x86"
       ],
-      "prior": 0.1043
+      "prior": 0.2039
     },
     {
-      "canonical": "write",
+      "canonical": "ARM",
       "aliases": [
-        "sys_write"
+        "arm32",
+        "aarch32",
+        "advanced risc machine",
+        "acorn risc machine"
       ],
-      "prior": 0.0963
+      "prior": 0.2039
     },
     {
-      "canonical": "open",
+      "canonical": "x86-64",
       "aliases": [
-        "sys_open"
+        "x64",
+        "amd64",
+        "intel 64",
+        "em64t"
       ],
-      "prior": 0.0803
+      "prior": 0.1112
     },
     {
-      "canonical": "openat",
+      "canonical": "RISC-V",
       "aliases": [
-        "sys_openat"
+        "risc 5",
+        "rv32i",
+        "rv64i",
+        "rv64gc",
+        "risc five",
+        "rv32",
+        "rv64"
       ],
-      "prior": 0.0064
+      "prior": 0.1112
     },
     {
-      "canonical": "openat2",
+      "canonical": "MIPS",
       "aliases": [
-        "sys_openat2"
+        "mips32",
+        "mips64",
+        "micromips"
       ],
-      "prior": 0.0008
+      "prior": 0.0464
     },
     {
-      "canonical": "close",
+      "canonical": "ARM64",
       "aliases": [
-        "sys_close"
+        "aarch64",
+        "armv8",
+        "armv8-a"
       ],
-      "prior": 0.0321
+      "prior": 0.0278
     },
     {
-      "canonical": "fork",
+      "canonical": "PowerPC",
       "aliases": [
-        "sys_fork"
+        "ppc",
+        "ppc64",
+        "ppc64le"
       ],
-      "prior": 0.0722
+      "prior": 0.0185
     },
     {
-      "canonical": "vfork",
+      "canonical": "SPARC",
       "aliases": [
-        "sys_vfork"
+        "sparc v8",
+        "sparc v9",
+        "sparc64",
+        "ultrasparc"
       ],
-      "prior": 0.0032
+      "prior": 0.0139
     },
     {
-      "canonical": "clone",
+      "canonical": "RISC",
       "aliases": [
-        "sys_clone"
+        "reduced instruction set computer"
       ],
-      "prior": 0.012
+      "prior": 0.0139
     },
     {
-      "canonical": "clone3",
+      "canonical": "CISC",
       "aliases": [
-        "sys_clone3"
+        "complex instruction set computer"
       ],
-      "prior": 0.0016
+      "prior": 0.0093
     },
     {
-      "canonical": "execve",
+      "canonical": "Itanium",
       "aliases": [
-        "exec",
-        "sys_execve"
+        "ia-64",
+        "intel itanium",
+        "epic"
       ],
-      "prior": 0.0401
+      "prior": 0.0046
     },
     {
-      "canonical": "execveat",
+      "canonical": "Motorola 68000",
       "aliases": [
-        "sys_execveat"
+        "68k",
+        "m68k",
+        "68000",
+        "motorola 68k"
       ],
-      "prior": 0.0008
+      "prior": 0.0056
     },
     {
-      "canonical": "exit",
+      "canonical": "MOS 6502",
       "aliases": [
-        "sys_exit"
+        "6502"
       ],
-      "prior": 0.0161
+      "prior": 0.0056
     },
     {
-      "canonical": "exit_group",
+      "canonical": "Zilog Z80",
       "aliases": [
-        "sys_exit_group"
+        "z80"
       ],
-      "prior": 0.0016
+      "prior": 0.0046
     },
     {
-      "canonical": "wait4",
+      "canonical": "AVR",
       "aliases": [
-        "sys_wait4"
+        "atmel avr",
+        "atmega"
       ],
-      "prior": 0.0032
+      "prior": 0.0046
     },
     {
-      "canonical": "waitid",
+      "canonical": "Power ISA",
       "aliases": [
-        "sys_waitid"
+        "power",
+        "ibm power",
+        "power9",
+        "power10",
+        "power11"
       ],
-      "prior": 0.0016
+      "prior": 0.0005
     },
     {
-      "canonical": "waitpid",
+      "canonical": "Thumb",
       "aliases": [
-        "sys_waitpid"
+        "thumb-2"
       ],
-      "prior": 0.0064
+      "prior": 0.0005
     },
     {
-      "canonical": "kill",
+      "canonical": "ARMv7",
       "aliases": [
-        "sys_kill"
+        "armv7-a"
       ],
-      "prior": 0.012
+      "prior": 0.0005
     },
     {
-      "canonical": "tkill",
-      "aliases": [
-        "sys_tkill"
-      ],
-      "prior": 0.0008
-    },
-    {
-      "canonical": "tgkill",
-      "aliases": [
-        "sys_tgkill"
-      ],
-      "prior": 0.0008
-    },
-    {
-      "canonical": "mmap",
-      "aliases": [
-        "sys_mmap"
-      ],
-      "prior": 0.0321
-    },
-    {
-      "canonical": "munmap",
-      "aliases": [
-        "sys_munmap"
-      ],
-      "prior": 0.004
-    },
-    {
-      "canonical": "mprotect",
-      "aliases": [
-        "sys_mprotect"
-      ],
-      "prior": 0.0032
-    },
-    {
-      "canonical": "mremap",
-      "aliases": [
-        "sys_mremap"
-      ],
-      "prior": 0.0008
-    },
-    {
-      "canonical": "msync",
-      "aliases": [
-        "sys_msync"
-      ],
-      "prior": 0.0008
-    },
-    {
-      "canonical": "madvise",
-      "aliases": [
-        "sys_madvise"
-      ],
-      "prior": 0.0024
-    },
-    {
-      "canonical": "mincore",
-      "aliases": [
-        "sys_mincore"
-      ],
-      "prior": 0.0008
-    },
-    {
-      "canonical": "brk",
-      "aliases": [
-        "sbrk",
-        "sys_brk"
-      ],
-      "prior": 0.008
-    },
-    {
-      "canonical": "ioctl",
-      "aliases": [
-        "sys_ioctl"
-      ],
-      "prior": 0.0241
-    },
-    {
-      "canonical": "fcntl",
-      "aliases": [
-        "sys_fcntl"
-      ],
-      "prior": 0.0048
-    },
-    {
-      "canonical": "lseek",
-      "aliases": [
-        "sys_lseek"
-      ],
-      "prior": 0.0048
-    },
-    {
-      "canonical": "stat",
-      "aliases": [
-        "sys_stat"
-      ],
-      "prior": 0.0064
-    },
-    {
-      "canonical": "fstat",
-      "aliases": [
-        "sys_fstat"
-      ],
-      "prior": 0.0032
-    },
-    {
-      "canonical": "lstat",
-      "aliases": [
-        "sys_lstat"
-      ],
-      "prior": 0.0016
-    },
-    {
-      "canonical": "statx",
-      "aliases": [
-        "sys_statx"
-      ],
-      "prior": 0.0008
-    },
-    {
-      "canonical": "newfstatat",
-      "aliases": [
-        "sys_newfstatat"
-      ],
-      "prior": 0.0004
-    },
-    {
-      "canonical": "pread64",
-      "aliases": [
-        "pread",
-        "sys_pread64"
-      ],
-      "prior": 0.0016
-    },
-    {
-      "canonical": "pwrite64",
-      "aliases": [
-        "pwrite",
-        "sys_pwrite64"
-      ],
-      "prior": 0.0016
-    },
-    {
-      "canonical": "readv",
-      "aliases": [
-        "sys_readv"
-      ],
-      "prior": 0.0016
-    },
-    {
-      "canonical": "writev",
-      "aliases": [
-        "sys_writev"
-      ],
-      "prior": 0.0016
-    },
-    {
-      "canonical": "preadv2",
-      "aliases": [
-        "preadv",
-        "sys_preadv2"
-      ],
-      "prior": 0.0004
-    },
-    {
-      "canonical": "pwritev2",
-      "aliases": [
-        "pwritev",
-        "sys_pwritev2"
-      ],
-      "prior": 0.0004
-    },
-    {
-      "canonical": "pipe",
-      "aliases": [
-        "sys_pipe"
-      ],
-      "prior": 0.0064
-    },
-    {
-      "canonical": "pipe2",
-      "aliases": [
-        "sys_pipe2"
-      ],
-      "prior": 0.0008
-    },
-    {
-      "canonical": "dup",
-      "aliases": [
-        "sys_dup"
-      ],
-      "prior": 0.0032
-    },
-    {
-      "canonical": "dup2",
-      "aliases": [
-        "sys_dup2"
-      ],
-      "prior": 0.004
-    },
-    {
-      "canonical": "dup3",
-      "aliases": [
-        "sys_dup3"
-      ],
-      "prior": 0.0008
-    },
-    {
-      "canonical": "select",
-      "aliases": [
-        "sys_select"
-      ],
-      "prior": 0.0064
-    },
-    {
-      "canonical": "pselect6",
-      "aliases": [
-        "pselect",
-        "sys_pselect6"
-      ],
-      "prior": 0.0008
-    },
-    {
-      "canonical": "poll",
-      "aliases": [
-        "sys_poll"
-      ],
-      "prior": 0.0048
-    },
-    {
-      "canonical": "ppoll",
-      "aliases": [
-        "sys_ppoll"
-      ],
-      "prior": 0.0008
-    },
-    {
-      "canonical": "epoll_create",
-      "aliases": [
-        "epoll",
-        "sys_epoll_create"
-      ],
-      "prior": 0.0048
-    },
-    {
-      "canonical": "epoll_create1",
-      "aliases": [
-        "sys_epoll_create1"
-      ],
-      "prior": 0.0008
-    },
-    {
-      "canonical": "epoll_ctl",
-      "aliases": [
-        "sys_epoll_ctl"
-      ],
-      "prior": 0.0016
-    },
-    {
-      "canonical": "epoll_wait",
-      "aliases": [
-        "sys_epoll_wait"
-      ],
-      "prior": 0.0032
-    },
-    {
-      "canonical": "epoll_pwait",
-      "aliases": [
-        "sys_epoll_pwait"
-      ],
-      "prior": 0.0004
-    },
-    {
-      "canonical": "epoll_pwait2",
-      "aliases": [
-        "sys_epoll_pwait2"
-      ],
-      "prior": 0.0004
-    },
-    {
-      "canonical": "io_uring_setup",
-      "aliases": [
-        "io_uring",
-        "sys_io_uring_setup"
-      ],
-      "prior": 0.0032
-    },
-    {
-      "canonical": "io_uring_enter",
-      "aliases": [
-        "sys_io_uring_enter"
-      ],
-      "prior": 0.0008
-    },
-    {
-      "canonical": "io_uring_register",
-      "aliases": [
-        "sys_io_uring_register"
-      ],
-      "prior": 0.0004
-    },
-    {
-      "canonical": "io_setup",
-      "aliases": [
-        "sys_io_setup"
-      ],
-      "prior": 0.0004
-    },
-    {
-      "canonical": "io_submit",
-      "aliases": [
-        "sys_io_submit"
-      ],
-      "prior": 0.0004
-    },
-    {
-      "canonical": "io_getevents",
-      "aliases": [
-        "sys_io_getevents"
-      ],
-      "prior": 0.0004
-    },
-    {
-      "canonical": "socket",
-      "aliases": [
-        "sys_socket"
-      ],
-      "prior": 0.012
-    },
-    {
-      "canonical": "socketpair",
-      "aliases": [
-        "sys_socketpair"
-      ],
-      "prior": 0.0008
-    },
-    {
-      "canonical": "bind",
-      "aliases": [
-        "sys_bind"
-      ],
-      "prior": 0.0048
-    },
-    {
-      "canonical": "listen",
-      "aliases": [
-        "sys_listen"
-      ],
-      "prior": 0.0048
-    },
-    {
-      "canonical": "accept",
-      "aliases": [
-        "sys_accept"
-      ],
-      "prior": 0.0048
-    },
-    {
-      "canonical": "accept4",
-      "aliases": [
-        "sys_accept4"
-      ],
-      "prior": 0.0008
-    },
-    {
-      "canonical": "connect",
-      "aliases": [
-        "sys_connect"
-      ],
-      "prior": 0.0048
-    },
-    {
-      "canonical": "sendto",
-      "aliases": [
-        "sys_sendto"
-      ],
-      "prior": 0.0016
-    },
-    {
-      "canonical": "recvfrom",
-      "aliases": [
-        "sys_recvfrom"
-      ],
-      "prior": 0.0016
-    },
-    {
-      "canonical": "sendmsg",
-      "aliases": [
-        "sys_sendmsg"
-      ],
-      "prior": 0.0016
-    },
-    {
-      "canonical": "recvmsg",
-      "aliases": [
-        "sys_recvmsg"
-      ],
-      "prior": 0.0016
-    },
-    {
-      "canonical": "sendmmsg",
-      "aliases": [
-        "sys_sendmmsg"
-      ],
-      "prior": 0.0004
-    },
-    {
-      "canonical": "recvmmsg",
-      "aliases": [
-        "sys_recvmmsg"
-      ],
-      "prior": 0.0004
-    },
-    {
-      "canonical": "shutdown",
-      "aliases": [
-        "sys_shutdown"
-      ],
-      "prior": 0.0016
-    },
-    {
-      "canonical": "setsockopt",
-      "aliases": [
-        "sys_setsockopt"
-      ],
-      "prior": 0.0016
-    },
-    {
-      "canonical": "getsockopt",
-      "aliases": [
-        "sys_getsockopt"
-      ],
-      "prior": 0.0008
-    },
-    {
-      "canonical": "getsockname",
-      "aliases": [
-        "sys_getsockname"
-      ],
-      "prior": 0.0008
-    },
-    {
-      "canonical": "getpeername",
-      "aliases": [
-        "sys_getpeername"
-      ],
-      "prior": 0.0008
-    },
-    {
-      "canonical": "sendfile",
-      "aliases": [
-        "sys_sendfile"
-      ],
-      "prior": 0.0024
-    },
-    {
-      "canonical": "splice",
-      "aliases": [
-        "sys_splice"
-      ],
-      "prior": 0.0008
-    },
-    {
-      "canonical": "tee",
-      "aliases": [
-        "tee syscall",
-        "sys_tee"
-      ],
-      "prior": 0.0004
-    },
-    {
-      "canonical": "vmsplice",
-      "aliases": [
-        "sys_vmsplice"
-      ],
-      "prior": 0.0004
-    },
-    {
-      "canonical": "copy_file_range",
-      "aliases": [
-        "sys_copy_file_range"
-      ],
-      "prior": 0.0004
-    },
-    {
-      "canonical": "getpid",
-      "aliases": [
-        "sys_getpid"
-      ],
-      "prior": 0.008
-    },
-    {
-      "canonical": "getppid",
-      "aliases": [
-        "sys_getppid"
-      ],
-      "prior": 0.0016
-    },
-    {
-      "canonical": "gettid",
-      "aliases": [
-        "sys_gettid"
-      ],
-      "prior": 0.0016
-    },
-    {
-      "canonical": "getuid",
-      "aliases": [
-        "sys_getuid"
-      ],
-      "prior": 0.0024
-    },
-    {
-      "canonical": "geteuid",
-      "aliases": [
-        "sys_geteuid"
-      ],
-      "prior": 0.0008
-    },
-    {
-      "canonical": "getgid",
-      "aliases": [
-        "sys_getgid"
-      ],
-      "prior": 0.0008
-    },
-    {
-      "canonical": "getegid",
-      "aliases": [
-        "sys_getegid"
-      ],
-      "prior": 0.0004
-    },
-    {
-      "canonical": "setuid",
-      "aliases": [
-        "sys_setuid"
-      ],
-      "prior": 0.0024
-    },
-    {
-      "canonical": "setgid",
-      "aliases": [
-        "sys_setgid"
-      ],
-      "prior": 0.0008
-    },
-    {
-      "canonical": "setreuid",
-      "aliases": [
-        "sys_setreuid"
-      ],
-      "prior": 0.0004
-    },
-    {
-      "canonical": "setresuid",
-      "aliases": [
-        "sys_setresuid"
-      ],
-      "prior": 0.0004
-    },
-    {
-      "canonical": "getresuid",
-      "aliases": [
-        "sys_getresuid"
-      ],
-      "prior": 0.0004
-    },
-    {
-      "canonical": "setfsuid",
-      "aliases": [
-        "sys_setfsuid"
-      ],
-      "prior": 0.0004
-    },
-    {
-      "canonical": "setsid",
-      "aliases": [
-        "sys_setsid"
-      ],
-      "prior": 0.0016
-    },
-    {
-      "canonical": "getsid",
-      "aliases": [
-        "sys_getsid"
-      ],
-      "prior": 0.0004
-    },
-    {
-      "canonical": "setpgid",
-      "aliases": [
-        "sys_setpgid"
-      ],
-      "prior": 0.0008
-    },
-    {
-      "canonical": "getpgid",
-      "aliases": [
-        "sys_getpgid"
-      ],
-      "prior": 0.0004
-    },
-    {
-      "canonical": "getpgrp",
-      "aliases": [
-        "sys_getpgrp"
-      ],
-      "prior": 0.0004
-    },
-    {
-      "canonical": "getgroups",
-      "aliases": [
-        "sys_getgroups"
-      ],
-      "prior": 0.0004
-    },
-    {
-      "canonical": "setgroups",
-      "aliases": [
-        "sys_setgroups"
-      ],
-      "prior": 0.0004
-    },
-    {
-      "canonical": "capget",
-      "aliases": [
-        "sys_capget"
-      ],
-      "prior": 0.0004
-    },
-    {
-      "canonical": "capset",
-      "aliases": [
-        "sys_capset"
-      ],
-      "prior": 0.0004
-    },
-    {
-      "canonical": "prctl",
-      "aliases": [
-        "sys_prctl"
-      ],
-      "prior": 0.0016
-    },
-    {
-      "canonical": "arch_prctl",
-      "aliases": [
-        "sys_arch_prctl"
-      ],
-      "prior": 0.0004
-    },
-    {
-      "canonical": "ptrace",
-      "aliases": [
-        "sys_ptrace"
-      ],
-      "prior": 0.0048
-    },
-    {
-      "canonical": "seccomp",
-      "aliases": [
-        "sys_seccomp"
-      ],
-      "prior": 0.0016
-    },
-    {
-      "canonical": "bpf",
-      "aliases": [
-        "sys_bpf"
-      ],
-      "prior": 0.0024
-    },
-    {
-      "canonical": "perf_event_open",
-      "aliases": [
-        "sys_perf_event_open"
-      ],
-      "prior": 0.0008
-    },
-    {
-      "canonical": "unshare",
-      "aliases": [
-        "sys_unshare"
-      ],
-      "prior": 0.0016
-    },
-    {
-      "canonical": "setns",
-      "aliases": [
-        "sys_setns"
-      ],
-      "prior": 0.0008
-    },
-    {
-      "canonical": "pivot_root",
-      "aliases": [
-        "sys_pivot_root"
-      ],
-      "prior": 0.0008
-    },
-    {
-      "canonical": "chroot",
-      "aliases": [
-        "sys_chroot"
-      ],
-      "prior": 0.0032
-    },
-    {
-      "canonical": "mount",
-      "aliases": [
-        "sys_mount"
-      ],
-      "prior": 0.0032
-    },
-    {
-      "canonical": "umount2",
-      "aliases": [
-        "umount",
-        "sys_umount2"
-      ],
-      "prior": 0.0016
-    },
-    {
-      "canonical": "fsopen",
-      "aliases": [
-        "sys_fsopen"
-      ],
-      "prior": 0.0004
-    },
-    {
-      "canonical": "fsmount",
-      "aliases": [
-        "sys_fsmount"
-      ],
-      "prior": 0.0004
-    },
-    {
-      "canonical": "move_mount",
-      "aliases": [
-        "sys_move_mount"
-      ],
-      "prior": 0.0004
-    },
-    {
-      "canonical": "open_tree",
-      "aliases": [
-        "sys_open_tree"
-      ],
-      "prior": 0.0004
-    },
-    {
-      "canonical": "mount_setattr",
-      "aliases": [
-        "sys_mount_setattr"
-      ],
-      "prior": 0.0004
-    },
-    {
-      "canonical": "chdir",
-      "aliases": [
-        "sys_chdir"
-      ],
-      "prior": 0.0024
-    },
-    {
-      "canonical": "fchdir",
-      "aliases": [
-        "sys_fchdir"
-      ],
-      "prior": 0.0004
-    },
-    {
-      "canonical": "getcwd",
-      "aliases": [
-        "sys_getcwd"
-      ],
-      "prior": 0.0016
-    },
-    {
-      "canonical": "mkdir",
-      "aliases": [
-        "sys_mkdir"
-      ],
-      "prior": 0.0032
-    },
-    {
-      "canonical": "mkdirat",
-      "aliases": [
-        "sys_mkdirat"
-      ],
-      "prior": 0.0004
-    },
-    {
-      "canonical": "rmdir",
-      "aliases": [
-        "sys_rmdir"
-      ],
-      "prior": 0.0016
-    },
-    {
-      "canonical": "rename",
-      "aliases": [
-        "sys_rename"
-      ],
-      "prior": 0.0016
-    },
-    {
-      "canonical": "renameat2",
-      "aliases": [
-        "renameat",
-        "sys_renameat2"
-      ],
-      "prior": 0.0004
-    },
-    {
-      "canonical": "link",
-      "aliases": [
-        "sys_link"
-      ],
-      "prior": 0.0008
-    },
-    {
-      "canonical": "linkat",
-      "aliases": [
-        "sys_linkat"
-      ],
-      "prior": 0.0004
-    },
-    {
-      "canonical": "unlink",
-      "aliases": [
-        "sys_unlink"
-      ],
-      "prior": 0.0032
-    },
-    {
-      "canonical": "unlinkat",
-      "aliases": [
-        "sys_unlinkat"
-      ],
-      "prior": 0.0004
-    },
-    {
-      "canonical": "symlink",
-      "aliases": [
-        "sys_symlink"
-      ],
-      "prior": 0.0008
-    },
-    {
-      "canonical": "symlinkat",
-      "aliases": [
-        "sys_symlinkat"
-      ],
-      "prior": 0.0004
-    },
-    {
-      "canonical": "readlink",
-      "aliases": [
-        "sys_readlink"
-      ],
-      "prior": 0.0008
-    },
-    {
-      "canonical": "readlinkat",
-      "aliases": [
-        "sys_readlinkat"
-      ],
-      "prior": 0.0004
-    },
-    {
-      "canonical": "chmod",
-      "aliases": [
-        "sys_chmod"
-      ],
-      "prior": 0.0024
-    },
-    {
-      "canonical": "fchmod",
-      "aliases": [
-        "sys_fchmod"
-      ],
-      "prior": 0.0004
-    },
-    {
-      "canonical": "fchmodat",
-      "aliases": [
-        "sys_fchmodat"
-      ],
-      "prior": 0.0004
-    },
-    {
-      "canonical": "chown",
-      "aliases": [
-        "sys_chown"
-      ],
-      "prior": 0.0016
-    },
-    {
-      "canonical": "fchown",
-      "aliases": [
-        "sys_fchown"
-      ],
-      "prior": 0.0004
-    },
-    {
-      "canonical": "lchown",
-      "aliases": [
-        "sys_lchown"
-      ],
-      "prior": 0.0004
-    },
-    {
-      "canonical": "fchownat",
-      "aliases": [
-        "sys_fchownat"
-      ],
-      "prior": 0.0004
-    },
-    {
-      "canonical": "umask",
-      "aliases": [
-        "sys_umask"
-      ],
-      "prior": 0.0008
-    },
-    {
-      "canonical": "access",
-      "aliases": [
-        "sys_access"
-      ],
-      "prior": 0.0016
-    },
-    {
-      "canonical": "faccessat2",
-      "aliases": [
-        "faccessat",
-        "sys_faccessat2"
-      ],
-      "prior": 0.0004
-    },
-    {
-      "canonical": "truncate",
-      "aliases": [
-        "sys_truncate"
-      ],
-      "prior": 0.0008
-    },
-    {
-      "canonical": "ftruncate",
-      "aliases": [
-        "sys_ftruncate"
-      ],
-      "prior": 0.0008
-    },
-    {
-      "canonical": "fallocate",
-      "aliases": [
-        "sys_fallocate"
-      ],
-      "prior": 0.0008
-    },
-    {
-      "canonical": "fsync",
-      "aliases": [
-        "sys_fsync"
-      ],
-      "prior": 0.0032
-    },
-    {
-      "canonical": "fdatasync",
-      "aliases": [
-        "sys_fdatasync"
-      ],
-      "prior": 0.0008
-    },
-    {
-      "canonical": "sync",
-      "aliases": [
-        "sys_sync"
-      ],
-      "prior": 0.0016
-    },
-    {
-      "canonical": "syncfs",
-      "aliases": [
-        "sys_syncfs"
-      ],
-      "prior": 0.0004
-    },
-    {
-      "canonical": "sync_file_range",
-      "aliases": [
-        "sys_sync_file_range"
-      ],
-      "prior": 0.0004
-    },
-    {
-      "canonical": "flock",
-      "aliases": [
-        "sys_flock"
-      ],
-      "prior": 0.0016
-    },
-    {
-      "canonical": "getdents64",
-      "aliases": [
-        "getdents",
-        "sys_getdents64"
-      ],
-      "prior": 0.0008
-    },
-    {
-      "canonical": "mknod",
-      "aliases": [
-        "sys_mknod"
-      ],
-      "prior": 0.0008
-    },
-    {
-      "canonical": "mknodat",
-      "aliases": [
-        "sys_mknodat"
-      ],
-      "prior": 0.0004
-    },
-    {
-      "canonical": "utimensat",
-      "aliases": [
-        "utime",
-        "utimes",
-        "sys_utimensat"
-      ],
-      "prior": 0.0004
-    },
-    {
-      "canonical": "statfs",
-      "aliases": [
-        "sys_statfs"
-      ],
-      "prior": 0.0004
-    },
-    {
-      "canonical": "fstatfs",
-      "aliases": [
-        "sys_fstatfs"
-      ],
-      "prior": 0.0004
-    },
-    {
-      "canonical": "setxattr",
-      "aliases": [
-        "sys_setxattr"
-      ],
-      "prior": 0.0004
-    },
-    {
-      "canonical": "getxattr",
-      "aliases": [
-        "sys_getxattr"
-      ],
-      "prior": 0.0004
-    },
-    {
-      "canonical": "listxattr",
-      "aliases": [
-        "sys_listxattr"
-      ],
-      "prior": 0.0004
-    },
-    {
-      "canonical": "removexattr",
-      "aliases": [
-        "sys_removexattr"
-      ],
-      "prior": 0.0004
-    },
-    {
-      "canonical": "inotify_init",
-      "aliases": [
-        "inotify",
-        "sys_inotify_init"
-      ],
-      "prior": 0.0016
-    },
-    {
-      "canonical": "inotify_add_watch",
-      "aliases": [
-        "sys_inotify_add_watch"
-      ],
-      "prior": 0.0004
-    },
-    {
-      "canonical": "inotify_rm_watch",
-      "aliases": [
-        "sys_inotify_rm_watch"
-      ],
-      "prior": 0.0004
-    },
-    {
-      "canonical": "fanotify_init",
-      "aliases": [
-        "fanotify",
-        "sys_fanotify_init"
-      ],
-      "prior": 0.0004
-    },
-    {
-      "canonical": "fanotify_mark",
-      "aliases": [
-        "sys_fanotify_mark"
-      ],
-      "prior": 0.0004
-    },
-    {
-      "canonical": "eventfd2",
-      "aliases": [
-        "eventfd",
-        "sys_eventfd2"
-      ],
-      "prior": 0.0008
-    },
-    {
-      "canonical": "signalfd4",
-      "aliases": [
-        "signalfd",
-        "sys_signalfd4"
-      ],
-      "prior": 0.0008
-    },
-    {
-      "canonical": "timerfd_create",
-      "aliases": [
-        "timerfd",
-        "sys_timerfd_create"
-      ],
-      "prior": 0.0008
-    },
-    {
-      "canonical": "memfd_create",
-      "aliases": [
-        "sys_memfd_create"
-      ],
-      "prior": 0.0008
-    },
-    {
-      "canonical": "memfd_secret",
-      "aliases": [
-        "sys_memfd_secret"
-      ],
-      "prior": 0.0004
-    },
-    {
-      "canonical": "userfaultfd",
-      "aliases": [
-        "sys_userfaultfd"
-      ],
-      "prior": 0.0004
-    },
-    {
-      "canonical": "pidfd_open",
-      "aliases": [
-        "pidfd",
-        "sys_pidfd_open"
-      ],
-      "prior": 0.0004
-    },
-    {
-      "canonical": "pidfd_send_signal",
-      "aliases": [
-        "sys_pidfd_send_signal"
-      ],
-      "prior": 0.0004
-    },
-    {
-      "canonical": "pidfd_getfd",
-      "aliases": [
-        "sys_pidfd_getfd"
-      ],
-      "prior": 0.0004
-    },
-    {
-      "canonical": "close_range",
-      "aliases": [
-        "sys_close_range"
-      ],
-      "prior": 0.0004
-    },
-    {
-      "canonical": "futex",
-      "aliases": [
-        "sys_futex"
-      ],
-      "prior": 0.0048
-    },
-    {
-      "canonical": "futex_waitv",
-      "aliases": [
-        "sys_futex_waitv"
-      ],
-      "prior": 0.0004
-    },
-    {
-      "canonical": "set_tid_address",
-      "aliases": [
-        "sys_set_tid_address"
-      ],
-      "prior": 0.0004
-    },
-    {
-      "canonical": "set_robust_list",
-      "aliases": [
-        "sys_set_robust_list"
-      ],
-      "prior": 0.0004
-    },
-    {
-      "canonical": "rseq",
-      "aliases": [
-        "sys_rseq"
-      ],
-      "prior": 0.0004
-    },
-    {
-      "canonical": "membarrier",
-      "aliases": [
-        "sys_membarrier"
-      ],
-      "prior": 0.0004
-    },
-    {
-      "canonical": "rt_sigaction",
-      "aliases": [
-        "sigaction",
-        "sys_rt_sigaction"
-      ],
-      "prior": 0.0024
-    },
-    {
-      "canonical": "rt_sigprocmask",
-      "aliases": [
-        "sigprocmask",
-        "sys_rt_sigprocmask"
-      ],
-      "prior": 0.0008
-    },
-    {
-      "canonical": "rt_sigreturn",
-      "aliases": [
-        "sigreturn",
-        "sys_rt_sigreturn"
-      ],
-      "prior": 0.0008
-    },
-    {
-      "canonical": "rt_sigsuspend",
-      "aliases": [
-        "sigsuspend",
-        "sys_rt_sigsuspend"
-      ],
-      "prior": 0.0004
-    },
-    {
-      "canonical": "rt_sigpending",
-      "aliases": [
-        "sigpending",
-        "sys_rt_sigpending"
-      ],
-      "prior": 0.0004
-    },
-    {
-      "canonical": "rt_sigtimedwait",
-      "aliases": [
-        "sys_rt_sigtimedwait"
-      ],
-      "prior": 0.0004
-    },
-    {
-      "canonical": "rt_sigqueueinfo",
-      "aliases": [
-        "sys_rt_sigqueueinfo"
-      ],
-      "prior": 0.0004
-    },
-    {
-      "canonical": "sigaltstack",
-      "aliases": [
-        "sys_sigaltstack"
-      ],
-      "prior": 0.0004
-    },
-    {
-      "canonical": "pause",
-      "aliases": [
-        "sys_pause"
-      ],
-      "prior": 0.0008
-    },
-    {
-      "canonical": "alarm",
-      "aliases": [
-        "sys_alarm"
-      ],
-      "prior": 0.0008
-    },
-    {
-      "canonical": "nanosleep",
-      "aliases": [
-        "sleep",
-        "sys_nanosleep"
-      ],
-      "prior": 0.0024
-    },
-    {
-      "canonical": "clock_nanosleep",
-      "aliases": [
-        "sys_clock_nanosleep"
-      ],
-      "prior": 0.0004
-    },
-    {
-      "canonical": "clock_gettime",
-      "aliases": [
-        "sys_clock_gettime"
-      ],
-      "prior": 0.0016
-    },
-    {
-      "canonical": "clock_settime",
-      "aliases": [
-        "sys_clock_settime"
-      ],
-      "prior": 0.0004
-    },
-    {
-      "canonical": "clock_getres",
-      "aliases": [
-        "sys_clock_getres"
-      ],
-      "prior": 0.0004
-    },
-    {
-      "canonical": "gettimeofday",
-      "aliases": [
-        "sys_gettimeofday"
-      ],
-      "prior": 0.0024
-    },
-    {
-      "canonical": "settimeofday",
-      "aliases": [
-        "sys_settimeofday"
-      ],
-      "prior": 0.0004
-    },
-    {
-      "canonical": "time",
-      "aliases": [
-        "sys_time"
-      ],
-      "prior": 0.0016
-    },
-    {
-      "canonical": "times",
-      "aliases": [
-        "sys_times"
-      ],
-      "prior": 0.0004
-    },
-    {
-      "canonical": "getitimer",
-      "aliases": [
-        "sys_getitimer"
-      ],
-      "prior": 0.0004
-    },
-    {
-      "canonical": "setitimer",
-      "aliases": [
-        "sys_setitimer"
-      ],
-      "prior": 0.0004
-    },
-    {
-      "canonical": "timer_create",
-      "aliases": [
-        "sys_timer_create"
-      ],
-      "prior": 0.0004
-    },
-    {
-      "canonical": "timer_settime",
-      "aliases": [
-        "sys_timer_settime"
-      ],
-      "prior": 0.0004
-    },
-    {
-      "canonical": "adjtimex",
-      "aliases": [
-        "sys_adjtimex"
-      ],
-      "prior": 0.0004
-    },
-    {
-      "canonical": "getrlimit",
-      "aliases": [
-        "sys_getrlimit"
-      ],
-      "prior": 0.0008
-    },
-    {
-      "canonical": "setrlimit",
-      "aliases": [
-        "sys_setrlimit"
-      ],
-      "prior": 0.0008
-    },
-    {
-      "canonical": "prlimit64",
-      "aliases": [
-        "prlimit",
-        "sys_prlimit64"
-      ],
-      "prior": 0.0004
-    },
-    {
-      "canonical": "getrusage",
-      "aliases": [
-        "sys_getrusage"
-      ],
-      "prior": 0.0008
-    },
-    {
-      "canonical": "sysinfo",
+      "canonical": "ARMv6",
       "aliases": [],
-      "prior": 0.0004
+      "prior": 0.0005
     },
     {
-      "canonical": "uname",
+      "canonical": "ARMv9",
       "aliases": [
-        "sys_uname"
+        "armv9-a"
       ],
-      "prior": 0.0016
+      "prior": 0.0005
     },
     {
-      "canonical": "sethostname",
+      "canonical": "ARM Cortex-M",
       "aliases": [
-        "sys_sethostname"
+        "cortex m",
+        "armv7-m",
+        "armv6-m",
+        "armv8-m"
       ],
-      "prior": 0.0004
+      "prior": 0.0005
     },
     {
-      "canonical": "setdomainname",
+      "canonical": "ARM Cortex-A",
       "aliases": [
-        "sys_setdomainname"
+        "cortex a"
       ],
-      "prior": 0.0004
+      "prior": 0.0005
     },
     {
-      "canonical": "getpriority",
+      "canonical": "Apple silicon",
       "aliases": [
-        "sys_getpriority"
+        "m1",
+        "apple m1"
       ],
-      "prior": 0.0004
+      "prior": 0.0005
     },
     {
-      "canonical": "setpriority",
+      "canonical": "DEC Alpha",
       "aliases": [
-        "sys_setpriority"
+        "alpha",
+        "alpha axp"
       ],
-      "prior": 0.0004
+      "prior": 0.0005
     },
     {
-      "canonical": "sched_yield",
+      "canonical": "VAX",
       "aliases": [
-        "sys_sched_yield"
+        "dec vax"
       ],
-      "prior": 0.0016
+      "prior": 0.0005
     },
     {
-      "canonical": "sched_setaffinity",
-      "aliases": [
-        "sys_sched_setaffinity"
-      ],
-      "prior": 0.0008
+      "canonical": "PDP-11",
+      "aliases": [],
+      "prior": 0.0005
     },
     {
-      "canonical": "sched_getaffinity",
-      "aliases": [
-        "sys_sched_getaffinity"
-      ],
-      "prior": 0.0004
+      "canonical": "PDP-8",
+      "aliases": [],
+      "prior": 0.0005
     },
     {
-      "canonical": "sched_setscheduler",
-      "aliases": [
-        "sys_sched_setscheduler"
-      ],
-      "prior": 0.0004
+      "canonical": "PDP-10",
+      "aliases": [],
+      "prior": 0.0005
     },
     {
-      "canonical": "sched_setattr",
-      "aliases": [
-        "sys_sched_setattr"
-      ],
-      "prior": 0.0004
+      "canonical": "PDP-1",
+      "aliases": [],
+      "prior": 0.0005
     },
     {
-      "canonical": "mlock",
+      "canonical": "PA-RISC",
       "aliases": [
-        "sys_mlock"
+        "hp pa-risc",
+        "hppa"
       ],
-      "prior": 0.0008
+      "prior": 0.0005
     },
     {
-      "canonical": "munlock",
+      "canonical": "IBM System/360",
       "aliases": [
-        "sys_munlock"
+        "system 360",
+        "s/360",
+        "ibm 360"
       ],
-      "prior": 0.0004
+      "prior": 0.0005
     },
     {
-      "canonical": "mlockall",
+      "canonical": "IBM System/370",
       "aliases": [
-        "sys_mlockall"
+        "system 370",
+        "s/370"
       ],
-      "prior": 0.0004
+      "prior": 0.0005
     },
     {
-      "canonical": "mlock2",
+      "canonical": "z/Architecture",
       "aliases": [
-        "sys_mlock2"
+        "s390x",
+        "s/390",
+        "ibm z",
+        "esa/390"
       ],
-      "prior": 0.0004
+      "prior": 0.0005
     },
     {
-      "canonical": "mbind",
+      "canonical": "Intel 4004",
       "aliases": [
-        "sys_mbind"
+        "4004"
       ],
-      "prior": 0.0004
+      "prior": 0.0005
     },
     {
-      "canonical": "set_mempolicy",
+      "canonical": "Intel 8008",
       "aliases": [
-        "sys_set_mempolicy"
+        "8008"
       ],
-      "prior": 0.0004
+      "prior": 0.0005
     },
     {
-      "canonical": "move_pages",
+      "canonical": "Intel 8080",
       "aliases": [
-        "sys_move_pages"
+        "8080"
       ],
-      "prior": 0.0004
+      "prior": 0.0005
     },
     {
-      "canonical": "migrate_pages",
+      "canonical": "Intel 8085",
       "aliases": [
-        "sys_migrate_pages"
+        "8085"
       ],
-      "prior": 0.0004
+      "prior": 0.0005
     },
     {
-      "canonical": "process_vm_readv",
+      "canonical": "Intel 8086",
       "aliases": [
-        "sys_process_vm_readv"
+        "8086",
+        "x86-16"
       ],
-      "prior": 0.0004
+      "prior": 0.0005
     },
     {
-      "canonical": "process_vm_writev",
+      "canonical": "Intel 8088",
       "aliases": [
-        "sys_process_vm_writev"
+        "8088"
       ],
-      "prior": 0.0004
+      "prior": 0.0005
     },
     {
-      "canonical": "process_madvise",
+      "canonical": "Intel 80286",
       "aliases": [
-        "sys_process_madvise"
+        "286",
+        "80286",
+        "i286"
       ],
-      "prior": 0.0004
+      "prior": 0.0005
     },
     {
-      "canonical": "kcmp",
+      "canonical": "Intel 80386",
       "aliases": [
-        "sys_kcmp"
+        "386",
+        "80386"
       ],
-      "prior": 0.0004
+      "prior": 0.0005
     },
     {
-      "canonical": "getrandom",
+      "canonical": "Intel 80486",
       "aliases": [
-        "sys_getrandom"
+        "486",
+        "80486",
+        "i486"
       ],
-      "prior": 0.0016
+      "prior": 0.0005
     },
     {
-      "canonical": "shmget",
+      "canonical": "Pentium",
       "aliases": [
-        "sys_shmget"
+        "p5",
+        "i586"
       ],
-      "prior": 0.0016
+      "prior": 0.0005
     },
     {
-      "canonical": "shmat",
+      "canonical": "Intel 8051",
       "aliases": [
-        "sys_shmat"
+        "8051",
+        "mcs-51"
       ],
-      "prior": 0.0008
+      "prior": 0.0005
     },
     {
-      "canonical": "shmdt",
+      "canonical": "Intel 8048",
       "aliases": [
-        "sys_shmdt"
+        "8048",
+        "mcs-48"
       ],
-      "prior": 0.0004
+      "prior": 0.0005
     },
     {
-      "canonical": "shmctl",
+      "canonical": "Intel i860",
       "aliases": [
-        "sys_shmctl"
+        "i860"
       ],
-      "prior": 0.0004
+      "prior": 0.0005
     },
     {
-      "canonical": "semget",
+      "canonical": "Intel i960",
       "aliases": [
-        "sys_semget"
+        "i960"
       ],
-      "prior": 0.0008
+      "prior": 0.0005
     },
     {
-      "canonical": "semop",
+      "canonical": "Intel iAPX 432",
       "aliases": [
-        "sys_semop"
+        "iapx 432"
       ],
-      "prior": 0.0008
+      "prior": 0.0005
     },
     {
-      "canonical": "semctl",
+      "canonical": "Motorola 6800",
       "aliases": [
-        "sys_semctl"
+        "6800"
       ],
-      "prior": 0.0004
+      "prior": 0.0005
     },
     {
-      "canonical": "msgget",
+      "canonical": "Motorola 6809",
       "aliases": [
-        "sys_msgget"
+        "6809"
       ],
-      "prior": 0.0008
+      "prior": 0.0005
     },
     {
-      "canonical": "msgsnd",
+      "canonical": "Motorola 68HC11",
       "aliases": [
-        "sys_msgsnd"
+        "68hc11",
+        "hc11"
       ],
-      "prior": 0.0004
+      "prior": 0.0005
     },
     {
-      "canonical": "msgrcv",
+      "canonical": "Motorola 88000",
       "aliases": [
-        "sys_msgrcv"
+        "m88k",
+        "88000",
+        "88k"
       ],
-      "prior": 0.0004
+      "prior": 0.0005
     },
     {
-      "canonical": "msgctl",
+      "canonical": "Motorola 56000",
       "aliases": [
-        "sys_msgctl"
+        "dsp56k",
+        "56000"
       ],
-      "prior": 0.0004
+      "prior": 0.0005
     },
     {
-      "canonical": "mq_open",
-      "aliases": [
-        "sys_mq_open"
-      ],
-      "prior": 0.0004
+      "canonical": "ColdFire",
+      "aliases": [],
+      "prior": 0.0005
     },
     {
-      "canonical": "reboot",
+      "canonical": "WDC 65C816",
       "aliases": [
-        "sys_reboot"
+        "65816",
+        "65c816"
       ],
-      "prior": 0.0016
+      "prior": 0.0005
     },
     {
-      "canonical": "kexec_load",
+      "canonical": "WDC 65C02",
       "aliases": [
-        "kexec",
-        "sys_kexec_load"
+        "65c02"
       ],
-      "prior": 0.0004
+      "prior": 0.0005
     },
     {
-      "canonical": "init_module",
+      "canonical": "Zilog Z8000",
       "aliases": [
-        "sys_init_module"
+        "z8000"
       ],
-      "prior": 0.0008
+      "prior": 0.0005
     },
     {
-      "canonical": "finit_module",
+      "canonical": "Zilog eZ80",
       "aliases": [
-        "sys_finit_module"
+        "ez80"
       ],
-      "prior": 0.0004
+      "prior": 0.0005
     },
     {
-      "canonical": "delete_module",
+      "canonical": "Zilog Z8",
       "aliases": [
-        "sys_delete_module"
+        "z8"
       ],
-      "prior": 0.0004
+      "prior": 0.0005
     },
     {
-      "canonical": "swapon",
+      "canonical": "Sharp SM83",
       "aliases": [
-        "sys_swapon"
+        "sm83",
+        "lr35902"
       ],
-      "prior": 0.0004
+      "prior": 0.0005
     },
     {
-      "canonical": "swapoff",
+      "canonical": "SuperH",
       "aliases": [
-        "sys_swapoff"
+        "sh-4",
+        "hitachi superh",
+        "sh-2"
       ],
-      "prior": 0.0004
+      "prior": 0.0005
     },
     {
-      "canonical": "acct",
+      "canonical": "Hitachi H8",
       "aliases": [
-        "sys_acct"
+        "h8"
       ],
-      "prior": 0.0004
+      "prior": 0.0005
     },
     {
-      "canonical": "quotactl",
+      "canonical": "V850",
       "aliases": [
-        "sys_quotactl"
+        "rh850"
       ],
-      "prior": 0.0004
+      "prior": 0.0005
     },
     {
-      "canonical": "personality",
+      "canonical": "RX",
       "aliases": [
-        "sys_personality"
+        "renesas rx"
       ],
-      "prior": 0.0008
+      "prior": 0.0005
     },
     {
-      "canonical": "vhangup",
-      "aliases": [
-        "sys_vhangup"
-      ],
-      "prior": 0.0004
+      "canonical": "RL78",
+      "aliases": [],
+      "prior": 0.0005
     },
     {
-      "canonical": "iopl",
-      "aliases": [
-        "sys_iopl"
-      ],
-      "prior": 0.0004
+      "canonical": "M32R",
+      "aliases": [],
+      "prior": 0.0005
     },
     {
-      "canonical": "ioperm",
+      "canonical": "PIC",
       "aliases": [
-        "sys_ioperm"
+        "pic16",
+        "microchip pic",
+        "pic18"
       ],
-      "prior": 0.0004
+      "prior": 0.0005
     },
     {
-      "canonical": "modify_ldt",
-      "aliases": [
-        "sys_modify_ldt"
-      ],
-      "prior": 0.0004
+      "canonical": "PIC32",
+      "aliases": [],
+      "prior": 0.0005
     },
     {
-      "canonical": "name_to_handle_at",
-      "aliases": [
-        "sys_name_to_handle_at"
-      ],
-      "prior": 0.0004
+      "canonical": "dsPIC",
+      "aliases": [],
+      "prior": 0.0005
     },
     {
-      "canonical": "open_by_handle_at",
-      "aliases": [
-        "sys_open_by_handle_at"
-      ],
-      "prior": 0.0004
+      "canonical": "AVR32",
+      "aliases": [],
+      "prior": 0.0005
     },
     {
-      "canonical": "add_key",
+      "canonical": "MSP430",
       "aliases": [
-        "sys_add_key"
+        "ti msp430"
       ],
-      "prior": 0.0004
+      "prior": 0.0005
     },
     {
-      "canonical": "keyctl",
+      "canonical": "TMS320",
       "aliases": [
-        "sys_keyctl"
+        "c6000"
       ],
-      "prior": 0.0004
+      "prior": 0.0005
     },
     {
-      "canonical": "ioprio_set",
+      "canonical": "TMS9900",
       "aliases": [
-        "sys_ioprio_set"
+        "ti 9900"
       ],
-      "prior": 0.0004
+      "prior": 0.0005
     },
     {
-      "canonical": "landlock_create_ruleset",
-      "aliases": [
-        "landlock",
-        "sys_landlock_create_ruleset"
-      ],
-      "prior": 0.0004
+      "canonical": "STM8",
+      "aliases": [],
+      "prior": 0.0005
     },
     {
-      "canonical": "landlock_restrict_self",
+      "canonical": "RCA 1802",
       "aliases": [
-        "sys_landlock_restrict_self"
+        "1802",
+        "cosmac"
       ],
-      "prior": 0.0004
+      "prior": 0.0005
     },
     {
-      "canonical": "pkey_alloc",
+      "canonical": "Fairchild F8",
       "aliases": [
-        "sys_pkey_alloc"
+        "f8"
       ],
-      "prior": 0.0004
+      "prior": 0.0005
     },
     {
-      "canonical": "pkey_mprotect",
+      "canonical": "Signetics 2650",
       "aliases": [
-        "sys_pkey_mprotect"
+        "2650"
       ],
-      "prior": 0.0004
+      "prior": 0.0005
     },
     {
-      "canonical": "mseal",
+      "canonical": "NS32000",
       "aliases": [
-        "sys_mseal"
+        "ns32k",
+        "national semiconductor ns32000"
       ],
-      "prior": 0.0004
+      "prior": 0.0005
     },
     {
-      "canonical": "cachestat",
+      "canonical": "Data General Nova",
       "aliases": [
-        "sys_cachestat"
+        "nova"
       ],
-      "prior": 0.0004
+      "prior": 0.0005
     },
     {
-      "canonical": "restart_syscall",
+      "canonical": "Transputer",
       "aliases": [
-        "sys_restart_syscall"
+        "inmos transputer"
       ],
-      "prior": 0.0004
+      "prior": 0.0005
     },
     {
-      "canonical": "remap_file_pages",
+      "canonical": "CRISP",
       "aliases": [
-        "sys_remap_file_pages"
+        "hobbit",
+        "at&t hobbit"
       ],
-      "prior": 0.0004
+      "prior": 0.0005
     },
     {
-      "canonical": "readahead",
+      "canonical": "Clipper",
       "aliases": [
-        "sys_readahead"
+        "fairchild clipper"
       ],
-      "prior": 0.0004
+      "prior": 0.0005
+    },
+    {
+      "canonical": "AMD Am29000",
+      "aliases": [
+        "29k",
+        "am29000"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "IBM 801",
+      "aliases": [
+        "801"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Berkeley RISC",
+      "aliases": [
+        "risc-i",
+        "risc ii"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Cell",
+      "aliases": [
+        "cell be",
+        "cell broadband engine"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Emotion Engine",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Hexagon",
+      "aliases": [
+        "qualcomm hexagon"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Blackfin",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "SHARC",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "TriMedia",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Xtensa",
+      "aliases": [
+        "tensilica xtensa",
+        "esp32"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "ARC",
+      "aliases": [
+        "argonaut risc core",
+        "synopsys arc"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "MicroBlaze",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Nios II",
+      "aliases": [
+        "nios",
+        "nios 2"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "PicoBlaze",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "LatticeMico32",
+      "aliases": [
+        "lm32"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "OpenRISC",
+      "aliases": [
+        "or1k"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "LoongArch",
+      "aliases": [
+        "loongson"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "C-SKY",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "NDS32",
+      "aliases": [
+        "andes"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Elbrus",
+      "aliases": [
+        "elbrus 2000",
+        "e2k"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Sunway",
+      "aliases": [
+        "sw26010",
+        "shenwei",
+        "sw64"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "ETRAX CRIS",
+      "aliases": [
+        "cris"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "TriCore",
+      "aliases": [
+        "infineon tricore"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Epiphany",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "TILE-Gx",
+      "aliases": [
+        "tilera",
+        "tile64"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Propeller",
+      "aliases": [
+        "parallax propeller"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "XCore",
+      "aliases": [
+        "xmos"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Transmeta Crusoe",
+      "aliases": [
+        "crusoe",
+        "transmeta"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Mill",
+      "aliases": [
+        "mill architecture",
+        "mill cpu"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "MMIX",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "MIX",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "DLX",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "LC-3",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "LEGv8",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Y86",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "SIC/XE",
+      "aliases": [
+        "sic"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "CHIP-8",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Little Man Computer",
+      "aliases": [
+        "LMC"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Subleq",
+      "aliases": [
+        "oisc",
+        "one instruction set computer"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "eBPF",
+      "aliases": [
+        "bpf"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "WebAssembly",
+      "aliases": [
+        "wasm"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "JVM bytecode",
+      "aliases": [
+        "java bytecode",
+        "jvm"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "CIL",
+      "aliases": [
+        "msil",
+        "common intermediate language"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Jazelle",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "LLVM IR",
+      "aliases": [
+        "llvm"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "PTX",
+      "aliases": [
+        "nvidia ptx"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "CDC 6600",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Cray-1",
+      "aliases": [
+        "cray"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Burroughs B5000",
+      "aliases": [
+        "b5000",
+        "burroughs large systems"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "UNIVAC 1100",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Lisp machine",
+      "aliases": [
+        "symbolics"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "VLIW",
+      "aliases": [
+        "very long instruction word"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "MISC",
+      "aliases": [
+        "minimal instruction set computer"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Harvard architecture",
+      "aliases": [
+        "harvard",
+        "modified harvard"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Von Neumann architecture",
+      "aliases": [
+        "von neumann",
+        "princeton architecture"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Stack machine",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Dataflow architecture",
+      "aliases": [
+        "dataflow"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "SSE",
+      "aliases": [
+        "streaming simd extensions"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "SSE2",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "SSE3",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "SSSE3",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "SSE4",
+      "aliases": [
+        "sse4.1",
+        "sse4.2"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "AVX",
+      "aliases": [
+        "advanced vector extensions"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "AVX2",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "AVX-512",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "AVX10",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "APX",
+      "aliases": [
+        "advanced performance extensions",
+        "intel apx"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "AMX",
+      "aliases": [
+        "advanced matrix extensions"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "MMX",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "3DNow!",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "AES-NI",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "FMA",
+      "aliases": [
+        "fma3",
+        "fma4"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "BMI",
+      "aliases": [
+        "bmi1",
+        "bmi2"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "x87",
+      "aliases": [
+        "8087"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "SGX",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "NEON",
+      "aliases": [
+        "advanced simd",
+        "arm neon"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "SVE",
+      "aliases": [
+        "scalable vector extension",
+        "sve2"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "SME",
+      "aliases": [
+        "scalable matrix extension"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Helium",
+      "aliases": [
+        "mve"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "AltiVec",
+      "aliases": [
+        "vmx"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "VIS",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "RVV",
+      "aliases": [
+        "risc-v vector extension"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Zen",
+      "aliases": [
+        "amd zen",
+        "zen 2",
+        "zen 3",
+        "zen 4",
+        "zen 5"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Skylake",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Haswell",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Sandy Bridge",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Ivy Bridge",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Broadwell",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Kaby Lake",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Coffee Lake",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Ice Lake",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Tiger Lake",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Alder Lake",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Raptor Lake",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Meteor Lake",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Arrow Lake",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Lunar Lake",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Panther Lake",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Nehalem",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Westmere",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "NetBurst",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Intel Core",
+      "aliases": [
+        "core",
+        "core 2"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "P6",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Atom",
+      "aliases": [
+        "intel atom"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Silvermont",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Bulldozer",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Jaguar",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Bobcat",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "K8",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "K7",
+      "aliases": [
+        "athlon"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "K10",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "K6",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "K5",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "big.LITTLE",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Neoverse",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Larrabee",
+      "aliases": [
+        "xeon phi"
+      ],
+      "prior": 0.0005
     }
   ],
-  "pearl": "personality",
+  "pearl": "Itanium",
   "sources": [
-    "man 2 syscalls",
-    "Linux syscall tables"
+    "Wikipedia: Comparison of instruction set architectures",
+    "Wikipedia: List of instruction sets"
   ],
-  "funFact": "personality(2) lets a process ask Linux to pretend to be a different Unix, a relic of running binaries from other systems."
+  "funFact": "The first ARM chip was designed at Acorn and first ran in April 1985."
 }

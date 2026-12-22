@@ -13,14 +13,15 @@ import {
 } from "@/src/contracts/api";
 import { ANSWER_TIME_MS, BETWEEN_PROMPTS_MS, PROMPTS_PER_DAY, type Zone } from "@/src/config/game";
 import { zoneForDepth } from "@/src/engine/rarity";
-import { sfx } from "@/src/theme/audio/sfx";
+import { sfx } from "@/src/audio/sfx";
 import { apiFetch, postJson, StartWithTextSchema } from "./lib/api";
 import { isEditableTarget } from "./lib/hooks";
 import type { Flash, StageMessage, StagePhase, StageProps } from "./PlayStage";
 
 export type DiveMode = { kind: "today" } | { kind: "practice"; data: PracticeResponse };
 
-const FLASH_MS = 2_800;
+/** The score stays up for the whole fall. */
+const FLASH_MS = BETWEEN_PROMPTS_MS;
 const BANNER_MS = 2_600;
 const SUGGEST_DEBOUNCE_MS = 250;
 
@@ -52,9 +53,9 @@ export function useDiveGame(mode: DiveMode) {
   const [shakeKey, setShakeKey] = useState(0);
   const [flash, setFlash] = useState<Flash | null>(null);
   const [zoneBanner, setZoneBanner] = useState<{ key: number; zone: Zone } | null>(null);
-  const [scatterKey, setScatterKey] = useState(0);
   const [practiceLog, setPracticeLog] = useState<PracticeEntry[]>([]);
-  const [errorAction, setErrorAction] = useState<StageProps["errorAction"]>(undefined);
+  /** What "Try again" does on the error card: reload the day, or start this question. */
+  const [retry, setRetry] = useState<"load" | number>("load");
 
   const busyRef = useRef(false);
   const expiredWhileBusy = useRef(false);
@@ -89,8 +90,8 @@ export function useDiveGame(mode: DiveMode) {
     if (practice) return;
     const r = await apiFetch("/api/today", TodayResponseSchema);
     if (!r.ok) {
-      setMessage({ kind: "error", text: r.status === 503 ? r.error : "Sonar is down. Try again." });
-      setErrorAction({ label: "Try again", onClick: () => void load() });
+      setMessage({ kind: "error", text: r.status === 503 ? r.error : "Lost the connection. Try again." });
+      setRetry("load");
       setPhase("error");
       return;
     }
@@ -129,6 +130,7 @@ export function useDiveGame(mode: DiveMode) {
   const startSlot = useCallback(
     async (n: number) => {
       setPhase("starting");
+      setPromptText("");
       setSlot(n);
       setInputRaw("");
       setSuggestion(null);
@@ -145,8 +147,8 @@ export function useDiveGame(mode: DiveMode) {
       const r = await postJson("/api/start", StartWithTextSchema, { slot: n });
       if (!r.ok) {
         if (r.status === 409) return void load();
-        setMessage({ kind: "error", text: r.status === 0 ? r.error : "Couldn't start the clock. Sonar hiccup." });
-        setErrorAction({ label: "Try again", onClick: () => void startSlot(n) });
+        setMessage({ kind: "error", text: r.status === 0 ? r.error : "Couldn't start the clock." });
+        setRetry(n);
         setPhase("error");
         return;
       }
@@ -198,7 +200,7 @@ export function useDiveGame(mode: DiveMode) {
       keySeq.current += 1;
       const k = keySeq.current;
       setDepthM(newDepth);
-      setFlash({ key: k, addedM: added, kind, corrected });
+      setFlash({ key: k, addedM: added, kind, tier: kind === "pearl" ? "pearl" : answer.tier, corrected });
       later(() => setFlash((f) => (f?.key === k ? null : f)), FLASH_MS);
       setInputRaw("");
       setSuggestion(null);
@@ -211,7 +213,6 @@ export function useDiveGame(mode: DiveMode) {
         sfx.play("sink", { depthM: newDepth, depthAddedM: added });
         if (kind === "pearl") sfx.play("pearl", { depthM: newDepth });
         else sfx.play("tier", { depthM: newDepth, tier: answer.tier === "surfaced" ? undefined : answer.tier });
-        setScatterKey((s) => s + 1);
       } else {
         sfx.play("surface", { depthM: newDepth });
       }
@@ -273,7 +274,7 @@ export function useDiveGame(mode: DiveMode) {
       setBusy(false);
       if (!r.ok) {
         if (r.status === 409) return void load();
-        setMessage({ kind: "error", text: "Couldn't surface. Sonar is down. Try again." });
+        setMessage({ kind: "error", text: "Couldn't surface. Lost the connection. Try again." });
         return;
       }
       afterLock(r.data.answer, r.data.depthM, r.data.nextSlot, timeout ? "timeout" : "surfaced");
@@ -288,7 +289,7 @@ export function useDiveGame(mode: DiveMode) {
       if (cooldownUntil > Date.now()) return;
       const text = input.trim();
       if (!text) {
-        setMessage({ kind: "info", text: "Type an answer first. Or surface." });
+        setMessage({ kind: "info", text: "Type an answer first, or skip." });
         return;
       }
       const s = slotRef.current;
@@ -306,7 +307,7 @@ export function useDiveGame(mode: DiveMode) {
 
       let locked = false;
       if (!r.ok) {
-        setMessage({ kind: "error", text: r.status === 429 ? r.error : r.status === 0 ? r.error : "Sonar is down. Try again." });
+        setMessage({ kind: "error", text: r.status === 429 ? r.error : r.status === 0 ? r.error : "Lost the connection. Try again." });
         if (r.retryAfterMs) setCooldownUntil(Date.now() + r.retryAfterMs);
       } else {
         const d = r.data;
@@ -343,7 +344,7 @@ export function useDiveGame(mode: DiveMode) {
             setCooldownUntil(Date.now() + d.retryAfterMs);
             break;
           case "unavailable":
-            setMessage({ kind: "error", text: "Sonar is down. Try again." });
+            setMessage({ kind: "error", text: "Lost the connection. Try again." });
             break;
         }
       }
@@ -439,8 +440,8 @@ export function useDiveGame(mode: DiveMode) {
     deadline,
     onWarnSecond: () => sfx.play("tick", { depthM: depthRef.current }),
     onExpire: () => void surface(true),
-    errorAction,
+    errorAction: { label: "Try again", onClick: () => void (retry === "load" ? load() : startSlot(retry)) },
   };
 
-  return { stage, today, date, number, depthM, scatterKey, practiceLog };
+  return { stage, today, date, number, depthM, practiceLog };
 }

@@ -1,26 +1,22 @@
 "use client";
 
 import Link from "next/link";
-import { NavHeader } from "./Header";
-import { HowToPlaySteps } from "./HowToPlay";
+import { Header } from "./Header";
+import { HowToPlay } from "./HowToPlay";
 import { Scene } from "./Scene";
 
 export function HowToPlayPage() {
   return (
-    <Scene depthM={600}>
-      <NavHeader sub="how to play" />
-      <main className="mx-auto w-full max-w-[640px] px-4 pt-12 pb-16 sm:px-8">
-        <h1 className="font-display text-4xl font-bold text-ink">How to dive</h1>
-        <p className="mt-2 mb-10 text-lg text-ink-dim">Say what nobody else said. That&apos;s the whole game.</p>
-        <div className="rounded-3xl border border-ink-dim/15 bg-[#06131d]/70 p-6 sm:p-8">
-          <HowToPlaySteps />
+    <Scene depth={500} hideBug>
+      <Header />
+      <main className="mx-auto w-full max-w-[720px] px-3 pb-12">
+        <div className="plate p-6 sm:p-8">
+          <h1 className="mb-5 text-[42px]">How to play</h1>
+          <HowToPlay />
+          <Link href="/" className="btn btn-go mt-6">
+            Play today
+          </Link>
         </div>
-        <Link
-          href="/"
-          className="mt-10 inline-block rounded-xl bg-cyan px-7 py-3 font-display text-lg font-semibold text-[#03201d] transition hover:brightness-110"
-        >
-          Go dive
-        </Link>
       </main>
     </Scene>
   );

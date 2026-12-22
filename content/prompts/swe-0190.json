@@ -1,0 +1,1382 @@
+{
+  "id": "swe-0190",
+  "text": "Name a consensus or distributed coordination algorithm",
+  "category": "algorithms",
+  "difficulty": "hard",
+  "answerKind": "algorithm",
+  "validationRules": "A named algorithm or protocol for consensus, leader election, mutual exclusion, atomic commit, membership, replication, logical time or global snapshots across several nodes. Blockchain consensus mechanisms count. A system best known for its coordination service (ZooKeeper, etcd) is also accepted.",
+  "forbidden": [
+    "consensus",
+    "algorithm",
+    "distributed",
+    "coordination",
+    "blockchain",
+    "distributed system"
+  ],
+  "seedAnswers": [
+    {
+      "canonical": "Raft",
+      "aliases": [
+        "raft consensus",
+        "raft algorithm",
+        "raft protocol"
+      ],
+      "prior": 0.27
+    },
+    {
+      "canonical": "Paxos",
+      "aliases": [
+        "basic paxos",
+        "single-decree paxos",
+        "paxos algorithm",
+        "synod",
+        "the part-time parliament",
+        "paxos protocol"
+      ],
+      "prior": 0.22
+    },
+    {
+      "canonical": "Two-phase commit",
+      "aliases": [
+        "2PC",
+        "2 phase commit",
+        "two phase commit protocol",
+        "XA"
+      ],
+      "prior": 0.07
+    },
+    {
+      "canonical": "Proof of work",
+      "aliases": [
+        "PoW",
+        "nakamoto consensus",
+        "nakamoto",
+        "bitcoin"
+      ],
+      "prior": 0.05
+    },
+    {
+      "canonical": "Proof of stake",
+      "aliases": [
+        "PoS"
+      ],
+      "prior": 0.035
+    },
+    {
+      "canonical": "Zab",
+      "aliases": [
+        "zookeeper atomic broadcast",
+        "zookeeper",
+        "zab protocol"
+      ],
+      "prior": 0.03
+    },
+    {
+      "canonical": "Gossip protocol",
+      "aliases": [
+        "gossip",
+        "epidemic protocol",
+        "anti-entropy",
+        "epidemic broadcast",
+        "rumor mongering",
+        "gossip algorithm"
+      ],
+      "prior": 0.02
+    },
+    {
+      "canonical": "PBFT",
+      "aliases": [
+        "practical byzantine fault tolerance",
+        "byzantine fault tolerance",
+        "BFT",
+        "byzantine",
+        "practical byzantine"
+      ],
+      "prior": 0.03
+    },
+    {
+      "canonical": "Bully algorithm",
+      "aliases": [
+        "bully",
+        "bully election"
+      ],
+      "prior": 0.012
+    },
+    {
+      "canonical": "Three-phase commit",
+      "aliases": [
+        "3PC",
+        "3 phase commit",
+        "three phase commit protocol"
+      ],
+      "prior": 0.012
+    },
+    {
+      "canonical": "Leader election",
+      "aliases": [
+        "leader follower election"
+      ],
+      "prior": 0.012
+    },
+    {
+      "canonical": "Multi-Paxos",
+      "aliases": [],
+      "prior": 0.006
+    },
+    {
+      "canonical": "Vector clocks",
+      "aliases": [
+        "vector clock",
+        "version vector",
+        "version vectors",
+        "dotted version vectors"
+      ],
+      "prior": 0.008
+    },
+    {
+      "canonical": "Lamport timestamps",
+      "aliases": [
+        "lamport clock",
+        "lamport clocks",
+        "logical clock",
+        "logical clocks",
+        "lamport timestamp"
+      ],
+      "prior": 0.008
+    },
+    {
+      "canonical": "Viewstamped Replication",
+      "aliases": [
+        "VR",
+        "VSR",
+        "viewstamped replication revisited"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Fast Paxos",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Generalized Paxos",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "EPaxos",
+      "aliases": [
+        "egalitarian paxos"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Flexible Paxos",
+      "aliases": [
+        "fpaxos"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Cheap Paxos",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Mencius",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Byzantine Paxos",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Disk Paxos",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Vertical Paxos",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Stoppable Paxos",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Ring Paxos",
+      "aliases": [
+        "multi-ring paxos"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "NOPaxos",
+      "aliases": [
+        "network-ordered paxos"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Speculative Paxos",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "SPaxos",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "WPaxos",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "PigPaxos",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Compartmentalized Paxos",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "CASPaxos",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Matchmaker Paxos",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Caesar",
+      "aliases": [
+        "caesar consensus"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Atlas",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Tempo",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Accord",
+      "aliases": [
+        "accord protocol",
+        "cassandra accord"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Fast Raft",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Multi-Raft",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "ParallelRaft",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "KRaft",
+      "aliases": [
+        "kafka raft",
+        "kafka kraft"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Chandra-Toueg",
+      "aliases": [
+        "chandra toueg algorithm",
+        "chandra-toueg consensus",
+        "failure detector"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Ben-Or",
+      "aliases": [
+        "ben or algorithm",
+        "ben-or's algorithm"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Rabin's consensus",
+      "aliases": [
+        "rabin consensus",
+        "randomized consensus"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Bracha broadcast",
+      "aliases": [
+        "bracha",
+        "reliable broadcast",
+        "bracha's algorithm",
+        "byzantine reliable broadcast"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Dolev-Strong",
+      "aliases": [
+        "dolev strong protocol"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Phase king",
+      "aliases": [
+        "phase king algorithm",
+        "king algorithm",
+        "phase queen"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "FloodSet",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Oral messages algorithm",
+      "aliases": [
+        "OM(m)",
+        "lamport shostak pease",
+        "byzantine generals",
+        "byzantine generals algorithm",
+        "byzantine agreement"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "DLS",
+      "aliases": [
+        "dwork lynch stockmeyer"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "HotStuff",
+      "aliases": [
+        "libra BFT",
+        "DiemBFT"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "HotStuff-2",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Jolteon",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Tendermint",
+      "aliases": [
+        "cometbft",
+        "ignite tendermint"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Casper",
+      "aliases": [
+        "casper FFG",
+        "friendly finality gadget",
+        "gasper",
+        "casper CBC"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "LMD GHOST",
+      "aliases": [
+        "GHOST",
+        "greedy heaviest observed subtree"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "GRANDPA",
+      "aliases": [
+        "polkadot grandpa"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "BABE",
+      "aliases": [
+        "blind assignment for blockchain extension"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Aura",
+      "aliases": [
+        "authority round"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Clique",
+      "aliases": [
+        "clique poa"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "IBFT",
+      "aliases": [
+        "istanbul BFT",
+        "istanbul byzantine fault tolerance",
+        "QBFT"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Ouroboros",
+      "aliases": [
+        "ouroboros praos",
+        "cardano ouroboros"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Algorand",
+      "aliases": [
+        "algorand BA",
+        "BA star",
+        "pure proof of stake"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Avalanche",
+      "aliases": [
+        "avalanche consensus",
+        "snowball",
+        "snowflake",
+        "snowman",
+        "slush"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Stellar Consensus Protocol",
+      "aliases": [
+        "SCP",
+        "stellar",
+        "federated byzantine agreement",
+        "FBA"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Ripple Protocol Consensus Algorithm",
+      "aliases": [
+        "RPCA",
+        "ripple",
+        "XRP ledger consensus"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Hashgraph",
+      "aliases": [
+        "hedera hashgraph",
+        "hedera",
+        "swirlds"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Honey Badger BFT",
+      "aliases": [
+        "honeybadger"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Dumbo",
+      "aliases": [
+        "dumbo BFT"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Zyzzyva",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Aardvark",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Q/U",
+      "aliases": [
+        "query update"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "HQ",
+      "aliases": [
+        "HQ replication"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "SBFT",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "MinBFT",
+      "aliases": [
+        "minzyzzyva"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "BFT-SMaRt",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Upright",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Red Belly",
+      "aliases": [
+        "red belly blockchain",
+        "DBFT",
+        "democratic BFT"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Delegated BFT",
+      "aliases": [
+        "dBFT neo",
+        "delegated byzantine fault tolerance",
+        "neo dbft"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Streamlet",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Sync HotStuff",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Narwhal",
+      "aliases": [
+        "narwhal and tusk",
+        "tusk"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Bullshark",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Shoal",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Mysticeti",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "DAG-Rider",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Tower BFT",
+      "aliases": [
+        "solana tower bft",
+        "tower"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Alpenglow",
+      "aliases": [
+        "solana alpenglow"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Proof of history",
+      "aliases": [
+        "PoH",
+        "solana"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Delegated proof of stake",
+      "aliases": [
+        "DPoS",
+        "liquid proof of stake"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Nominated proof of stake",
+      "aliases": [
+        "NPoS"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Proof of authority",
+      "aliases": [
+        "PoA"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Proof of elapsed time",
+      "aliases": [
+        "PoET"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Proof of space",
+      "aliases": [
+        "proof of capacity",
+        "PoC",
+        "proof of space and time",
+        "proof of spacetime",
+        "chia"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Proof of burn",
+      "aliases": [
+        "PoB"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Proof of activity",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Proof of importance",
+      "aliases": [
+        "nem"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Proof of coverage",
+      "aliases": [
+        "helium"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Bitcoin-NG",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Tangle",
+      "aliases": [
+        "IOTA tangle",
+        "iota"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Dfinity",
+      "aliases": [
+        "internet computer consensus",
+        "ICC",
+        "threshold relay"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Ring election algorithm",
+      "aliases": [
+        "ring algorithm",
+        "ring election",
+        "ring leader election",
+        "token ring election"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Chang-Roberts",
+      "aliases": [
+        "chang and roberts",
+        "chang roberts algorithm"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Hirschberg-Sinclair",
+      "aliases": [
+        "HS algorithm",
+        "hirschberg sinclair algorithm"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "LCR",
+      "aliases": [
+        "le lann chang roberts",
+        "lelann"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Peterson leader election",
+      "aliases": [
+        "dolev klawe rodeh",
+        "peterson's leader election"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Echo algorithm",
+      "aliases": [
+        "probe echo"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "GHS",
+      "aliases": [
+        "gallager humblet spira",
+        "GHS algorithm"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Itai-Rodeh",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Ricart-Agrawala",
+      "aliases": [
+        "ricart agrawala algorithm",
+        "ricart and agrawala"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Suzuki-Kasami",
+      "aliases": [
+        "suzuki kasami algorithm"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Maekawa's algorithm",
+      "aliases": [
+        "maekawa"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Raymond's algorithm",
+      "aliases": [
+        "raymond",
+        "raymond's tree algorithm"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Naimi-Trehel",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Lamport's distributed mutual exclusion",
+      "aliases": [
+        "lamport's distributed mutual exclusion algorithm",
+        "lamport mutual exclusion",
+        "lamport's algorithm"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Lamport's bakery algorithm",
+      "aliases": [
+        "bakery algorithm",
+        "bakery"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Token ring",
+      "aliases": [
+        "token passing",
+        "token-based mutual exclusion",
+        "token ring mutual exclusion"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Agrawala-El Abbadi",
+      "aliases": [
+        "agrawal-el abbadi",
+        "tree quorum"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Chandy-Lamport",
+      "aliases": [
+        "chandy lamport snapshot",
+        "distributed snapshot",
+        "global snapshot",
+        "snapshot algorithm",
+        "chandy-lamport algorithm"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Lai-Yang",
+      "aliases": [
+        "lai yang algorithm"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Mattern's algorithm",
+      "aliases": [
+        "mattern"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Dijkstra-Scholten",
+      "aliases": [
+        "dijkstra scholten algorithm",
+        "termination detection"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Safra's algorithm",
+      "aliases": [
+        "safra"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Huang's algorithm",
+      "aliases": [
+        "huang"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Chandy-Misra-Haas",
+      "aliases": [
+        "chandy misra haas algorithm",
+        "edge chasing",
+        "distributed deadlock detection"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Chandy-Misra",
+      "aliases": [
+        "drinking philosophers",
+        "dining philosophers"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Hybrid logical clocks",
+      "aliases": [
+        "HLC",
+        "hybrid logical clock"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "TrueTime",
+      "aliases": [
+        "google truetime",
+        "spanner"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Interval tree clocks",
+      "aliases": [
+        "ITC"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Matrix clocks",
+      "aliases": [
+        "matrix clock"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Berkeley algorithm",
+      "aliases": [
+        "berkeley clock synchronization"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Cristian's algorithm",
+      "aliases": [
+        "cristian"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "NTP",
+      "aliases": [
+        "network time protocol",
+        "marzullo's algorithm",
+        "marzullo",
+        "PTP"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "SWIM",
+      "aliases": [
+        "scalable weakly consistent infection-style process group membership",
+        "lifeguard",
+        "serf"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Phi accrual failure detector",
+      "aliases": [
+        "phi accrual",
+        "accrual failure detector"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Heartbeat",
+      "aliases": [
+        "heartbeating",
+        "heartbeats"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "HyParView",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Plumtree",
+      "aliases": [
+        "epidemic broadcast trees"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Cyclon",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Scuttlebutt",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Rapid",
+      "aliases": [
+        "rapid membership"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Totem",
+      "aliases": [
+        "totem protocol",
+        "corosync"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Virtual synchrony",
+      "aliases": [
+        "isis",
+        "isis toolkit",
+        "vsync"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Gbcast",
+      "aliases": [
+        "abcast",
+        "cbcast"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Atomic broadcast",
+      "aliases": [
+        "total order broadcast",
+        "total order multicast"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "JGroups",
+      "aliases": [
+        "spread",
+        "spread toolkit"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Derecho",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Chain replication",
+      "aliases": [
+        "CRAQ",
+        "chain replication with apportioned queries"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Primary-backup replication",
+      "aliases": [
+        "primary backup",
+        "leader-follower replication",
+        "log replication",
+        "master slave replication",
+        "leader follower",
+        "replication"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "State machine replication",
+      "aliases": [
+        "SMR",
+        "replicated state machine"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "PacificA",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "ISR",
+      "aliases": [
+        "in-sync replicas",
+        "kafka ISR"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Hermes",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "ABD",
+      "aliases": [
+        "attiya bar-noy dolev",
+        "ABD algorithm"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Quorum",
+      "aliases": [
+        "quorum consensus",
+        "quorum voting",
+        "majority quorum",
+        "sloppy quorum",
+        "quorum protocol"
+      ],
+      "prior": 0.012
+    },
+    {
+      "canonical": "Gifford's weighted voting",
+      "aliases": [
+        "weighted voting",
+        "gifford"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Thomas majority voting",
+      "aliases": [
+        "majority voting",
+        "majority vote",
+        "voting"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Paxos Commit",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Calvin",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Percolator",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Saga",
+      "aliases": [
+        "saga pattern",
+        "sagas"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "TCC",
+      "aliases": [
+        "try confirm cancel"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Presumed abort",
+      "aliases": [
+        "presumed commit",
+        "presumed nothing"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Redlock",
+      "aliases": [
+        "redis redlock",
+        "distributed lock",
+        "distributed locking",
+        "distributed mutex"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Leases",
+      "aliases": [
+        "lease",
+        "lease algorithm",
+        "fencing token",
+        "fencing tokens"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Chubby",
+      "aliases": [
+        "google chubby"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "etcd",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Consul",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "CRDT",
+      "aliases": [
+        "conflict-free replicated data type",
+        "CRDTs",
+        "conflict free replicated data types"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Operational transformation",
+      "aliases": [
+        "OT",
+        "operational transform"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Chord",
+      "aliases": [
+        "DHT",
+        "distributed hash table",
+        "kademlia",
+        "pastry",
+        "tapestry"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Consistent hashing",
+      "aliases": [
+        "rendezvous hashing",
+        "highest random weight",
+        "HRW"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Merkle tree sync",
+      "aliases": [
+        "merkle tree",
+        "merkle trees",
+        "merkle anti-entropy"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Hinted handoff",
+      "aliases": [
+        "read repair"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Barrier synchronization",
+      "aliases": [
+        "distributed barrier",
+        "barrier"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Isis agreement protocol",
+      "aliases": [
+        "skeen's algorithm",
+        "skeen"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Autobahn",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Kauri",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Prime",
+      "aliases": [
+        "prime bft"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "RBFT",
+      "aliases": [
+        "redundant BFT"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Thunderella",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Sleepy consensus",
+      "aliases": [
+        "snow white"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Fab Paxos",
+      "aliases": [
+        "FaB",
+        "fast byzantine paxos",
+        "fast byzantine consensus"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "XPaxos",
+      "aliases": [
+        "XFT",
+        "cross fault tolerance"
+      ],
+      "prior": 0.0005
+    }
+  ],
+  "pearl": "Bully algorithm",
+  "sources": [
+    "Wikipedia: Consensus (computer science)",
+    "Lamport, The Part-Time Parliament",
+    "Ongaro and Ousterhout, In Search of an Understandable Consensus Algorithm",
+    "Lynch, Distributed Algorithms"
+  ],
+  "funFact": "Leslie Lamport's Paxos paper was submitted in 1990 and published in 1998."
+}

@@ -6,14 +6,14 @@ import * as schema from "./schema";
 
 export type Db = NodePgDatabase<typeof schema>;
 
-const g = globalThis as unknown as { __trenchPool?: Pool; __trenchDb?: Db };
+const g = globalThis as unknown as { __gamePool?: Pool; __gameDb?: Db };
 
 function needsSsl(url: string): boolean {
   return /sslmode=require|neon\.tech|vercel-storage/.test(url);
 }
 
 export function getDb(): Db {
-  if (g.__trenchDb) return g.__trenchDb;
+  if (g.__gameDb) return g.__gameDb;
   const url = env.databaseUrl();
   if (!url) throw new Error("DATABASE_URL is not set");
   const pool = new Pool({
@@ -21,7 +21,7 @@ export function getDb(): Db {
     max: 5,
     ssl: needsSsl(url) ? { rejectUnauthorized: false } : undefined,
   });
-  g.__trenchPool = pool;
-  g.__trenchDb = drizzle(pool, { schema });
-  return g.__trenchDb;
+  g.__gamePool = pool;
+  g.__gameDb = drizzle(pool, { schema });
+  return g.__gameDb;
 }

@@ -29,7 +29,7 @@ export function scheduleForDate(date: string, bank: readonly SchedulablePrompt[]
   const dayIndex = daysBetween(SCHEDULE_EPOCH, date);
   const cycle = Math.floor(dayIndex / cycleLen);
   const dayInCycle = dayIndex - cycle * cycleLen;
-  const days = dealCycle(pools, cycleLen, `trench-cycle-${cycle}`);
+  const days = dealCycle(pools, cycleLen, `bare-metal-cycle-${cycle}`);
   return days[dayInCycle];
 }
 

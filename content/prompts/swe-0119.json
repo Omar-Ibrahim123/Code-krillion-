@@ -1,0 +1,1940 @@
+{
+  "id": "swe-0119",
+  "text": "Name an eponymous law of computing",
+  "category": "history",
+  "difficulty": "medium",
+  "answerKind": "eponymous-law",
+  "validationRules": "A law, principle, rule, razor, paradox, theorem, effect or conjecture named after a person (real or fictional) and well known in computing, software engineering, networking, usability or technology culture. General laws often quoted by developers (Murphy's, Parkinson's, Goodhart's) count. Laws without a person's name, such as the law of leaky abstractions, do not count.",
+  "forbidden": [
+    "law",
+    "rule",
+    "principle",
+    "theorem",
+    "effect",
+    "computing"
+  ],
+  "seedAnswers": [
+    {
+      "canonical": "Moore's law",
+      "aliases": [
+        "moore",
+        "gordon moore",
+        "moors law",
+        "moores"
+      ],
+      "prior": 0.2719
+    },
+    {
+      "canonical": "Conway's law",
+      "aliases": [
+        "conway",
+        "melvin conway",
+        "inverse conway",
+        "inverse conway maneuver"
+      ],
+      "prior": 0.1087
+    },
+    {
+      "canonical": "Murphy's law",
+      "aliases": [
+        "murphy",
+        "murphys"
+      ],
+      "prior": 0.0634
+    },
+    {
+      "canonical": "Brooks's law",
+      "aliases": [
+        "brooks",
+        "brook's law",
+        "fred brooks",
+        "mythical man month"
+      ],
+      "prior": 0.0725
+    },
+    {
+      "canonical": "Hyrum's law",
+      "aliases": [
+        "hyrum",
+        "hyrum wright",
+        "hirum's law",
+        "law of implicit interfaces"
+      ],
+      "prior": 0.0453
+    },
+    {
+      "canonical": "Amdahl's law",
+      "aliases": [
+        "amdahl",
+        "gene amdahl",
+        "amdal's law",
+        "amdahls"
+      ],
+      "prior": 0.0453
+    },
+    {
+      "canonical": "Goodhart's law",
+      "aliases": [
+        "goodhart",
+        "good heart's law"
+      ],
+      "prior": 0.0272
+    },
+    {
+      "canonical": "Parkinson's law",
+      "aliases": [
+        "parkinson"
+      ],
+      "prior": 0.0181
+    },
+    {
+      "canonical": "Postel's law",
+      "aliases": [
+        "postel",
+        "robustness principle",
+        "jon postel",
+        "postel's principle"
+      ],
+      "prior": 0.0181
+    },
+    {
+      "canonical": "Linus's law",
+      "aliases": [
+        "linus",
+        "linus law",
+        "torvalds law",
+        "linus torvalds",
+        "many eyes"
+      ],
+      "prior": 0.0136
+    },
+    {
+      "canonical": "Metcalfe's law",
+      "aliases": [
+        "metcalfe",
+        "metcalf's law",
+        "bob metcalfe"
+      ],
+      "prior": 0.0181
+    },
+    {
+      "canonical": "Hofstadter's law",
+      "aliases": [
+        "hofstadter",
+        "douglas hofstadter",
+        "hofstader's law"
+      ],
+      "prior": 0.0136
+    },
+    {
+      "canonical": "Knuth's optimization principle",
+      "aliases": [
+        "knuth",
+        "knuth's law",
+        "premature optimization is the root of all evil",
+        "knuth's principle",
+        "knuth's maxim"
+      ],
+      "prior": 0.0054
+    },
+    {
+      "canonical": "Kernighan's law",
+      "aliases": [
+        "kernighan",
+        "brian kernighan"
+      ],
+      "prior": 0.0054
+    },
+    {
+      "canonical": "Zawinski's law",
+      "aliases": [
+        "zawinski",
+        "jwz's law",
+        "jamie zawinski",
+        "law of software envelopment",
+        "zawinski's law of software envelopment"
+      ],
+      "prior": 0.0036
+    },
+    {
+      "canonical": "Wirth's law",
+      "aliases": [
+        "wirth",
+        "niklaus wirth",
+        "may's law",
+        "gates's law",
+        "gates' law",
+        "page's law",
+        "reiser's law",
+        "larry page's law",
+        "andy and bill's law",
+        "great moore's law compensator"
+      ],
+      "prior": 0.0054
+    },
+    {
+      "canonical": "Gustafson's law",
+      "aliases": [
+        "gustafson",
+        "gustafson-barsis law",
+        "gustafson barsis"
+      ],
+      "prior": 0.0054
+    },
+    {
+      "canonical": "Little's law",
+      "aliases": [
+        "little",
+        "john little"
+      ],
+      "prior": 0.0045
+    },
+    {
+      "canonical": "Fitts's law",
+      "aliases": [
+        "fitts",
+        "fitts law",
+        "paul fitts"
+      ],
+      "prior": 0.0073
+    },
+    {
+      "canonical": "Hick's law",
+      "aliases": [
+        "hick",
+        "hick-hyman law",
+        "hick hyman"
+      ],
+      "prior": 0.0054
+    },
+    {
+      "canonical": "Miller's law",
+      "aliases": [
+        "miller",
+        "magic number seven",
+        "george miller",
+        "seven plus or minus two"
+      ],
+      "prior": 0.0027
+    },
+    {
+      "canonical": "Jakob's law",
+      "aliases": [
+        "jakob",
+        "jacob's law",
+        "jakob nielsen",
+        "nielsen law of internet user experience"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Occam's razor",
+      "aliases": [
+        "occam",
+        "ockham's razor",
+        "ockham"
+      ],
+      "prior": 0.0045
+    },
+    {
+      "canonical": "Hanlon's razor",
+      "aliases": [
+        "hanlon"
+      ],
+      "prior": 0.0045
+    },
+    {
+      "canonical": "Pareto principle",
+      "aliases": [
+        "pareto",
+        "80/20 rule",
+        "pareto's law",
+        "80 20",
+        "pareto's principle"
+      ],
+      "prior": 0.0054
+    },
+    {
+      "canonical": "Peter principle",
+      "aliases": [
+        "peter",
+        "peter's principle",
+        "laurence peter"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Dilbert principle",
+      "aliases": [
+        "dilbert"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Putt's law",
+      "aliases": [
+        "putt",
+        "putt's law and the successful technocrat",
+        "archibald putt"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Atwood's law",
+      "aliases": [
+        "atwood",
+        "jeff atwood"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Greenspun's tenth rule",
+      "aliases": [
+        "greenspun",
+        "greenspun's law",
+        "greenspun's 10th rule",
+        "greenspuns tenth rule of programming",
+        "philip greenspun"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Godwin's law",
+      "aliases": [
+        "godwin",
+        "mike godwin"
+      ],
+      "prior": 0.0045
+    },
+    {
+      "canonical": "Poe's law",
+      "aliases": [
+        "poe"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Cunningham's law",
+      "aliases": [
+        "cunningham",
+        "ward cunningham"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Betteridge's law of headlines",
+      "aliases": [
+        "betteridge",
+        "betteridge's law"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Sturgeon's law",
+      "aliases": [
+        "sturgeon",
+        "sturgeon's revelation",
+        "ninety percent of everything is crap"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Skitt's law",
+      "aliases": [
+        "skitt",
+        "muphry's law",
+        "muphry",
+        "mcKean's law"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Clarke's three laws",
+      "aliases": [
+        "clarke's law",
+        "clarke's third law",
+        "clarke",
+        "arthur c clarke",
+        "clarkes laws",
+        "clarke's first law",
+        "clarke's second law"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Asimov's laws of robotics",
+      "aliases": [
+        "asimov",
+        "asimov's laws",
+        "three laws of robotics",
+        "asimov's three laws",
+        "laws of robotics",
+        "isaac asimov"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Shannon's law",
+      "aliases": [
+        "shannon",
+        "shannon-hartley theorem",
+        "shannon limit",
+        "shannon hartley",
+        "shannon capacity",
+        "noisy channel coding theorem",
+        "shannon's theorem",
+        "claude shannon"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Kerckhoffs's principle",
+      "aliases": [
+        "kerckhoffs",
+        "kerckhoff's principle",
+        "kerckhoffs law",
+        "kerckhoff"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Nyquist-Shannon sampling theorem",
+      "aliases": [
+        "nyquist",
+        "nyquist theorem",
+        "nyquist law",
+        "sampling theorem",
+        "nyquist rate",
+        "nyquist frequency",
+        "nyquist shannon"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Schneier's law",
+      "aliases": [
+        "schneier",
+        "bruce schneier"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Gall's law",
+      "aliases": [
+        "gall",
+        "john gall"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Lehman's laws",
+      "aliases": [
+        "lehman",
+        "lehman's law",
+        "lehman's laws of software evolution",
+        "laws of software evolution",
+        "meir lehman"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Law of Demeter",
+      "aliases": [
+        "demeter's law",
+        "demeter",
+        "principle of least knowledge"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Liskov substitution principle",
+      "aliases": [
+        "liskov",
+        "lsp",
+        "barbara liskov",
+        "liskov's principle"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Koomey's law",
+      "aliases": [
+        "koomey",
+        "jonathan koomey"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Kryder's law",
+      "aliases": [
+        "kryder",
+        "mark kryder"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Dennard scaling",
+      "aliases": [
+        "dennard",
+        "dennard's law",
+        "mosfet scaling",
+        "robert dennard"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Moore's second law",
+      "aliases": [
+        "rock's law",
+        "rock",
+        "arthur rock"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Huang's law",
+      "aliases": [
+        "huang",
+        "jensen huang",
+        "jensen's law",
+        "nvidia's law"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Bell's law of computer classes",
+      "aliases": [
+        "bell's law",
+        "bell",
+        "gordon bell"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Nielsen's law",
+      "aliases": [
+        "nielsen",
+        "nielsen's law of internet bandwidth"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Gilder's law",
+      "aliases": [
+        "gilder",
+        "george gilder"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Edholm's law",
+      "aliases": [
+        "edholm",
+        "edholm's law of bandwidth"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Butters' law",
+      "aliases": [
+        "butters",
+        "butters's law",
+        "butters law of photonics"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Cooper's law",
+      "aliases": [
+        "cooper",
+        "martin cooper",
+        "coopers law of spectral efficiency"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Reed's law",
+      "aliases": [
+        "reed",
+        "david reed"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Sarnoff's law",
+      "aliases": [
+        "sarnoff",
+        "david sarnoff"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Beckstrom's law",
+      "aliases": [
+        "beckstrom"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Haitz's law",
+      "aliases": [
+        "haitz"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Swanson's law",
+      "aliases": [
+        "swanson"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Hendy's law",
+      "aliases": [
+        "hendy"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Keck's law",
+      "aliases": [
+        "keck"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Neven's law",
+      "aliases": [
+        "neven",
+        "hartmut neven"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Rose's law",
+      "aliases": [
+        "rose",
+        "geordie rose"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Eroom's law",
+      "aliases": [
+        "eroom"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Wright's law",
+      "aliases": [
+        "wright",
+        "theodore wright",
+        "experience curve"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Grosch's law",
+      "aliases": [
+        "grosch",
+        "herb grosch"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Pollack's rule",
+      "aliases": [
+        "pollack",
+        "pollack's law",
+        "fred pollack"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Rent's rule",
+      "aliases": [
+        "rent",
+        "rent's law"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Karp-Flatt metric",
+      "aliases": [
+        "karp flatt"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Gunther's universal scalability law",
+      "aliases": [
+        "universal scalability law",
+        "usl",
+        "gunther",
+        "neil gunther",
+        "gunther's law"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Makimoto's wave",
+      "aliases": [
+        "makimoto",
+        "makimoto's law"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Joy's law",
+      "aliases": [
+        "bill joy",
+        "joy"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Amara's law",
+      "aliases": [
+        "amara",
+        "roy amara"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Gresham's law",
+      "aliases": [
+        "gresham"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Campbell's law",
+      "aliases": [
+        "campbell",
+        "donald campbell"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Lucas critique",
+      "aliases": [
+        "lucas"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Jevons paradox",
+      "aliases": [
+        "jevons",
+        "jevons's paradox"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Solow paradox",
+      "aliases": [
+        "solow",
+        "productivity paradox",
+        "solow's paradox",
+        "solow computer paradox"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Moravec's paradox",
+      "aliases": [
+        "moravec",
+        "hans moravec"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Braess's paradox",
+      "aliases": [
+        "braess",
+        "braess paradox"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Simpson's paradox",
+      "aliases": [
+        "simpson"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Tesler's law",
+      "aliases": [
+        "tesler",
+        "law of conservation of complexity",
+        "larry tesler",
+        "conservation of complexity"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Doherty threshold",
+      "aliases": [
+        "doherty"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Hebb's rule",
+      "aliases": [
+        "hebb",
+        "hebbian learning",
+        "hebb's law",
+        "hebbian theory"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Zipf's law",
+      "aliases": [
+        "zipf",
+        "george zipf"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Benford's law",
+      "aliases": [
+        "benford",
+        "benfords",
+        "newcomb-benford law",
+        "first digit law"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Heaps' law",
+      "aliases": [
+        "heaps",
+        "heaps's law",
+        "herdan's law"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Bradford's law",
+      "aliases": [
+        "bradford"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Lotka's law",
+      "aliases": [
+        "lotka"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Price's law",
+      "aliases": [
+        "price",
+        "derek price"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Sowa's law",
+      "aliases": [
+        "sowa",
+        "sowa's law of standards"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Eagleson's law",
+      "aliases": [
+        "eagleson"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Lubarsky's law of cybernetic entomology",
+      "aliases": [
+        "lubarsky",
+        "lubarsky's law"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Weinberg's law",
+      "aliases": [
+        "weinberg",
+        "gerald weinberg",
+        "weinberg's second law",
+        "if builders built buildings",
+        "weinberg's zeroth law"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Bradley's law",
+      "aliases": [
+        "bradley's bromide"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Finagle's law",
+      "aliases": [
+        "finagle",
+        "finagle's corollary",
+        "sod's law",
+        "sod",
+        "finagle's law of dynamic negatives"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Segal's law",
+      "aliases": [
+        "segal",
+        "a man with two watches",
+        "lee segal"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Hoare's law",
+      "aliases": [
+        "hoare",
+        "inside every large program",
+        "hoare's law of large programs",
+        "tony hoare"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Dunning-Kruger effect",
+      "aliases": [
+        "dunning kruger",
+        "dunning"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Wadler's law",
+      "aliases": [
+        "wadler",
+        "wadler's law of language design",
+        "philip wadler"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Cheops law",
+      "aliases": [
+        "cheops"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Hartree's law",
+      "aliases": [
+        "hartree",
+        "hartree's constant"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Ninety-ninety rule by Tom Cargill",
+      "aliases": [
+        "cargill",
+        "cargill's law",
+        "ninety ninety rule",
+        "tom cargill",
+        "90-90 rule"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Hutber's law",
+      "aliases": [
+        "hutber"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Humphrey's law",
+      "aliases": [
+        "humphrey",
+        "watts humphrey",
+        "humphrey's requirements uncertainty principle"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Ziv's law",
+      "aliases": [
+        "ziv",
+        "hadar ziv",
+        "ziv's uncertainty principle",
+        "ziv's law of specifications"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Larman's laws",
+      "aliases": [
+        "larman",
+        "craig larman",
+        "larman's law",
+        "larman's laws of organizational behavior"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Glass's law",
+      "aliases": [
+        "glass",
+        "robert glass"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Boehm's law",
+      "aliases": [
+        "boehm",
+        "barry boehm",
+        "boehm's curve",
+        "boehm's first law",
+        "boehm's cone"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Fagan's law",
+      "aliases": [
+        "fagan"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Dijkstra's law",
+      "aliases": [
+        "dijkstra",
+        "dijkstra's principle",
+        "testing shows the presence not the absence of bugs",
+        "edsger dijkstra"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Parnas's law",
+      "aliases": [
+        "parnas",
+        "david parnas",
+        "information hiding principle"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Constantine's law",
+      "aliases": [
+        "constantine",
+        "larry constantine",
+        "coupling and cohesion"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Denert's law",
+      "aliases": [
+        "denert"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "DeRemer's law",
+      "aliases": [
+        "deremer"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Corbató's law",
+      "aliases": [
+        "corbato",
+        "corbato's law",
+        "fernando corbato"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Curtis' law",
+      "aliases": [
+        "curtis",
+        "curtis's law",
+        "bill curtis"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Sackman's law",
+      "aliases": [
+        "sackman",
+        "sackman's second law",
+        "sackman's first law"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Simon's law",
+      "aliases": [
+        "herbert simon",
+        "simon"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "McCabe's law",
+      "aliases": [
+        "mccabe",
+        "mccabe's complexity",
+        "mccabe cyclomatic complexity"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Mills's law",
+      "aliases": [
+        "mills",
+        "harlan mills",
+        "mills-jones hypothesis"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Jones's law",
+      "aliases": [
+        "jones",
+        "capers jones"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Basili's law",
+      "aliases": [
+        "basili"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Gerhart's law",
+      "aliases": [
+        "gerhart"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Weyuker's hypothesis",
+      "aliases": [
+        "weyuker"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Gray's law",
+      "aliases": [
+        "jim gray",
+        "gray"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Kahan's law",
+      "aliases": [
+        "kahan",
+        "william kahan"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Bernstein conditions",
+      "aliases": [
+        "bernstein",
+        "bernstein's conditions"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Brewer's theorem",
+      "aliases": [
+        "brewer",
+        "cap theorem",
+        "brewer's conjecture",
+        "eric brewer",
+        "brewer's law",
+        "cap"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Rice's theorem",
+      "aliases": [
+        "rice",
+        "henry rice",
+        "rice's law"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Gödel's incompleteness theorems",
+      "aliases": [
+        "godel",
+        "godel's incompleteness theorem",
+        "incompleteness theorem",
+        "goedel",
+        "kurt godel",
+        "godel's theorem",
+        "gödel's theorem"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Church-Turing thesis",
+      "aliases": [
+        "church turing",
+        "church's thesis",
+        "turing's thesis",
+        "church",
+        "turing"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Cook-Levin theorem",
+      "aliases": [
+        "cook",
+        "cook's theorem",
+        "cook levin",
+        "stephen cook"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Savitch's theorem",
+      "aliases": [
+        "savitch"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Turing test",
+      "aliases": [
+        "turing's test"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Cobham's thesis",
+      "aliases": [
+        "cobham",
+        "cobham-edmonds thesis",
+        "cobham edmonds"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Böhm-Jacopini theorem",
+      "aliases": [
+        "bohm jacopini",
+        "boehm jacopini",
+        "structured program theorem"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Curry-Howard correspondence",
+      "aliases": [
+        "curry howard",
+        "curry-howard isomorphism"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "De Morgan's laws",
+      "aliases": [
+        "de morgan",
+        "de morgan's law",
+        "demorgan's theorem"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Kleene's theorem",
+      "aliases": [
+        "kleene",
+        "kleene's recursion theorem"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Ashby's law",
+      "aliases": [
+        "ashby",
+        "law of requisite variety",
+        "ross ashby",
+        "requisite variety"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Landauer's principle",
+      "aliases": [
+        "landauer",
+        "landauer limit",
+        "landauer's law"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Bremermann's limit",
+      "aliases": [
+        "bremermann"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Lovelace's objection",
+      "aliases": [
+        "lady lovelace's objection"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Fredkin's paradox",
+      "aliases": [
+        "fredkin"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Belady's anomaly",
+      "aliases": [
+        "belady",
+        "belady's algorithm",
+        "bélády's anomaly"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Hamming bound",
+      "aliases": [
+        "hamming",
+        "hamming's law"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Hartley's law",
+      "aliases": [
+        "hartley"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Kolmogorov complexity",
+      "aliases": [
+        "kolmogorov"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Grover bound",
+      "aliases": [
+        "grover",
+        "grover's law"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Holevo's theorem",
+      "aliases": [
+        "holevo"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Yao's principle",
+      "aliases": [
+        "yao",
+        "andrew yao",
+        "yao's theorem"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Goldratt's law",
+      "aliases": [
+        "goldratt",
+        "theory of constraints"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Kidlin's law",
+      "aliases": [
+        "kidlin"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Gilbert's law",
+      "aliases": [
+        "gilbert"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Falkland's law",
+      "aliases": [
+        "falkland",
+        "falkland's rule"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Osborn's law",
+      "aliases": [
+        "osborn's law of variables",
+        "osborne",
+        "osborn",
+        "don osborn"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Osborne effect",
+      "aliases": [
+        "osborne effect computer",
+        "adam osborne"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Troutman's postulates",
+      "aliases": [
+        "troutman",
+        "troutman's laws",
+        "troutman's law"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Golub's laws",
+      "aliases": [
+        "golub",
+        "golub's laws of computerdom",
+        "golub's law"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Gutterson's law",
+      "aliases": [
+        "gutterson"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Grey's law",
+      "aliases": [
+        "sufficiently advanced incompetence"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Hitchens's razor",
+      "aliases": [
+        "hitchens"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Alder's razor",
+      "aliases": [
+        "alder",
+        "newton's flaming laser sword"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Chesterton's fence",
+      "aliases": [
+        "chesterton",
+        "gk chesterton"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Stigler's law",
+      "aliases": [
+        "stigler",
+        "stigler's law of eponymy"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Streisand effect",
+      "aliases": [
+        "streisand",
+        "barbra streisand"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Matthew effect",
+      "aliases": [
+        "matthew"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Hawthorne effect",
+      "aliases": [
+        "hawthorne"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Eliza effect",
+      "aliases": [
+        "eliza"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Lindy effect",
+      "aliases": [
+        "lindy",
+        "lindy's law"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Lewis's law",
+      "aliases": [
+        "lewis"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Danth's law",
+      "aliases": [
+        "danth"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Rothbard's law",
+      "aliases": [
+        "rothbard"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "O'Toole's corollary",
+      "aliases": [
+        "o'toole",
+        "o'toole's commentary"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Ohm's law",
+      "aliases": [
+        "ohm"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Kirchhoff's laws",
+      "aliases": [
+        "kirchhoff",
+        "kirchoff's law",
+        "kirchhoff's law",
+        "kirchoff"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Dunbar's number",
+      "aliases": [
+        "dunbar"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Allen curve",
+      "aliases": [
+        "allen"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Crocker's rules",
+      "aliases": [
+        "crocker",
+        "crocker's law"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Wheeler's law",
+      "aliases": [
+        "wheeler",
+        "david wheeler",
+        "fundamental theorem of software engineering",
+        "lampson",
+        "another level of indirection"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Lampson's law",
+      "aliases": [
+        "butler lampson"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Spolsky's law",
+      "aliases": [
+        "spolsky",
+        "joel spolsky",
+        "law of leaky abstractions",
+        "leaky abstractions"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Sutton's bitter lesson",
+      "aliases": [
+        "sutton",
+        "bitter lesson",
+        "rich sutton"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Kaplan scaling laws",
+      "aliases": [
+        "kaplan",
+        "scaling laws",
+        "chinchilla scaling",
+        "chinchilla scaling law",
+        "chinchilla"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Tog's law",
+      "aliases": [
+        "tognazzini",
+        "tog",
+        "bruce tognazzini"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Steering law",
+      "aliases": [
+        "accot-zhai steering law",
+        "accot zhai"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Von Restorff effect",
+      "aliases": [
+        "von restorff",
+        "isolation effect"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Zeigarnik effect",
+      "aliases": [
+        "zeigarnik"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Weber's law",
+      "aliases": [
+        "weber",
+        "weber-fechner law",
+        "weber fechner",
+        "fechner"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Yerkes-Dodson law",
+      "aliases": [
+        "yerkes dodson"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Stroop effect",
+      "aliases": [
+        "stroop"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Flon's law",
+      "aliases": [
+        "flon",
+        "flon's axiom",
+        "lawrence flon"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Perlis's law",
+      "aliases": [
+        "perlis",
+        "alan perlis",
+        "perlisisms",
+        "epigrams on programming"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Meyer's open-closed principle",
+      "aliases": [
+        "meyer",
+        "bertrand meyer",
+        "open closed principle"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Martin's law",
+      "aliases": [
+        "uncle bob",
+        "robert martin",
+        "single responsibility principle"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Beck's law",
+      "aliases": [
+        "beck",
+        "kent beck",
+        "beck's rules of simple design",
+        "beck design rules"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Fowler's law",
+      "aliases": [
+        "fowler",
+        "martin fowler",
+        "first law of distributed objects",
+        "fowler's first law of distributed objects"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Vierordt's law",
+      "aliases": [
+        "vierordt"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Deutsch's fallacies",
+      "aliases": [
+        "deutsch",
+        "fallacies of distributed computing",
+        "peter deutsch"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Stein's law",
+      "aliases": [
+        "stein"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Wiio's laws",
+      "aliases": [
+        "wiio",
+        "wiio's law"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Bezos's two-pizza rule",
+      "aliases": [
+        "bezos",
+        "two pizza rule",
+        "bezos's law",
+        "two pizza team",
+        "bezos' law"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Raymond's law",
+      "aliases": [
+        "eric raymond",
+        "esr",
+        "cathedral and the bazaar"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Boyd's law",
+      "aliases": [
+        "boyd",
+        "boyd's law of iteration"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Klerer's law",
+      "aliases": [
+        "klerer"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Carlson's law",
+      "aliases": [
+        "carlson",
+        "curtis carlson"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Warnock's dilemma",
+      "aliases": [
+        "warnock",
+        "bryan warnock"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Sutherland's wheel of reincarnation",
+      "aliases": [
+        "wheel of reincarnation",
+        "sutherland"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Barabási-Albert model",
+      "aliases": [
+        "barabasi"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Shirky principle",
+      "aliases": [
+        "shirky",
+        "clay shirky",
+        "shirky's principle"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Varian rule",
+      "aliases": [
+        "varian",
+        "hal varian",
+        "varian's rule"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Kranzberg's laws",
+      "aliases": [
+        "kranzberg",
+        "kranzberg's first law",
+        "kranzberg's laws of technology",
+        "technology is neither good nor bad"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Collingridge dilemma",
+      "aliases": [
+        "collingridge"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Bainbridge's ironies of automation",
+      "aliases": [
+        "ironies of automation",
+        "bainbridge"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Vapnik-Chervonenkis theorem",
+      "aliases": [
+        "vapnik",
+        "vc theory",
+        "vc dimension"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Bayes' theorem",
+      "aliases": [
+        "bayes",
+        "bayes rule",
+        "bayes law"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Nash equilibrium",
+      "aliases": [
+        "nash"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Arrow's impossibility theorem",
+      "aliases": [
+        "arrow",
+        "arrow's theorem"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Lamport's law",
+      "aliases": [
+        "lamport",
+        "leslie lamport"
+      ],
+      "prior": 0.0005
+    }
+  ],
+  "pearl": "Zawinski's law",
+  "sources": [
+    "Wikipedia: List of eponymous laws",
+    "Laws of Software Engineering collections (hacker-laws on GitHub)"
+  ],
+  "funFact": "Moore's 1965 paper predicted component counts doubling every year, and he revised it to every two years in 1975."
+}

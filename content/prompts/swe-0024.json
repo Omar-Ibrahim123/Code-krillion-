@@ -1,0 +1,3298 @@
+{
+  "id": "swe-0024",
+  "text": "Name a computer virus, worm or other malware",
+  "category": "security",
+  "difficulty": "easy",
+  "answerKind": "malware",
+  "validationRules": "A named piece or family of malicious software: virus, worm, trojan, ransomware, spyware, rootkit, wiper, botnet or backdoor. Generic types (trojan, worm) and hacking groups do not count.",
+  "forbidden": [
+    "virus",
+    "worm",
+    "malware",
+    "trojan",
+    "trojan horse",
+    "ransomware",
+    "spyware",
+    "adware",
+    "rootkit",
+    "botnet",
+    "keylogger",
+    "computer virus"
+  ],
+  "seedAnswers": [
+    {
+      "canonical": "ILOVEYOU",
+      "aliases": [
+        "love bug",
+        "love letter",
+        "i love you virus",
+        "ILOVEYOU worm",
+        "ILOVEYOU trojan",
+        "ILOVEYOU ransomware",
+        "ILOVEYOU malware"
+      ],
+      "prior": 0.1613
+    },
+    {
+      "canonical": "WannaCry",
+      "aliases": [
+        "wannacrypt",
+        "wana decryptor",
+        "wcry",
+        "wanacry",
+        "WannaCry virus",
+        "WannaCry worm",
+        "WannaCry trojan",
+        "WannaCry ransomware",
+        "WannaCry malware"
+      ],
+      "prior": 0.1613
+    },
+    {
+      "canonical": "Stuxnet",
+      "aliases": [
+        "Stuxnet virus",
+        "Stuxnet worm",
+        "Stuxnet trojan",
+        "Stuxnet ransomware",
+        "Stuxnet malware"
+      ],
+      "prior": 0.1344
+    },
+    {
+      "canonical": "Morris worm",
+      "aliases": [
+        "morris",
+        "internet worm"
+      ],
+      "prior": 0.0448
+    },
+    {
+      "canonical": "MyDoom",
+      "aliases": [
+        "novarg",
+        "MyDoom virus",
+        "MyDoom worm",
+        "MyDoom trojan",
+        "MyDoom ransomware",
+        "MyDoom malware"
+      ],
+      "prior": 0.0358
+    },
+    {
+      "canonical": "Melissa",
+      "aliases": [
+        "melissa virus",
+        "Melissa worm",
+        "Melissa trojan",
+        "Melissa ransomware",
+        "Melissa malware"
+      ],
+      "prior": 0.0269
+    },
+    {
+      "canonical": "Conficker",
+      "aliases": [
+        "downadup",
+        "kido",
+        "Conficker virus",
+        "Conficker worm",
+        "Conficker trojan",
+        "Conficker ransomware",
+        "Conficker malware"
+      ],
+      "prior": 0.0269
+    },
+    {
+      "canonical": "Zeus",
+      "aliases": [
+        "zbot",
+        "zeus trojan",
+        "zeus gameover",
+        "Zeus virus",
+        "Zeus worm",
+        "Zeus ransomware",
+        "Zeus malware"
+      ],
+      "prior": 0.0179
+    },
+    {
+      "canonical": "NotPetya",
+      "aliases": [
+        "expetr",
+        "nyetya",
+        "NotPetya virus",
+        "NotPetya worm",
+        "NotPetya trojan",
+        "NotPetya ransomware",
+        "NotPetya malware"
+      ],
+      "prior": 0.0179
+    },
+    {
+      "canonical": "Petya",
+      "aliases": [
+        "Petya virus",
+        "Petya worm",
+        "Petya trojan",
+        "Petya ransomware",
+        "Petya malware"
+      ],
+      "prior": 0.0134
+    },
+    {
+      "canonical": "Emotet",
+      "aliases": [
+        "geodo",
+        "heodo",
+        "Emotet virus",
+        "Emotet worm",
+        "Emotet trojan",
+        "Emotet ransomware",
+        "Emotet malware"
+      ],
+      "prior": 0.0134
+    },
+    {
+      "canonical": "Code Red",
+      "aliases": [
+        "code red worm",
+        "code red ii"
+      ],
+      "prior": 0.0134
+    },
+    {
+      "canonical": "Pegasus",
+      "aliases": [
+        "pegasus spyware",
+        "Pegasus virus",
+        "Pegasus worm",
+        "Pegasus trojan",
+        "Pegasus ransomware",
+        "Pegasus malware"
+      ],
+      "prior": 0.0134
+    },
+    {
+      "canonical": "CryptoLocker",
+      "aliases": [
+        "CryptoLocker virus",
+        "CryptoLocker worm",
+        "CryptoLocker trojan",
+        "CryptoLocker ransomware",
+        "CryptoLocker malware"
+      ],
+      "prior": 0.0108
+    },
+    {
+      "canonical": "SQL Slammer",
+      "aliases": [
+        "slammer",
+        "sapphire",
+        "slammer worm"
+      ],
+      "prior": 0.009
+    },
+    {
+      "canonical": "Mirai",
+      "aliases": [
+        "mirai botnet",
+        "Mirai virus",
+        "Mirai worm",
+        "Mirai trojan",
+        "Mirai ransomware",
+        "Mirai malware"
+      ],
+      "prior": 0.0108
+    },
+    {
+      "canonical": "Creeper",
+      "aliases": [
+        "creeper virus",
+        "creeper worm",
+        "Creeper trojan",
+        "Creeper ransomware",
+        "Creeper malware"
+      ],
+      "prior": 0.009
+    },
+    {
+      "canonical": "MEMZ",
+      "aliases": [
+        "memz trojan",
+        "MEMZ virus",
+        "MEMZ worm",
+        "MEMZ ransomware",
+        "MEMZ malware"
+      ],
+      "prior": 0.009
+    },
+    {
+      "canonical": "Sasser",
+      "aliases": [
+        "sasser worm",
+        "Sasser virus",
+        "Sasser trojan",
+        "Sasser ransomware",
+        "Sasser malware"
+      ],
+      "prior": 0.0054
+    },
+    {
+      "canonical": "Blaster",
+      "aliases": [
+        "msblast",
+        "lovesan",
+        "blaster worm",
+        "Blaster virus",
+        "Blaster trojan",
+        "Blaster ransomware",
+        "Blaster malware"
+      ],
+      "prior": 0.0054
+    },
+    {
+      "canonical": "Nimda",
+      "aliases": [
+        "Nimda virus",
+        "Nimda worm",
+        "Nimda trojan",
+        "Nimda ransomware",
+        "Nimda malware"
+      ],
+      "prior": 0.0054
+    },
+    {
+      "canonical": "Klez",
+      "aliases": [
+        "Klez virus",
+        "Klez worm",
+        "Klez trojan",
+        "Klez ransomware",
+        "Klez malware"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Sobig",
+      "aliases": [
+        "sobig f",
+        "Sobig virus",
+        "Sobig worm",
+        "Sobig trojan",
+        "Sobig ransomware",
+        "Sobig malware"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Bagle",
+      "aliases": [
+        "beagle",
+        "Bagle virus",
+        "Bagle worm",
+        "Bagle trojan",
+        "Bagle ransomware",
+        "Bagle malware"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Netsky",
+      "aliases": [
+        "Netsky virus",
+        "Netsky worm",
+        "Netsky trojan",
+        "Netsky ransomware",
+        "Netsky malware"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Elk Cloner",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Brain",
+      "aliases": [
+        "brain virus",
+        "pakistani brain",
+        "c brain",
+        "Brain worm",
+        "Brain trojan",
+        "Brain ransomware",
+        "Brain malware"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "CIH",
+      "aliases": [
+        "chernobyl",
+        "chernobyl virus",
+        "spacefiller",
+        "CIH virus",
+        "CIH worm",
+        "CIH trojan",
+        "CIH ransomware",
+        "CIH malware"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Michelangelo",
+      "aliases": [
+        "michelangelo virus",
+        "Michelangelo worm",
+        "Michelangelo trojan",
+        "Michelangelo ransomware",
+        "Michelangelo malware"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Reaper",
+      "aliases": [
+        "reaper worm",
+        "Reaper virus",
+        "Reaper trojan",
+        "Reaper ransomware",
+        "Reaper malware"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Anna Kournikova",
+      "aliases": [
+        "anna kournikova virus",
+        "kournikova"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Storm Worm",
+      "aliases": [
+        "storm",
+        "storm botnet",
+        "peacomm",
+        "nuwar"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Welchia",
+      "aliases": [
+        "nachi",
+        "Welchia virus",
+        "Welchia worm",
+        "Welchia trojan",
+        "Welchia ransomware",
+        "Welchia malware"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Flame",
+      "aliases": [
+        "flamer",
+        "skywiper",
+        "Flame virus",
+        "Flame worm",
+        "Flame trojan",
+        "Flame ransomware",
+        "Flame malware"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Duqu",
+      "aliases": [
+        "Duqu virus",
+        "Duqu worm",
+        "Duqu trojan",
+        "Duqu ransomware",
+        "Duqu malware"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Gauss",
+      "aliases": [
+        "gauss malware",
+        "Gauss virus",
+        "Gauss worm",
+        "Gauss trojan",
+        "Gauss ransomware"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Shamoon",
+      "aliases": [
+        "disttrack",
+        "dis track",
+        "Shamoon virus",
+        "Shamoon worm",
+        "Shamoon trojan",
+        "Shamoon ransomware",
+        "Shamoon malware"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Ryuk",
+      "aliases": [
+        "Ryuk virus",
+        "Ryuk worm",
+        "Ryuk trojan",
+        "Ryuk ransomware",
+        "Ryuk malware"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "REvil",
+      "aliases": [
+        "sodinokibi",
+        "REvil virus",
+        "REvil worm",
+        "REvil trojan",
+        "REvil ransomware",
+        "REvil malware"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Conti",
+      "aliases": [
+        "Conti virus",
+        "Conti worm",
+        "Conti trojan",
+        "Conti ransomware",
+        "Conti malware"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "LockBit",
+      "aliases": [
+        "lockbit 3",
+        "LockBit virus",
+        "LockBit worm",
+        "LockBit trojan",
+        "LockBit ransomware",
+        "LockBit malware"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "DarkSide",
+      "aliases": [
+        "DarkSide virus",
+        "DarkSide worm",
+        "DarkSide trojan",
+        "DarkSide ransomware",
+        "DarkSide malware"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "BlackCat",
+      "aliases": [
+        "alphv",
+        "noberus",
+        "BlackCat virus",
+        "BlackCat worm",
+        "BlackCat trojan",
+        "BlackCat ransomware",
+        "BlackCat malware"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Black Basta",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "BlackMatter",
+      "aliases": [
+        "BlackMatter virus",
+        "BlackMatter worm",
+        "BlackMatter trojan",
+        "BlackMatter ransomware",
+        "BlackMatter malware"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Maze",
+      "aliases": [
+        "Maze virus",
+        "Maze worm",
+        "Maze trojan",
+        "Maze ransomware",
+        "Maze malware"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Locky",
+      "aliases": [
+        "Locky virus",
+        "Locky worm",
+        "Locky trojan",
+        "Locky ransomware",
+        "Locky malware"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "TeslaCrypt",
+      "aliases": [
+        "TeslaCrypt virus",
+        "TeslaCrypt worm",
+        "TeslaCrypt trojan",
+        "TeslaCrypt ransomware",
+        "TeslaCrypt malware"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Cerber",
+      "aliases": [
+        "Cerber virus",
+        "Cerber worm",
+        "Cerber trojan",
+        "Cerber ransomware",
+        "Cerber malware"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "SamSam",
+      "aliases": [
+        "SamSam virus",
+        "SamSam worm",
+        "SamSam trojan",
+        "SamSam ransomware",
+        "SamSam malware"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Bad Rabbit",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "GandCrab",
+      "aliases": [
+        "GandCrab virus",
+        "GandCrab worm",
+        "GandCrab trojan",
+        "GandCrab ransomware",
+        "GandCrab malware"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Dharma",
+      "aliases": [
+        "crysis",
+        "Dharma virus",
+        "Dharma worm",
+        "Dharma trojan",
+        "Dharma ransomware",
+        "Dharma malware"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Phobos",
+      "aliases": [
+        "Phobos virus",
+        "Phobos worm",
+        "Phobos trojan",
+        "Phobos ransomware",
+        "Phobos malware"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Clop",
+      "aliases": [
+        "cl0p",
+        "Clop virus",
+        "Clop worm",
+        "Clop trojan",
+        "Clop ransomware",
+        "Clop malware"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Hive",
+      "aliases": [
+        "Hive virus",
+        "Hive worm",
+        "Hive trojan",
+        "Hive ransomware",
+        "Hive malware"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Royal",
+      "aliases": [
+        "Royal virus",
+        "Royal worm",
+        "Royal trojan",
+        "Royal ransomware",
+        "Royal malware"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Akira",
+      "aliases": [
+        "Akira virus",
+        "Akira worm",
+        "Akira trojan",
+        "Akira ransomware",
+        "Akira malware"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Medusa",
+      "aliases": [
+        "medusalocker",
+        "Medusa virus",
+        "Medusa worm",
+        "Medusa trojan",
+        "Medusa ransomware",
+        "Medusa malware"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Rhysida",
+      "aliases": [
+        "Rhysida virus",
+        "Rhysida worm",
+        "Rhysida trojan",
+        "Rhysida ransomware",
+        "Rhysida malware"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Qilin",
+      "aliases": [
+        "agenda",
+        "Qilin virus",
+        "Qilin worm",
+        "Qilin trojan",
+        "Qilin ransomware",
+        "Qilin malware"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Play",
+      "aliases": [
+        "Play virus",
+        "Play worm",
+        "Play trojan",
+        "Play ransomware",
+        "Play malware"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "RansomHub",
+      "aliases": [
+        "RansomHub virus",
+        "RansomHub worm",
+        "RansomHub trojan",
+        "RansomHub ransomware",
+        "RansomHub malware"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Babuk",
+      "aliases": [
+        "Babuk virus",
+        "Babuk worm",
+        "Babuk trojan",
+        "Babuk ransomware",
+        "Babuk malware"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Netwalker",
+      "aliases": [
+        "mailto",
+        "Netwalker virus",
+        "Netwalker worm",
+        "Netwalker trojan",
+        "Netwalker ransomware",
+        "Netwalker malware"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "DoppelPaymer",
+      "aliases": [
+        "bitpaymer",
+        "DoppelPaymer virus",
+        "DoppelPaymer worm",
+        "DoppelPaymer trojan",
+        "DoppelPaymer ransomware",
+        "DoppelPaymer malware"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Egregor",
+      "aliases": [
+        "Egregor virus",
+        "Egregor worm",
+        "Egregor trojan",
+        "Egregor ransomware",
+        "Egregor malware"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Ragnar Locker",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Jigsaw",
+      "aliases": [
+        "Jigsaw virus",
+        "Jigsaw worm",
+        "Jigsaw trojan",
+        "Jigsaw ransomware",
+        "Jigsaw malware"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Reveton",
+      "aliases": [
+        "police trojan",
+        "fbi virus",
+        "fbi moneypak",
+        "Reveton virus",
+        "Reveton worm",
+        "Reveton trojan",
+        "Reveton ransomware",
+        "Reveton malware"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "CryptoWall",
+      "aliases": [
+        "CryptoWall virus",
+        "CryptoWall worm",
+        "CryptoWall trojan",
+        "CryptoWall ransomware",
+        "CryptoWall malware"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "CTB-Locker",
+      "aliases": [
+        "critroni",
+        "CTB-Locker virus",
+        "CTB-Locker worm",
+        "CTB-Locker trojan",
+        "CTB-Locker ransomware",
+        "CTB-Locker malware"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "AIDS Trojan",
+      "aliases": [
+        "pc cyborg",
+        "aids",
+        "aids trojan horse"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Stop/Djvu",
+      "aliases": [
+        "djvu",
+        "stop",
+        "Stop/Djvu virus",
+        "Stop/Djvu worm",
+        "Stop/Djvu trojan",
+        "Stop/Djvu ransomware",
+        "Stop/Djvu malware"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "WastedLocker",
+      "aliases": [
+        "WastedLocker virus",
+        "WastedLocker worm",
+        "WastedLocker trojan",
+        "WastedLocker ransomware",
+        "WastedLocker malware"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Cuba",
+      "aliases": [
+        "Cuba virus",
+        "Cuba worm",
+        "Cuba trojan",
+        "Cuba ransomware",
+        "Cuba malware"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Snake",
+      "aliases": [
+        "ekans",
+        "Snake virus",
+        "Snake worm",
+        "Snake trojan",
+        "Snake ransomware",
+        "Snake malware"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "LockerGoga",
+      "aliases": [
+        "LockerGoga virus",
+        "LockerGoga worm",
+        "LockerGoga trojan",
+        "LockerGoga ransomware",
+        "LockerGoga malware"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Avaddon",
+      "aliases": [
+        "Avaddon virus",
+        "Avaddon worm",
+        "Avaddon trojan",
+        "Avaddon ransomware",
+        "Avaddon malware"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "TrickBot",
+      "aliases": [
+        "TrickBot virus",
+        "TrickBot worm",
+        "TrickBot trojan",
+        "TrickBot ransomware",
+        "TrickBot malware"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Dridex",
+      "aliases": [
+        "bugat",
+        "cridex",
+        "Dridex virus",
+        "Dridex worm",
+        "Dridex trojan",
+        "Dridex ransomware",
+        "Dridex malware"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "QakBot",
+      "aliases": [
+        "qbot",
+        "quakbot",
+        "pinkslipbot",
+        "QakBot virus",
+        "QakBot worm",
+        "QakBot trojan",
+        "QakBot ransomware",
+        "QakBot malware"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "IcedID",
+      "aliases": [
+        "bokbot",
+        "IcedID virus",
+        "IcedID worm",
+        "IcedID trojan",
+        "IcedID ransomware",
+        "IcedID malware"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Gozi",
+      "aliases": [
+        "ursnif",
+        "isfb",
+        "Gozi virus",
+        "Gozi worm",
+        "Gozi trojan",
+        "Gozi ransomware",
+        "Gozi malware"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "SpyEye",
+      "aliases": [
+        "SpyEye virus",
+        "SpyEye worm",
+        "SpyEye trojan",
+        "SpyEye ransomware",
+        "SpyEye malware"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Carbanak",
+      "aliases": [
+        "anunak",
+        "Carbanak virus",
+        "Carbanak worm",
+        "Carbanak trojan",
+        "Carbanak ransomware",
+        "Carbanak malware"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Ramnit",
+      "aliases": [
+        "Ramnit virus",
+        "Ramnit worm",
+        "Ramnit trojan",
+        "Ramnit ransomware",
+        "Ramnit malware"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Citadel",
+      "aliases": [
+        "Citadel virus",
+        "Citadel worm",
+        "Citadel trojan",
+        "Citadel ransomware",
+        "Citadel malware"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Kronos",
+      "aliases": [
+        "Kronos virus",
+        "Kronos worm",
+        "Kronos trojan",
+        "Kronos ransomware",
+        "Kronos malware"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Danabot",
+      "aliases": [
+        "Danabot virus",
+        "Danabot worm",
+        "Danabot trojan",
+        "Danabot ransomware",
+        "Danabot malware"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Bumblebee",
+      "aliases": [
+        "Bumblebee virus",
+        "Bumblebee worm",
+        "Bumblebee trojan",
+        "Bumblebee ransomware",
+        "Bumblebee malware"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "RedLine",
+      "aliases": [
+        "redline stealer",
+        "RedLine virus",
+        "RedLine worm",
+        "RedLine trojan",
+        "RedLine ransomware",
+        "RedLine malware"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Raccoon",
+      "aliases": [
+        "raccoon stealer",
+        "Raccoon virus",
+        "Raccoon worm",
+        "Raccoon trojan",
+        "Raccoon ransomware",
+        "Raccoon malware"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Vidar",
+      "aliases": [
+        "Vidar virus",
+        "Vidar worm",
+        "Vidar trojan",
+        "Vidar ransomware",
+        "Vidar malware"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Lumma",
+      "aliases": [
+        "lummac2",
+        "lumma stealer",
+        "Lumma virus",
+        "Lumma worm",
+        "Lumma trojan",
+        "Lumma ransomware",
+        "Lumma malware"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Agent Tesla",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "FormBook",
+      "aliases": [
+        "xloader",
+        "FormBook virus",
+        "FormBook worm",
+        "FormBook trojan",
+        "FormBook ransomware",
+        "FormBook malware"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Azorult",
+      "aliases": [
+        "Azorult virus",
+        "Azorult worm",
+        "Azorult trojan",
+        "Azorult ransomware",
+        "Azorult malware"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "LokiBot",
+      "aliases": [
+        "loki",
+        "LokiBot virus",
+        "LokiBot worm",
+        "LokiBot trojan",
+        "LokiBot ransomware",
+        "LokiBot malware"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Atomic Stealer",
+      "aliases": [
+        "amos",
+        "atomic macos stealer"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Rhadamanthys",
+      "aliases": [
+        "Rhadamanthys virus",
+        "Rhadamanthys worm",
+        "Rhadamanthys trojan",
+        "Rhadamanthys ransomware",
+        "Rhadamanthys malware"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "StealC",
+      "aliases": [
+        "StealC virus",
+        "StealC worm",
+        "StealC trojan",
+        "StealC ransomware",
+        "StealC malware"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Remcos",
+      "aliases": [
+        "remcos rat",
+        "Remcos virus",
+        "Remcos worm",
+        "Remcos trojan",
+        "Remcos ransomware",
+        "Remcos malware"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "NjRAT",
+      "aliases": [
+        "bladabindi",
+        "NjRAT virus",
+        "NjRAT worm",
+        "NjRAT trojan",
+        "NjRAT ransomware",
+        "NjRAT malware"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "DarkComet",
+      "aliases": [
+        "DarkComet virus",
+        "DarkComet worm",
+        "DarkComet trojan",
+        "DarkComet ransomware",
+        "DarkComet malware"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Back Orifice",
+      "aliases": [
+        "bo2k"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Sub7",
+      "aliases": [
+        "subseven",
+        "Sub7 virus",
+        "Sub7 worm",
+        "Sub7 trojan",
+        "Sub7 ransomware",
+        "Sub7 malware"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "NetBus",
+      "aliases": [
+        "NetBus virus",
+        "NetBus worm",
+        "NetBus trojan",
+        "NetBus ransomware",
+        "NetBus malware"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Poison Ivy",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "PlugX",
+      "aliases": [
+        "korplug",
+        "PlugX virus",
+        "PlugX worm",
+        "PlugX trojan",
+        "PlugX ransomware",
+        "PlugX malware"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Gh0st RAT",
+      "aliases": [
+        "ghost rat",
+        "gh0st"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "AsyncRAT",
+      "aliases": [
+        "AsyncRAT virus",
+        "AsyncRAT worm",
+        "AsyncRAT trojan",
+        "AsyncRAT ransomware",
+        "AsyncRAT malware"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Quasar",
+      "aliases": [
+        "quasar rat",
+        "Quasar virus",
+        "Quasar worm",
+        "Quasar trojan",
+        "Quasar ransomware",
+        "Quasar malware"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "XWorm",
+      "aliases": [
+        "XWorm virus",
+        "XWorm worm",
+        "XWorm trojan",
+        "XWorm ransomware",
+        "XWorm malware"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Blackshades",
+      "aliases": [
+        "Blackshades virus",
+        "Blackshades worm",
+        "Blackshades trojan",
+        "Blackshades ransomware",
+        "Blackshades malware"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Cobalt Strike",
+      "aliases": [
+        "cobalt strike beacon"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Hidden Tear",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "ZeroAccess",
+      "aliases": [
+        "sirefef",
+        "ZeroAccess virus",
+        "ZeroAccess worm",
+        "ZeroAccess trojan",
+        "ZeroAccess ransomware",
+        "ZeroAccess malware"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "TDSS",
+      "aliases": [
+        "alureon",
+        "tdl4",
+        "tidserv",
+        "TDSS virus",
+        "TDSS worm",
+        "TDSS trojan",
+        "TDSS ransomware",
+        "TDSS malware"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Necurs",
+      "aliases": [
+        "Necurs virus",
+        "Necurs worm",
+        "Necurs trojan",
+        "Necurs ransomware",
+        "Necurs malware"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Rustock",
+      "aliases": [
+        "Rustock virus",
+        "Rustock worm",
+        "Rustock trojan",
+        "Rustock ransomware",
+        "Rustock malware"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Cutwail",
+      "aliases": [
+        "pushdo",
+        "Cutwail virus",
+        "Cutwail worm",
+        "Cutwail trojan",
+        "Cutwail ransomware",
+        "Cutwail malware"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Srizbi",
+      "aliases": [
+        "Srizbi virus",
+        "Srizbi worm",
+        "Srizbi trojan",
+        "Srizbi ransomware",
+        "Srizbi malware"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Kelihos",
+      "aliases": [
+        "hlux",
+        "Kelihos virus",
+        "Kelihos worm",
+        "Kelihos trojan",
+        "Kelihos ransomware",
+        "Kelihos malware"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Mariposa",
+      "aliases": [
+        "Mariposa virus",
+        "Mariposa worm",
+        "Mariposa trojan",
+        "Mariposa ransomware",
+        "Mariposa malware"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Waledac",
+      "aliases": [
+        "Waledac virus",
+        "Waledac worm",
+        "Waledac trojan",
+        "Waledac ransomware",
+        "Waledac malware"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Grum",
+      "aliases": [
+        "Grum virus",
+        "Grum worm",
+        "Grum trojan",
+        "Grum ransomware",
+        "Grum malware"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Gumblar",
+      "aliases": [
+        "Gumblar virus",
+        "Gumblar worm",
+        "Gumblar trojan",
+        "Gumblar ransomware",
+        "Gumblar malware"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Koobface",
+      "aliases": [
+        "Koobface virus",
+        "Koobface worm",
+        "Koobface trojan",
+        "Koobface ransomware",
+        "Koobface malware"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Sality",
+      "aliases": [
+        "Sality virus",
+        "Sality worm",
+        "Sality trojan",
+        "Sality ransomware",
+        "Sality malware"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Virut",
+      "aliases": [
+        "Virut virus",
+        "Virut worm",
+        "Virut trojan",
+        "Virut ransomware",
+        "Virut malware"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Bredolab",
+      "aliases": [
+        "Bredolab virus",
+        "Bredolab worm",
+        "Bredolab trojan",
+        "Bredolab ransomware",
+        "Bredolab malware"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Asprox",
+      "aliases": [
+        "Asprox virus",
+        "Asprox worm",
+        "Asprox trojan",
+        "Asprox ransomware",
+        "Asprox malware"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Andromeda",
+      "aliases": [
+        "gamarue",
+        "Andromeda virus",
+        "Andromeda worm",
+        "Andromeda trojan",
+        "Andromeda ransomware",
+        "Andromeda malware"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Methbot",
+      "aliases": [
+        "Methbot virus",
+        "Methbot worm",
+        "Methbot trojan",
+        "Methbot ransomware",
+        "Methbot malware"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Gameover ZeuS",
+      "aliases": [
+        "gameover",
+        "gozeus"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Bashlite",
+      "aliases": [
+        "gafgyt",
+        "lizkebab",
+        "Bashlite virus",
+        "Bashlite worm",
+        "Bashlite trojan",
+        "Bashlite ransomware",
+        "Bashlite malware"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Hajime",
+      "aliases": [
+        "Hajime virus",
+        "Hajime worm",
+        "Hajime trojan",
+        "Hajime ransomware",
+        "Hajime malware"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Mozi",
+      "aliases": [
+        "Mozi virus",
+        "Mozi worm",
+        "Mozi trojan",
+        "Mozi ransomware",
+        "Mozi malware"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "VPNFilter",
+      "aliases": [
+        "VPNFilter virus",
+        "VPNFilter worm",
+        "VPNFilter trojan",
+        "VPNFilter ransomware",
+        "VPNFilter malware"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Persirai",
+      "aliases": [
+        "Persirai virus",
+        "Persirai worm",
+        "Persirai trojan",
+        "Persirai ransomware",
+        "Persirai malware"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Triton",
+      "aliases": [
+        "trisis",
+        "hatman",
+        "Triton virus",
+        "Triton worm",
+        "Triton trojan",
+        "Triton ransomware",
+        "Triton malware"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Industroyer",
+      "aliases": [
+        "crashoverride",
+        "Industroyer virus",
+        "Industroyer worm",
+        "Industroyer trojan",
+        "Industroyer ransomware",
+        "Industroyer malware"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "BlackEnergy",
+      "aliases": [
+        "BlackEnergy virus",
+        "BlackEnergy worm",
+        "BlackEnergy trojan",
+        "BlackEnergy ransomware",
+        "BlackEnergy malware"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Havex",
+      "aliases": [
+        "Havex virus",
+        "Havex worm",
+        "Havex trojan",
+        "Havex ransomware",
+        "Havex malware"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "HermeticWiper",
+      "aliases": [
+        "foxblade",
+        "HermeticWiper virus",
+        "HermeticWiper worm",
+        "HermeticWiper trojan",
+        "HermeticWiper ransomware",
+        "HermeticWiper malware"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "WhisperGate",
+      "aliases": [
+        "WhisperGate virus",
+        "WhisperGate worm",
+        "WhisperGate trojan",
+        "WhisperGate ransomware",
+        "WhisperGate malware"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "CaddyWiper",
+      "aliases": [
+        "CaddyWiper virus",
+        "CaddyWiper worm",
+        "CaddyWiper trojan",
+        "CaddyWiper ransomware",
+        "CaddyWiper malware"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "AcidRain",
+      "aliases": [
+        "AcidRain virus",
+        "AcidRain worm",
+        "AcidRain trojan",
+        "AcidRain ransomware",
+        "AcidRain malware"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Olympic Destroyer",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "ZeroCleare",
+      "aliases": [
+        "ZeroCleare virus",
+        "ZeroCleare worm",
+        "ZeroCleare trojan",
+        "ZeroCleare ransomware",
+        "ZeroCleare malware"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Sunburst",
+      "aliases": [
+        "solorigate",
+        "solarwinds backdoor",
+        "solarwinds",
+        "Sunburst virus",
+        "Sunburst worm",
+        "Sunburst trojan",
+        "Sunburst ransomware",
+        "Sunburst malware"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Supernova",
+      "aliases": [
+        "Supernova virus",
+        "Supernova worm",
+        "Supernova trojan",
+        "Supernova ransomware",
+        "Supernova malware"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Sunspot",
+      "aliases": [
+        "Sunspot virus",
+        "Sunspot worm",
+        "Sunspot trojan",
+        "Sunspot ransomware",
+        "Sunspot malware"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "DoublePulsar",
+      "aliases": [
+        "DoublePulsar virus",
+        "DoublePulsar worm",
+        "DoublePulsar trojan",
+        "DoublePulsar ransomware",
+        "DoublePulsar malware"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "EternalRocks",
+      "aliases": [
+        "EternalRocks virus",
+        "EternalRocks worm",
+        "EternalRocks trojan",
+        "EternalRocks ransomware",
+        "EternalRocks malware"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Regin",
+      "aliases": [
+        "Regin virus",
+        "Regin worm",
+        "Regin trojan",
+        "Regin ransomware",
+        "Regin malware"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Equation Drug",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Careto",
+      "aliases": [
+        "the mask",
+        "Careto virus",
+        "Careto worm",
+        "Careto trojan",
+        "Careto ransomware",
+        "Careto malware"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Turla",
+      "aliases": [
+        "uroburos",
+        "Turla virus",
+        "Turla worm",
+        "Turla trojan",
+        "Turla ransomware",
+        "Turla malware"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Dark Hotel",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Red October",
+      "aliases": [
+        "rocra"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "FinFisher",
+      "aliases": [
+        "finspy",
+        "FinFisher virus",
+        "FinFisher worm",
+        "FinFisher trojan",
+        "FinFisher ransomware",
+        "FinFisher malware"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Predator",
+      "aliases": [
+        "predator spyware",
+        "Predator virus",
+        "Predator worm",
+        "Predator trojan",
+        "Predator ransomware",
+        "Predator malware"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Hermit",
+      "aliases": [
+        "Hermit virus",
+        "Hermit worm",
+        "Hermit trojan",
+        "Hermit ransomware",
+        "Hermit malware"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Triada",
+      "aliases": [
+        "Triada virus",
+        "Triada worm",
+        "Triada trojan",
+        "Triada ransomware",
+        "Triada malware"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Joker",
+      "aliases": [
+        "joker malware",
+        "bread",
+        "Joker virus",
+        "Joker worm",
+        "Joker trojan",
+        "Joker ransomware"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "HummingBad",
+      "aliases": [
+        "HummingBad virus",
+        "HummingBad worm",
+        "HummingBad trojan",
+        "HummingBad ransomware",
+        "HummingBad malware"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Judy",
+      "aliases": [
+        "Judy virus",
+        "Judy worm",
+        "Judy trojan",
+        "Judy ransomware",
+        "Judy malware"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "FluBot",
+      "aliases": [
+        "FluBot virus",
+        "FluBot worm",
+        "FluBot trojan",
+        "FluBot ransomware",
+        "FluBot malware"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Cerberus",
+      "aliases": [
+        "Cerberus virus",
+        "Cerberus worm",
+        "Cerberus trojan",
+        "Cerberus ransomware",
+        "Cerberus malware"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Anubis",
+      "aliases": [
+        "Anubis virus",
+        "Anubis worm",
+        "Anubis trojan",
+        "Anubis ransomware",
+        "Anubis malware"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Xafecopy",
+      "aliases": [
+        "Xafecopy virus",
+        "Xafecopy worm",
+        "Xafecopy trojan",
+        "Xafecopy ransomware",
+        "Xafecopy malware"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Hiddad",
+      "aliases": [
+        "Hiddad virus",
+        "Hiddad worm",
+        "Hiddad trojan",
+        "Hiddad ransomware",
+        "Hiddad malware"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Cabir",
+      "aliases": [
+        "Cabir virus",
+        "Cabir worm",
+        "Cabir trojan",
+        "Cabir ransomware",
+        "Cabir malware"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Commwarrior",
+      "aliases": [
+        "Commwarrior virus",
+        "Commwarrior worm",
+        "Commwarrior trojan",
+        "Commwarrior ransomware",
+        "Commwarrior malware"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Ikee",
+      "aliases": [
+        "ikee worm",
+        "rickrolling worm",
+        "Ikee virus",
+        "Ikee trojan",
+        "Ikee ransomware",
+        "Ikee malware"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Simplocker",
+      "aliases": [
+        "Simplocker virus",
+        "Simplocker worm",
+        "Simplocker trojan",
+        "Simplocker ransomware",
+        "Simplocker malware"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "DroidKungFu",
+      "aliases": [
+        "DroidKungFu virus",
+        "DroidKungFu worm",
+        "DroidKungFu trojan",
+        "DroidKungFu ransomware",
+        "DroidKungFu malware"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "XcodeGhost",
+      "aliases": [
+        "XcodeGhost virus",
+        "XcodeGhost worm",
+        "XcodeGhost trojan",
+        "XcodeGhost ransomware",
+        "XcodeGhost malware"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "WireLurker",
+      "aliases": [
+        "WireLurker virus",
+        "WireLurker worm",
+        "WireLurker trojan",
+        "WireLurker ransomware",
+        "WireLurker malware"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "KeRanger",
+      "aliases": [
+        "KeRanger virus",
+        "KeRanger worm",
+        "KeRanger trojan",
+        "KeRanger ransomware",
+        "KeRanger malware"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Flashback",
+      "aliases": [
+        "flashback trojan",
+        "flashfake",
+        "Flashback virus",
+        "Flashback worm",
+        "Flashback ransomware",
+        "Flashback malware"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "MacDefender",
+      "aliases": [
+        "macguard",
+        "MacDefender virus",
+        "MacDefender worm",
+        "MacDefender trojan",
+        "MacDefender ransomware",
+        "MacDefender malware"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Silver Sparrow",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Shlayer",
+      "aliases": [
+        "Shlayer virus",
+        "Shlayer worm",
+        "Shlayer trojan",
+        "Shlayer ransomware",
+        "Shlayer malware"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "OSX.Leap",
+      "aliases": [
+        "leap",
+        "oompa loompa",
+        "leap a",
+        "OSX.Leap virus",
+        "OSX.Leap worm",
+        "OSX.Leap trojan",
+        "OSX.Leap ransomware",
+        "OSX.Leap malware"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Bliss",
+      "aliases": [
+        "Bliss virus",
+        "Bliss worm",
+        "Bliss trojan",
+        "Bliss ransomware",
+        "Bliss malware"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Staog",
+      "aliases": [
+        "Staog virus",
+        "Staog worm",
+        "Staog trojan",
+        "Staog ransomware",
+        "Staog malware"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Ramen",
+      "aliases": [
+        "ramen worm",
+        "Ramen virus",
+        "Ramen trojan",
+        "Ramen ransomware",
+        "Ramen malware"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Slapper",
+      "aliases": [
+        "Slapper virus",
+        "Slapper worm",
+        "Slapper trojan",
+        "Slapper ransomware",
+        "Slapper malware"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "L10n",
+      "aliases": [
+        "lion",
+        "li0n",
+        "L10n virus",
+        "L10n worm",
+        "L10n trojan",
+        "L10n ransomware",
+        "L10n malware"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "XZ backdoor",
+      "aliases": [
+        "xz utils backdoor",
+        "xz utils",
+        "xz"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Shai-Hulud",
+      "aliases": [
+        "shai hulud worm",
+        "Shai-Hulud virus",
+        "Shai-Hulud trojan",
+        "Shai-Hulud ransomware",
+        "Shai-Hulud malware"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "BPFDoor",
+      "aliases": [
+        "BPFDoor virus",
+        "BPFDoor worm",
+        "BPFDoor trojan",
+        "BPFDoor ransomware",
+        "BPFDoor malware"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Drovorub",
+      "aliases": [
+        "Drovorub virus",
+        "Drovorub worm",
+        "Drovorub trojan",
+        "Drovorub ransomware",
+        "Drovorub malware"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Perfctl",
+      "aliases": [
+        "Perfctl virus",
+        "Perfctl worm",
+        "Perfctl trojan",
+        "Perfctl ransomware",
+        "Perfctl malware"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Kinsing",
+      "aliases": [
+        "Kinsing virus",
+        "Kinsing worm",
+        "Kinsing trojan",
+        "Kinsing ransomware",
+        "Kinsing malware"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "XMRig",
+      "aliases": [
+        "xmrig miner",
+        "XMRig virus",
+        "XMRig worm",
+        "XMRig trojan",
+        "XMRig ransomware",
+        "XMRig malware"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "CoinHive",
+      "aliases": [
+        "CoinHive virus",
+        "CoinHive worm",
+        "CoinHive trojan",
+        "CoinHive ransomware",
+        "CoinHive malware"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "WannaMine",
+      "aliases": [
+        "WannaMine virus",
+        "WannaMine worm",
+        "WannaMine trojan",
+        "WannaMine ransomware",
+        "WannaMine malware"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Smominru",
+      "aliases": [
+        "Smominru virus",
+        "Smominru worm",
+        "Smominru trojan",
+        "Smominru ransomware",
+        "Smominru malware"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Sony rootkit",
+      "aliases": [
+        "sony bmg rootkit",
+        "xcp",
+        "sony bmg"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Happy99",
+      "aliases": [
+        "ska",
+        "Happy99 virus",
+        "Happy99 worm",
+        "Happy99 trojan",
+        "Happy99 ransomware",
+        "Happy99 malware"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "ExploreZip",
+      "aliases": [
+        "ExploreZip virus",
+        "ExploreZip worm",
+        "ExploreZip trojan",
+        "ExploreZip ransomware",
+        "ExploreZip malware"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Concept",
+      "aliases": [
+        "concept virus",
+        "wm concept"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Laroux",
+      "aliases": [
+        "Laroux virus",
+        "Laroux worm",
+        "Laroux trojan",
+        "Laroux ransomware",
+        "Laroux malware"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Cascade",
+      "aliases": [
+        "cascade virus",
+        "Cascade worm",
+        "Cascade trojan",
+        "Cascade ransomware",
+        "Cascade malware"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Jerusalem",
+      "aliases": [
+        "friday the 13th",
+        "jerusalem virus",
+        "Jerusalem worm",
+        "Jerusalem trojan",
+        "Jerusalem ransomware",
+        "Jerusalem malware"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Stoned",
+      "aliases": [
+        "marijuana",
+        "stoned virus",
+        "Stoned worm",
+        "Stoned trojan",
+        "Stoned ransomware",
+        "Stoned malware"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Vienna",
+      "aliases": [
+        "Vienna virus",
+        "Vienna worm",
+        "Vienna trojan",
+        "Vienna ransomware",
+        "Vienna malware"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Lehigh",
+      "aliases": [
+        "Lehigh virus",
+        "Lehigh worm",
+        "Lehigh trojan",
+        "Lehigh ransomware",
+        "Lehigh malware"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Ping-Pong",
+      "aliases": [
+        "ping pong virus",
+        "bouncing ball",
+        "Ping-Pong worm",
+        "Ping-Pong trojan",
+        "Ping-Pong ransomware",
+        "Ping-Pong malware"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Yankee Doodle",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Dark Avenger",
+      "aliases": [
+        "eddie"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Tequila",
+      "aliases": [
+        "Tequila virus",
+        "Tequila worm",
+        "Tequila trojan",
+        "Tequila ransomware",
+        "Tequila malware"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Whale",
+      "aliases": [
+        "Whale virus",
+        "Whale worm",
+        "Whale trojan",
+        "Whale ransomware",
+        "Whale malware"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "OneHalf",
+      "aliases": [
+        "OneHalf virus",
+        "OneHalf worm",
+        "OneHalf trojan",
+        "OneHalf ransomware",
+        "OneHalf malware"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Natas",
+      "aliases": [
+        "Natas virus",
+        "Natas worm",
+        "Natas trojan",
+        "Natas ransomware",
+        "Natas malware"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Form",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Ambulance",
+      "aliases": [
+        "ambulance car",
+        "Ambulance virus",
+        "Ambulance worm",
+        "Ambulance trojan",
+        "Ambulance ransomware",
+        "Ambulance malware"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "AntiCMOS",
+      "aliases": [
+        "AntiCMOS virus",
+        "AntiCMOS worm",
+        "AntiCMOS trojan",
+        "AntiCMOS ransomware",
+        "AntiCMOS malware"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Casino",
+      "aliases": [
+        "casino virus",
+        "Casino worm",
+        "Casino trojan",
+        "Casino ransomware",
+        "Casino malware"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Walker",
+      "aliases": [
+        "walker virus",
+        "Walker worm",
+        "Walker trojan",
+        "Walker ransomware",
+        "Walker malware"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Crash",
+      "aliases": [
+        "crash virus",
+        "Crash worm",
+        "Crash trojan",
+        "Crash ransomware",
+        "Crash malware"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "LSD",
+      "aliases": [
+        "lsd virus",
+        "LSD worm",
+        "LSD trojan",
+        "LSD ransomware",
+        "LSD malware"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Christmas Tree",
+      "aliases": [
+        "christmas tree exec",
+        "christma exec",
+        "christma"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Father Christmas",
+      "aliases": [
+        "hi com"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "WANK",
+      "aliases": [
+        "wank worm",
+        "worms against nuclear killers",
+        "WANK virus",
+        "WANK trojan",
+        "WANK ransomware",
+        "WANK malware"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "ANIMAL",
+      "aliases": [
+        "pervade",
+        "ANIMAL virus",
+        "ANIMAL worm",
+        "ANIMAL trojan",
+        "ANIMAL ransomware",
+        "ANIMAL malware"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Wabbit",
+      "aliases": [
+        "rabbit",
+        "fork bomb",
+        "Wabbit virus",
+        "Wabbit worm",
+        "Wabbit trojan",
+        "Wabbit ransomware",
+        "Wabbit malware"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Scores",
+      "aliases": [
+        "Scores virus",
+        "Scores worm",
+        "Scores trojan",
+        "Scores ransomware",
+        "Scores malware"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "nVIR",
+      "aliases": [
+        "nVIR virus",
+        "nVIR worm",
+        "nVIR trojan",
+        "nVIR ransomware",
+        "nVIR malware"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "SCA",
+      "aliases": [
+        "sca virus",
+        "swiss cracking association",
+        "SCA worm",
+        "SCA trojan",
+        "SCA ransomware",
+        "SCA malware"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Byte Bandit",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Simile",
+      "aliases": [
+        "etap",
+        "metaphor",
+        "Simile virus",
+        "Simile worm",
+        "Simile trojan",
+        "Simile ransomware",
+        "Simile malware"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Magistr",
+      "aliases": [
+        "Magistr virus",
+        "Magistr worm",
+        "Magistr trojan",
+        "Magistr ransomware",
+        "Magistr malware"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Badtrans",
+      "aliases": [
+        "Badtrans virus",
+        "Badtrans worm",
+        "Badtrans trojan",
+        "Badtrans ransomware",
+        "Badtrans malware"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "SirCam",
+      "aliases": [
+        "SirCam virus",
+        "SirCam worm",
+        "SirCam trojan",
+        "SirCam ransomware",
+        "SirCam malware"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Hybris",
+      "aliases": [
+        "Hybris virus",
+        "Hybris worm",
+        "Hybris trojan",
+        "Hybris ransomware",
+        "Hybris malware"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Kak",
+      "aliases": [
+        "kakworm",
+        "Kak virus",
+        "Kak trojan",
+        "Kak ransomware",
+        "Kak malware"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "BubbleBoy",
+      "aliases": [
+        "BubbleBoy virus",
+        "BubbleBoy worm",
+        "BubbleBoy trojan",
+        "BubbleBoy ransomware",
+        "BubbleBoy malware"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Sober",
+      "aliases": [
+        "Sober virus",
+        "Sober worm",
+        "Sober trojan",
+        "Sober ransomware",
+        "Sober malware"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Fizzer",
+      "aliases": [
+        "Fizzer virus",
+        "Fizzer worm",
+        "Fizzer trojan",
+        "Fizzer ransomware",
+        "Fizzer malware"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Swen",
+      "aliases": [
+        "gibe",
+        "Swen virus",
+        "Swen worm",
+        "Swen trojan",
+        "Swen ransomware",
+        "Swen malware"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Mimail",
+      "aliases": [
+        "Mimail virus",
+        "Mimail worm",
+        "Mimail trojan",
+        "Mimail ransomware",
+        "Mimail malware"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Bugbear",
+      "aliases": [
+        "tanatos",
+        "Bugbear virus",
+        "Bugbear worm",
+        "Bugbear trojan",
+        "Bugbear ransomware",
+        "Bugbear malware"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Witty",
+      "aliases": [
+        "witty worm",
+        "Witty virus",
+        "Witty trojan",
+        "Witty ransomware",
+        "Witty malware"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Santy",
+      "aliases": [
+        "Santy virus",
+        "Santy worm",
+        "Santy trojan",
+        "Santy ransomware",
+        "Santy malware"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Samy",
+      "aliases": [
+        "samy worm",
+        "myspace worm",
+        "js spacehero",
+        "Samy virus",
+        "Samy trojan",
+        "Samy ransomware",
+        "Samy malware"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Zotob",
+      "aliases": [
+        "zotob worm",
+        "Zotob virus",
+        "Zotob trojan",
+        "Zotob ransomware",
+        "Zotob malware"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Mytob",
+      "aliases": [
+        "Mytob virus",
+        "Mytob worm",
+        "Mytob trojan",
+        "Mytob ransomware",
+        "Mytob malware"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Rbot",
+      "aliases": [
+        "Rbot virus",
+        "Rbot worm",
+        "Rbot trojan",
+        "Rbot ransomware",
+        "Rbot malware"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Nyxem",
+      "aliases": [
+        "blackworm",
+        "kama sutra",
+        "mywife",
+        "blackmal",
+        "Nyxem virus",
+        "Nyxem worm",
+        "Nyxem trojan",
+        "Nyxem ransomware",
+        "Nyxem malware"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Stration",
+      "aliases": [
+        "warezov",
+        "Stration virus",
+        "Stration worm",
+        "Stration trojan",
+        "Stration ransomware",
+        "Stration malware"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Brontok",
+      "aliases": [
+        "Brontok virus",
+        "Brontok worm",
+        "Brontok trojan",
+        "Brontok ransomware",
+        "Brontok malware"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Agent.BTZ",
+      "aliases": [
+        "Agent.BTZ virus",
+        "Agent.BTZ worm",
+        "Agent.BTZ trojan",
+        "Agent.BTZ ransomware",
+        "Agent.BTZ malware"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Bonzi Buddy",
+      "aliases": [
+        "bonzi"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "CoolWebSearch",
+      "aliases": [
+        "cws",
+        "CoolWebSearch virus",
+        "CoolWebSearch worm",
+        "CoolWebSearch trojan",
+        "CoolWebSearch ransomware",
+        "CoolWebSearch malware"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Gator",
+      "aliases": [
+        "gain",
+        "claria",
+        "Gator virus",
+        "Gator worm",
+        "Gator trojan",
+        "Gator ransomware",
+        "Gator malware"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "180SearchAssistant",
+      "aliases": [
+        "zango",
+        "180SearchAssistant virus",
+        "180SearchAssistant worm",
+        "180SearchAssistant trojan",
+        "180SearchAssistant ransomware",
+        "180SearchAssistant malware"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Vundo",
+      "aliases": [
+        "virtumonde",
+        "Vundo virus",
+        "Vundo worm",
+        "Vundo trojan",
+        "Vundo ransomware",
+        "Vundo malware"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "SpySheriff",
+      "aliases": [
+        "SpySheriff virus",
+        "SpySheriff worm",
+        "SpySheriff trojan",
+        "SpySheriff ransomware",
+        "SpySheriff malware"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "WinFixer",
+      "aliases": [
+        "WinFixer virus",
+        "WinFixer worm",
+        "WinFixer trojan",
+        "WinFixer ransomware",
+        "WinFixer malware"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Antivirus 2009",
+      "aliases": [
+        "antivirus xp 2008",
+        "antivirus 2008",
+        "xp antivirus"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Superfish",
+      "aliases": [
+        "Superfish virus",
+        "Superfish worm",
+        "Superfish trojan",
+        "Superfish ransomware",
+        "Superfish malware"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Fireball",
+      "aliases": [
+        "Fireball virus",
+        "Fireball worm",
+        "Fireball trojan",
+        "Fireball ransomware",
+        "Fireball malware"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "You Are An Idiot",
+      "aliases": [
+        "you are an idiot trojan"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "NoEscape",
+      "aliases": [
+        "NoEscape virus",
+        "NoEscape worm",
+        "NoEscape trojan",
+        "NoEscape ransomware",
+        "NoEscape malware"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Navashield",
+      "aliases": [
+        "Navashield virus",
+        "Navashield worm",
+        "Navashield trojan",
+        "Navashield ransomware",
+        "Navashield malware"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Monoxide",
+      "aliases": [
+        "Monoxide virus",
+        "Monoxide worm",
+        "Monoxide trojan",
+        "Monoxide ransomware",
+        "Monoxide malware"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Rensenware",
+      "aliases": [
+        "Rensenware virus",
+        "Rensenware worm",
+        "Rensenware trojan",
+        "Rensenware ransomware",
+        "Rensenware malware"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Annabelle",
+      "aliases": [
+        "Annabelle virus",
+        "Annabelle worm",
+        "Annabelle trojan",
+        "Annabelle ransomware",
+        "Annabelle malware"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Dyre",
+      "aliases": [
+        "dyreza",
+        "Dyre virus",
+        "Dyre worm",
+        "Dyre trojan",
+        "Dyre ransomware",
+        "Dyre malware"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Tinba",
+      "aliases": [
+        "tiny banker",
+        "Tinba virus",
+        "Tinba worm",
+        "Tinba trojan",
+        "Tinba ransomware",
+        "Tinba malware"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Hancitor",
+      "aliases": [
+        "chanitor",
+        "Hancitor virus",
+        "Hancitor worm",
+        "Hancitor trojan",
+        "Hancitor ransomware",
+        "Hancitor malware"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "SocGholish",
+      "aliases": [
+        "fakeupdates",
+        "SocGholish virus",
+        "SocGholish worm",
+        "SocGholish trojan",
+        "SocGholish ransomware",
+        "SocGholish malware"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Gootloader",
+      "aliases": [
+        "gootkit",
+        "Gootloader virus",
+        "Gootloader worm",
+        "Gootloader trojan",
+        "Gootloader ransomware",
+        "Gootloader malware"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "SystemBC",
+      "aliases": [
+        "SystemBC virus",
+        "SystemBC worm",
+        "SystemBC trojan",
+        "SystemBC ransomware",
+        "SystemBC malware"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "PrivateLoader",
+      "aliases": [
+        "PrivateLoader virus",
+        "PrivateLoader worm",
+        "PrivateLoader trojan",
+        "PrivateLoader ransomware",
+        "PrivateLoader malware"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Smoke Loader",
+      "aliases": [
+        "dofoil"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Pikabot",
+      "aliases": [
+        "Pikabot virus",
+        "Pikabot worm",
+        "Pikabot trojan",
+        "Pikabot ransomware",
+        "Pikabot malware"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Latrodectus",
+      "aliases": [
+        "Latrodectus virus",
+        "Latrodectus worm",
+        "Latrodectus trojan",
+        "Latrodectus ransomware",
+        "Latrodectus malware"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "DarkGate",
+      "aliases": [
+        "DarkGate virus",
+        "DarkGate worm",
+        "DarkGate trojan",
+        "DarkGate ransomware",
+        "DarkGate malware"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Amadey",
+      "aliases": [
+        "Amadey virus",
+        "Amadey worm",
+        "Amadey trojan",
+        "Amadey ransomware",
+        "Amadey malware"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "BazarLoader",
+      "aliases": [
+        "bazar",
+        "bazarbackdoor",
+        "BazarLoader virus",
+        "BazarLoader worm",
+        "BazarLoader trojan",
+        "BazarLoader ransomware",
+        "BazarLoader malware"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Adylkuzz",
+      "aliases": [
+        "Adylkuzz virus",
+        "Adylkuzz worm",
+        "Adylkuzz trojan",
+        "Adylkuzz ransomware",
+        "Adylkuzz malware"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "FlawedAmmyy",
+      "aliases": [
+        "FlawedAmmyy virus",
+        "FlawedAmmyy worm",
+        "FlawedAmmyy trojan",
+        "FlawedAmmyy ransomware",
+        "FlawedAmmyy malware"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Mebroot",
+      "aliases": [
+        "torpig",
+        "sinowal",
+        "Mebroot virus",
+        "Mebroot worm",
+        "Mebroot trojan",
+        "Mebroot ransomware",
+        "Mebroot malware"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Bootkitty",
+      "aliases": [
+        "Bootkitty virus",
+        "Bootkitty worm",
+        "Bootkitty trojan",
+        "Bootkitty ransomware",
+        "Bootkitty malware"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "BlackLotus",
+      "aliases": [
+        "BlackLotus virus",
+        "BlackLotus worm",
+        "BlackLotus trojan",
+        "BlackLotus ransomware",
+        "BlackLotus malware"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "LoJax",
+      "aliases": [
+        "LoJax virus",
+        "LoJax worm",
+        "LoJax trojan",
+        "LoJax ransomware",
+        "LoJax malware"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "MoonBounce",
+      "aliases": [
+        "MoonBounce virus",
+        "MoonBounce worm",
+        "MoonBounce trojan",
+        "MoonBounce ransomware",
+        "MoonBounce malware"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "CosmicStrand",
+      "aliases": [
+        "CosmicStrand virus",
+        "CosmicStrand worm",
+        "CosmicStrand trojan",
+        "CosmicStrand ransomware",
+        "CosmicStrand malware"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Machete",
+      "aliases": [
+        "Machete virus",
+        "Machete worm",
+        "Machete trojan",
+        "Machete ransomware",
+        "Machete malware"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Cyclops Blink",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "SquirrelWaffle",
+      "aliases": [
+        "SquirrelWaffle virus",
+        "SquirrelWaffle worm",
+        "SquirrelWaffle trojan",
+        "SquirrelWaffle ransomware",
+        "SquirrelWaffle malware"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Pipedream",
+      "aliases": [
+        "incontroller",
+        "Pipedream virus",
+        "Pipedream worm",
+        "Pipedream trojan",
+        "Pipedream ransomware",
+        "Pipedream malware"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Fanny",
+      "aliases": [
+        "fanny worm",
+        "Fanny virus",
+        "Fanny trojan",
+        "Fanny ransomware",
+        "Fanny malware"
+      ],
+      "prior": 0.0004
+    }
+  ],
+  "pearl": "Creeper",
+  "sources": [
+    "Wikipedia: List of computer worms",
+    "Wikipedia: Comparison of computer viruses",
+    "MITRE ATT&CK: Software"
+  ],
+  "funFact": "The Morris worm of 1988 led to the first felony conviction under the US Computer Fraud and Abuse Act."
+}

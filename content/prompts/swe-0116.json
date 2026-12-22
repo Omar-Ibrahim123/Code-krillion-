@@ -1,0 +1,1566 @@
+{
+  "id": "swe-0116",
+  "text": "Name an image file format",
+  "category": "cs-basics",
+  "difficulty": "medium",
+  "answerKind": "file-format",
+  "validationRules": "A named file format that stores still, animated, layered or vector images, given by its name or its file extension, including camera raw, texture, scientific and editor project formats. Page and document formats that carry vector artwork (PDF, EPS) are accepted. Compression algorithms alone and video-only formats do not count.",
+  "forbidden": [
+    "image",
+    "picture",
+    "photo",
+    "file",
+    "raster",
+    "vector",
+    "format"
+  ],
+  "seedAnswers": [
+    {
+      "canonical": "PNG",
+      "aliases": [
+        "portable network graphics"
+      ],
+      "prior": 0.1985
+    },
+    {
+      "canonical": "JPEG",
+      "aliases": [
+        "jpg",
+        "joint photographic experts group",
+        "jpe",
+        "jfif",
+        "jif",
+        "jpeg baseline"
+      ],
+      "prior": 0.1985
+    },
+    {
+      "canonical": "GIF",
+      "aliases": [
+        "graphics interchange format",
+        "animated gif"
+      ],
+      "prior": 0.0812
+    },
+    {
+      "canonical": "SVG",
+      "aliases": [
+        "scalable vector graphics",
+        "svgz"
+      ],
+      "prior": 0.0722
+    },
+    {
+      "canonical": "WebP",
+      "aliases": [
+        "webpp"
+      ],
+      "prior": 0.0632
+    },
+    {
+      "canonical": "BMP",
+      "aliases": [
+        "bitmap",
+        "windows bitmap",
+        "dib",
+        "device independent bitmap"
+      ],
+      "prior": 0.0451
+    },
+    {
+      "canonical": "TIFF",
+      "aliases": [
+        "tif",
+        "tagged image file format",
+        "bigtiff"
+      ],
+      "prior": 0.0451
+    },
+    {
+      "canonical": "HEIC",
+      "aliases": [
+        "heif",
+        "high efficiency image format",
+        "high efficiency image file format",
+        "heics"
+      ],
+      "prior": 0.0226
+    },
+    {
+      "canonical": "AVIF",
+      "aliases": [
+        "av1 image file format",
+        "avif format"
+      ],
+      "prior": 0.018
+    },
+    {
+      "canonical": "ICO",
+      "aliases": [
+        "icon file",
+        "windows icon",
+        "favicon.ico"
+      ],
+      "prior": 0.0108
+    },
+    {
+      "canonical": "PSD",
+      "aliases": [
+        "photoshop document",
+        "photoshop",
+        "photoshop file",
+        "psb",
+        "adobe photoshop"
+      ],
+      "prior": 0.0108
+    },
+    {
+      "canonical": "RAW",
+      "aliases": [
+        "camera raw",
+        "raw image format",
+        "raw image"
+      ],
+      "prior": 0.018
+    },
+    {
+      "canonical": "PDF",
+      "aliases": [
+        "portable document format"
+      ],
+      "prior": 0.0036
+    },
+    {
+      "canonical": "EPS",
+      "aliases": [
+        "encapsulated postscript",
+        "epsf",
+        "epsi"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "PostScript",
+      "aliases": [
+        "ps"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "AI",
+      "aliases": [
+        "adobe illustrator",
+        "illustrator",
+        "illustrator artwork",
+        "adobe illustrator artwork"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "JPEG XL",
+      "aliases": [
+        "jxl"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "JPEG 2000",
+      "aliases": [
+        "jp2",
+        "j2k",
+        "jpx",
+        "j2c",
+        "jpf"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "JPEG XR",
+      "aliases": [
+        "jxr",
+        "hd photo",
+        "wdp",
+        "windows media photo",
+        "hdp"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "JPEG XS",
+      "aliases": [
+        "jxs"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "JPEG-LS",
+      "aliases": [
+        "jls",
+        "jpeg lossless"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "JPEG XT",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "JPEG Stereoscopic",
+      "aliases": [
+        "jps",
+        "stereo jpeg"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "APNG",
+      "aliases": [
+        "animated png",
+        "animated portable network graphics"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "MNG",
+      "aliases": [
+        "multiple image network graphics"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "JNG",
+      "aliases": [
+        "jpeg network graphics"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "TGA",
+      "aliases": [
+        "targa",
+        "truevision tga",
+        "tpic"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "DDS",
+      "aliases": [
+        "directdraw surface"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "PCX",
+      "aliases": [
+        "zsoft pcx",
+        "pc paintbrush",
+        "pc paintbrush exchange",
+        "personal computer exchange"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "DCX",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "PPM",
+      "aliases": [
+        "portable pixmap",
+        "portable pixmap format"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "PGM",
+      "aliases": [
+        "portable graymap",
+        "portable grey map"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "PBM",
+      "aliases": [
+        "portable bitmap"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "PNM",
+      "aliases": [
+        "portable anymap",
+        "netpbm"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "PAM",
+      "aliases": [
+        "portable arbitrary map"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "PFM",
+      "aliases": [
+        "portable floatmap"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "XBM",
+      "aliases": [
+        "x bitmap",
+        "x11 bitmap"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "XPM",
+      "aliases": [
+        "x pixmap",
+        "x11 pixmap"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "XWD",
+      "aliases": [
+        "x window dump"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "XCF",
+      "aliases": [
+        "gimp",
+        "gimp file",
+        "experimental computing facility"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "EXR",
+      "aliases": [
+        "openexr"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "HDR",
+      "aliases": [
+        "radiance hdr",
+        "rgbe",
+        "radiance",
+        ".pic hdr"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "DNG",
+      "aliases": [
+        "digital negative",
+        "adobe digital negative"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "CR2",
+      "aliases": [
+        "canon raw",
+        "canon raw 2",
+        "canon cr2"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "CR3",
+      "aliases": [
+        "canon raw 3",
+        "canon cr3"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "CRW",
+      "aliases": [
+        "canon crw"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "NEF",
+      "aliases": [
+        "nikon raw",
+        "nikon electronic format",
+        "nikon nef"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "NRW",
+      "aliases": [
+        "nikon nrw"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "ARW",
+      "aliases": [
+        "sony raw",
+        "sony alpha raw",
+        "sony arw"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "SRF",
+      "aliases": [
+        "sony srf"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "SR2",
+      "aliases": [
+        "sony sr2"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "RAF",
+      "aliases": [
+        "fujifilm raw",
+        "fuji raw",
+        "fujifilm raf"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "ORF",
+      "aliases": [
+        "olympus raw",
+        "olympus raw format"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "RW2",
+      "aliases": [
+        "panasonic raw",
+        "panasonic rw2"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "RWL",
+      "aliases": [
+        "leica raw",
+        "leica rwl"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "PEF",
+      "aliases": [
+        "pentax raw",
+        "pentax electronic file"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "SRW",
+      "aliases": [
+        "samsung raw",
+        "samsung srw"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "X3F",
+      "aliases": [
+        "sigma raw",
+        "foveon raw",
+        "sigma x3f"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "3FR",
+      "aliases": [
+        "hasselblad raw",
+        "hasselblad 3fr"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "FFF",
+      "aliases": [
+        "hasselblad fff",
+        "imacon"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "IIQ",
+      "aliases": [
+        "phase one raw",
+        "phase one iiq"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "MRW",
+      "aliases": [
+        "minolta raw",
+        "konica minolta raw"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "MEF",
+      "aliases": [
+        "mamiya raw"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "MOS",
+      "aliases": [
+        "leaf raw"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "ERF",
+      "aliases": [
+        "epson raw"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "KDC",
+      "aliases": [
+        "kodak dc raw"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "DCR",
+      "aliases": [
+        "kodak raw"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "GPR",
+      "aliases": [
+        "gopro raw",
+        "general purpose raw"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Apple ProRAW",
+      "aliases": [
+        "proraw"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "WMF",
+      "aliases": [
+        "windows metafile"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "EMF",
+      "aliases": [
+        "enhanced metafile",
+        "windows enhanced metafile"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "CGM",
+      "aliases": [
+        "computer graphics metafile"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "PICT",
+      "aliases": [
+        "apple pict",
+        "pct",
+        "quickdraw picture",
+        "macintosh pict"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "MacPaint",
+      "aliases": [
+        "macp",
+        "pntg"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "ICNS",
+      "aliases": [
+        "apple icon image",
+        "mac icon",
+        "apple icon"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "CUR",
+      "aliases": [
+        "windows cursor",
+        "cursor file"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "ANI",
+      "aliases": [
+        "animated cursor"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "ILBM",
+      "aliases": [
+        "iff",
+        "interleaved bitmap",
+        "lbm",
+        "iff ilbm",
+        "deluxe paint",
+        "amiga ilbm"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "SGI",
+      "aliases": [
+        "rgb",
+        "silicon graphics image",
+        "bw",
+        "iris rgb",
+        "rgba"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Sun Raster",
+      "aliases": [
+        "ras",
+        "sun rasterfile"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "FITS",
+      "aliases": [
+        "flexible image transport system",
+        "fit",
+        "fts"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "DICOM",
+      "aliases": [
+        "dcm",
+        "digital imaging and communications in medicine"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "NIfTI",
+      "aliases": [
+        "nii",
+        "neuroimaging informatics technology initiative"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Analyze",
+      "aliases": [
+        "analyze 7.5"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "MINC",
+      "aliases": [
+        "mnc"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "NRRD",
+      "aliases": [
+        "nearly raw raster data"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "MRC",
+      "aliases": [
+        "mrc cryo-em",
+        "ccp4"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "GeoTIFF",
+      "aliases": [
+        "cloud optimized geotiff",
+        "cog"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "OME-TIFF",
+      "aliases": [
+        "ome-zarr"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "MrSID",
+      "aliases": [
+        "sid",
+        "multiresolution seamless image database"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "ECW",
+      "aliases": [
+        "enhanced compression wavelet"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "DjVu",
+      "aliases": [
+        "djv",
+        "deja vu"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "QOI",
+      "aliases": [
+        "quite ok image",
+        "quite ok image format",
+        "quite okay image format"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "FLIF",
+      "aliases": [
+        "free lossless image format"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "BPG",
+      "aliases": [
+        "better portable graphics"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "FUIF",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "PIK",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Farbfeld",
+      "aliases": [
+        "ff",
+        "suckless farbfeld"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "WebP 2",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "KTX",
+      "aliases": [
+        "khronos texture",
+        "ktx2",
+        "khronos texture format"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Basis Universal",
+      "aliases": [
+        "basis",
+        "basisu"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "PVR",
+      "aliases": [
+        "pvrtc",
+        "powervr texture"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "ASTC",
+      "aliases": [
+        "adaptive scalable texture compression"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "ETC",
+      "aliases": [
+        "etc2",
+        "ericsson texture compression",
+        "pkm",
+        "etc1"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "S3TC",
+      "aliases": [
+        "dxt",
+        "bc7",
+        "dxt1",
+        "dxt5",
+        "block compression"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "VTF",
+      "aliases": [
+        "valve texture format"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "CRN",
+      "aliases": [
+        "crunch"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "BLP",
+      "aliases": [
+        "blizzard texture",
+        "blizzard blp"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "WAL",
+      "aliases": [
+        "quake 2 texture"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "TIM",
+      "aliases": [
+        "playstation tim"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "CIN",
+      "aliases": [
+        "cineon"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "DPX",
+      "aliases": [
+        "digital picture exchange"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "PSP",
+      "aliases": [
+        "paint shop pro",
+        "pspimage"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "CDR",
+      "aliases": [
+        "coreldraw",
+        "corel"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "CPT",
+      "aliases": [
+        "corel photo-paint"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "PDN",
+      "aliases": [
+        "paint.net",
+        "paint dot net"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "KRA",
+      "aliases": [
+        "krita",
+        "krita document"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "ORA",
+      "aliases": [
+        "openraster"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "CLIP",
+      "aliases": [
+        "clip studio paint",
+        "clip studio"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "SAI",
+      "aliases": [
+        "paint tool sai",
+        "sai2"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Aseprite",
+      "aliases": [
+        "ase",
+        "aseprite file"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Procreate",
+      "aliases": [
+        "procreate file"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Sketch",
+      "aliases": [
+        "sketch file"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "FIG",
+      "aliases": [
+        "figma",
+        "figma file"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "XD",
+      "aliases": [
+        "adobe xd"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "AFPHOTO",
+      "aliases": [
+        "affinity photo",
+        "affinity"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "AFDESIGN",
+      "aliases": [
+        "affinity designer"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "INDD",
+      "aliases": [
+        "indesign",
+        "adobe indesign"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "FLA",
+      "aliases": [
+        "adobe flash",
+        "swf",
+        "flash"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "PXR",
+      "aliases": [
+        "pixar",
+        "pixar image"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "MIFF",
+      "aliases": [
+        "magick image file format",
+        "imagemagick miff",
+        "magick image"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "MPC",
+      "aliases": [
+        "magick pixel cache",
+        "magick persistent cache"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "PCD",
+      "aliases": [
+        "photo cd",
+        "kodak photo cd"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "FPX",
+      "aliases": [
+        "flashpix"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "PGF",
+      "aliases": [
+        "progressive graphics file"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "WBMP",
+      "aliases": [
+        "wireless bitmap",
+        "wireless application protocol bitmap"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "JBIG",
+      "aliases": [
+        "jbg",
+        "joint bi-level image experts group"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "JBIG2",
+      "aliases": [
+        "jb2"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "CCITT Group 4",
+      "aliases": [
+        "g4",
+        "fax",
+        "group 4 fax",
+        "ccitt fax",
+        "group 3 fax",
+        "g3"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "OTB",
+      "aliases": [
+        "over the air bitmap",
+        "ota bitmap",
+        "nokia otb"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "ODG",
+      "aliases": [
+        "opendocument graphics",
+        "opendocument drawing"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "DXF",
+      "aliases": [
+        "drawing exchange format",
+        "drawing interchange format",
+        "autocad dxf"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "DWG",
+      "aliases": [
+        "autocad",
+        "autocad drawing"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "VSD",
+      "aliases": [
+        "visio",
+        "vsdx"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Gerber",
+      "aliases": [
+        "gerber format",
+        "gbr"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "HPGL",
+      "aliases": [
+        "plt",
+        "hewlett-packard graphics language"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "VML",
+      "aliases": [
+        "vector markup language"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "XAML",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "TinyVG",
+      "aliases": [
+        "tvg"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "IconVG",
+      "aliases": [
+        "ivg"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "HVIF",
+      "aliases": [
+        "haiku vector icon format",
+        "haiku vector icon"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Android VectorDrawable",
+      "aliases": [
+        "vector drawable"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Lottie",
+      "aliases": [
+        "lottie json",
+        "dotlottie",
+        "bodymovin"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Rive",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "ANSI art",
+      "aliases": [
+        "ans",
+        "ansi"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "ASCII art",
+      "aliases": [
+        "ascii",
+        "txt"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "RIPscrip",
+      "aliases": [
+        "rip",
+        "remote imaging protocol"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Degas",
+      "aliases": [
+        "pi1",
+        "degas elite",
+        "atari degas",
+        "pc1"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "NEOchrome",
+      "aliases": [
+        "neo",
+        "neochrome atari"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Koala",
+      "aliases": [
+        "koala paint",
+        "koa",
+        "koalapainter"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Art Studio",
+      "aliases": [
+        "art",
+        "aol art",
+        "johnson-grace art"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "SCR",
+      "aliases": [
+        "zx spectrum screen",
+        "spectrum screen",
+        "zx screen"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "GEM Raster",
+      "aliases": [
+        "gem img",
+        "ventura img",
+        "gem"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "IMG",
+      "aliases": [
+        "gem image"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "CEL",
+      "aliases": [
+        "autodesk cel",
+        "animator cel",
+        "fli",
+        "flc"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "PIC",
+      "aliases": [
+        "pictor",
+        "softimage pic",
+        "pictor pic",
+        "pc paint"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "RLA",
+      "aliases": [
+        "wavefront rla"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "RPF",
+      "aliases": [
+        "rich pixel format"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Alias PIX",
+      "aliases": [
+        "pix"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "YUV",
+      "aliases": [
+        "yuv raw",
+        "yuv420"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "NITF",
+      "aliases": [
+        "national imagery transmission format",
+        "ntf"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "CZI",
+      "aliases": [
+        "zeiss czi",
+        "carl zeiss image"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "LIF",
+      "aliases": [
+        "leica image format",
+        "leica lif"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "ND2",
+      "aliases": [
+        "nikon nd2"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "SVS",
+      "aliases": [
+        "aperio svs",
+        "aperio"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "MPO",
+      "aliases": [
+        "multi picture object",
+        "multi picture format"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "PNS",
+      "aliases": [
+        "png stereo"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "SPIFF",
+      "aliases": [
+        "still picture interchange file format"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "TIFF/EP",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "CALS",
+      "aliases": [
+        "cals raster"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "VIFF",
+      "aliases": [
+        "khoros viff",
+        "khoros visualization image file format",
+        "xv"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "VICAR",
+      "aliases": [
+        "nasa vicar"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "PALM pixmap",
+      "aliases": [
+        "palm",
+        "palm bitmap"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "PWP",
+      "aliases": [
+        "photoworks"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "SFW",
+      "aliases": [
+        "seattle filmworks"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "CAM",
+      "aliases": [
+        "casio cam"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "MTV",
+      "aliases": [
+        "mtv raytracer"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "UTAH RLE",
+      "aliases": [
+        "rle",
+        "utah raster toolkit",
+        "urt"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "XISF",
+      "aliases": [
+        "extensible image serialization format"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "WMZ",
+      "aliases": [
+        "compressed windows metafile"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "EMZ",
+      "aliases": [
+        "compressed enhanced metafile"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "HDF",
+      "aliases": [
+        "hdf5",
+        "hierarchical data format",
+        "hdf4"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "ENVI",
+      "aliases": [
+        "envi hdr"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Ultra HDR JPEG",
+      "aliases": [
+        "ultra hdr",
+        "gain map jpeg",
+        "jpeg_r"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Live Photo",
+      "aliases": [
+        "livp",
+        "apple live photo"
+      ],
+      "prior": 0.0005
+    }
+  ],
+  "pearl": "Farbfeld",
+  "sources": [
+    "Wikipedia: Image file format",
+    "Wikipedia: Comparison of graphics file formats",
+    "ImageMagick: Supported formats"
+  ],
+  "funFact": "The PNG format was created in the mid 1990s largely because of the patent on the LZW compression used in GIF."
+}

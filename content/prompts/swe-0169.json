@@ -1,0 +1,697 @@
+{
+  "id": "swe-0169",
+  "text": "Name a cache or page replacement policy",
+  "category": "algorithms",
+  "difficulty": "hard",
+  "answerKind": "policy",
+  "validationRules": "A named algorithm or policy that decides what to evict from a cache or which page to replace, including adaptive, learned and product-specific ones (volatile-ttl). Cache write policies (write-through, write-back) and generic words (cache) do not count.",
+  "forbidden": [
+    "cache",
+    "caching",
+    "eviction",
+    "write through",
+    "write back",
+    "replacement",
+    "policy"
+  ],
+  "seedAnswers": [
+    {
+      "canonical": "LRU",
+      "aliases": [
+        "least recently used",
+        "lru cache",
+        "true lru"
+      ],
+      "prior": 0.3024
+    },
+    {
+      "canonical": "LFU",
+      "aliases": [
+        "least frequently used"
+      ],
+      "prior": 0.1607
+    },
+    {
+      "canonical": "FIFO",
+      "aliases": [
+        "first in first out",
+        "queue"
+      ],
+      "prior": 0.1323
+    },
+    {
+      "canonical": "MRU",
+      "aliases": [
+        "most recently used"
+      ],
+      "prior": 0.0473
+    },
+    {
+      "canonical": "Random replacement",
+      "aliases": [
+        "random",
+        "rr",
+        "random eviction"
+      ],
+      "prior": 0.0473
+    },
+    {
+      "canonical": "LIFO",
+      "aliases": [
+        "last in first out",
+        "filo",
+        "first in last out",
+        "stack"
+      ],
+      "prior": 0.0189
+    },
+    {
+      "canonical": "Clock",
+      "aliases": [
+        "clock algorithm",
+        "clock replacement",
+        "clock sweep",
+        "clock policy"
+      ],
+      "prior": 0.0284
+    },
+    {
+      "canonical": "Bélády's algorithm",
+      "aliases": [
+        "belady",
+        "optimal",
+        "opt",
+        "optimal page replacement",
+        "min",
+        "belady's algorithm",
+        "clairvoyant",
+        "belady min",
+        "optimal replacement",
+        "belady's optimal algorithm"
+      ],
+      "prior": 0.0236
+    },
+    {
+      "canonical": "Second chance",
+      "aliases": [
+        "second-chance fifo",
+        "second chance algorithm"
+      ],
+      "prior": 0.0142
+    },
+    {
+      "canonical": "TTL",
+      "aliases": [
+        "time to live",
+        "expiration",
+        "time based eviction",
+        "expiry",
+        "time aware lru",
+        "tlru",
+        "time aware least recently used"
+      ],
+      "prior": 0.0142
+    },
+    {
+      "canonical": "NRU",
+      "aliases": [
+        "not recently used"
+      ],
+      "prior": 0.0095
+    },
+    {
+      "canonical": "ARC",
+      "aliases": [
+        "adaptive replacement cache",
+        "adaptive replacement"
+      ],
+      "prior": 0.0113
+    },
+    {
+      "canonical": "NFU",
+      "aliases": [
+        "not frequently used"
+      ],
+      "prior": 0.0047
+    },
+    {
+      "canonical": "Pseudo-LRU",
+      "aliases": [
+        "plru",
+        "tree plru",
+        "bit-plru"
+      ],
+      "prior": 0.0057
+    },
+    {
+      "canonical": "W-TinyLFU",
+      "aliases": [
+        "window tinylfu",
+        "windowed tinylfu"
+      ],
+      "prior": 0.0038
+    },
+    {
+      "canonical": "TinyLFU",
+      "aliases": [],
+      "prior": 0.0038
+    },
+    {
+      "canonical": "MFU",
+      "aliases": [
+        "most frequently used"
+      ],
+      "prior": 0.0038
+    },
+    {
+      "canonical": "LRU-K",
+      "aliases": [
+        "lru-2"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "2Q",
+      "aliases": [
+        "two queue",
+        "two queues",
+        "twoq",
+        "2 queue"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Multi-queue",
+      "aliases": [
+        "mq"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "SLRU",
+      "aliases": [
+        "segmented lru"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "S3-FIFO",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "SIEVE",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "QD-LP-FIFO",
+      "aliases": [
+        "quick demotion lazy promotion"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "LIRS",
+      "aliases": [
+        "low inter-reference recency set"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "DLIRS",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "CLOCK-Pro",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "WSClock",
+      "aliases": [
+        "working set clock"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Working set",
+      "aliases": [
+        "working set algorithm",
+        "working set model"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "CAR",
+      "aliases": [
+        "clock with adaptive replacement"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "CART",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Enhanced second chance",
+      "aliases": [
+        "enhanced clock",
+        "third chance"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "GCLOCK",
+      "aliases": [
+        "generalized clock"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Aging",
+      "aliases": [
+        "aging algorithm",
+        "ageing"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Page fault frequency",
+      "aliases": [
+        "pff"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Reference bit algorithm",
+      "aliases": [
+        "additional reference bits",
+        "reference bits"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Multi-Gen LRU",
+      "aliases": [
+        "mglru",
+        "multi-generational lru"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Two-list LRU",
+      "aliases": [
+        "active inactive list"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Midpoint insertion",
+      "aliases": [
+        "innodb lru",
+        "midpoint insertion strategy"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "SARC",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "FBR",
+      "aliases": [
+        "frequency based replacement"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "LFRU",
+      "aliases": [
+        "least frequent recently used"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "LRFU",
+      "aliases": [
+        "least recently frequently used"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "LFUDA",
+      "aliases": [
+        "lfu with dynamic aging"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Window LFU",
+      "aliases": [
+        "windowed lfu",
+        "lfu aging",
+        "wlfu"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "LeCaR",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "CACHEUS",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "LHD",
+      "aliases": [
+        "least hit density"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "LRB",
+      "aliases": [
+        "learned relaxed belady"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Hawkeye",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Glider",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Mockingjay",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "PARROT",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "GL-Cache",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "SHiP",
+      "aliases": [
+        "signature based hit predictor"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "RRIP",
+      "aliases": [
+        "re-reference interval prediction"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "SRRIP",
+      "aliases": [
+        "static rrip"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "BRRIP",
+      "aliases": [
+        "bimodal rrip"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "DRRIP",
+      "aliases": [
+        "dynamic rrip"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "LIP",
+      "aliases": [
+        "lru insertion policy"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "BIP",
+      "aliases": [
+        "bimodal insertion policy"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "DIP",
+      "aliases": [
+        "dynamic insertion policy"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Protecting distance policy",
+      "aliases": [
+        "pdp"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Dead block prediction",
+      "aliases": [
+        "sampling dead block prediction"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Sampled LRU",
+      "aliases": [
+        "approximated lru",
+        "approximate lru",
+        "redis lru"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Hyperbolic caching",
+      "aliases": [
+        "hyperbolic"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "GreedyDual",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "GreedyDual-Size",
+      "aliases": [
+        "gds"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "GreedyDual-Size-Frequency",
+      "aliases": [
+        "gdsf"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Landlord",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "AdaptSize",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Size-based eviction",
+      "aliases": [
+        "size",
+        "largest first",
+        "evict largest"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "LRU-MIN",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "LRV",
+      "aliases": [
+        "lowest relative value"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Lowest-latency-first",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "CFLRU",
+      "aliases": [
+        "clean first lru"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "LRU-WSR",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "BPLRU",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Marking algorithm",
+      "aliases": [
+        "marker",
+        "randomized marking"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Flush when full",
+      "aliases": [
+        "fwf",
+        "flush"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "EELRU",
+      "aliases": [
+        "early eviction lru"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "FIFO-Reinsertion",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Not most recently used",
+      "aliases": [
+        "nmru",
+        "not mru"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Round robin",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Segmented FIFO",
+      "aliases": [
+        "sfifo"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Two random choices",
+      "aliases": [
+        "2-random",
+        "power of two choices"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Local replacement",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Global replacement",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Cost-aware eviction",
+      "aliases": [
+        "cost based eviction"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Learned cache replacement",
+      "aliases": [
+        "learned eviction",
+        "machine learning"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "allkeys-lru",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "volatile-lru",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "allkeys-lfu",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "volatile-lfu",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "allkeys-random",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "volatile-random",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "volatile-ttl",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "noeviction",
+      "aliases": [],
+      "prior": 0.0005
+    }
+  ],
+  "pearl": "Bélády's algorithm",
+  "sources": [
+    "Wikipedia: Cache replacement policies",
+    "Wikipedia: Page replacement algorithm",
+    "Redis documentation: Key eviction"
+  ],
+  "funFact": "With FIFO replacement, adding page frames can increase the number of page faults."
+}

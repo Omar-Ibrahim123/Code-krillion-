@@ -13,8 +13,8 @@ export const env = {
     const s = process.env.PLAYER_COOKIE_SECRET;
     if (s) return s;
     const db = process.env.DATABASE_URL || process.env.POSTGRES_URL;
-    if (db) return createHash("sha256").update("trench-cookie:" + db).digest("hex");
-    return "dev-only-trench-cookie-secret";
+    if (db) return createHash("sha256").update("bare-metal-cookie:" + db).digest("hex");
+    return "dev-only-bare-metal-cookie-secret";
   },
   adminToken: () => process.env.ADMIN_TOKEN || "",
   cronSecret: () => process.env.CRON_SECRET || "",

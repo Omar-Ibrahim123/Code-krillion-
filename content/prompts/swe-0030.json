@@ -1,0 +1,1143 @@
+{
+  "id": "swe-0030",
+  "text": "Name a relational database",
+  "category": "databases",
+  "difficulty": "easy",
+  "answerKind": "relational-database",
+  "validationRules": "A relational (SQL) database management system, past or present, including managed cloud versions, distributed SQL systems and SQL data warehouses. Document, key-value and graph stores do not count.",
+  "forbidden": [
+    "sql",
+    "database",
+    "db",
+    "relational database",
+    "rdbms",
+    "nosql",
+    "mongodb",
+    "mongo",
+    "redis"
+  ],
+  "seedAnswers": [
+    {
+      "canonical": "MySQL",
+      "aliases": [
+        "my sequel"
+      ],
+      "prior": 0.245
+    },
+    {
+      "canonical": "PostgreSQL",
+      "aliases": [
+        "postgres",
+        "postgre",
+        "psql",
+        "pg",
+        "postgress",
+        "postgressql"
+      ],
+      "prior": 0.2268
+    },
+    {
+      "canonical": "SQLite",
+      "aliases": [
+        "sqlite3",
+        "sql lite",
+        "sql lite 3"
+      ],
+      "prior": 0.0907
+    },
+    {
+      "canonical": "Microsoft SQL Server",
+      "aliases": [
+        "sql server",
+        "mssql",
+        "ms sql server",
+        "tsql",
+        "microsoft sql",
+        "sql server express",
+        "localdb"
+      ],
+      "prior": 0.0726
+    },
+    {
+      "canonical": "Oracle Database",
+      "aliases": [
+        "oracle",
+        "oracle db",
+        "oracle rdbms",
+        "oracle sql",
+        "oracle xe",
+        "oracle 19c",
+        "oracle autonomous database",
+        "pl sql"
+      ],
+      "prior": 0.0635
+    },
+    {
+      "canonical": "MariaDB",
+      "aliases": [
+        "maria"
+      ],
+      "prior": 0.0454
+    },
+    {
+      "canonical": "IBM Db2",
+      "aliases": [
+        "db2",
+        "ibm db",
+        "db2 for zos",
+        "db2 luw"
+      ],
+      "prior": 0.0109
+    },
+    {
+      "canonical": "Microsoft Access",
+      "aliases": [
+        "access",
+        "ms access",
+        "jet",
+        "access database",
+        "jet engine",
+        "ace"
+      ],
+      "prior": 0.0109
+    },
+    {
+      "canonical": "CockroachDB",
+      "aliases": [
+        "cockroach",
+        "crdb"
+      ],
+      "prior": 0.009
+    },
+    {
+      "canonical": "Amazon Aurora",
+      "aliases": [
+        "aurora",
+        "aws aurora",
+        "aurora dsql",
+        "aurora postgresql",
+        "aurora mysql"
+      ],
+      "prior": 0.0073
+    },
+    {
+      "canonical": "Amazon RDS",
+      "aliases": [
+        "rds",
+        "aws rds",
+        "relational database service"
+      ],
+      "prior": 0.0054
+    },
+    {
+      "canonical": "Snowflake",
+      "aliases": [],
+      "prior": 0.0054
+    },
+    {
+      "canonical": "DuckDB",
+      "aliases": [
+        "motherduck"
+      ],
+      "prior": 0.0046
+    },
+    {
+      "canonical": "Supabase",
+      "aliases": [],
+      "prior": 0.0036
+    },
+    {
+      "canonical": "Amazon Redshift",
+      "aliases": [
+        "redshift",
+        "aws redshift"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "BigQuery",
+      "aliases": [
+        "google bigquery"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Azure SQL Database",
+      "aliases": [
+        "azure sql",
+        "sql azure",
+        "azure sql db",
+        "azure sql managed instance"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Cloud SQL",
+      "aliases": [
+        "google cloud sql",
+        "gcp cloud sql"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Google Cloud Spanner",
+      "aliases": [
+        "spanner",
+        "cloud spanner",
+        "google spanner"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "AlloyDB",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "PlanetScale",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Neon",
+      "aliases": [
+        "neon postgres"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "TiDB",
+      "aliases": [
+        "pingcap"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "YugabyteDB",
+      "aliases": [
+        "yugabyte"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Vitess",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Citus",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "TimescaleDB",
+      "aliases": [
+        "timescale",
+        "tiger data"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Greenplum",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "SingleStore",
+      "aliases": [
+        "memsql",
+        "singlestoredb"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "VoltDB",
+      "aliases": [
+        "volt active data"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "NuoDB",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "H-Store",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "ClustrixDB",
+      "aliases": [
+        "clustrix",
+        "xpand"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "OceanBase",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "PolarDB",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "GaussDB",
+      "aliases": [
+        "opengauss"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "TDSQL",
+      "aliases": [
+        "tencent tdsql"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Dameng",
+      "aliases": [
+        "dm8",
+        "dmdbms"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Kingbase",
+      "aliases": [
+        "kingbasees"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Percona Server",
+      "aliases": [
+        "percona",
+        "percona xtradb cluster",
+        "percona mysql",
+        "galera"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Drizzle",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "WebScaleSQL",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Ingres",
+      "aliases": [
+        "actian ingres",
+        "university ingres"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Postgres95",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "System R",
+      "aliases": [
+        "ibm system r"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "SQL/DS",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Sybase",
+      "aliases": [
+        "sap ase",
+        "adaptive server enterprise",
+        "sybase ase",
+        "sybase sql server",
+        "sap sybase"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "SQL Anywhere",
+      "aliases": [
+        "sap sql anywhere",
+        "sybase sql anywhere",
+        "watcom sql",
+        "adaptive server anywhere"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "SAP IQ",
+      "aliases": [
+        "sybase iq"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "SAP HANA",
+      "aliases": [
+        "hana"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "MaxDB",
+      "aliases": [
+        "sap db",
+        "adabas d"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Informix",
+      "aliases": [
+        "ibm informix",
+        "informix dynamic server"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Teradata",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Netezza",
+      "aliases": [
+        "ibm netezza",
+        "puredata"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Vertica",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Exasol",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "ParAccel",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Actian Vector",
+      "aliases": [
+        "vectorwise",
+        "vector"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "MonetDB",
+      "aliases": [
+        "monet"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "ClickHouse",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Apache Doris",
+      "aliases": [
+        "doris"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "StarRocks",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Firebolt",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Databricks SQL",
+      "aliases": [
+        "databricks",
+        "delta lake",
+        "lakebase",
+        "databricks lakebase"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Azure Synapse",
+      "aliases": [
+        "synapse",
+        "azure synapse analytics",
+        "sql data warehouse",
+        "parallel data warehouse"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Microsoft Fabric",
+      "aliases": [
+        "fabric"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Hive",
+      "aliases": [
+        "apache hive"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Impala",
+      "aliases": [
+        "apache impala"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Presto",
+      "aliases": [
+        "prestodb"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Trino",
+      "aliases": [
+        "prestosql"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Spark SQL",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Apache Phoenix",
+      "aliases": [
+        "phoenix"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "HAWQ",
+      "aliases": [
+        "apache hawq"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Kudu",
+      "aliases": [
+        "apache kudu"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Apache Derby",
+      "aliases": [
+        "derby",
+        "java db",
+        "cloudscape"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "H2",
+      "aliases": [
+        "h2 database",
+        "h2 db"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "HSQLDB",
+      "aliases": [
+        "hypersql",
+        "hsql",
+        "hypersonic sql"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Firebird",
+      "aliases": [
+        "firebird sql"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "InterBase",
+      "aliases": [
+        "embarcadero interbase"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Paradox",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "dBase",
+      "aliases": [
+        "dbase iii",
+        "dbase iv"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "FoxPro",
+      "aliases": [
+        "visual foxpro",
+        "foxbase",
+        "vfp"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "FileMaker",
+      "aliases": [
+        "filemaker pro",
+        "claris filemaker"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "4D",
+      "aliases": [
+        "4th dimension",
+        "fourth dimension"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "R:BASE",
+      "aliases": [
+        "microrim"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "LibreOffice Base",
+      "aliases": [
+        "openoffice base",
+        "base"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Kexi",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Lotus Approach",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "OpenEdge",
+      "aliases": [
+        "progress",
+        "progress openedge",
+        "progress 4gl"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Pervasive PSQL",
+      "aliases": [
+        "actian zen",
+        "btrieve",
+        "pervasive",
+        "pervasive sql"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Advantage Database Server",
+      "aliases": [
+        "ads",
+        "advantage"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "SQLBase",
+      "aliases": [
+        "gupta sqlbase",
+        "gupta"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "RDM",
+      "aliases": [
+        "raima",
+        "raima database manager",
+        "rdm server",
+        "rdm embedded"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Empress",
+      "aliases": [
+        "empress embedded database"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "CUBRID",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Altibase",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Tibero",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Linter",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Mimer SQL",
+      "aliases": [
+        "mimer"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Mckoi",
+      "aliases": [
+        "mckoi sql"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "SmallSQL",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Polyhedra",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "solidDB",
+      "aliases": [
+        "ibm soliddb"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "TimesTen",
+      "aliases": [
+        "oracle timesten"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "MySQL Cluster",
+      "aliases": [
+        "ndb",
+        "ndb cluster"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Oracle Rdb",
+      "aliases": [
+        "rdb",
+        "dec rdb",
+        "vax rdb"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "NonStop SQL",
+      "aliases": [
+        "tandem nonstop sql",
+        "nonstop",
+        "sql mp",
+        "sql mx"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "CA Datacom",
+      "aliases": [
+        "datacom"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Model 204",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Nomad",
+      "aliases": [
+        "nomad software"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Multics Relational Data Store",
+      "aliases": [
+        "mrds"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Alpha Five",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Dataphor",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Rel",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "mSQL",
+      "aliases": [
+        "mini sql",
+        "msql database"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "SQream",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Kinetica",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "HeavyDB",
+      "aliases": [
+        "omnisci",
+        "mapd",
+        "heavy ai"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Yellowbrick",
+      "aliases": [
+        "yellowbrick data"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Infobright",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "InfiniDB",
+      "aliases": [
+        "columnstore",
+        "mariadb columnstore"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Splice Machine",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Trafodion",
+      "aliases": [
+        "esgyndb"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Apache Tajo",
+      "aliases": [
+        "tajo"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "CrateDB",
+      "aliases": [
+        "crate"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "QuestDB",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Materialize",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "RisingWave",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "ReadySet",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Dolt",
+      "aliases": [
+        "doltdb",
+        "dolthub"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "libSQL",
+      "aliases": [
+        "turso",
+        "limbo"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Cloudflare D1",
+      "aliases": [
+        "d1"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "rqlite",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "dqlite",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "SQLCipher",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "SQL Server Compact",
+      "aliases": [
+        "sql ce",
+        "sql server ce",
+        "sql compact"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "SpatiaLite",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "PostGIS",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "EnterpriseDB",
+      "aliases": [
+        "edb",
+        "edb postgres",
+        "postgres plus",
+        "edb postgres advanced server"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Babelfish",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Heroku Postgres",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Azure Database for PostgreSQL",
+      "aliases": [
+        "azure postgres"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "OrioleDB",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "pgEdge",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Xata",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Nile",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "CedarDB",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Umbra",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "HyPer",
+      "aliases": [
+        "tableau hyper"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Apache Calcite",
+      "aliases": [
+        "calcite"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Apache Ignite",
+      "aliases": [
+        "ignite",
+        "gridgain"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "EdgeDB",
+      "aliases": [
+        "gel"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "IRIS",
+      "aliases": [
+        "intersystems iris",
+        "intersystems cache",
+        "cache"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "OpenLink Virtuoso",
+      "aliases": [
+        "virtuoso"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "FrontBase",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "OpenBase",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Valentina",
+      "aliases": [
+        "valentina db"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Superbase",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "DataEase",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "ElevateDB",
+      "aliases": [
+        "dbisam"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "NexusDB",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "AbsoluteDB",
+      "aliases": [],
+      "prior": 0.0005
+    }
+  ],
+  "pearl": "Ingres",
+  "sources": [
+    "Wikipedia: List of relational database management systems",
+    "DB-Engines ranking: Relational DBMS"
+  ],
+  "funFact": "PostgreSQL gets its name from being the successor to Ingres."
+}

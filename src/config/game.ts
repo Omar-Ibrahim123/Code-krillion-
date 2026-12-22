@@ -4,12 +4,12 @@ export const PROMPTS_PER_DAY = 6;
 /** Slot difficulty, 1-indexed: slots 1-2 easy, 3-4 medium, 5-6 hard. */
 export const SLOT_DIFFICULTY = ["easy", "easy", "medium", "medium", "hard", "hard"] as const;
 
-/** Prior strength in the smoothed share s = (c + K·p) / (N + K). */
+/** Prior strength in the smoothed share s = (c + K·p) / (N + K), where c and N leave out the player being scored. */
 export const PRIOR_K = 100;
 export const MAX_POINTS = 100;
 export const MIN_POINTS = 1;
-/** points = clamp(round(-POINTS_SCALE · log2 s)) */
-export const POINTS_SCALE = 20;
+/** points = clamp(round(-POINTS_SCALE · log2 s)): 25% → 22, 10% → 37, 3% → 56, 1% → 73, 0.2% → 99. */
+export const POINTS_SCALE = 11;
 export const METERS_PER_POINT = 18;
 export const MAX_DEPTH_M = PROMPTS_PER_DAY * MAX_POINTS * METERS_PER_POINT; // 10,800
 
@@ -24,40 +24,34 @@ export const TIER_CUTOFFS: readonly { tier: Tier; minShare: number }[] = [
 ];
 
 export const TIER_LABEL: Record<Tier | "pearl" | "surfaced", string> = {
-  common: "Common",
-  uncommon: "Uncommon",
-  rare: "Rare",
-  deep: "Deep cut",
-  unique: "Unique",
-  pearl: "Pearl",
-  surfaced: "Surfaced",
+  common: "Boilerplate",
+  uncommon: "Textbook",
+  rare: "Niche",
+  deep: "Arcane",
+  unique: "One of a kind",
+  pearl: "Easter egg",
+  surfaced: "Skipped",
 };
 
 export const TIER_EMOJI: Record<Tier | "pearl" | "surfaced", string> = {
-  common: "🐠",
-  uncommon: "🦐",
-  rare: "🦑",
-  deep: "🐙",
-  unique: "🪼",
-  pearl: "🦪",
-  surfaced: "🫧",
+  common: "📄",
+  uncommon: "📘",
+  rare: "🔧",
+  deep: "🧙",
+  unique: "💎",
+  pearl: "🥚",
+  surfaced: "⏩",
 };
 
-export type Zone = "shallows" | "twilight" | "midnight" | "abyssal" | "hadal";
+/** Layers of the machine, top to bottom. Depth is counted in layers of abstraction. */
+export type Zone = "apps" | "kernel" | "memory" | "logic" | "silicon";
 /** Zone by total depth (lower bound inclusive). */
-export const ZONES: readonly {
-  zone: Zone;
-  name: string;
-  short: string;
-  minM: number;
-  creature: string;
-  verdict: string;
-}[] = [
-  { zone: "shallows", name: "Sunlit Shallows", short: "Shallows", minM: 0, creature: "tabfish", verdict: "Still in snorkel range." },
-  { zone: "twilight", name: "Twilight Reef", short: "Twilight", minM: 2000, creature: "semicolon shrimp", verdict: "The light gave up before you did." },
-  { zone: "midnight", name: "Midnight Shelf", short: "Midnight", minM: 4000, creature: "pointer squid", verdict: "Dereferenced the dark. Solid." },
-  { zone: "abyssal", name: "Abyssal Plain", short: "Abyssal", minM: 6500, creature: "bracket octopus", verdict: "short of the trench. Respectable." },
-  { zone: "hadal", name: "Hadal Trench", short: "Hadal", minM: 9000, creature: "null jelly", verdict: "You touched the bottom." },
+export const ZONES: readonly { zone: Zone; name: string; minM: number; verdict: string }[] = [
+  { zone: "apps", name: "Applications", minM: 0, verdict: "Still up here with the pop-ups." },
+  { zone: "kernel", name: "The Kernel", minM: 2000, verdict: "Past the taskbar, into the plumbing." },
+  { zone: "memory", name: "Memory", minM: 4000, verdict: "Through the firewall. Someone will remember this." },
+  { zone: "logic", name: "Logic", minM: 6500, verdict: "Gates, copper, and very few people." },
+  { zone: "silicon", name: "Silicon", minM: 9000, verdict: "Nothing left to abstract. That's bare metal." },
 ];
 
 export const INVALID_TRIES_BEFORE_COOLDOWN = 5;
@@ -73,12 +67,12 @@ export const RESULTS_BIN_M = 300;
 export const RESULTS_MIN_PLAYERS_FOR_CURVE = 20;
 export const NO_REPEAT_DAYS = 60;
 
-/** Day 1 of Trench (dive #1). */
-export const EPOCH_DATE = "2026-12-03";
+/** Day 1 (run #1). */
+export const EPOCH_DATE = "2026-12-22";
 
 /** Seconds a diver has for each prompt. Running out surfaces the prompt for 0 m. */
 export const ANSWER_TIME_MS = 20_000;
 /** Server-side slack for network latency before a late answer is refused. */
 export const ANSWER_GRACE_MS = 2_500;
-/** Pause between prompts (sink animation) before the next clock starts. */
-export const BETWEEN_PROMPTS_MS = 1_600;
+/** Pause between prompts (the fall) before the next clock starts. */
+export const BETWEEN_PROMPTS_MS = 2_700;

@@ -1,0 +1,1056 @@
+{
+  "id": "swe-0185",
+  "text": "Name a compiler optimization",
+  "category": "cs-basics",
+  "difficulty": "hard",
+  "answerKind": "optimization",
+  "validationRules": "A named optimization or transformation done by a compiler, linker or JIT to improve speed or size. A recognized optimizing pass name counts. Compiler flags (-O2) and generic goals (speed) do not.",
+  "forbidden": [
+    "optimization",
+    "optimisation",
+    "compiler",
+    "compiler optimization",
+    "optimize"
+  ],
+  "seedAnswers": [
+    {
+      "canonical": "Loop unrolling",
+      "aliases": [
+        "unrolling",
+        "unroll",
+        "loop unroll",
+        "unroll loops",
+        "unrolled loops"
+      ],
+      "prior": 0.1679
+    },
+    {
+      "canonical": "Dead code elimination",
+      "aliases": [
+        "DCE",
+        "dead code removal",
+        "remove dead code",
+        "dead code",
+        "unreachable code elimination",
+        "aggressive dead code elimination",
+        "ADCE"
+      ],
+      "prior": 0.1586
+    },
+    {
+      "canonical": "Function inlining",
+      "aliases": [
+        "inlining",
+        "inline",
+        "inline expansion",
+        "inline functions",
+        "method inlining",
+        "inline function"
+      ],
+      "prior": 0.1586
+    },
+    {
+      "canonical": "Constant folding",
+      "aliases": [
+        "folding",
+        "constant evaluation",
+        "fold constants"
+      ],
+      "prior": 0.0746
+    },
+    {
+      "canonical": "Tail call optimization",
+      "aliases": [
+        "tail call elimination",
+        "TCO",
+        "tail recursion",
+        "tail recursion optimization",
+        "tail recursion elimination",
+        "tail call",
+        "sibling call optimization",
+        "tail recursive optimization"
+      ],
+      "prior": 0.0653
+    },
+    {
+      "canonical": "Constant propagation",
+      "aliases": [
+        "const propagation",
+        "propagate constants",
+        "conditional constant propagation"
+      ],
+      "prior": 0.028
+    },
+    {
+      "canonical": "Vectorization",
+      "aliases": [
+        "auto-vectorization",
+        "vectorisation",
+        "SIMD",
+        "loop vectorization",
+        "simdization"
+      ],
+      "prior": 0.028
+    },
+    {
+      "canonical": "Common subexpression elimination",
+      "aliases": [
+        "CSE",
+        "subexpression elimination",
+        "common subexpression",
+        "GCSE",
+        "global common subexpression elimination",
+        "local common subexpression elimination"
+      ],
+      "prior": 0.0233
+    },
+    {
+      "canonical": "Tree shaking",
+      "aliases": [
+        "treeshake"
+      ],
+      "prior": 0.0186
+    },
+    {
+      "canonical": "Register allocation",
+      "aliases": [
+        "graph coloring register allocation",
+        "linear scan register allocation",
+        "linear scan"
+      ],
+      "prior": 0.014
+    },
+    {
+      "canonical": "Loop-invariant code motion",
+      "aliases": [
+        "LICM",
+        "loop invariant",
+        "code motion",
+        "hoisting",
+        "loop hoisting",
+        "code hoisting",
+        "invariant code motion",
+        "scalar promotion"
+      ],
+      "prior": 0.014
+    },
+    {
+      "canonical": "Strength reduction",
+      "aliases": [
+        "operator strength reduction",
+        "loop strength reduction",
+        "LSR"
+      ],
+      "prior": 0.0112
+    },
+    {
+      "canonical": "Peephole optimization",
+      "aliases": [
+        "peephole",
+        "peephole optimisation",
+        "instcombine",
+        "instruction combining"
+      ],
+      "prior": 0.0112
+    },
+    {
+      "canonical": "Link-time optimization",
+      "aliases": [
+        "LTO",
+        "thinLTO",
+        "whole program optimization",
+        "WPO",
+        "interprocedural optimization",
+        "IPO",
+        "link time code generation",
+        "LTCG",
+        "interprocedural analysis"
+      ],
+      "prior": 0.0112
+    },
+    {
+      "canonical": "Loop fusion",
+      "aliases": [
+        "loop jamming",
+        "loop combining",
+        "loop merging"
+      ],
+      "prior": 0.0093
+    },
+    {
+      "canonical": "Profile-guided optimization",
+      "aliases": [
+        "PGO",
+        "FDO",
+        "feedback directed optimization",
+        "profile guided",
+        "AutoFDO",
+        "feedback guided optimization"
+      ],
+      "prior": 0.0093
+    },
+    {
+      "canonical": "Return value optimization",
+      "aliases": [
+        "RVO",
+        "NRVO",
+        "named return value optimization",
+        "copy elision",
+        "copy ellision"
+      ],
+      "prior": 0.0112
+    },
+    {
+      "canonical": "Loop fission",
+      "aliases": [
+        "loop distribution",
+        "loop splitting by fission"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Loop interchange",
+      "aliases": [
+        "loop exchange",
+        "loop permutation",
+        "loop reordering"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Loop tiling",
+      "aliases": [
+        "loop blocking",
+        "tiling",
+        "cache blocking",
+        "loop nest optimization",
+        "strip mine and interchange"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Loop unswitching",
+      "aliases": [
+        "unswitching",
+        "loop unswitch"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Loop peeling",
+      "aliases": [
+        "peeling"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Loop splitting",
+      "aliases": [
+        "index set splitting"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Loop reversal",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Loop inversion",
+      "aliases": [
+        "loop rotation",
+        "loop rotate"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Loop skewing",
+      "aliases": [
+        "skewing"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Loop unroll and jam",
+      "aliases": [
+        "unroll and jam"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Loop collapsing",
+      "aliases": [
+        "loop coalescing",
+        "loop flattening",
+        "loop collapse"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Loop deletion",
+      "aliases": [
+        "empty loop removal",
+        "empty loop elimination",
+        "dead loop elimination"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Loop strip mining",
+      "aliases": [
+        "strip mining",
+        "loop sectioning"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Loop versioning",
+      "aliases": [
+        "loop multiversioning"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Loop perfection",
+      "aliases": [
+        "loop perfectization"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Loop idiom recognition",
+      "aliases": [
+        "idiom recognition",
+        "memset recognition",
+        "memcpy recognition"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Loop parallelization",
+      "aliases": [
+        "auto-parallelization",
+        "automatic parallelization",
+        "parallelization"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Polyhedral optimization",
+      "aliases": [
+        "polyhedral model",
+        "polyhedral",
+        "polytope model",
+        "Polly",
+        "Graphite"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Software pipelining",
+      "aliases": [
+        "modulo scheduling",
+        "swing modulo scheduling"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Induction variable elimination",
+      "aliases": [
+        "induction variable simplification",
+        "induction variable analysis",
+        "induction variable",
+        "indvars",
+        "induction variable optimization"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Copy propagation",
+      "aliases": [
+        "copy prop"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Copy coalescing",
+      "aliases": [
+        "register coalescing",
+        "coalescing",
+        "live range coalescing",
+        "move coalescing"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Global value numbering",
+      "aliases": [
+        "GVN",
+        "value numbering",
+        "local value numbering",
+        "LVN"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Partial redundancy elimination",
+      "aliases": [
+        "PRE",
+        "lazy code motion",
+        "redundancy elimination"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Sparse conditional constant propagation",
+      "aliases": [
+        "SCCP"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Dead store elimination",
+      "aliases": [
+        "DSE",
+        "dead store",
+        "redundant store elimination"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Redundant load elimination",
+      "aliases": [
+        "load elimination",
+        "store-to-load forwarding",
+        "store forwarding"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Dead argument elimination",
+      "aliases": [
+        "unused argument elimination"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Dead function elimination",
+      "aliases": [
+        "global dead code elimination",
+        "dead code stripping",
+        "gc sections",
+        "unused function removal"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Escape analysis",
+      "aliases": [
+        "stack allocation",
+        "heap to stack"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Scalar replacement of aggregates",
+      "aliases": [
+        "SROA",
+        "scalar replacement",
+        "mem2reg",
+        "memory to register promotion"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Bounds-check elimination",
+      "aliases": [
+        "bounds checking elimination",
+        "array bounds check elimination",
+        "BCE",
+        "range check elimination"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Null check elimination",
+      "aliases": [
+        "null pointer check elimination"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Overflow check elimination",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Instruction scheduling",
+      "aliases": [
+        "scheduling",
+        "list scheduling",
+        "reordering",
+        "instruction reordering",
+        "trace scheduling",
+        "superblock scheduling"
+      ],
+      "prior": 0.0112
+    },
+    {
+      "canonical": "Instruction selection",
+      "aliases": [
+        "instruction combination"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Rematerialization",
+      "aliases": [
+        "remat",
+        "rematerialisation"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Devirtualization",
+      "aliases": [
+        "devirtualisation",
+        "speculative devirtualization",
+        "virtual call elimination",
+        "guarded devirtualization",
+        "class hierarchy analysis"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Inline caching",
+      "aliases": [
+        "inline cache",
+        "polymorphic inline cache",
+        "monomorphic inline cache",
+        "PIC"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Monomorphization",
+      "aliases": [
+        "monomorphisation",
+        "specialization",
+        "function specialization",
+        "template specialization",
+        "procedure cloning",
+        "function cloning",
+        "function multiversioning"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Partial evaluation",
+      "aliases": [
+        "compile time evaluation",
+        "compile-time function evaluation",
+        "CTFE",
+        "constexpr evaluation",
+        "constexpr"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Outlining",
+      "aliases": [
+        "function outlining",
+        "machine outliner",
+        "procedural abstraction",
+        "code factoring"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Partial inlining",
+      "aliases": [
+        "hot cold splitting"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Identical code folding",
+      "aliases": [
+        "ICF",
+        "function merging",
+        "COMDAT folding",
+        "merge functions",
+        "identical comdat folding"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Tail merging",
+      "aliases": [
+        "cross jumping",
+        "branch folding",
+        "branch tail merging"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Jump threading",
+      "aliases": [
+        "branch threading"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "If-conversion",
+      "aliases": [
+        "branch predication",
+        "predication",
+        "branch elimination",
+        "branchless",
+        "cmov conversion",
+        "if conversion to cmov"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Branch prediction hints",
+      "aliases": [
+        "branch hints",
+        "static branch prediction",
+        "likely unlikely",
+        "branch optimization"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Basic block reordering",
+      "aliases": [
+        "block layout",
+        "code layout",
+        "code layout optimization",
+        "block reordering",
+        "code positioning",
+        "basic block placement",
+        "BOLT",
+        "function reordering",
+        "trace layout"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Tail duplication",
+      "aliases": [
+        "superblock formation",
+        "code duplication",
+        "trace formation"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Jump table generation",
+      "aliases": [
+        "switch lowering",
+        "switch to jump table",
+        "switch optimization",
+        "jump table",
+        "switch table"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Test reordering",
+      "aliases": [
+        "short circuiting",
+        "short-circuit evaluation"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Code sinking",
+      "aliases": [
+        "sinking",
+        "instruction sinking",
+        "sink"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Algebraic simplification",
+      "aliases": [
+        "algebraic reassociation",
+        "reassociation",
+        "algebraic identities",
+        "expression simplification",
+        "simplification"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Range analysis",
+      "aliases": [
+        "value range propagation",
+        "VRP",
+        "range propagation",
+        "value range analysis",
+        "correlated value propagation"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Alias analysis",
+      "aliases": [
+        "pointer analysis",
+        "strict aliasing",
+        "type-based alias analysis",
+        "TBAA",
+        "points-to analysis"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Prefetching",
+      "aliases": [
+        "software prefetching",
+        "prefetch insertion",
+        "data prefetching",
+        "loop prefetch"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Data layout optimization",
+      "aliases": [
+        "structure splitting",
+        "struct reordering",
+        "field reordering",
+        "structure peeling",
+        "struct splitting",
+        "array of structs to struct of arrays",
+        "data alignment"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "String interning",
+      "aliases": [
+        "string pooling",
+        "constant merging",
+        "string merging",
+        "constant pooling"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Frame pointer omission",
+      "aliases": [
+        "omit frame pointer",
+        "FPO",
+        "frame pointer elimination",
+        "fomit-frame-pointer"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Leaf function optimization",
+      "aliases": [
+        "leaf procedure optimization",
+        "red zone"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Shrink wrapping",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Stack slot coloring",
+      "aliases": [
+        "stack slot sharing",
+        "stack coloring"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Delay slot filling",
+      "aliases": [
+        "branch delay slot filling",
+        "delay slot"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Superword-level parallelism",
+      "aliases": [
+        "SLP",
+        "SLP vectorization",
+        "superword parallelism",
+        "SLP vectorizer"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Deforestation",
+      "aliases": [
+        "stream fusion",
+        "list fusion",
+        "foldr/build fusion",
+        "shortcut fusion",
+        "fusion"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Strictness analysis",
+      "aliases": [
+        "worker wrapper transformation",
+        "worker/wrapper",
+        "demand analysis"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Lambda lifting",
+      "aliases": [
+        "closure conversion"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Defunctionalization",
+      "aliases": [
+        "defunctionalisation"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Let floating",
+      "aliases": [
+        "full laziness",
+        "full laziness transformation"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Unboxing",
+      "aliases": [
+        "unboxed values",
+        "boxing elimination",
+        "autobox elimination",
+        "escape-based unboxing"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Array contraction",
+      "aliases": [
+        "array scalarization"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Memoization",
+      "aliases": [
+        "automatic memoization",
+        "memoisation"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Common code hoisting",
+      "aliases": [
+        "very busy expression hoisting",
+        "global code motion",
+        "GCM"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Accumulator recursion modulo cons",
+      "aliases": [
+        "tail recursion modulo cons",
+        "TRMC",
+        "tail call modulo cons"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Magic number division",
+      "aliases": [
+        "division by multiplication",
+        "division by constant",
+        "divide by multiplication",
+        "reciprocal multiplication",
+        "bit shift multiplication",
+        "multiply to shift"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Fused multiply-add contraction",
+      "aliases": [
+        "FMA",
+        "FMA contraction",
+        "fused multiply add",
+        "floating point contraction"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Fast math",
+      "aliases": [
+        "unsafe math optimizations",
+        "ffast-math"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Superoptimization",
+      "aliases": [
+        "superoptimizer",
+        "superoptimisation",
+        "Souper"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Speculative optimization",
+      "aliases": [
+        "deoptimization",
+        "speculative execution",
+        "guard insertion",
+        "type speculation",
+        "type specialization",
+        "speculation"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "On-stack replacement",
+      "aliases": [
+        "OSR"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Trace compilation",
+      "aliases": [
+        "tracing JIT",
+        "trace-based compilation",
+        "tracing",
+        "just in time compilation",
+        "JIT",
+        "JIT compilation"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Lock elision",
+      "aliases": [
+        "lock elimination",
+        "lock coarsening",
+        "synchronization elimination",
+        "lock ellision"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Allocation elimination",
+      "aliases": [
+        "allocation sinking",
+        "heap allocation elision",
+        "malloc elision",
+        "new elision"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Write barrier elimination",
+      "aliases": [
+        "reference count elimination",
+        "reference counting elimination",
+        "ARC optimization"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Macro-op fusion",
+      "aliases": [
+        "instruction fusion",
+        "macro fusion"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Minification",
+      "aliases": [
+        "minify",
+        "minifying",
+        "mangling",
+        "name mangling",
+        "scope hoisting",
+        "uglify"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Small string optimization",
+      "aliases": [
+        "SSO",
+        "small object optimization",
+        "small buffer optimization"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Empty base optimization",
+      "aliases": [
+        "EBO",
+        "empty base class optimization",
+        "EBCO",
+        "empty member optimization"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Relaxation",
+      "aliases": [
+        "linker relaxation",
+        "branch relaxation",
+        "branch shortening"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Static single assignment",
+      "aliases": [
+        "SSA",
+        "SSA form",
+        "static single assignment form"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Data-flow analysis",
+      "aliases": [
+        "liveness analysis",
+        "live variable analysis",
+        "reaching definitions"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Code compression",
+      "aliases": [
+        "code size reduction"
+      ],
+      "prior": 0.0005
+    }
+  ],
+  "pearl": "Superoptimization",
+  "sources": [
+    "Wikipedia: Optimizing compiler",
+    "LLVM documentation: Analysis and Transform Passes",
+    "GCC documentation: Options That Control Optimization"
+  ],
+  "funFact": "Fran Allen, who won the 2006 Turing Award, was honoured for work on optimizing compilers."
+}

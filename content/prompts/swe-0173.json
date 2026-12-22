@@ -1,0 +1,1175 @@
+{
+  "id": "swe-0173",
+  "text": "Name a language that compiles to JavaScript",
+  "category": "languages",
+  "difficulty": "hard",
+  "answerKind": "language",
+  "validationRules": "A language with a real compiler or transpiler that outputs JavaScript, whether designed for it (CoffeeScript, Elm) or compiled by a known tool (Kotlin/JS, Python via Transcrypt). The tool name itself (GopherJS, GWT) is accepted, as are syntax extensions (JSX), component languages (Svelte) and template languages. CSS preprocessors and plain JavaScript do not count.",
+  "forbidden": [
+    "javascript",
+    "js",
+    "ecmascript",
+    "language",
+    "transpiler",
+    "babel",
+    "sass",
+    "css",
+    "html"
+  ],
+  "seedAnswers": [
+    {
+      "canonical": "TypeScript",
+      "aliases": [
+        "ts"
+      ],
+      "prior": 0.3283
+    },
+    {
+      "canonical": "CoffeeScript",
+      "aliases": [
+        "coffee",
+        "coffeescript 2"
+      ],
+      "prior": 0.1186
+    },
+    {
+      "canonical": "Dart",
+      "aliases": [
+        "dart2js",
+        "flutter"
+      ],
+      "prior": 0.0547
+    },
+    {
+      "canonical": "Elm",
+      "aliases": [],
+      "prior": 0.0456
+    },
+    {
+      "canonical": "Kotlin",
+      "aliases": [
+        "kotlin/js"
+      ],
+      "prior": 0.0365
+    },
+    {
+      "canonical": "ClojureScript",
+      "aliases": [
+        "clojure",
+        "cljs"
+      ],
+      "prior": 0.0274
+    },
+    {
+      "canonical": "ReScript",
+      "aliases": [],
+      "prior": 0.0228
+    },
+    {
+      "canonical": "PureScript",
+      "aliases": [],
+      "prior": 0.0182
+    },
+    {
+      "canonical": "ReasonML",
+      "aliases": [
+        "reason"
+      ],
+      "prior": 0.0182
+    },
+    {
+      "canonical": "Scala.js",
+      "aliases": [
+        "scala"
+      ],
+      "prior": 0.0137
+    },
+    {
+      "canonical": "JSX",
+      "aliases": [
+        "tsx",
+        "react jsx"
+      ],
+      "prior": 0.0137
+    },
+    {
+      "canonical": "Haxe",
+      "aliases": [],
+      "prior": 0.0091
+    },
+    {
+      "canonical": "C++",
+      "aliases": [
+        "emscripten"
+      ],
+      "prior": 0.0055
+    },
+    {
+      "canonical": "C",
+      "aliases": [],
+      "prior": 0.0046
+    },
+    {
+      "canonical": "Java",
+      "aliases": [
+        "gwt",
+        "google web toolkit",
+        "teavm",
+        "j2cl",
+        "jsweet",
+        "cheerpj"
+      ],
+      "prior": 0.0073
+    },
+    {
+      "canonical": "Python",
+      "aliases": [
+        "transcrypt",
+        "brython",
+        "skulpt",
+        "pyjs",
+        "pyjamas",
+        "rapydscript",
+        "pscript",
+        "javascripthon"
+      ],
+      "prior": 0.0073
+    },
+    {
+      "canonical": "Rust",
+      "aliases": [],
+      "prior": 0.0073
+    },
+    {
+      "canonical": "Go",
+      "aliases": [
+        "gopherjs",
+        "golang"
+      ],
+      "prior": 0.0055
+    },
+    {
+      "canonical": "Nim",
+      "aliases": [],
+      "prior": 0.0055
+    },
+    {
+      "canonical": "F#",
+      "aliases": [
+        "fable",
+        "websharper",
+        "funscript"
+      ],
+      "prior": 0.0055
+    },
+    {
+      "canonical": "C#",
+      "aliases": [
+        "bridge.net",
+        "h5",
+        "jsil",
+        "script#",
+        "sharpkit"
+      ],
+      "prior": 0.0055
+    },
+    {
+      "canonical": "Gleam",
+      "aliases": [],
+      "prior": 0.0055
+    },
+    {
+      "canonical": "LiveScript",
+      "aliases": [],
+      "prior": 0.0055
+    },
+    {
+      "canonical": "Svelte",
+      "aliases": [],
+      "prior": 0.0055
+    },
+    {
+      "canonical": "Flow",
+      "aliases": [],
+      "prior": 0.0055
+    },
+    {
+      "canonical": "OCaml",
+      "aliases": [
+        "js_of_ocaml",
+        "jsoo",
+        "melange",
+        "bucklescript"
+      ],
+      "prior": 0.0046
+    },
+    {
+      "canonical": "Haskell",
+      "aliases": [
+        "ghcjs",
+        "fay",
+        "haste"
+      ],
+      "prior": 0.0046
+    },
+    {
+      "canonical": "Ruby",
+      "aliases": [
+        "opal",
+        "ruby2js"
+      ],
+      "prior": 0.0046
+    },
+    {
+      "canonical": "Civet",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "AssemblyScript",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Imba",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "RedScript",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "PHP",
+      "aliases": [
+        "uniter"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Lua",
+      "aliases": [
+        "fengari",
+        "lua.js",
+        "castl"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Perl",
+      "aliases": [
+        "perlito"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Erlang",
+      "aliases": [
+        "erlyjs",
+        "luvviescript"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Elixir",
+      "aliases": [
+        "elixirscript",
+        "hologram"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Objective-J",
+      "aliases": [
+        "cappuccino"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Mint",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Derw",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Roy",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Idris",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Agda",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Coq",
+      "aliases": [
+        "rocq"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Koka",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Effekt",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Eff",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Links",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Ur/Web",
+      "aliases": [
+        "ur"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Opa",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Eliom",
+      "aliases": [
+        "ocsigen"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Fantom",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Ceylon",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Groovy",
+      "aliases": [
+        "grooscript"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Xtend",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "V",
+      "aliases": [
+        "vlang"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Bait",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "D",
+      "aliases": [
+        "dscript"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Fortran",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "COBOL",
+      "aliases": [
+        "cobolscript"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Pascal",
+      "aliases": [
+        "pas2js",
+        "free pascal",
+        "delphi",
+        "smart pascal",
+        "object pascal"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Oberon",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "BASIC",
+      "aliases": [
+        "qb.js",
+        "spiderbasic",
+        "ns basic",
+        "qbasic"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "B4J",
+      "aliases": [
+        "b4x"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Monkey X",
+      "aliases": [
+        "monkey",
+        "cerberus x"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Visual Basic",
+      "aliases": [
+        "vb.net",
+        "vb"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "ActionScript",
+      "aliases": [
+        "apache royale",
+        "jangaroo",
+        "as3",
+        "flex"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Smalltalk",
+      "aliases": [
+        "amber",
+        "pharojs",
+        "squeakjs",
+        "amber smalltalk"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Prolog",
+      "aliases": [
+        "tau prolog"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Curry",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Standard ML",
+      "aliases": [
+        "sml",
+        "smltojs"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "LunarML",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Scheme",
+      "aliases": [
+        "biwascheme",
+        "scheme2js",
+        "whalesong",
+        "bigloo",
+        "hop",
+        "gambit",
+        "chicken scheme"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Racket",
+      "aliases": [
+        "racketscript",
+        "urlang"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Common Lisp",
+      "aliases": [
+        "parenscript",
+        "jscl",
+        "lisp"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Squint",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Cherry",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Wisp",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Sibilant",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "LispyScript",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "eslisp",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Hot Cocoa Lisp",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "jisp",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Calcit",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Lux",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Shen",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Fennel",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Forth",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "APL",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "K",
+      "aliases": [
+        "ok"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Logo",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Pyret",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Snap!",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Scratch",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Blockly",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "MakeCode",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Twine",
+      "aliases": [
+        "twee",
+        "sugarcube"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Ink",
+      "aliases": [
+        "inkjs"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Inform 7",
+      "aliases": [
+        "inform",
+        "quixe"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Processing",
+      "aliases": [
+        "processing.js"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "SQL",
+      "aliases": [
+        "alasql"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "LiteScript",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "IcedCoffeeScript",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Coco",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "ToffeeScript",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "EmberScript",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "CaffeineScript",
+      "aliases": [
+        "caffeine"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "GorillaScript",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "MoonScript",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Kaffeine",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Moescript",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "PogoScript",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Earl Grey",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Khepri",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Spider",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "ColaScript",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "FutureScript",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Bizubee",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "CokeScript",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Uberscript",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Contracts.coffee",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "BlackCoffee",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Storymatic",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Rip",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "RamdaScript",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "CirruScript",
+      "aliases": [
+        "cirru"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Kal",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "TameJS",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Streamline.js",
+      "aliases": [
+        "streamline"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "StratifiedJS",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "NarrativeJS",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Mascara",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "TeJaS",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "asm.js",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "AtScript",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Closure Templates",
+      "aliases": [
+        "soy",
+        "google closure"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "ArkTS",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Topaz",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Plaid",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Nemerle",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "jmacro",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "LLJS",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Clue",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Cheerp",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "LZX",
+      "aliases": [
+        "openlaszlo"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Skew",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Fusion",
+      "aliases": [
+        "cito"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Wortel",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "uilang",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "TIScript",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Mochiscript",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Flapjax",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Latte JS",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "ES6",
+      "aliases": [
+        "es2015",
+        "esnext",
+        "modern javascript"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Sweet.js",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "WebAssembly",
+      "aliases": [
+        "wasm",
+        "wasm2js"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "LLVM IR",
+      "aliases": [
+        "llvm"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Marko",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Vue",
+      "aliases": [
+        "vue sfc"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Astro",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Solid",
+      "aliases": [
+        "solidjs"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Angular templates",
+      "aliases": [
+        "angular"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Riot",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Hyperscript",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Pug",
+      "aliases": [
+        "jade"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Handlebars",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "EJS",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Mustache",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Nunjucks",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "MDX",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Glimmer",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "PEG.js",
+      "aliases": [
+        "peggy"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Jison",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Nearley",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "ANTLR",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Bend",
+      "aliases": [
+        "kind"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Dafny",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Lobster",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Raku",
+      "aliases": [
+        "perl 6",
+        "rakudo"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Hedy",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "GameMaker Language",
+      "aliases": [
+        "gml",
+        "gamemaker"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Brainfuck",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "LOLCODE",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "YoptaScript",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Wenyan",
+      "aliases": [
+        "wenyan-lang"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Gren",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Guida",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Lamdera",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "MoonBit",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Reflex",
+      "aliases": [],
+      "prior": 0.0005
+    }
+  ],
+  "pearl": "Elm",
+  "sources": [
+    "CoffeeScript wiki: List of languages that compile to JS",
+    "Project documentation"
+  ],
+  "funFact": "The first CoffeeScript compiler was written in Ruby, before CoffeeScript was used to compile itself."
+}

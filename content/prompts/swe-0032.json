@@ -1,0 +1,1293 @@
+{
+  "id": "swe-0032",
+  "text": "Name something from Agile or Scrum",
+  "category": "practice",
+  "difficulty": "easy",
+  "answerKind": "agile-term",
+  "validationRules": "A role, event, artefact, value, metric, technique or named framework used in Agile, Scrum, Kanban, XP or scaled agile work.",
+  "forbidden": [
+    "agile",
+    "scrum",
+    "agile scrum",
+    "something"
+  ],
+  "seedAnswers": [
+    {
+      "canonical": "Sprint",
+      "aliases": [
+        "sprints",
+        "iteration",
+        "iterations",
+        "two week sprint"
+      ],
+      "prior": 0.1623
+    },
+    {
+      "canonical": "Daily standup",
+      "aliases": [
+        "standup",
+        "daily scrum",
+        "daily",
+        "stand up meeting",
+        "stand ups",
+        "daily meeting",
+        "morning standup"
+      ],
+      "prior": 0.138
+    },
+    {
+      "canonical": "Scrum master",
+      "aliases": [],
+      "prior": 0.073
+    },
+    {
+      "canonical": "Retrospective",
+      "aliases": [
+        "retro",
+        "sprint retrospective",
+        "sprint retro",
+        "retros"
+      ],
+      "prior": 0.073
+    },
+    {
+      "canonical": "Backlog",
+      "aliases": [],
+      "prior": 0.0649
+    },
+    {
+      "canonical": "Product backlog",
+      "aliases": [],
+      "prior": 0.0162
+    },
+    {
+      "canonical": "Sprint backlog",
+      "aliases": [],
+      "prior": 0.0081
+    },
+    {
+      "canonical": "Product owner",
+      "aliases": [
+        "po"
+      ],
+      "prior": 0.0406
+    },
+    {
+      "canonical": "User story",
+      "aliases": [
+        "user stories",
+        "story",
+        "stories"
+      ],
+      "prior": 0.0406
+    },
+    {
+      "canonical": "Story points",
+      "aliases": [
+        "story point",
+        "points",
+        "pointing",
+        "estimation points"
+      ],
+      "prior": 0.0406
+    },
+    {
+      "canonical": "Sprint planning",
+      "aliases": [
+        "planning",
+        "sprint planning meeting",
+        "iteration planning"
+      ],
+      "prior": 0.0325
+    },
+    {
+      "canonical": "Kanban",
+      "aliases": [
+        "kanban method"
+      ],
+      "prior": 0.0244
+    },
+    {
+      "canonical": "Sprint review",
+      "aliases": [
+        "review",
+        "demo",
+        "sprint demo",
+        "showcase",
+        "iteration review"
+      ],
+      "prior": 0.0162
+    },
+    {
+      "canonical": "Epic",
+      "aliases": [
+        "epics"
+      ],
+      "prior": 0.0122
+    },
+    {
+      "canonical": "Velocity",
+      "aliases": [
+        "sprint velocity",
+        "team velocity"
+      ],
+      "prior": 0.0122
+    },
+    {
+      "canonical": "Burndown chart",
+      "aliases": [
+        "burndown",
+        "sprint burndown"
+      ],
+      "prior": 0.0162
+    },
+    {
+      "canonical": "Kanban board",
+      "aliases": [
+        "board",
+        "scrum board",
+        "task board",
+        "sprint board"
+      ],
+      "prior": 0.0098
+    },
+    {
+      "canonical": "Jira",
+      "aliases": [],
+      "prior": 0.0098
+    },
+    {
+      "canonical": "Planning poker",
+      "aliases": [
+        "scrum poker",
+        "poker",
+        "poker planning",
+        "pointing poker"
+      ],
+      "prior": 0.0098
+    },
+    {
+      "canonical": "Burnup chart",
+      "aliases": [
+        "burnup"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Backlog refinement",
+      "aliases": [
+        "refinement",
+        "backlog grooming",
+        "grooming",
+        "story refinement",
+        "story time"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Definition of done",
+      "aliases": [
+        "dod",
+        "done"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Definition of ready",
+      "aliases": [
+        "dor",
+        "ready"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Acceptance criteria",
+      "aliases": [
+        "acceptance criterion",
+        "ac",
+        "conditions of satisfaction"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Increment",
+      "aliases": [
+        "product increment",
+        "potentially shippable increment",
+        "incremental",
+        "incremental delivery",
+        "psi"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Sprint goal",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Product goal",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Developers",
+      "aliases": [
+        "scrum team",
+        "development team",
+        "dev team",
+        "agile team"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Agile Manifesto",
+      "aliases": [
+        "manifesto",
+        "manifesto for agile software development"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Extreme Programming",
+      "aliases": [
+        "xp"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Pair programming",
+      "aliases": [
+        "pairing",
+        "pair"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Mob programming",
+      "aliases": [
+        "mobbing",
+        "ensemble programming",
+        "software teaming"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Test-driven development",
+      "aliases": [
+        "tdd",
+        "test first"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Behaviour-driven development",
+      "aliases": [
+        "bdd",
+        "behavior driven development"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Acceptance test-driven development",
+      "aliases": [
+        "atdd"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Continuous integration",
+      "aliases": [
+        "ci",
+        "ci cd"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Continuous delivery",
+      "aliases": [
+        "cd",
+        "continuous deployment"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Refactoring",
+      "aliases": [
+        "refactor"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Collective code ownership",
+      "aliases": [
+        "collective ownership",
+        "shared ownership"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Simple design",
+      "aliases": [
+        "yagni",
+        "you aint gonna need it"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "System metaphor",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "On-site customer",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Sustainable pace",
+      "aliases": [
+        "40 hour week"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Coding standards",
+      "aliases": [
+        "code standards"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Small releases",
+      "aliases": [
+        "frequent releases"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Planning game",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Spike",
+      "aliases": [
+        "spikes",
+        "research spike",
+        "spike solution"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Task",
+      "aliases": [
+        "tasks",
+        "ticket",
+        "tickets",
+        "subtask"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Bug",
+      "aliases": [
+        "defect",
+        "bugs"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Theme",
+      "aliases": [
+        "themes"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Initiative",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Feature",
+      "aliases": [
+        "features"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Blocker",
+      "aliases": [
+        "blockers",
+        "impediment",
+        "impediments",
+        "blocked",
+        "roadblock"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Impediment backlog",
+      "aliases": [
+        "impediment log"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Swimlane",
+      "aliases": [
+        "swimlanes"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "WIP limit",
+      "aliases": [
+        "wip",
+        "work in progress",
+        "wip limits",
+        "work in progress limit"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Cycle time",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Lead time",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Throughput",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Cumulative flow diagram",
+      "aliases": [
+        "cfd",
+        "cumulative flow"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Pull system",
+      "aliases": [
+        "pull"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Cadence",
+      "aliases": [
+        "heartbeat"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Capacity",
+      "aliases": [
+        "capacity planning",
+        "team capacity"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Commitment",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Courage",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Focus",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Openness",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Respect",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Transparency",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Inspection",
+      "aliases": [
+        "inspect"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Adaptation",
+      "aliases": [
+        "inspect and adapt",
+        "adapt"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Empiricism",
+      "aliases": [
+        "empirical process",
+        "empirical process control"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Self-organizing team",
+      "aliases": [
+        "self organising team",
+        "self managing",
+        "self managing team",
+        "self organizing",
+        "self organization"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Cross-functional team",
+      "aliases": [
+        "cross functional"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Timebox",
+      "aliases": [
+        "timeboxing"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "T-shirt sizing",
+      "aliases": [
+        "t shirt sizes",
+        "t shirt size",
+        "shirt sizing"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Fibonacci",
+      "aliases": [
+        "fibonacci sequence",
+        "fibonacci estimation"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Estimation",
+      "aliases": [
+        "estimate",
+        "relative estimation",
+        "estimating",
+        "estimates",
+        "story estimation"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Affinity estimation",
+      "aliases": [
+        "affinity mapping",
+        "magic estimation",
+        "bucket system"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Ideal days",
+      "aliases": [
+        "ideal day",
+        "ideal hours"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "No estimates",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "MoSCoW",
+      "aliases": [
+        "moscow prioritization",
+        "moscow method",
+        "must should could wont"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "WSJF",
+      "aliases": [
+        "weighted shortest job first"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Prioritization",
+      "aliases": [
+        "prioritisation",
+        "prioritize",
+        "prioritise"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "INVEST",
+      "aliases": [
+        "invest criteria"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Three Cs",
+      "aliases": [
+        "3cs",
+        "card conversation confirmation"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "SMART",
+      "aliases": [
+        "smart goals"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "MVP",
+      "aliases": [
+        "minimum viable product"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Minimum marketable feature",
+      "aliases": [
+        "mmf",
+        "mmp",
+        "minimum marketable product"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Story mapping",
+      "aliases": [
+        "user story mapping",
+        "story map"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Story splitting",
+      "aliases": [
+        "vertical slice",
+        "vertical slicing",
+        "story slicing"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Persona",
+      "aliases": [
+        "personas",
+        "user persona"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "As a user I want",
+      "aliases": [
+        "as a user",
+        "as a user i want to",
+        "user story template"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Roadmap",
+      "aliases": [
+        "product roadmap"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Release planning",
+      "aliases": [
+        "release plan",
+        "release"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Release train",
+      "aliases": [
+        "agile release train",
+        "art"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Release burndown",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Program increment",
+      "aliases": [
+        "pi",
+        "pi planning",
+        "program increment planning",
+        "planning interval",
+        "big room planning"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "SAFe",
+      "aliases": [
+        "scaled agile framework",
+        "scaled agile",
+        "safe agile"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "LeSS",
+      "aliases": [
+        "large scale scrum"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Nexus",
+      "aliases": [
+        "nexus framework"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Scrum@Scale",
+      "aliases": [
+        "scrum at scale"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Scrum of scrums",
+      "aliases": [
+        "scrum of scrum"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Disciplined Agile",
+      "aliases": [
+        "dad",
+        "disciplined agile delivery"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Spotify model",
+      "aliases": [
+        "squad",
+        "squads",
+        "tribe",
+        "tribes",
+        "guild",
+        "chapter",
+        "guilds",
+        "chapters"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Crystal",
+      "aliases": [
+        "crystal clear",
+        "crystal methods"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "DSDM",
+      "aliases": [
+        "dynamic systems development method",
+        "atern"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Feature-driven development",
+      "aliases": [
+        "fdd"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Adaptive software development",
+      "aliases": [
+        "asd"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Lean",
+      "aliases": [
+        "lean software development",
+        "lean development",
+        "lean startup"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Scrumban",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Shape Up",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Rapid application development",
+      "aliases": [
+        "rad"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Agile Unified Process",
+      "aliases": [
+        "aup"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Agile modeling",
+      "aliases": [
+        "agile modelling"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Agile coach",
+      "aliases": [
+        "agile coaching",
+        "coach"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Release train engineer",
+      "aliases": [
+        "rte"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Business owner",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Stakeholder",
+      "aliases": [
+        "stakeholders"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Customer collaboration",
+      "aliases": [
+        "customer",
+        "customer feedback",
+        "feedback",
+        "feedback loop"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Working software",
+      "aliases": [
+        "working software over comprehensive documentation"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Responding to change",
+      "aliases": [
+        "responding to change over following a plan",
+        "embrace change",
+        "change"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Individuals and interactions",
+      "aliases": [
+        "individuals and interactions over processes and tools",
+        "people over process"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Technical debt",
+      "aliases": [
+        "tech debt"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Information radiator",
+      "aliases": [
+        "big visible chart",
+        "information radiators"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Niko-niko calendar",
+      "aliases": [
+        "niko niko",
+        "mood board"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Sprint zero",
+      "aliases": [
+        "sprint 0",
+        "inception",
+        "iteration zero"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Hardening sprint",
+      "aliases": [
+        "innovation and planning iteration",
+        "ip sprint",
+        "ip iteration"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Design sprint",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Definition of workflow",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Service level expectation",
+      "aliases": [
+        "sle"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Swarming",
+      "aliases": [
+        "swarm"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Bus factor",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Walking skeleton",
+      "aliases": [
+        "tracer bullet"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Chickens and pigs",
+      "aliases": [
+        "pigs and chickens",
+        "the chicken and the pig",
+        "pig",
+        "chicken"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Start stop continue",
+      "aliases": [
+        "start stop keep",
+        "mad sad glad",
+        "4ls",
+        "sailboat",
+        "what went well"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Action items",
+      "aliases": [
+        "action item"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Five whys",
+      "aliases": [
+        "5 whys",
+        "root cause analysis"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Prime directive",
+      "aliases": [
+        "retrospective prime directive"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Team charter",
+      "aliases": [
+        "working agreement",
+        "team agreement",
+        "working agreements"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Parking lot",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Yesterday, today, blockers",
+      "aliases": [
+        "what did you do yesterday",
+        "three questions"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Yesterday's weather",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Walk the board",
+      "aliases": [
+        "walking the board"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Scope creep",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Carryover",
+      "aliases": [
+        "spillover",
+        "rollover"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Sprint cancellation",
+      "aliases": [
+        "cancelled sprint"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Post-it notes",
+      "aliases": [
+        "sticky notes",
+        "post its",
+        "index cards",
+        "cards",
+        "story cards",
+        "sticky note",
+        "post it"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Trello",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Azure Boards",
+      "aliases": [
+        "azure devops"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Linear",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Asana",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Scrum Guide",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Certified ScrumMaster",
+      "aliases": [
+        "csm",
+        "psm",
+        "professional scrum master",
+        "cspo"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Lean Portfolio Management",
+      "aliases": [
+        "portfolio"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "OKRs",
+      "aliases": [
+        "okr"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Business value",
+      "aliases": [
+        "value",
+        "value stream",
+        "value stream mapping"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Kaizen",
+      "aliases": [
+        "continuous improvement"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Fist of five",
+      "aliases": [
+        "fist to five"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Dot voting",
+      "aliases": [
+        "dot vote"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Ceremony",
+      "aliases": [
+        "ceremonies",
+        "events",
+        "scrum events",
+        "scrum ceremonies",
+        "ritual"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Artifact",
+      "aliases": [
+        "artifacts",
+        "artefact",
+        "artefacts",
+        "scrum artifacts"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Kick-off",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Evidence-Based Management",
+      "aliases": [
+        "ebm"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Exploratory testing",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Automated testing",
+      "aliases": [
+        "unit testing",
+        "unit tests",
+        "testing"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Waterscrumfall",
+      "aliases": [
+        "wagile"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Zombie Scrum",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Dark Scrum",
+      "aliases": [],
+      "prior": 0.0005
+    }
+  ],
+  "pearl": "Planning poker",
+  "sources": [
+    "The Scrum Guide",
+    "Agile Manifesto",
+    "Agile Alliance glossary"
+  ],
+  "funFact": "The Agile Manifesto was written by 17 people at a ski resort in Utah in 2001."
+}

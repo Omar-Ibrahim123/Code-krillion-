@@ -16,6 +16,8 @@ export const PROTECTED_TOKENS: readonly [RegExp, string][] = [
   [/\bdeno\.js\b/g, " deno "],
   [/(^|[^a-z0-9])a\*(?![a-z0-9])/g, "$1 astar "],
   [/(^|[^a-z0-9])d\*(?![a-z0-9])/g, "$1 dstar "],
+  [/(^|[^a-z0-9])b\+[ -]?tree/g, "$1 bplustree"],
+  [/(^|[^a-z0-9])b\*[ -]?tree/g, "$1 bstartree"],
   [/\bo\(1\)/g, " o1 "],
 ];
 

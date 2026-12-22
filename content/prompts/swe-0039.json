@@ -1,0 +1,6650 @@
+{
+  "id": "swe-0039",
+  "text": "Name a top-level domain",
+  "category": "networking",
+  "difficulty": "easy",
+  "answerKind": "tld",
+  "validationRules": "The last label of a domain name, with or without the dot: generic, country-code, sponsored or brand TLDs in the DNS root, plus withdrawn country codes and reserved special-use names such as .onion.",
+  "forbidden": [
+    "domain",
+    "tld",
+    "top level domain",
+    "url"
+  ],
+  "seedAnswers": [
+    {
+      "canonical": ".aaa",
+      "aliases": [],
+      "prior": 0.0001
+    },
+    {
+      "canonical": ".aarp",
+      "aliases": [],
+      "prior": 0.0001
+    },
+    {
+      "canonical": ".abb",
+      "aliases": [],
+      "prior": 0.0001
+    },
+    {
+      "canonical": ".abbott",
+      "aliases": [],
+      "prior": 0.0001
+    },
+    {
+      "canonical": ".abbvie",
+      "aliases": [],
+      "prior": 0.0001
+    },
+    {
+      "canonical": ".abc",
+      "aliases": [],
+      "prior": 0.0001
+    },
+    {
+      "canonical": ".able",
+      "aliases": [],
+      "prior": 0.0001
+    },
+    {
+      "canonical": ".abogado",
+      "aliases": [],
+      "prior": 0.0001
+    },
+    {
+      "canonical": ".abudhabi",
+      "aliases": [],
+      "prior": 0.0001
+    },
+    {
+      "canonical": ".ac",
+      "aliases": [],
+      "prior": 0.0001
+    },
+    {
+      "canonical": ".academy",
+      "aliases": [],
+      "prior": 0.0001
+    },
+    {
+      "canonical": ".accenture",
+      "aliases": [],
+      "prior": 0.0001
+    },
+    {
+      "canonical": ".accountant",
+      "aliases": [],
+      "prior": 0.0001
+    },
+    {
+      "canonical": ".accountants",
+      "aliases": [],
+      "prior": 0.0001
+    },
+    {
+      "canonical": ".aco",
+      "aliases": [],
+      "prior": 0.0001
+    },
+    {
+      "canonical": ".actor",
+      "aliases": [],
+      "prior": 0.0001
+    },
+    {
+      "canonical": ".ad",
+      "aliases": [],
+      "prior": 0.0001
+    },
+    {
+      "canonical": ".ads",
+      "aliases": [],
+      "prior": 0.0001
+    },
+    {
+      "canonical": ".adult",
+      "aliases": [],
+      "prior": 0.0001
+    },
+    {
+      "canonical": ".ae",
+      "aliases": [],
+      "prior": 0.0001
+    },
+    {
+      "canonical": ".aeg",
+      "aliases": [],
+      "prior": 0.0001
+    },
+    {
+      "canonical": ".aero",
+      "aliases": [],
+      "prior": 0.0001
+    },
+    {
+      "canonical": ".aetna",
+      "aliases": [],
+      "prior": 0.0001
+    },
+    {
+      "canonical": ".af",
+      "aliases": [],
+      "prior": 0.0001
+    },
+    {
+      "canonical": ".afl",
+      "aliases": [],
+      "prior": 0.0001
+    },
+    {
+      "canonical": ".africa",
+      "aliases": [],
+      "prior": 0.0001
+    },
+    {
+      "canonical": ".ag",
+      "aliases": [],
+      "prior": 0.0001
+    },
+    {
+      "canonical": ".agakhan",
+      "aliases": [],
+      "prior": 0.0001
+    },
+    {
+      "canonical": ".agency",
+      "aliases": [],
+      "prior": 0.0001
+    },
+    {
+      "canonical": ".ai",
+      "aliases": [
+        "dot ai"
+      ],
+      "prior": 0.0264
+    },
+    {
+      "canonical": ".aig",
+      "aliases": [],
+      "prior": 0.0001
+    },
+    {
+      "canonical": ".airbus",
+      "aliases": [],
+      "prior": 0.0001
+    },
+    {
+      "canonical": ".airforce",
+      "aliases": [],
+      "prior": 0.0001
+    },
+    {
+      "canonical": ".airtel",
+      "aliases": [],
+      "prior": 0.0001
+    },
+    {
+      "canonical": ".akdn",
+      "aliases": [],
+      "prior": 0.0001
+    },
+    {
+      "canonical": ".al",
+      "aliases": [],
+      "prior": 0.0001
+    },
+    {
+      "canonical": ".alibaba",
+      "aliases": [],
+      "prior": 0.0001
+    },
+    {
+      "canonical": ".alipay",
+      "aliases": [],
+      "prior": 0.0001
+    },
+    {
+      "canonical": ".allfinanz",
+      "aliases": [],
+      "prior": 0.0001
+    },
+    {
+      "canonical": ".allstate",
+      "aliases": [],
+      "prior": 0.0001
+    },
+    {
+      "canonical": ".ally",
+      "aliases": [],
+      "prior": 0.0001
+    },
+    {
+      "canonical": ".alsace",
+      "aliases": [],
+      "prior": 0.0001
+    },
+    {
+      "canonical": ".alstom",
+      "aliases": [],
+      "prior": 0.0001
+    },
+    {
+      "canonical": ".am",
+      "aliases": [],
+      "prior": 0.0001
+    },
+    {
+      "canonical": ".amazon",
+      "aliases": [],
+      "prior": 0.0001
+    },
+    {
+      "canonical": ".americanexpress",
+      "aliases": [],
+      "prior": 0.0001
+    },
+    {
+      "canonical": ".americanfamily",
+      "aliases": [],
+      "prior": 0.0001
+    },
+    {
+      "canonical": ".amex",
+      "aliases": [],
+      "prior": 0.0001
+    },
+    {
+      "canonical": ".amfam",
+      "aliases": [],
+      "prior": 0.0001
+    },
+    {
+      "canonical": ".amica",
+      "aliases": [],
+      "prior": 0.0001
+    },
+    {
+      "canonical": ".amsterdam",
+      "aliases": [],
+      "prior": 0.0001
+    },
+    {
+      "canonical": ".analytics",
+      "aliases": [],
+      "prior": 0.0001
+    },
+    {
+      "canonical": ".android",
+      "aliases": [],
+      "prior": 0.0001
+    },
+    {
+      "canonical": ".anquan",
+      "aliases": [],
+      "prior": 0.0001
+    },
+    {
+      "canonical": ".anz",
+      "aliases": [],
+      "prior": 0.0001
+    },
+    {
+      "canonical": ".ao",
+      "aliases": [],
+      "prior": 0.0001
+    },
+    {
+      "canonical": ".aol",
+      "aliases": [],
+      "prior": 0.0001
+    },
+    {
+      "canonical": ".apartments",
+      "aliases": [],
+      "prior": 0.0001
+    },
+    {
+      "canonical": ".app",
+      "aliases": [
+        "dot app"
+      ],
+      "prior": 0.0132
+    },
+    {
+      "canonical": ".apple",
+      "aliases": [],
+      "prior": 0.0001
+    },
+    {
+      "canonical": ".aq",
+      "aliases": [],
+      "prior": 0.0001
+    },
+    {
+      "canonical": ".aquarelle",
+      "aliases": [],
+      "prior": 0.0001
+    },
+    {
+      "canonical": ".ar",
+      "aliases": [
+        "com ar"
+      ],
+      "prior": 0.0001
+    },
+    {
+      "canonical": ".arab",
+      "aliases": [],
+      "prior": 0.0001
+    },
+    {
+      "canonical": ".aramco",
+      "aliases": [],
+      "prior": 0.0001
+    },
+    {
+      "canonical": ".archi",
+      "aliases": [],
+      "prior": 0.0001
+    },
+    {
+      "canonical": ".army",
+      "aliases": [],
+      "prior": 0.0001
+    },
+    {
+      "canonical": ".arpa",
+      "aliases": [],
+      "prior": 0.0001
+    },
+    {
+      "canonical": ".art",
+      "aliases": [],
+      "prior": 0.0001
+    },
+    {
+      "canonical": ".arte",
+      "aliases": [],
+      "prior": 0.0001
+    },
+    {
+      "canonical": ".as",
+      "aliases": [],
+      "prior": 0.0001
+    },
+    {
+      "canonical": ".asda",
+      "aliases": [],
+      "prior": 0.0001
+    },
+    {
+      "canonical": ".asia",
+      "aliases": [],
+      "prior": 0.0001
+    },
+    {
+      "canonical": ".associates",
+      "aliases": [],
+      "prior": 0.0001
+    },
+    {
+      "canonical": ".at",
+      "aliases": [],
+      "prior": 0.0001
+    },
+    {
+      "canonical": ".athleta",
+      "aliases": [],
+      "prior": 0.0001
+    },
+    {
+      "canonical": ".attorney",
+      "aliases": [],
+      "prior": 0.0001
+    },
+    {
+      "canonical": ".au",
+      "aliases": [
+        "com au",
+        "dot au"
+      ],
+      "prior": 0.0088
+    },
+    {
+      "canonical": ".auction",
+      "aliases": [],
+      "prior": 0.0001
+    },
+    {
+      "canonical": ".audi",
+      "aliases": [],
+      "prior": 0.0001
+    },
+    {
+      "canonical": ".audible",
+      "aliases": [],
+      "prior": 0.0001
+    },
+    {
+      "canonical": ".audio",
+      "aliases": [],
+      "prior": 0.0001
+    },
+    {
+      "canonical": ".auspost",
+      "aliases": [],
+      "prior": 0.0001
+    },
+    {
+      "canonical": ".author",
+      "aliases": [],
+      "prior": 0.0001
+    },
+    {
+      "canonical": ".auto",
+      "aliases": [],
+      "prior": 0.0001
+    },
+    {
+      "canonical": ".autos",
+      "aliases": [],
+      "prior": 0.0001
+    },
+    {
+      "canonical": ".aw",
+      "aliases": [],
+      "prior": 0.0001
+    },
+    {
+      "canonical": ".aws",
+      "aliases": [],
+      "prior": 0.0001
+    },
+    {
+      "canonical": ".ax",
+      "aliases": [],
+      "prior": 0.0001
+    },
+    {
+      "canonical": ".axa",
+      "aliases": [],
+      "prior": 0.0001
+    },
+    {
+      "canonical": ".az",
+      "aliases": [],
+      "prior": 0.0001
+    },
+    {
+      "canonical": ".azure",
+      "aliases": [],
+      "prior": 0.0001
+    },
+    {
+      "canonical": ".ba",
+      "aliases": [],
+      "prior": 0.0001
+    },
+    {
+      "canonical": ".baby",
+      "aliases": [],
+      "prior": 0.0001
+    },
+    {
+      "canonical": ".baidu",
+      "aliases": [],
+      "prior": 0.0001
+    },
+    {
+      "canonical": ".banamex",
+      "aliases": [],
+      "prior": 0.0001
+    },
+    {
+      "canonical": ".band",
+      "aliases": [],
+      "prior": 0.0001
+    },
+    {
+      "canonical": ".bank",
+      "aliases": [],
+      "prior": 0.0001
+    },
+    {
+      "canonical": ".bar",
+      "aliases": [],
+      "prior": 0.0001
+    },
+    {
+      "canonical": ".barcelona",
+      "aliases": [],
+      "prior": 0.0001
+    },
+    {
+      "canonical": ".barclaycard",
+      "aliases": [],
+      "prior": 0.0001
+    },
+    {
+      "canonical": ".barclays",
+      "aliases": [],
+      "prior": 0.0001
+    },
+    {
+      "canonical": ".barefoot",
+      "aliases": [],
+      "prior": 0.0001
+    },
+    {
+      "canonical": ".bargains",
+      "aliases": [],
+      "prior": 0.0001
+    },
+    {
+      "canonical": ".baseball",
+      "aliases": [],
+      "prior": 0.0001
+    },
+    {
+      "canonical": ".basketball",
+      "aliases": [],
+      "prior": 0.0001
+    },
+    {
+      "canonical": ".bauhaus",
+      "aliases": [],
+      "prior": 0.0001
+    },
+    {
+      "canonical": ".bayern",
+      "aliases": [],
+      "prior": 0.0001
+    },
+    {
+      "canonical": ".bb",
+      "aliases": [],
+      "prior": 0.0001
+    },
+    {
+      "canonical": ".bbc",
+      "aliases": [],
+      "prior": 0.0001
+    },
+    {
+      "canonical": ".bbt",
+      "aliases": [],
+      "prior": 0.0001
+    },
+    {
+      "canonical": ".bbva",
+      "aliases": [],
+      "prior": 0.0001
+    },
+    {
+      "canonical": ".bcg",
+      "aliases": [],
+      "prior": 0.0001
+    },
+    {
+      "canonical": ".bcn",
+      "aliases": [],
+      "prior": 0.0001
+    },
+    {
+      "canonical": ".bd",
+      "aliases": [],
+      "prior": 0.0001
+    },
+    {
+      "canonical": ".be",
+      "aliases": [
+        "dot be"
+      ],
+      "prior": 0.0018
+    },
+    {
+      "canonical": ".beats",
+      "aliases": [],
+      "prior": 0.0001
+    },
+    {
+      "canonical": ".beauty",
+      "aliases": [],
+      "prior": 0.0001
+    },
+    {
+      "canonical": ".beer",
+      "aliases": [],
+      "prior": 0.0001
+    },
+    {
+      "canonical": ".berlin",
+      "aliases": [],
+      "prior": 0.0001
+    },
+    {
+      "canonical": ".best",
+      "aliases": [],
+      "prior": 0.0001
+    },
+    {
+      "canonical": ".bestbuy",
+      "aliases": [],
+      "prior": 0.0001
+    },
+    {
+      "canonical": ".bet",
+      "aliases": [],
+      "prior": 0.0001
+    },
+    {
+      "canonical": ".bf",
+      "aliases": [],
+      "prior": 0.0001
+    },
+    {
+      "canonical": ".bg",
+      "aliases": [],
+      "prior": 0.0001
+    },
+    {
+      "canonical": ".bh",
+      "aliases": [],
+      "prior": 0.0001
+    },
+    {
+      "canonical": ".bharti",
+      "aliases": [],
+      "prior": 0.0001
+    },
+    {
+      "canonical": ".bi",
+      "aliases": [],
+      "prior": 0.0001
+    },
+    {
+      "canonical": ".bible",
+      "aliases": [],
+      "prior": 0.0001
+    },
+    {
+      "canonical": ".bid",
+      "aliases": [],
+      "prior": 0.0001
+    },
+    {
+      "canonical": ".bike",
+      "aliases": [],
+      "prior": 0.0001
+    },
+    {
+      "canonical": ".bing",
+      "aliases": [],
+      "prior": 0.0001
+    },
+    {
+      "canonical": ".bingo",
+      "aliases": [],
+      "prior": 0.0001
+    },
+    {
+      "canonical": ".bio",
+      "aliases": [],
+      "prior": 0.0001
+    },
+    {
+      "canonical": ".biz",
+      "aliases": [
+        "dot biz"
+      ],
+      "prior": 0.0053
+    },
+    {
+      "canonical": ".bj",
+      "aliases": [],
+      "prior": 0.0001
+    },
+    {
+      "canonical": ".black",
+      "aliases": [],
+      "prior": 0.0001
+    },
+    {
+      "canonical": ".blackfriday",
+      "aliases": [],
+      "prior": 0.0001
+    },
+    {
+      "canonical": ".blockbuster",
+      "aliases": [],
+      "prior": 0.0001
+    },
+    {
+      "canonical": ".blog",
+      "aliases": [],
+      "prior": 0.0001
+    },
+    {
+      "canonical": ".bloomberg",
+      "aliases": [],
+      "prior": 0.0001
+    },
+    {
+      "canonical": ".blue",
+      "aliases": [],
+      "prior": 0.0001
+    },
+    {
+      "canonical": ".bm",
+      "aliases": [],
+      "prior": 0.0001
+    },
+    {
+      "canonical": ".bms",
+      "aliases": [],
+      "prior": 0.0001
+    },
+    {
+      "canonical": ".bmw",
+      "aliases": [],
+      "prior": 0.0001
+    },
+    {
+      "canonical": ".bn",
+      "aliases": [],
+      "prior": 0.0001
+    },
+    {
+      "canonical": ".bnpparibas",
+      "aliases": [],
+      "prior": 0.0001
+    },
+    {
+      "canonical": ".bo",
+      "aliases": [],
+      "prior": 0.0001
+    },
+    {
+      "canonical": ".boats",
+      "aliases": [],
+      "prior": 0.0001
+    },
+    {
+      "canonical": ".boehringer",
+      "aliases": [],
+      "prior": 0.0001
+    },
+    {
+      "canonical": ".bofa",
+      "aliases": [],
+      "prior": 0.0001
+    },
+    {
+      "canonical": ".bom",
+      "aliases": [],
+      "prior": 0.0001
+    },
+    {
+      "canonical": ".bond",
+      "aliases": [],
+      "prior": 0.0001
+    },
+    {
+      "canonical": ".boo",
+      "aliases": [],
+      "prior": 0.0001
+    },
+    {
+      "canonical": ".book",
+      "aliases": [],
+      "prior": 0.0001
+    },
+    {
+      "canonical": ".booking",
+      "aliases": [],
+      "prior": 0.0001
+    },
+    {
+      "canonical": ".bosch",
+      "aliases": [],
+      "prior": 0.0001
+    },
+    {
+      "canonical": ".bostik",
+      "aliases": [],
+      "prior": 0.0001
+    },
+    {
+      "canonical": ".boston",
+      "aliases": [],
+      "prior": 0.0001
+    },
+    {
+      "canonical": ".bot",
+      "aliases": [],
+      "prior": 0.0001
+    },
+    {
+      "canonical": ".boutique",
+      "aliases": [],
+      "prior": 0.0001
+    },
+    {
+      "canonical": ".box",
+      "aliases": [],
+      "prior": 0.0001
+    },
+    {
+      "canonical": ".br",
+      "aliases": [
+        "com br",
+        "dot br"
+      ],
+      "prior": 0.0035
+    },
+    {
+      "canonical": ".bradesco",
+      "aliases": [],
+      "prior": 0.0001
+    },
+    {
+      "canonical": ".bridgestone",
+      "aliases": [],
+      "prior": 0.0001
+    },
+    {
+      "canonical": ".broadway",
+      "aliases": [],
+      "prior": 0.0001
+    },
+    {
+      "canonical": ".broker",
+      "aliases": [],
+      "prior": 0.0001
+    },
+    {
+      "canonical": ".brother",
+      "aliases": [],
+      "prior": 0.0001
+    },
+    {
+      "canonical": ".brussels",
+      "aliases": [],
+      "prior": 0.0001
+    },
+    {
+      "canonical": ".bs",
+      "aliases": [],
+      "prior": 0.0001
+    },
+    {
+      "canonical": ".bt",
+      "aliases": [],
+      "prior": 0.0001
+    },
+    {
+      "canonical": ".build",
+      "aliases": [],
+      "prior": 0.0001
+    },
+    {
+      "canonical": ".builders",
+      "aliases": [],
+      "prior": 0.0001
+    },
+    {
+      "canonical": ".business",
+      "aliases": [],
+      "prior": 0.0001
+    },
+    {
+      "canonical": ".buy",
+      "aliases": [],
+      "prior": 0.0001
+    },
+    {
+      "canonical": ".buzz",
+      "aliases": [],
+      "prior": 0.0001
+    },
+    {
+      "canonical": ".bv",
+      "aliases": [],
+      "prior": 0.0001
+    },
+    {
+      "canonical": ".bw",
+      "aliases": [],
+      "prior": 0.0001
+    },
+    {
+      "canonical": ".by",
+      "aliases": [],
+      "prior": 0.0001
+    },
+    {
+      "canonical": ".bz",
+      "aliases": [],
+      "prior": 0.0001
+    },
+    {
+      "canonical": ".bzh",
+      "aliases": [],
+      "prior": 0.0001
+    },
+    {
+      "canonical": ".ca",
+      "aliases": [
+        "dot ca"
+      ],
+      "prior": 0.0106
+    },
+    {
+      "canonical": ".cab",
+      "aliases": [],
+      "prior": 0.0001
+    },
+    {
+      "canonical": ".cafe",
+      "aliases": [],
+      "prior": 0.0001
+    },
+    {
+      "canonical": ".cal",
+      "aliases": [],
+      "prior": 0.0001
+    },
+    {
+      "canonical": ".call",
+      "aliases": [],
+      "prior": 0.0001
+    },
+    {
+      "canonical": ".calvinklein",
+      "aliases": [],
+      "prior": 0.0001
+    },
+    {
+      "canonical": ".cam",
+      "aliases": [],
+      "prior": 0.0001
+    },
+    {
+      "canonical": ".camera",
+      "aliases": [],
+      "prior": 0.0001
+    },
+    {
+      "canonical": ".camp",
+      "aliases": [],
+      "prior": 0.0001
+    },
+    {
+      "canonical": ".canon",
+      "aliases": [],
+      "prior": 0.0001
+    },
+    {
+      "canonical": ".capetown",
+      "aliases": [],
+      "prior": 0.0001
+    },
+    {
+      "canonical": ".capital",
+      "aliases": [],
+      "prior": 0.0001
+    },
+    {
+      "canonical": ".capitalone",
+      "aliases": [],
+      "prior": 0.0001
+    },
+    {
+      "canonical": ".car",
+      "aliases": [],
+      "prior": 0.0001
+    },
+    {
+      "canonical": ".caravan",
+      "aliases": [],
+      "prior": 0.0001
+    },
+    {
+      "canonical": ".cards",
+      "aliases": [],
+      "prior": 0.0001
+    },
+    {
+      "canonical": ".care",
+      "aliases": [],
+      "prior": 0.0001
+    },
+    {
+      "canonical": ".career",
+      "aliases": [],
+      "prior": 0.0001
+    },
+    {
+      "canonical": ".careers",
+      "aliases": [],
+      "prior": 0.0001
+    },
+    {
+      "canonical": ".cars",
+      "aliases": [],
+      "prior": 0.0001
+    },
+    {
+      "canonical": ".casa",
+      "aliases": [],
+      "prior": 0.0001
+    },
+    {
+      "canonical": ".case",
+      "aliases": [],
+      "prior": 0.0001
+    },
+    {
+      "canonical": ".cash",
+      "aliases": [],
+      "prior": 0.0001
+    },
+    {
+      "canonical": ".casino",
+      "aliases": [],
+      "prior": 0.0001
+    },
+    {
+      "canonical": ".cat",
+      "aliases": [],
+      "prior": 0.0001
+    },
+    {
+      "canonical": ".catering",
+      "aliases": [],
+      "prior": 0.0001
+    },
+    {
+      "canonical": ".catholic",
+      "aliases": [],
+      "prior": 0.0001
+    },
+    {
+      "canonical": ".cba",
+      "aliases": [],
+      "prior": 0.0001
+    },
+    {
+      "canonical": ".cbn",
+      "aliases": [],
+      "prior": 0.0001
+    },
+    {
+      "canonical": ".cbre",
+      "aliases": [],
+      "prior": 0.0001
+    },
+    {
+      "canonical": ".cc",
+      "aliases": [
+        "dot cc"
+      ],
+      "prior": 0.0009
+    },
+    {
+      "canonical": ".cd",
+      "aliases": [],
+      "prior": 0.0001
+    },
+    {
+      "canonical": ".center",
+      "aliases": [],
+      "prior": 0.0001
+    },
+    {
+      "canonical": ".ceo",
+      "aliases": [],
+      "prior": 0.0001
+    },
+    {
+      "canonical": ".cern",
+      "aliases": [],
+      "prior": 0.0001
+    },
+    {
+      "canonical": ".cf",
+      "aliases": [],
+      "prior": 0.0001
+    },
+    {
+      "canonical": ".cfa",
+      "aliases": [],
+      "prior": 0.0001
+    },
+    {
+      "canonical": ".cfd",
+      "aliases": [],
+      "prior": 0.0001
+    },
+    {
+      "canonical": ".cg",
+      "aliases": [],
+      "prior": 0.0001
+    },
+    {
+      "canonical": ".ch",
+      "aliases": [
+        "dot ch"
+      ],
+      "prior": 0.0026
+    },
+    {
+      "canonical": ".chanel",
+      "aliases": [],
+      "prior": 0.0001
+    },
+    {
+      "canonical": ".channel",
+      "aliases": [],
+      "prior": 0.0001
+    },
+    {
+      "canonical": ".charity",
+      "aliases": [],
+      "prior": 0.0001
+    },
+    {
+      "canonical": ".chase",
+      "aliases": [],
+      "prior": 0.0001
+    },
+    {
+      "canonical": ".chat",
+      "aliases": [],
+      "prior": 0.0001
+    },
+    {
+      "canonical": ".cheap",
+      "aliases": [],
+      "prior": 0.0001
+    },
+    {
+      "canonical": ".chintai",
+      "aliases": [],
+      "prior": 0.0001
+    },
+    {
+      "canonical": ".christmas",
+      "aliases": [],
+      "prior": 0.0001
+    },
+    {
+      "canonical": ".chrome",
+      "aliases": [],
+      "prior": 0.0001
+    },
+    {
+      "canonical": ".church",
+      "aliases": [],
+      "prior": 0.0001
+    },
+    {
+      "canonical": ".ci",
+      "aliases": [],
+      "prior": 0.0001
+    },
+    {
+      "canonical": ".cipriani",
+      "aliases": [],
+      "prior": 0.0001
+    },
+    {
+      "canonical": ".circle",
+      "aliases": [],
+      "prior": 0.0001
+    },
+    {
+      "canonical": ".cisco",
+      "aliases": [],
+      "prior": 0.0001
+    },
+    {
+      "canonical": ".citadel",
+      "aliases": [],
+      "prior": 0.0001
+    },
+    {
+      "canonical": ".citi",
+      "aliases": [],
+      "prior": 0.0001
+    },
+    {
+      "canonical": ".citic",
+      "aliases": [],
+      "prior": 0.0001
+    },
+    {
+      "canonical": ".city",
+      "aliases": [],
+      "prior": 0.0001
+    },
+    {
+      "canonical": ".ck",
+      "aliases": [],
+      "prior": 0.0001
+    },
+    {
+      "canonical": ".cl",
+      "aliases": [],
+      "prior": 0.0001
+    },
+    {
+      "canonical": ".claims",
+      "aliases": [],
+      "prior": 0.0001
+    },
+    {
+      "canonical": ".cleaning",
+      "aliases": [],
+      "prior": 0.0001
+    },
+    {
+      "canonical": ".click",
+      "aliases": [],
+      "prior": 0.0001
+    },
+    {
+      "canonical": ".clinic",
+      "aliases": [],
+      "prior": 0.0001
+    },
+    {
+      "canonical": ".clinique",
+      "aliases": [],
+      "prior": 0.0001
+    },
+    {
+      "canonical": ".clothing",
+      "aliases": [],
+      "prior": 0.0001
+    },
+    {
+      "canonical": ".cloud",
+      "aliases": [
+        "dot cloud"
+      ],
+      "prior": 0.0018
+    },
+    {
+      "canonical": ".club",
+      "aliases": [],
+      "prior": 0.0001
+    },
+    {
+      "canonical": ".clubmed",
+      "aliases": [],
+      "prior": 0.0001
+    },
+    {
+      "canonical": ".cm",
+      "aliases": [],
+      "prior": 0.0001
+    },
+    {
+      "canonical": ".cn",
+      "aliases": [
+        "com cn",
+        "dot cn"
+      ],
+      "prior": 0.0053
+    },
+    {
+      "canonical": ".co",
+      "aliases": [
+        "dot co"
+      ],
+      "prior": 0.0132
+    },
+    {
+      "canonical": ".coach",
+      "aliases": [],
+      "prior": 0.0001
+    },
+    {
+      "canonical": ".codes",
+      "aliases": [],
+      "prior": 0.0001
+    },
+    {
+      "canonical": ".coffee",
+      "aliases": [],
+      "prior": 0.0001
+    },
+    {
+      "canonical": ".college",
+      "aliases": [],
+      "prior": 0.0001
+    },
+    {
+      "canonical": ".cologne",
+      "aliases": [],
+      "prior": 0.0001
+    },
+    {
+      "canonical": ".com",
+      "aliases": [
+        "commercial",
+        "dot com"
+      ],
+      "prior": 0.176
+    },
+    {
+      "canonical": ".commbank",
+      "aliases": [],
+      "prior": 0.0001
+    },
+    {
+      "canonical": ".community",
+      "aliases": [],
+      "prior": 0.0001
+    },
+    {
+      "canonical": ".company",
+      "aliases": [],
+      "prior": 0.0001
+    },
+    {
+      "canonical": ".compare",
+      "aliases": [],
+      "prior": 0.0001
+    },
+    {
+      "canonical": ".computer",
+      "aliases": [],
+      "prior": 0.0001
+    },
+    {
+      "canonical": ".comsec",
+      "aliases": [],
+      "prior": 0.0001
+    },
+    {
+      "canonical": ".condos",
+      "aliases": [],
+      "prior": 0.0001
+    },
+    {
+      "canonical": ".construction",
+      "aliases": [],
+      "prior": 0.0001
+    },
+    {
+      "canonical": ".consulting",
+      "aliases": [],
+      "prior": 0.0001
+    },
+    {
+      "canonical": ".contact",
+      "aliases": [],
+      "prior": 0.0001
+    },
+    {
+      "canonical": ".contractors",
+      "aliases": [],
+      "prior": 0.0001
+    },
+    {
+      "canonical": ".cooking",
+      "aliases": [],
+      "prior": 0.0001
+    },
+    {
+      "canonical": ".cool",
+      "aliases": [],
+      "prior": 0.0001
+    },
+    {
+      "canonical": ".coop",
+      "aliases": [],
+      "prior": 0.0001
+    },
+    {
+      "canonical": ".corsica",
+      "aliases": [],
+      "prior": 0.0001
+    },
+    {
+      "canonical": ".country",
+      "aliases": [],
+      "prior": 0.0001
+    },
+    {
+      "canonical": ".coupon",
+      "aliases": [],
+      "prior": 0.0001
+    },
+    {
+      "canonical": ".coupons",
+      "aliases": [],
+      "prior": 0.0001
+    },
+    {
+      "canonical": ".courses",
+      "aliases": [],
+      "prior": 0.0001
+    },
+    {
+      "canonical": ".cpa",
+      "aliases": [],
+      "prior": 0.0001
+    },
+    {
+      "canonical": ".cr",
+      "aliases": [],
+      "prior": 0.0001
+    },
+    {
+      "canonical": ".credit",
+      "aliases": [],
+      "prior": 0.0001
+    },
+    {
+      "canonical": ".creditcard",
+      "aliases": [],
+      "prior": 0.0001
+    },
+    {
+      "canonical": ".creditunion",
+      "aliases": [],
+      "prior": 0.0001
+    },
+    {
+      "canonical": ".cricket",
+      "aliases": [],
+      "prior": 0.0001
+    },
+    {
+      "canonical": ".crown",
+      "aliases": [],
+      "prior": 0.0001
+    },
+    {
+      "canonical": ".crs",
+      "aliases": [],
+      "prior": 0.0001
+    },
+    {
+      "canonical": ".cruise",
+      "aliases": [],
+      "prior": 0.0001
+    },
+    {
+      "canonical": ".cruises",
+      "aliases": [],
+      "prior": 0.0001
+    },
+    {
+      "canonical": ".cu",
+      "aliases": [],
+      "prior": 0.0001
+    },
+    {
+      "canonical": ".cuisinella",
+      "aliases": [],
+      "prior": 0.0001
+    },
+    {
+      "canonical": ".cv",
+      "aliases": [],
+      "prior": 0.0001
+    },
+    {
+      "canonical": ".cw",
+      "aliases": [],
+      "prior": 0.0001
+    },
+    {
+      "canonical": ".cx",
+      "aliases": [],
+      "prior": 0.0001
+    },
+    {
+      "canonical": ".cy",
+      "aliases": [],
+      "prior": 0.0001
+    },
+    {
+      "canonical": ".cymru",
+      "aliases": [],
+      "prior": 0.0001
+    },
+    {
+      "canonical": ".cyou",
+      "aliases": [],
+      "prior": 0.0001
+    },
+    {
+      "canonical": ".cz",
+      "aliases": [],
+      "prior": 0.0001
+    },
+    {
+      "canonical": ".dad",
+      "aliases": [],
+      "prior": 0.0001
+    },
+    {
+      "canonical": ".dance",
+      "aliases": [],
+      "prior": 0.0001
+    },
+    {
+      "canonical": ".data",
+      "aliases": [],
+      "prior": 0.0001
+    },
+    {
+      "canonical": ".date",
+      "aliases": [],
+      "prior": 0.0001
+    },
+    {
+      "canonical": ".dating",
+      "aliases": [],
+      "prior": 0.0001
+    },
+    {
+      "canonical": ".datsun",
+      "aliases": [],
+      "prior": 0.0001
+    },
+    {
+      "canonical": ".day",
+      "aliases": [],
+      "prior": 0.0001
+    },
+    {
+      "canonical": ".dclk",
+      "aliases": [],
+      "prior": 0.0001
+    },
+    {
+      "canonical": ".dds",
+      "aliases": [],
+      "prior": 0.0001
+    },
+    {
+      "canonical": ".de",
+      "aliases": [
+        "dot de"
+      ],
+      "prior": 0.0176
+    },
+    {
+      "canonical": ".deal",
+      "aliases": [],
+      "prior": 0.0001
+    },
+    {
+      "canonical": ".dealer",
+      "aliases": [],
+      "prior": 0.0001
+    },
+    {
+      "canonical": ".deals",
+      "aliases": [],
+      "prior": 0.0001
+    },
+    {
+      "canonical": ".degree",
+      "aliases": [],
+      "prior": 0.0001
+    },
+    {
+      "canonical": ".delivery",
+      "aliases": [],
+      "prior": 0.0001
+    },
+    {
+      "canonical": ".dell",
+      "aliases": [],
+      "prior": 0.0001
+    },
+    {
+      "canonical": ".deloitte",
+      "aliases": [],
+      "prior": 0.0001
+    },
+    {
+      "canonical": ".delta",
+      "aliases": [],
+      "prior": 0.0001
+    },
+    {
+      "canonical": ".democrat",
+      "aliases": [],
+      "prior": 0.0001
+    },
+    {
+      "canonical": ".dental",
+      "aliases": [],
+      "prior": 0.0001
+    },
+    {
+      "canonical": ".dentist",
+      "aliases": [],
+      "prior": 0.0001
+    },
+    {
+      "canonical": ".desi",
+      "aliases": [],
+      "prior": 0.0001
+    },
+    {
+      "canonical": ".design",
+      "aliases": [],
+      "prior": 0.0001
+    },
+    {
+      "canonical": ".dev",
+      "aliases": [
+        "dot dev"
+      ],
+      "prior": 0.0264
+    },
+    {
+      "canonical": ".dhl",
+      "aliases": [],
+      "prior": 0.0001
+    },
+    {
+      "canonical": ".diamonds",
+      "aliases": [],
+      "prior": 0.0001
+    },
+    {
+      "canonical": ".diet",
+      "aliases": [],
+      "prior": 0.0001
+    },
+    {
+      "canonical": ".digital",
+      "aliases": [],
+      "prior": 0.0001
+    },
+    {
+      "canonical": ".direct",
+      "aliases": [],
+      "prior": 0.0001
+    },
+    {
+      "canonical": ".directory",
+      "aliases": [],
+      "prior": 0.0001
+    },
+    {
+      "canonical": ".discount",
+      "aliases": [],
+      "prior": 0.0001
+    },
+    {
+      "canonical": ".discover",
+      "aliases": [],
+      "prior": 0.0001
+    },
+    {
+      "canonical": ".dish",
+      "aliases": [],
+      "prior": 0.0001
+    },
+    {
+      "canonical": ".diy",
+      "aliases": [],
+      "prior": 0.0001
+    },
+    {
+      "canonical": ".dj",
+      "aliases": [],
+      "prior": 0.0001
+    },
+    {
+      "canonical": ".dk",
+      "aliases": [],
+      "prior": 0.0001
+    },
+    {
+      "canonical": ".dm",
+      "aliases": [],
+      "prior": 0.0001
+    },
+    {
+      "canonical": ".dnp",
+      "aliases": [],
+      "prior": 0.0001
+    },
+    {
+      "canonical": ".do",
+      "aliases": [],
+      "prior": 0.0001
+    },
+    {
+      "canonical": ".docs",
+      "aliases": [],
+      "prior": 0.0001
+    },
+    {
+      "canonical": ".doctor",
+      "aliases": [],
+      "prior": 0.0001
+    },
+    {
+      "canonical": ".dog",
+      "aliases": [],
+      "prior": 0.0001
+    },
+    {
+      "canonical": ".domains",
+      "aliases": [],
+      "prior": 0.0001
+    },
+    {
+      "canonical": ".dot",
+      "aliases": [],
+      "prior": 0.0001
+    },
+    {
+      "canonical": ".download",
+      "aliases": [],
+      "prior": 0.0001
+    },
+    {
+      "canonical": ".drive",
+      "aliases": [],
+      "prior": 0.0001
+    },
+    {
+      "canonical": ".dtv",
+      "aliases": [],
+      "prior": 0.0001
+    },
+    {
+      "canonical": ".dubai",
+      "aliases": [],
+      "prior": 0.0001
+    },
+    {
+      "canonical": ".dupont",
+      "aliases": [],
+      "prior": 0.0001
+    },
+    {
+      "canonical": ".durban",
+      "aliases": [],
+      "prior": 0.0001
+    },
+    {
+      "canonical": ".dvag",
+      "aliases": [],
+      "prior": 0.0001
+    },
+    {
+      "canonical": ".dvr",
+      "aliases": [],
+      "prior": 0.0001
+    },
+    {
+      "canonical": ".dz",
+      "aliases": [],
+      "prior": 0.0001
+    },
+    {
+      "canonical": ".earth",
+      "aliases": [],
+      "prior": 0.0001
+    },
+    {
+      "canonical": ".eat",
+      "aliases": [],
+      "prior": 0.0001
+    },
+    {
+      "canonical": ".ec",
+      "aliases": [],
+      "prior": 0.0001
+    },
+    {
+      "canonical": ".eco",
+      "aliases": [],
+      "prior": 0.0001
+    },
+    {
+      "canonical": ".edeka",
+      "aliases": [],
+      "prior": 0.0001
+    },
+    {
+      "canonical": ".edu",
+      "aliases": [
+        "dot edu"
+      ],
+      "prior": 0.0264
+    },
+    {
+      "canonical": ".education",
+      "aliases": [],
+      "prior": 0.0001
+    },
+    {
+      "canonical": ".ee",
+      "aliases": [],
+      "prior": 0.0001
+    },
+    {
+      "canonical": ".eg",
+      "aliases": [],
+      "prior": 0.0001
+    },
+    {
+      "canonical": ".email",
+      "aliases": [],
+      "prior": 0.0001
+    },
+    {
+      "canonical": ".emerck",
+      "aliases": [],
+      "prior": 0.0001
+    },
+    {
+      "canonical": ".energy",
+      "aliases": [],
+      "prior": 0.0001
+    },
+    {
+      "canonical": ".engineer",
+      "aliases": [],
+      "prior": 0.0001
+    },
+    {
+      "canonical": ".engineering",
+      "aliases": [],
+      "prior": 0.0001
+    },
+    {
+      "canonical": ".enterprises",
+      "aliases": [],
+      "prior": 0.0001
+    },
+    {
+      "canonical": ".epson",
+      "aliases": [],
+      "prior": 0.0001
+    },
+    {
+      "canonical": ".equipment",
+      "aliases": [],
+      "prior": 0.0001
+    },
+    {
+      "canonical": ".er",
+      "aliases": [],
+      "prior": 0.0001
+    },
+    {
+      "canonical": ".ericsson",
+      "aliases": [],
+      "prior": 0.0001
+    },
+    {
+      "canonical": ".erni",
+      "aliases": [],
+      "prior": 0.0001
+    },
+    {
+      "canonical": ".es",
+      "aliases": [
+        "dot es"
+      ],
+      "prior": 0.0035
+    },
+    {
+      "canonical": ".esq",
+      "aliases": [],
+      "prior": 0.0001
+    },
+    {
+      "canonical": ".estate",
+      "aliases": [],
+      "prior": 0.0001
+    },
+    {
+      "canonical": ".et",
+      "aliases": [],
+      "prior": 0.0001
+    },
+    {
+      "canonical": ".eu",
+      "aliases": [
+        "dot eu"
+      ],
+      "prior": 0.0088
+    },
+    {
+      "canonical": ".eurovision",
+      "aliases": [],
+      "prior": 0.0001
+    },
+    {
+      "canonical": ".eus",
+      "aliases": [],
+      "prior": 0.0001
+    },
+    {
+      "canonical": ".events",
+      "aliases": [],
+      "prior": 0.0001
+    },
+    {
+      "canonical": ".exchange",
+      "aliases": [],
+      "prior": 0.0001
+    },
+    {
+      "canonical": ".expert",
+      "aliases": [],
+      "prior": 0.0001
+    },
+    {
+      "canonical": ".exposed",
+      "aliases": [],
+      "prior": 0.0001
+    },
+    {
+      "canonical": ".express",
+      "aliases": [],
+      "prior": 0.0001
+    },
+    {
+      "canonical": ".extraspace",
+      "aliases": [],
+      "prior": 0.0001
+    },
+    {
+      "canonical": ".fage",
+      "aliases": [],
+      "prior": 0.0001
+    },
+    {
+      "canonical": ".fail",
+      "aliases": [],
+      "prior": 0.0001
+    },
+    {
+      "canonical": ".fairwinds",
+      "aliases": [],
+      "prior": 0.0001
+    },
+    {
+      "canonical": ".faith",
+      "aliases": [],
+      "prior": 0.0001
+    },
+    {
+      "canonical": ".family",
+      "aliases": [],
+      "prior": 0.0001
+    },
+    {
+      "canonical": ".fan",
+      "aliases": [],
+      "prior": 0.0001
+    },
+    {
+      "canonical": ".fans",
+      "aliases": [],
+      "prior": 0.0001
+    },
+    {
+      "canonical": ".farm",
+      "aliases": [],
+      "prior": 0.0001
+    },
+    {
+      "canonical": ".farmers",
+      "aliases": [],
+      "prior": 0.0001
+    },
+    {
+      "canonical": ".fashion",
+      "aliases": [],
+      "prior": 0.0001
+    },
+    {
+      "canonical": ".fast",
+      "aliases": [],
+      "prior": 0.0001
+    },
+    {
+      "canonical": ".fedex",
+      "aliases": [],
+      "prior": 0.0001
+    },
+    {
+      "canonical": ".feedback",
+      "aliases": [],
+      "prior": 0.0001
+    },
+    {
+      "canonical": ".ferrari",
+      "aliases": [],
+      "prior": 0.0001
+    },
+    {
+      "canonical": ".ferrero",
+      "aliases": [],
+      "prior": 0.0001
+    },
+    {
+      "canonical": ".fi",
+      "aliases": [],
+      "prior": 0.0001
+    },
+    {
+      "canonical": ".fidelity",
+      "aliases": [],
+      "prior": 0.0001
+    },
+    {
+      "canonical": ".fido",
+      "aliases": [],
+      "prior": 0.0001
+    },
+    {
+      "canonical": ".film",
+      "aliases": [],
+      "prior": 0.0001
+    },
+    {
+      "canonical": ".final",
+      "aliases": [],
+      "prior": 0.0001
+    },
+    {
+      "canonical": ".finance",
+      "aliases": [],
+      "prior": 0.0001
+    },
+    {
+      "canonical": ".financial",
+      "aliases": [],
+      "prior": 0.0001
+    },
+    {
+      "canonical": ".fire",
+      "aliases": [],
+      "prior": 0.0001
+    },
+    {
+      "canonical": ".firestone",
+      "aliases": [],
+      "prior": 0.0001
+    },
+    {
+      "canonical": ".firmdale",
+      "aliases": [],
+      "prior": 0.0001
+    },
+    {
+      "canonical": ".fish",
+      "aliases": [],
+      "prior": 0.0001
+    },
+    {
+      "canonical": ".fishing",
+      "aliases": [],
+      "prior": 0.0001
+    },
+    {
+      "canonical": ".fit",
+      "aliases": [],
+      "prior": 0.0001
+    },
+    {
+      "canonical": ".fitness",
+      "aliases": [],
+      "prior": 0.0001
+    },
+    {
+      "canonical": ".fj",
+      "aliases": [],
+      "prior": 0.0001
+    },
+    {
+      "canonical": ".fk",
+      "aliases": [],
+      "prior": 0.0001
+    },
+    {
+      "canonical": ".flickr",
+      "aliases": [],
+      "prior": 0.0001
+    },
+    {
+      "canonical": ".flights",
+      "aliases": [],
+      "prior": 0.0001
+    },
+    {
+      "canonical": ".flir",
+      "aliases": [],
+      "prior": 0.0001
+    },
+    {
+      "canonical": ".florist",
+      "aliases": [],
+      "prior": 0.0001
+    },
+    {
+      "canonical": ".flowers",
+      "aliases": [],
+      "prior": 0.0001
+    },
+    {
+      "canonical": ".fly",
+      "aliases": [],
+      "prior": 0.0001
+    },
+    {
+      "canonical": ".fm",
+      "aliases": [],
+      "prior": 0.0001
+    },
+    {
+      "canonical": ".fo",
+      "aliases": [],
+      "prior": 0.0001
+    },
+    {
+      "canonical": ".foo",
+      "aliases": [],
+      "prior": 0.0001
+    },
+    {
+      "canonical": ".food",
+      "aliases": [],
+      "prior": 0.0001
+    },
+    {
+      "canonical": ".football",
+      "aliases": [],
+      "prior": 0.0001
+    },
+    {
+      "canonical": ".ford",
+      "aliases": [],
+      "prior": 0.0001
+    },
+    {
+      "canonical": ".forex",
+      "aliases": [],
+      "prior": 0.0001
+    },
+    {
+      "canonical": ".forsale",
+      "aliases": [],
+      "prior": 0.0001
+    },
+    {
+      "canonical": ".forum",
+      "aliases": [],
+      "prior": 0.0001
+    },
+    {
+      "canonical": ".foundation",
+      "aliases": [],
+      "prior": 0.0001
+    },
+    {
+      "canonical": ".fox",
+      "aliases": [],
+      "prior": 0.0001
+    },
+    {
+      "canonical": ".fr",
+      "aliases": [
+        "dot fr"
+      ],
+      "prior": 0.0088
+    },
+    {
+      "canonical": ".free",
+      "aliases": [],
+      "prior": 0.0001
+    },
+    {
+      "canonical": ".fresenius",
+      "aliases": [],
+      "prior": 0.0001
+    },
+    {
+      "canonical": ".frl",
+      "aliases": [],
+      "prior": 0.0001
+    },
+    {
+      "canonical": ".frogans",
+      "aliases": [],
+      "prior": 0.0001
+    },
+    {
+      "canonical": ".frontier",
+      "aliases": [],
+      "prior": 0.0001
+    },
+    {
+      "canonical": ".ftr",
+      "aliases": [],
+      "prior": 0.0001
+    },
+    {
+      "canonical": ".fujitsu",
+      "aliases": [],
+      "prior": 0.0001
+    },
+    {
+      "canonical": ".fun",
+      "aliases": [],
+      "prior": 0.0001
+    },
+    {
+      "canonical": ".fund",
+      "aliases": [],
+      "prior": 0.0001
+    },
+    {
+      "canonical": ".furniture",
+      "aliases": [],
+      "prior": 0.0001
+    },
+    {
+      "canonical": ".futbol",
+      "aliases": [],
+      "prior": 0.0001
+    },
+    {
+      "canonical": ".fyi",
+      "aliases": [],
+      "prior": 0.0001
+    },
+    {
+      "canonical": ".ga",
+      "aliases": [],
+      "prior": 0.0001
+    },
+    {
+      "canonical": ".gal",
+      "aliases": [],
+      "prior": 0.0001
+    },
+    {
+      "canonical": ".gallery",
+      "aliases": [],
+      "prior": 0.0001
+    },
+    {
+      "canonical": ".gallo",
+      "aliases": [],
+      "prior": 0.0001
+    },
+    {
+      "canonical": ".gallup",
+      "aliases": [],
+      "prior": 0.0001
+    },
+    {
+      "canonical": ".game",
+      "aliases": [],
+      "prior": 0.0001
+    },
+    {
+      "canonical": ".games",
+      "aliases": [],
+      "prior": 0.0001
+    },
+    {
+      "canonical": ".gap",
+      "aliases": [],
+      "prior": 0.0001
+    },
+    {
+      "canonical": ".garden",
+      "aliases": [],
+      "prior": 0.0001
+    },
+    {
+      "canonical": ".gay",
+      "aliases": [],
+      "prior": 0.0001
+    },
+    {
+      "canonical": ".gb",
+      "aliases": [],
+      "prior": 0.0001
+    },
+    {
+      "canonical": ".gbiz",
+      "aliases": [],
+      "prior": 0.0001
+    },
+    {
+      "canonical": ".gd",
+      "aliases": [],
+      "prior": 0.0001
+    },
+    {
+      "canonical": ".gdn",
+      "aliases": [],
+      "prior": 0.0001
+    },
+    {
+      "canonical": ".ge",
+      "aliases": [],
+      "prior": 0.0001
+    },
+    {
+      "canonical": ".gea",
+      "aliases": [],
+      "prior": 0.0001
+    },
+    {
+      "canonical": ".gent",
+      "aliases": [],
+      "prior": 0.0001
+    },
+    {
+      "canonical": ".genting",
+      "aliases": [],
+      "prior": 0.0001
+    },
+    {
+      "canonical": ".george",
+      "aliases": [],
+      "prior": 0.0001
+    },
+    {
+      "canonical": ".gf",
+      "aliases": [],
+      "prior": 0.0001
+    },
+    {
+      "canonical": ".gg",
+      "aliases": [
+        "dot gg"
+      ],
+      "prior": 0.0026
+    },
+    {
+      "canonical": ".ggee",
+      "aliases": [],
+      "prior": 0.0001
+    },
+    {
+      "canonical": ".gh",
+      "aliases": [],
+      "prior": 0.0001
+    },
+    {
+      "canonical": ".gi",
+      "aliases": [],
+      "prior": 0.0001
+    },
+    {
+      "canonical": ".gift",
+      "aliases": [],
+      "prior": 0.0001
+    },
+    {
+      "canonical": ".gifts",
+      "aliases": [],
+      "prior": 0.0001
+    },
+    {
+      "canonical": ".gives",
+      "aliases": [],
+      "prior": 0.0001
+    },
+    {
+      "canonical": ".giving",
+      "aliases": [],
+      "prior": 0.0001
+    },
+    {
+      "canonical": ".gl",
+      "aliases": [],
+      "prior": 0.0001
+    },
+    {
+      "canonical": ".glass",
+      "aliases": [],
+      "prior": 0.0001
+    },
+    {
+      "canonical": ".gle",
+      "aliases": [],
+      "prior": 0.0001
+    },
+    {
+      "canonical": ".global",
+      "aliases": [],
+      "prior": 0.0001
+    },
+    {
+      "canonical": ".globo",
+      "aliases": [],
+      "prior": 0.0001
+    },
+    {
+      "canonical": ".gm",
+      "aliases": [],
+      "prior": 0.0001
+    },
+    {
+      "canonical": ".gmail",
+      "aliases": [],
+      "prior": 0.0001
+    },
+    {
+      "canonical": ".gmbh",
+      "aliases": [],
+      "prior": 0.0001
+    },
+    {
+      "canonical": ".gmo",
+      "aliases": [],
+      "prior": 0.0001
+    },
+    {
+      "canonical": ".gmx",
+      "aliases": [],
+      "prior": 0.0001
+    },
+    {
+      "canonical": ".gn",
+      "aliases": [],
+      "prior": 0.0001
+    },
+    {
+      "canonical": ".godaddy",
+      "aliases": [],
+      "prior": 0.0001
+    },
+    {
+      "canonical": ".gold",
+      "aliases": [],
+      "prior": 0.0001
+    },
+    {
+      "canonical": ".goldpoint",
+      "aliases": [],
+      "prior": 0.0001
+    },
+    {
+      "canonical": ".golf",
+      "aliases": [],
+      "prior": 0.0001
+    },
+    {
+      "canonical": ".goo",
+      "aliases": [],
+      "prior": 0.0001
+    },
+    {
+      "canonical": ".goodyear",
+      "aliases": [],
+      "prior": 0.0001
+    },
+    {
+      "canonical": ".goog",
+      "aliases": [],
+      "prior": 0.0001
+    },
+    {
+      "canonical": ".google",
+      "aliases": [],
+      "prior": 0.0001
+    },
+    {
+      "canonical": ".gop",
+      "aliases": [],
+      "prior": 0.0001
+    },
+    {
+      "canonical": ".got",
+      "aliases": [],
+      "prior": 0.0001
+    },
+    {
+      "canonical": ".gov",
+      "aliases": [
+        "dot gov"
+      ],
+      "prior": 0.0264
+    },
+    {
+      "canonical": ".gp",
+      "aliases": [],
+      "prior": 0.0001
+    },
+    {
+      "canonical": ".gq",
+      "aliases": [],
+      "prior": 0.0001
+    },
+    {
+      "canonical": ".gr",
+      "aliases": [],
+      "prior": 0.0001
+    },
+    {
+      "canonical": ".grainger",
+      "aliases": [],
+      "prior": 0.0001
+    },
+    {
+      "canonical": ".graphics",
+      "aliases": [],
+      "prior": 0.0001
+    },
+    {
+      "canonical": ".gratis",
+      "aliases": [],
+      "prior": 0.0001
+    },
+    {
+      "canonical": ".green",
+      "aliases": [],
+      "prior": 0.0001
+    },
+    {
+      "canonical": ".gripe",
+      "aliases": [],
+      "prior": 0.0001
+    },
+    {
+      "canonical": ".grocery",
+      "aliases": [],
+      "prior": 0.0001
+    },
+    {
+      "canonical": ".group",
+      "aliases": [],
+      "prior": 0.0001
+    },
+    {
+      "canonical": ".gs",
+      "aliases": [],
+      "prior": 0.0001
+    },
+    {
+      "canonical": ".gt",
+      "aliases": [],
+      "prior": 0.0001
+    },
+    {
+      "canonical": ".gu",
+      "aliases": [],
+      "prior": 0.0001
+    },
+    {
+      "canonical": ".gucci",
+      "aliases": [],
+      "prior": 0.0001
+    },
+    {
+      "canonical": ".guge",
+      "aliases": [],
+      "prior": 0.0001
+    },
+    {
+      "canonical": ".guide",
+      "aliases": [],
+      "prior": 0.0001
+    },
+    {
+      "canonical": ".guitars",
+      "aliases": [],
+      "prior": 0.0001
+    },
+    {
+      "canonical": ".guru",
+      "aliases": [],
+      "prior": 0.0001
+    },
+    {
+      "canonical": ".gw",
+      "aliases": [],
+      "prior": 0.0001
+    },
+    {
+      "canonical": ".gy",
+      "aliases": [],
+      "prior": 0.0001
+    },
+    {
+      "canonical": ".hair",
+      "aliases": [],
+      "prior": 0.0001
+    },
+    {
+      "canonical": ".hamburg",
+      "aliases": [],
+      "prior": 0.0001
+    },
+    {
+      "canonical": ".hangout",
+      "aliases": [],
+      "prior": 0.0001
+    },
+    {
+      "canonical": ".haus",
+      "aliases": [],
+      "prior": 0.0001
+    },
+    {
+      "canonical": ".hbo",
+      "aliases": [],
+      "prior": 0.0001
+    },
+    {
+      "canonical": ".hdfc",
+      "aliases": [],
+      "prior": 0.0001
+    },
+    {
+      "canonical": ".hdfcbank",
+      "aliases": [],
+      "prior": 0.0001
+    },
+    {
+      "canonical": ".health",
+      "aliases": [],
+      "prior": 0.0001
+    },
+    {
+      "canonical": ".healthcare",
+      "aliases": [],
+      "prior": 0.0001
+    },
+    {
+      "canonical": ".help",
+      "aliases": [],
+      "prior": 0.0001
+    },
+    {
+      "canonical": ".helsinki",
+      "aliases": [],
+      "prior": 0.0001
+    },
+    {
+      "canonical": ".here",
+      "aliases": [],
+      "prior": 0.0001
+    },
+    {
+      "canonical": ".hermes",
+      "aliases": [],
+      "prior": 0.0001
+    },
+    {
+      "canonical": ".hiphop",
+      "aliases": [],
+      "prior": 0.0001
+    },
+    {
+      "canonical": ".hisamitsu",
+      "aliases": [],
+      "prior": 0.0001
+    },
+    {
+      "canonical": ".hitachi",
+      "aliases": [],
+      "prior": 0.0001
+    },
+    {
+      "canonical": ".hiv",
+      "aliases": [],
+      "prior": 0.0001
+    },
+    {
+      "canonical": ".hk",
+      "aliases": [
+        "com hk"
+      ],
+      "prior": 0.0001
+    },
+    {
+      "canonical": ".hkt",
+      "aliases": [],
+      "prior": 0.0001
+    },
+    {
+      "canonical": ".hm",
+      "aliases": [],
+      "prior": 0.0001
+    },
+    {
+      "canonical": ".hn",
+      "aliases": [],
+      "prior": 0.0001
+    },
+    {
+      "canonical": ".hockey",
+      "aliases": [],
+      "prior": 0.0001
+    },
+    {
+      "canonical": ".holdings",
+      "aliases": [],
+      "prior": 0.0001
+    },
+    {
+      "canonical": ".holiday",
+      "aliases": [],
+      "prior": 0.0001
+    },
+    {
+      "canonical": ".homedepot",
+      "aliases": [],
+      "prior": 0.0001
+    },
+    {
+      "canonical": ".homegoods",
+      "aliases": [],
+      "prior": 0.0001
+    },
+    {
+      "canonical": ".homes",
+      "aliases": [],
+      "prior": 0.0001
+    },
+    {
+      "canonical": ".homesense",
+      "aliases": [],
+      "prior": 0.0001
+    },
+    {
+      "canonical": ".honda",
+      "aliases": [],
+      "prior": 0.0001
+    },
+    {
+      "canonical": ".horse",
+      "aliases": [],
+      "prior": 0.0001
+    },
+    {
+      "canonical": ".hospital",
+      "aliases": [],
+      "prior": 0.0001
+    },
+    {
+      "canonical": ".host",
+      "aliases": [],
+      "prior": 0.0001
+    },
+    {
+      "canonical": ".hosting",
+      "aliases": [],
+      "prior": 0.0001
+    },
+    {
+      "canonical": ".hot",
+      "aliases": [],
+      "prior": 0.0001
+    },
+    {
+      "canonical": ".hotels",
+      "aliases": [],
+      "prior": 0.0001
+    },
+    {
+      "canonical": ".hotmail",
+      "aliases": [],
+      "prior": 0.0001
+    },
+    {
+      "canonical": ".house",
+      "aliases": [],
+      "prior": 0.0001
+    },
+    {
+      "canonical": ".how",
+      "aliases": [],
+      "prior": 0.0001
+    },
+    {
+      "canonical": ".hr",
+      "aliases": [],
+      "prior": 0.0001
+    },
+    {
+      "canonical": ".hsbc",
+      "aliases": [],
+      "prior": 0.0001
+    },
+    {
+      "canonical": ".ht",
+      "aliases": [],
+      "prior": 0.0001
+    },
+    {
+      "canonical": ".hu",
+      "aliases": [],
+      "prior": 0.0001
+    },
+    {
+      "canonical": ".hughes",
+      "aliases": [],
+      "prior": 0.0001
+    },
+    {
+      "canonical": ".hyatt",
+      "aliases": [],
+      "prior": 0.0001
+    },
+    {
+      "canonical": ".hyundai",
+      "aliases": [],
+      "prior": 0.0001
+    },
+    {
+      "canonical": ".ibm",
+      "aliases": [],
+      "prior": 0.0001
+    },
+    {
+      "canonical": ".icbc",
+      "aliases": [],
+      "prior": 0.0001
+    },
+    {
+      "canonical": ".ice",
+      "aliases": [],
+      "prior": 0.0001
+    },
+    {
+      "canonical": ".icu",
+      "aliases": [],
+      "prior": 0.0001
+    },
+    {
+      "canonical": ".id",
+      "aliases": [],
+      "prior": 0.0001
+    },
+    {
+      "canonical": ".ie",
+      "aliases": [
+        "dot ie"
+      ],
+      "prior": 0.0035
+    },
+    {
+      "canonical": ".ieee",
+      "aliases": [],
+      "prior": 0.0001
+    },
+    {
+      "canonical": ".ifm",
+      "aliases": [],
+      "prior": 0.0001
+    },
+    {
+      "canonical": ".ikano",
+      "aliases": [],
+      "prior": 0.0001
+    },
+    {
+      "canonical": ".il",
+      "aliases": [
+        "co il"
+      ],
+      "prior": 0.0001
+    },
+    {
+      "canonical": ".im",
+      "aliases": [],
+      "prior": 0.0001
+    },
+    {
+      "canonical": ".imamat",
+      "aliases": [],
+      "prior": 0.0001
+    },
+    {
+      "canonical": ".imdb",
+      "aliases": [],
+      "prior": 0.0001
+    },
+    {
+      "canonical": ".immo",
+      "aliases": [],
+      "prior": 0.0001
+    },
+    {
+      "canonical": ".immobilien",
+      "aliases": [],
+      "prior": 0.0001
+    },
+    {
+      "canonical": ".in",
+      "aliases": [
+        "co in",
+        "dot in"
+      ],
+      "prior": 0.007
+    },
+    {
+      "canonical": ".inc",
+      "aliases": [],
+      "prior": 0.0001
+    },
+    {
+      "canonical": ".industries",
+      "aliases": [],
+      "prior": 0.0001
+    },
+    {
+      "canonical": ".infiniti",
+      "aliases": [],
+      "prior": 0.0001
+    },
+    {
+      "canonical": ".info",
+      "aliases": [
+        "dot info"
+      ],
+      "prior": 0.0088
+    },
+    {
+      "canonical": ".ing",
+      "aliases": [],
+      "prior": 0.0001
+    },
+    {
+      "canonical": ".ink",
+      "aliases": [],
+      "prior": 0.0001
+    },
+    {
+      "canonical": ".institute",
+      "aliases": [],
+      "prior": 0.0001
+    },
+    {
+      "canonical": ".insurance",
+      "aliases": [],
+      "prior": 0.0001
+    },
+    {
+      "canonical": ".insure",
+      "aliases": [],
+      "prior": 0.0001
+    },
+    {
+      "canonical": ".int",
+      "aliases": [
+        "dot int"
+      ],
+      "prior": 0.0018
+    },
+    {
+      "canonical": ".international",
+      "aliases": [],
+      "prior": 0.0001
+    },
+    {
+      "canonical": ".intuit",
+      "aliases": [],
+      "prior": 0.0001
+    },
+    {
+      "canonical": ".investments",
+      "aliases": [],
+      "prior": 0.0001
+    },
+    {
+      "canonical": ".io",
+      "aliases": [
+        "dot io"
+      ],
+      "prior": 0.0616
+    },
+    {
+      "canonical": ".ipiranga",
+      "aliases": [],
+      "prior": 0.0001
+    },
+    {
+      "canonical": ".iq",
+      "aliases": [],
+      "prior": 0.0001
+    },
+    {
+      "canonical": ".ir",
+      "aliases": [],
+      "prior": 0.0001
+    },
+    {
+      "canonical": ".irish",
+      "aliases": [],
+      "prior": 0.0001
+    },
+    {
+      "canonical": ".is",
+      "aliases": [],
+      "prior": 0.0001
+    },
+    {
+      "canonical": ".ismaili",
+      "aliases": [],
+      "prior": 0.0001
+    },
+    {
+      "canonical": ".ist",
+      "aliases": [],
+      "prior": 0.0001
+    },
+    {
+      "canonical": ".istanbul",
+      "aliases": [],
+      "prior": 0.0001
+    },
+    {
+      "canonical": ".it",
+      "aliases": [
+        "dot it"
+      ],
+      "prior": 0.0044
+    },
+    {
+      "canonical": ".itau",
+      "aliases": [],
+      "prior": 0.0001
+    },
+    {
+      "canonical": ".itv",
+      "aliases": [],
+      "prior": 0.0001
+    },
+    {
+      "canonical": ".jaguar",
+      "aliases": [],
+      "prior": 0.0001
+    },
+    {
+      "canonical": ".java",
+      "aliases": [],
+      "prior": 0.0001
+    },
+    {
+      "canonical": ".jcb",
+      "aliases": [],
+      "prior": 0.0001
+    },
+    {
+      "canonical": ".je",
+      "aliases": [],
+      "prior": 0.0001
+    },
+    {
+      "canonical": ".jeep",
+      "aliases": [],
+      "prior": 0.0001
+    },
+    {
+      "canonical": ".jetzt",
+      "aliases": [],
+      "prior": 0.0001
+    },
+    {
+      "canonical": ".jewelry",
+      "aliases": [],
+      "prior": 0.0001
+    },
+    {
+      "canonical": ".jio",
+      "aliases": [],
+      "prior": 0.0001
+    },
+    {
+      "canonical": ".jll",
+      "aliases": [],
+      "prior": 0.0001
+    },
+    {
+      "canonical": ".jm",
+      "aliases": [],
+      "prior": 0.0001
+    },
+    {
+      "canonical": ".jmp",
+      "aliases": [],
+      "prior": 0.0001
+    },
+    {
+      "canonical": ".jnj",
+      "aliases": [],
+      "prior": 0.0001
+    },
+    {
+      "canonical": ".jo",
+      "aliases": [],
+      "prior": 0.0001
+    },
+    {
+      "canonical": ".jobs",
+      "aliases": [],
+      "prior": 0.0001
+    },
+    {
+      "canonical": ".joburg",
+      "aliases": [],
+      "prior": 0.0001
+    },
+    {
+      "canonical": ".jot",
+      "aliases": [],
+      "prior": 0.0001
+    },
+    {
+      "canonical": ".joy",
+      "aliases": [],
+      "prior": 0.0001
+    },
+    {
+      "canonical": ".jp",
+      "aliases": [
+        "co jp",
+        "dot jp"
+      ],
+      "prior": 0.0053
+    },
+    {
+      "canonical": ".jpmorgan",
+      "aliases": [],
+      "prior": 0.0001
+    },
+    {
+      "canonical": ".jprs",
+      "aliases": [],
+      "prior": 0.0001
+    },
+    {
+      "canonical": ".juegos",
+      "aliases": [],
+      "prior": 0.0001
+    },
+    {
+      "canonical": ".juniper",
+      "aliases": [],
+      "prior": 0.0001
+    },
+    {
+      "canonical": ".kaufen",
+      "aliases": [],
+      "prior": 0.0001
+    },
+    {
+      "canonical": ".kddi",
+      "aliases": [],
+      "prior": 0.0001
+    },
+    {
+      "canonical": ".ke",
+      "aliases": [],
+      "prior": 0.0001
+    },
+    {
+      "canonical": ".kerryhotels",
+      "aliases": [],
+      "prior": 0.0001
+    },
+    {
+      "canonical": ".kerryproperties",
+      "aliases": [],
+      "prior": 0.0001
+    },
+    {
+      "canonical": ".kfh",
+      "aliases": [],
+      "prior": 0.0001
+    },
+    {
+      "canonical": ".kg",
+      "aliases": [],
+      "prior": 0.0001
+    },
+    {
+      "canonical": ".kh",
+      "aliases": [],
+      "prior": 0.0001
+    },
+    {
+      "canonical": ".ki",
+      "aliases": [],
+      "prior": 0.0001
+    },
+    {
+      "canonical": ".kia",
+      "aliases": [],
+      "prior": 0.0001
+    },
+    {
+      "canonical": ".kids",
+      "aliases": [],
+      "prior": 0.0001
+    },
+    {
+      "canonical": ".kim",
+      "aliases": [],
+      "prior": 0.0001
+    },
+    {
+      "canonical": ".kindle",
+      "aliases": [],
+      "prior": 0.0001
+    },
+    {
+      "canonical": ".kitchen",
+      "aliases": [],
+      "prior": 0.0001
+    },
+    {
+      "canonical": ".kiwi",
+      "aliases": [],
+      "prior": 0.0001
+    },
+    {
+      "canonical": ".km",
+      "aliases": [],
+      "prior": 0.0001
+    },
+    {
+      "canonical": ".kn",
+      "aliases": [],
+      "prior": 0.0001
+    },
+    {
+      "canonical": ".koeln",
+      "aliases": [],
+      "prior": 0.0001
+    },
+    {
+      "canonical": ".komatsu",
+      "aliases": [],
+      "prior": 0.0001
+    },
+    {
+      "canonical": ".kosher",
+      "aliases": [],
+      "prior": 0.0001
+    },
+    {
+      "canonical": ".kp",
+      "aliases": [],
+      "prior": 0.0001
+    },
+    {
+      "canonical": ".kpmg",
+      "aliases": [],
+      "prior": 0.0001
+    },
+    {
+      "canonical": ".kpn",
+      "aliases": [],
+      "prior": 0.0001
+    },
+    {
+      "canonical": ".kr",
+      "aliases": [
+        "co kr"
+      ],
+      "prior": 0.0001
+    },
+    {
+      "canonical": ".krd",
+      "aliases": [],
+      "prior": 0.0001
+    },
+    {
+      "canonical": ".kred",
+      "aliases": [],
+      "prior": 0.0001
+    },
+    {
+      "canonical": ".kuokgroup",
+      "aliases": [],
+      "prior": 0.0001
+    },
+    {
+      "canonical": ".kw",
+      "aliases": [],
+      "prior": 0.0001
+    },
+    {
+      "canonical": ".ky",
+      "aliases": [],
+      "prior": 0.0001
+    },
+    {
+      "canonical": ".kyoto",
+      "aliases": [],
+      "prior": 0.0001
+    },
+    {
+      "canonical": ".kz",
+      "aliases": [],
+      "prior": 0.0001
+    },
+    {
+      "canonical": ".la",
+      "aliases": [],
+      "prior": 0.0001
+    },
+    {
+      "canonical": ".lacaixa",
+      "aliases": [],
+      "prior": 0.0001
+    },
+    {
+      "canonical": ".lamborghini",
+      "aliases": [],
+      "prior": 0.0001
+    },
+    {
+      "canonical": ".lamer",
+      "aliases": [],
+      "prior": 0.0001
+    },
+    {
+      "canonical": ".land",
+      "aliases": [],
+      "prior": 0.0001
+    },
+    {
+      "canonical": ".landrover",
+      "aliases": [],
+      "prior": 0.0001
+    },
+    {
+      "canonical": ".lanxess",
+      "aliases": [],
+      "prior": 0.0001
+    },
+    {
+      "canonical": ".lasalle",
+      "aliases": [],
+      "prior": 0.0001
+    },
+    {
+      "canonical": ".lat",
+      "aliases": [],
+      "prior": 0.0001
+    },
+    {
+      "canonical": ".latino",
+      "aliases": [],
+      "prior": 0.0001
+    },
+    {
+      "canonical": ".latrobe",
+      "aliases": [],
+      "prior": 0.0001
+    },
+    {
+      "canonical": ".law",
+      "aliases": [],
+      "prior": 0.0001
+    },
+    {
+      "canonical": ".lawyer",
+      "aliases": [],
+      "prior": 0.0001
+    },
+    {
+      "canonical": ".lb",
+      "aliases": [],
+      "prior": 0.0001
+    },
+    {
+      "canonical": ".lc",
+      "aliases": [],
+      "prior": 0.0001
+    },
+    {
+      "canonical": ".lds",
+      "aliases": [],
+      "prior": 0.0001
+    },
+    {
+      "canonical": ".lease",
+      "aliases": [],
+      "prior": 0.0001
+    },
+    {
+      "canonical": ".leclerc",
+      "aliases": [],
+      "prior": 0.0001
+    },
+    {
+      "canonical": ".lefrak",
+      "aliases": [],
+      "prior": 0.0001
+    },
+    {
+      "canonical": ".legal",
+      "aliases": [],
+      "prior": 0.0001
+    },
+    {
+      "canonical": ".lego",
+      "aliases": [],
+      "prior": 0.0001
+    },
+    {
+      "canonical": ".lexus",
+      "aliases": [],
+      "prior": 0.0001
+    },
+    {
+      "canonical": ".lgbt",
+      "aliases": [],
+      "prior": 0.0001
+    },
+    {
+      "canonical": ".li",
+      "aliases": [],
+      "prior": 0.0001
+    },
+    {
+      "canonical": ".lidl",
+      "aliases": [],
+      "prior": 0.0001
+    },
+    {
+      "canonical": ".life",
+      "aliases": [],
+      "prior": 0.0001
+    },
+    {
+      "canonical": ".lifeinsurance",
+      "aliases": [],
+      "prior": 0.0001
+    },
+    {
+      "canonical": ".lifestyle",
+      "aliases": [],
+      "prior": 0.0001
+    },
+    {
+      "canonical": ".lighting",
+      "aliases": [],
+      "prior": 0.0001
+    },
+    {
+      "canonical": ".like",
+      "aliases": [],
+      "prior": 0.0001
+    },
+    {
+      "canonical": ".lilly",
+      "aliases": [],
+      "prior": 0.0001
+    },
+    {
+      "canonical": ".limited",
+      "aliases": [],
+      "prior": 0.0001
+    },
+    {
+      "canonical": ".limo",
+      "aliases": [],
+      "prior": 0.0001
+    },
+    {
+      "canonical": ".lincoln",
+      "aliases": [],
+      "prior": 0.0001
+    },
+    {
+      "canonical": ".link",
+      "aliases": [],
+      "prior": 0.0001
+    },
+    {
+      "canonical": ".live",
+      "aliases": [],
+      "prior": 0.0001
+    },
+    {
+      "canonical": ".living",
+      "aliases": [],
+      "prior": 0.0001
+    },
+    {
+      "canonical": ".lk",
+      "aliases": [],
+      "prior": 0.0001
+    },
+    {
+      "canonical": ".llc",
+      "aliases": [],
+      "prior": 0.0001
+    },
+    {
+      "canonical": ".llp",
+      "aliases": [],
+      "prior": 0.0001
+    },
+    {
+      "canonical": ".loan",
+      "aliases": [],
+      "prior": 0.0001
+    },
+    {
+      "canonical": ".loans",
+      "aliases": [],
+      "prior": 0.0001
+    },
+    {
+      "canonical": ".locker",
+      "aliases": [],
+      "prior": 0.0001
+    },
+    {
+      "canonical": ".locus",
+      "aliases": [],
+      "prior": 0.0001
+    },
+    {
+      "canonical": ".lol",
+      "aliases": [],
+      "prior": 0.0001
+    },
+    {
+      "canonical": ".london",
+      "aliases": [],
+      "prior": 0.0001
+    },
+    {
+      "canonical": ".lotte",
+      "aliases": [],
+      "prior": 0.0001
+    },
+    {
+      "canonical": ".lotto",
+      "aliases": [],
+      "prior": 0.0001
+    },
+    {
+      "canonical": ".love",
+      "aliases": [],
+      "prior": 0.0001
+    },
+    {
+      "canonical": ".lpl",
+      "aliases": [],
+      "prior": 0.0001
+    },
+    {
+      "canonical": ".lplfinancial",
+      "aliases": [],
+      "prior": 0.0001
+    },
+    {
+      "canonical": ".lr",
+      "aliases": [],
+      "prior": 0.0001
+    },
+    {
+      "canonical": ".ls",
+      "aliases": [],
+      "prior": 0.0001
+    },
+    {
+      "canonical": ".lt",
+      "aliases": [],
+      "prior": 0.0001
+    },
+    {
+      "canonical": ".ltd",
+      "aliases": [],
+      "prior": 0.0001
+    },
+    {
+      "canonical": ".ltda",
+      "aliases": [],
+      "prior": 0.0001
+    },
+    {
+      "canonical": ".lu",
+      "aliases": [],
+      "prior": 0.0001
+    },
+    {
+      "canonical": ".lundbeck",
+      "aliases": [],
+      "prior": 0.0001
+    },
+    {
+      "canonical": ".luxe",
+      "aliases": [],
+      "prior": 0.0001
+    },
+    {
+      "canonical": ".luxury",
+      "aliases": [],
+      "prior": 0.0001
+    },
+    {
+      "canonical": ".lv",
+      "aliases": [],
+      "prior": 0.0001
+    },
+    {
+      "canonical": ".ly",
+      "aliases": [
+        "dot ly"
+      ],
+      "prior": 0.0009
+    },
+    {
+      "canonical": ".ma",
+      "aliases": [],
+      "prior": 0.0001
+    },
+    {
+      "canonical": ".madrid",
+      "aliases": [],
+      "prior": 0.0001
+    },
+    {
+      "canonical": ".maif",
+      "aliases": [],
+      "prior": 0.0001
+    },
+    {
+      "canonical": ".maison",
+      "aliases": [],
+      "prior": 0.0001
+    },
+    {
+      "canonical": ".makeup",
+      "aliases": [],
+      "prior": 0.0001
+    },
+    {
+      "canonical": ".man",
+      "aliases": [],
+      "prior": 0.0001
+    },
+    {
+      "canonical": ".management",
+      "aliases": [],
+      "prior": 0.0001
+    },
+    {
+      "canonical": ".mango",
+      "aliases": [],
+      "prior": 0.0001
+    },
+    {
+      "canonical": ".map",
+      "aliases": [],
+      "prior": 0.0001
+    },
+    {
+      "canonical": ".market",
+      "aliases": [],
+      "prior": 0.0001
+    },
+    {
+      "canonical": ".marketing",
+      "aliases": [],
+      "prior": 0.0001
+    },
+    {
+      "canonical": ".markets",
+      "aliases": [],
+      "prior": 0.0001
+    },
+    {
+      "canonical": ".marriott",
+      "aliases": [],
+      "prior": 0.0001
+    },
+    {
+      "canonical": ".marshalls",
+      "aliases": [],
+      "prior": 0.0001
+    },
+    {
+      "canonical": ".mattel",
+      "aliases": [],
+      "prior": 0.0001
+    },
+    {
+      "canonical": ".mba",
+      "aliases": [],
+      "prior": 0.0001
+    },
+    {
+      "canonical": ".mc",
+      "aliases": [],
+      "prior": 0.0001
+    },
+    {
+      "canonical": ".mckinsey",
+      "aliases": [],
+      "prior": 0.0001
+    },
+    {
+      "canonical": ".md",
+      "aliases": [],
+      "prior": 0.0001
+    },
+    {
+      "canonical": ".me",
+      "aliases": [
+        "dot me"
+      ],
+      "prior": 0.0053
+    },
+    {
+      "canonical": ".med",
+      "aliases": [],
+      "prior": 0.0001
+    },
+    {
+      "canonical": ".media",
+      "aliases": [],
+      "prior": 0.0001
+    },
+    {
+      "canonical": ".meet",
+      "aliases": [],
+      "prior": 0.0001
+    },
+    {
+      "canonical": ".melbourne",
+      "aliases": [],
+      "prior": 0.0001
+    },
+    {
+      "canonical": ".meme",
+      "aliases": [],
+      "prior": 0.0001
+    },
+    {
+      "canonical": ".memorial",
+      "aliases": [],
+      "prior": 0.0001
+    },
+    {
+      "canonical": ".men",
+      "aliases": [],
+      "prior": 0.0001
+    },
+    {
+      "canonical": ".menu",
+      "aliases": [],
+      "prior": 0.0001
+    },
+    {
+      "canonical": ".merckmsd",
+      "aliases": [],
+      "prior": 0.0001
+    },
+    {
+      "canonical": ".mg",
+      "aliases": [],
+      "prior": 0.0001
+    },
+    {
+      "canonical": ".mh",
+      "aliases": [],
+      "prior": 0.0001
+    },
+    {
+      "canonical": ".miami",
+      "aliases": [],
+      "prior": 0.0001
+    },
+    {
+      "canonical": ".microsoft",
+      "aliases": [],
+      "prior": 0.0001
+    },
+    {
+      "canonical": ".mil",
+      "aliases": [
+        "dot mil"
+      ],
+      "prior": 0.0053
+    },
+    {
+      "canonical": ".mini",
+      "aliases": [],
+      "prior": 0.0001
+    },
+    {
+      "canonical": ".mint",
+      "aliases": [],
+      "prior": 0.0001
+    },
+    {
+      "canonical": ".mit",
+      "aliases": [],
+      "prior": 0.0001
+    },
+    {
+      "canonical": ".mitsubishi",
+      "aliases": [],
+      "prior": 0.0001
+    },
+    {
+      "canonical": ".mk",
+      "aliases": [],
+      "prior": 0.0001
+    },
+    {
+      "canonical": ".ml",
+      "aliases": [],
+      "prior": 0.0001
+    },
+    {
+      "canonical": ".mlb",
+      "aliases": [],
+      "prior": 0.0001
+    },
+    {
+      "canonical": ".mls",
+      "aliases": [],
+      "prior": 0.0001
+    },
+    {
+      "canonical": ".mm",
+      "aliases": [],
+      "prior": 0.0001
+    },
+    {
+      "canonical": ".mma",
+      "aliases": [],
+      "prior": 0.0001
+    },
+    {
+      "canonical": ".mn",
+      "aliases": [],
+      "prior": 0.0001
+    },
+    {
+      "canonical": ".mo",
+      "aliases": [],
+      "prior": 0.0001
+    },
+    {
+      "canonical": ".mobi",
+      "aliases": [],
+      "prior": 0.0001
+    },
+    {
+      "canonical": ".mobile",
+      "aliases": [],
+      "prior": 0.0001
+    },
+    {
+      "canonical": ".moda",
+      "aliases": [],
+      "prior": 0.0001
+    },
+    {
+      "canonical": ".moe",
+      "aliases": [],
+      "prior": 0.0001
+    },
+    {
+      "canonical": ".moi",
+      "aliases": [],
+      "prior": 0.0001
+    },
+    {
+      "canonical": ".mom",
+      "aliases": [],
+      "prior": 0.0001
+    },
+    {
+      "canonical": ".monash",
+      "aliases": [],
+      "prior": 0.0001
+    },
+    {
+      "canonical": ".money",
+      "aliases": [],
+      "prior": 0.0001
+    },
+    {
+      "canonical": ".monster",
+      "aliases": [],
+      "prior": 0.0001
+    },
+    {
+      "canonical": ".mormon",
+      "aliases": [],
+      "prior": 0.0001
+    },
+    {
+      "canonical": ".mortgage",
+      "aliases": [],
+      "prior": 0.0001
+    },
+    {
+      "canonical": ".moscow",
+      "aliases": [],
+      "prior": 0.0001
+    },
+    {
+      "canonical": ".moto",
+      "aliases": [],
+      "prior": 0.0001
+    },
+    {
+      "canonical": ".motorcycles",
+      "aliases": [],
+      "prior": 0.0001
+    },
+    {
+      "canonical": ".mov",
+      "aliases": [],
+      "prior": 0.0001
+    },
+    {
+      "canonical": ".movie",
+      "aliases": [],
+      "prior": 0.0001
+    },
+    {
+      "canonical": ".mp",
+      "aliases": [],
+      "prior": 0.0001
+    },
+    {
+      "canonical": ".mq",
+      "aliases": [],
+      "prior": 0.0001
+    },
+    {
+      "canonical": ".mr",
+      "aliases": [],
+      "prior": 0.0001
+    },
+    {
+      "canonical": ".ms",
+      "aliases": [],
+      "prior": 0.0001
+    },
+    {
+      "canonical": ".msd",
+      "aliases": [],
+      "prior": 0.0001
+    },
+    {
+      "canonical": ".mt",
+      "aliases": [],
+      "prior": 0.0001
+    },
+    {
+      "canonical": ".mtn",
+      "aliases": [],
+      "prior": 0.0001
+    },
+    {
+      "canonical": ".mtr",
+      "aliases": [],
+      "prior": 0.0001
+    },
+    {
+      "canonical": ".mu",
+      "aliases": [],
+      "prior": 0.0001
+    },
+    {
+      "canonical": ".museum",
+      "aliases": [
+        "dot museum"
+      ],
+      "prior": 0.0009
+    },
+    {
+      "canonical": ".music",
+      "aliases": [],
+      "prior": 0.0001
+    },
+    {
+      "canonical": ".mv",
+      "aliases": [],
+      "prior": 0.0001
+    },
+    {
+      "canonical": ".mw",
+      "aliases": [],
+      "prior": 0.0001
+    },
+    {
+      "canonical": ".mx",
+      "aliases": [
+        "com mx"
+      ],
+      "prior": 0.0001
+    },
+    {
+      "canonical": ".my",
+      "aliases": [],
+      "prior": 0.0001
+    },
+    {
+      "canonical": ".mz",
+      "aliases": [],
+      "prior": 0.0001
+    },
+    {
+      "canonical": ".na",
+      "aliases": [],
+      "prior": 0.0001
+    },
+    {
+      "canonical": ".nab",
+      "aliases": [],
+      "prior": 0.0001
+    },
+    {
+      "canonical": ".nagoya",
+      "aliases": [],
+      "prior": 0.0001
+    },
+    {
+      "canonical": ".name",
+      "aliases": [],
+      "prior": 0.0001
+    },
+    {
+      "canonical": ".navy",
+      "aliases": [],
+      "prior": 0.0001
+    },
+    {
+      "canonical": ".nba",
+      "aliases": [],
+      "prior": 0.0001
+    },
+    {
+      "canonical": ".nc",
+      "aliases": [],
+      "prior": 0.0001
+    },
+    {
+      "canonical": ".ne",
+      "aliases": [],
+      "prior": 0.0001
+    },
+    {
+      "canonical": ".nec",
+      "aliases": [],
+      "prior": 0.0001
+    },
+    {
+      "canonical": ".net",
+      "aliases": [
+        "net",
+        "net tld"
+      ],
+      "prior": 0.0704
+    },
+    {
+      "canonical": ".netbank",
+      "aliases": [],
+      "prior": 0.0001
+    },
+    {
+      "canonical": ".netflix",
+      "aliases": [],
+      "prior": 0.0001
+    },
+    {
+      "canonical": ".network",
+      "aliases": [],
+      "prior": 0.0001
+    },
+    {
+      "canonical": ".neustar",
+      "aliases": [],
+      "prior": 0.0001
+    },
+    {
+      "canonical": ".new",
+      "aliases": [],
+      "prior": 0.0001
+    },
+    {
+      "canonical": ".news",
+      "aliases": [],
+      "prior": 0.0001
+    },
+    {
+      "canonical": ".next",
+      "aliases": [],
+      "prior": 0.0001
+    },
+    {
+      "canonical": ".nextdirect",
+      "aliases": [],
+      "prior": 0.0001
+    },
+    {
+      "canonical": ".nexus",
+      "aliases": [],
+      "prior": 0.0001
+    },
+    {
+      "canonical": ".nf",
+      "aliases": [],
+      "prior": 0.0001
+    },
+    {
+      "canonical": ".nfl",
+      "aliases": [],
+      "prior": 0.0001
+    },
+    {
+      "canonical": ".ng",
+      "aliases": [],
+      "prior": 0.0001
+    },
+    {
+      "canonical": ".ngo",
+      "aliases": [],
+      "prior": 0.0001
+    },
+    {
+      "canonical": ".nhk",
+      "aliases": [],
+      "prior": 0.0001
+    },
+    {
+      "canonical": ".ni",
+      "aliases": [],
+      "prior": 0.0001
+    },
+    {
+      "canonical": ".nico",
+      "aliases": [],
+      "prior": 0.0001
+    },
+    {
+      "canonical": ".nike",
+      "aliases": [],
+      "prior": 0.0001
+    },
+    {
+      "canonical": ".nikon",
+      "aliases": [],
+      "prior": 0.0001
+    },
+    {
+      "canonical": ".ninja",
+      "aliases": [],
+      "prior": 0.0001
+    },
+    {
+      "canonical": ".nissan",
+      "aliases": [],
+      "prior": 0.0001
+    },
+    {
+      "canonical": ".nissay",
+      "aliases": [],
+      "prior": 0.0001
+    },
+    {
+      "canonical": ".nl",
+      "aliases": [
+        "dot nl"
+      ],
+      "prior": 0.0053
+    },
+    {
+      "canonical": ".no",
+      "aliases": [
+        "dot no"
+      ],
+      "prior": 0.0018
+    },
+    {
+      "canonical": ".nokia",
+      "aliases": [],
+      "prior": 0.0001
+    },
+    {
+      "canonical": ".norton",
+      "aliases": [],
+      "prior": 0.0001
+    },
+    {
+      "canonical": ".now",
+      "aliases": [],
+      "prior": 0.0001
+    },
+    {
+      "canonical": ".nowruz",
+      "aliases": [],
+      "prior": 0.0001
+    },
+    {
+      "canonical": ".nowtv",
+      "aliases": [],
+      "prior": 0.0001
+    },
+    {
+      "canonical": ".np",
+      "aliases": [],
+      "prior": 0.0001
+    },
+    {
+      "canonical": ".nr",
+      "aliases": [],
+      "prior": 0.0001
+    },
+    {
+      "canonical": ".nra",
+      "aliases": [],
+      "prior": 0.0001
+    },
+    {
+      "canonical": ".nrw",
+      "aliases": [],
+      "prior": 0.0001
+    },
+    {
+      "canonical": ".ntt",
+      "aliases": [],
+      "prior": 0.0001
+    },
+    {
+      "canonical": ".nu",
+      "aliases": [],
+      "prior": 0.0001
+    },
+    {
+      "canonical": ".nyc",
+      "aliases": [],
+      "prior": 0.0001
+    },
+    {
+      "canonical": ".nz",
+      "aliases": [
+        "co nz",
+        "dot nz"
+      ],
+      "prior": 0.0026
+    },
+    {
+      "canonical": ".obi",
+      "aliases": [],
+      "prior": 0.0001
+    },
+    {
+      "canonical": ".observer",
+      "aliases": [],
+      "prior": 0.0001
+    },
+    {
+      "canonical": ".office",
+      "aliases": [],
+      "prior": 0.0001
+    },
+    {
+      "canonical": ".okinawa",
+      "aliases": [],
+      "prior": 0.0001
+    },
+    {
+      "canonical": ".olayan",
+      "aliases": [],
+      "prior": 0.0001
+    },
+    {
+      "canonical": ".olayangroup",
+      "aliases": [],
+      "prior": 0.0001
+    },
+    {
+      "canonical": ".ollo",
+      "aliases": [],
+      "prior": 0.0001
+    },
+    {
+      "canonical": ".om",
+      "aliases": [],
+      "prior": 0.0001
+    },
+    {
+      "canonical": ".omega",
+      "aliases": [],
+      "prior": 0.0001
+    },
+    {
+      "canonical": ".one",
+      "aliases": [],
+      "prior": 0.0001
+    },
+    {
+      "canonical": ".ong",
+      "aliases": [],
+      "prior": 0.0001
+    },
+    {
+      "canonical": ".onl",
+      "aliases": [],
+      "prior": 0.0001
+    },
+    {
+      "canonical": ".online",
+      "aliases": [
+        "dot online"
+      ],
+      "prior": 0.0018
+    },
+    {
+      "canonical": ".ooo",
+      "aliases": [],
+      "prior": 0.0001
+    },
+    {
+      "canonical": ".open",
+      "aliases": [],
+      "prior": 0.0001
+    },
+    {
+      "canonical": ".oracle",
+      "aliases": [],
+      "prior": 0.0001
+    },
+    {
+      "canonical": ".orange",
+      "aliases": [],
+      "prior": 0.0001
+    },
+    {
+      "canonical": ".org",
+      "aliases": [
+        "dot org"
+      ],
+      "prior": 0.0704
+    },
+    {
+      "canonical": ".organic",
+      "aliases": [],
+      "prior": 0.0001
+    },
+    {
+      "canonical": ".origins",
+      "aliases": [],
+      "prior": 0.0001
+    },
+    {
+      "canonical": ".osaka",
+      "aliases": [],
+      "prior": 0.0001
+    },
+    {
+      "canonical": ".otsuka",
+      "aliases": [],
+      "prior": 0.0001
+    },
+    {
+      "canonical": ".ott",
+      "aliases": [],
+      "prior": 0.0001
+    },
+    {
+      "canonical": ".ovh",
+      "aliases": [],
+      "prior": 0.0001
+    },
+    {
+      "canonical": ".pa",
+      "aliases": [],
+      "prior": 0.0001
+    },
+    {
+      "canonical": ".page",
+      "aliases": [],
+      "prior": 0.0001
+    },
+    {
+      "canonical": ".panasonic",
+      "aliases": [],
+      "prior": 0.0001
+    },
+    {
+      "canonical": ".paris",
+      "aliases": [],
+      "prior": 0.0001
+    },
+    {
+      "canonical": ".pars",
+      "aliases": [],
+      "prior": 0.0001
+    },
+    {
+      "canonical": ".partners",
+      "aliases": [],
+      "prior": 0.0001
+    },
+    {
+      "canonical": ".parts",
+      "aliases": [],
+      "prior": 0.0001
+    },
+    {
+      "canonical": ".party",
+      "aliases": [],
+      "prior": 0.0001
+    },
+    {
+      "canonical": ".pay",
+      "aliases": [],
+      "prior": 0.0001
+    },
+    {
+      "canonical": ".pccw",
+      "aliases": [],
+      "prior": 0.0001
+    },
+    {
+      "canonical": ".pe",
+      "aliases": [],
+      "prior": 0.0001
+    },
+    {
+      "canonical": ".pet",
+      "aliases": [],
+      "prior": 0.0001
+    },
+    {
+      "canonical": ".pf",
+      "aliases": [],
+      "prior": 0.0001
+    },
+    {
+      "canonical": ".pfizer",
+      "aliases": [],
+      "prior": 0.0001
+    },
+    {
+      "canonical": ".pg",
+      "aliases": [],
+      "prior": 0.0001
+    },
+    {
+      "canonical": ".ph",
+      "aliases": [],
+      "prior": 0.0001
+    },
+    {
+      "canonical": ".pharmacy",
+      "aliases": [],
+      "prior": 0.0001
+    },
+    {
+      "canonical": ".phd",
+      "aliases": [],
+      "prior": 0.0001
+    },
+    {
+      "canonical": ".philips",
+      "aliases": [],
+      "prior": 0.0001
+    },
+    {
+      "canonical": ".phone",
+      "aliases": [],
+      "prior": 0.0001
+    },
+    {
+      "canonical": ".photo",
+      "aliases": [],
+      "prior": 0.0001
+    },
+    {
+      "canonical": ".photography",
+      "aliases": [],
+      "prior": 0.0001
+    },
+    {
+      "canonical": ".photos",
+      "aliases": [],
+      "prior": 0.0001
+    },
+    {
+      "canonical": ".physio",
+      "aliases": [],
+      "prior": 0.0001
+    },
+    {
+      "canonical": ".pics",
+      "aliases": [],
+      "prior": 0.0001
+    },
+    {
+      "canonical": ".pictet",
+      "aliases": [],
+      "prior": 0.0001
+    },
+    {
+      "canonical": ".pictures",
+      "aliases": [],
+      "prior": 0.0001
+    },
+    {
+      "canonical": ".pid",
+      "aliases": [],
+      "prior": 0.0001
+    },
+    {
+      "canonical": ".pin",
+      "aliases": [],
+      "prior": 0.0001
+    },
+    {
+      "canonical": ".ping",
+      "aliases": [],
+      "prior": 0.0001
+    },
+    {
+      "canonical": ".pink",
+      "aliases": [],
+      "prior": 0.0001
+    },
+    {
+      "canonical": ".pioneer",
+      "aliases": [],
+      "prior": 0.0001
+    },
+    {
+      "canonical": ".pizza",
+      "aliases": [],
+      "prior": 0.0001
+    },
+    {
+      "canonical": ".pk",
+      "aliases": [],
+      "prior": 0.0001
+    },
+    {
+      "canonical": ".pl",
+      "aliases": [
+        "dot pl"
+      ],
+      "prior": 0.0026
+    },
+    {
+      "canonical": ".place",
+      "aliases": [],
+      "prior": 0.0001
+    },
+    {
+      "canonical": ".play",
+      "aliases": [],
+      "prior": 0.0001
+    },
+    {
+      "canonical": ".playstation",
+      "aliases": [],
+      "prior": 0.0001
+    },
+    {
+      "canonical": ".plumbing",
+      "aliases": [],
+      "prior": 0.0001
+    },
+    {
+      "canonical": ".plus",
+      "aliases": [],
+      "prior": 0.0001
+    },
+    {
+      "canonical": ".pm",
+      "aliases": [],
+      "prior": 0.0001
+    },
+    {
+      "canonical": ".pn",
+      "aliases": [],
+      "prior": 0.0001
+    },
+    {
+      "canonical": ".pnc",
+      "aliases": [],
+      "prior": 0.0001
+    },
+    {
+      "canonical": ".pohl",
+      "aliases": [],
+      "prior": 0.0001
+    },
+    {
+      "canonical": ".poker",
+      "aliases": [],
+      "prior": 0.0001
+    },
+    {
+      "canonical": ".politie",
+      "aliases": [],
+      "prior": 0.0001
+    },
+    {
+      "canonical": ".porn",
+      "aliases": [],
+      "prior": 0.0001
+    },
+    {
+      "canonical": ".post",
+      "aliases": [],
+      "prior": 0.0001
+    },
+    {
+      "canonical": ".pr",
+      "aliases": [],
+      "prior": 0.0001
+    },
+    {
+      "canonical": ".praxi",
+      "aliases": [],
+      "prior": 0.0001
+    },
+    {
+      "canonical": ".press",
+      "aliases": [],
+      "prior": 0.0001
+    },
+    {
+      "canonical": ".prime",
+      "aliases": [],
+      "prior": 0.0001
+    },
+    {
+      "canonical": ".pro",
+      "aliases": [],
+      "prior": 0.0001
+    },
+    {
+      "canonical": ".prod",
+      "aliases": [],
+      "prior": 0.0001
+    },
+    {
+      "canonical": ".productions",
+      "aliases": [],
+      "prior": 0.0001
+    },
+    {
+      "canonical": ".prof",
+      "aliases": [],
+      "prior": 0.0001
+    },
+    {
+      "canonical": ".progressive",
+      "aliases": [],
+      "prior": 0.0001
+    },
+    {
+      "canonical": ".promo",
+      "aliases": [],
+      "prior": 0.0001
+    },
+    {
+      "canonical": ".properties",
+      "aliases": [],
+      "prior": 0.0001
+    },
+    {
+      "canonical": ".property",
+      "aliases": [],
+      "prior": 0.0001
+    },
+    {
+      "canonical": ".protection",
+      "aliases": [],
+      "prior": 0.0001
+    },
+    {
+      "canonical": ".pru",
+      "aliases": [],
+      "prior": 0.0001
+    },
+    {
+      "canonical": ".prudential",
+      "aliases": [],
+      "prior": 0.0001
+    },
+    {
+      "canonical": ".ps",
+      "aliases": [],
+      "prior": 0.0001
+    },
+    {
+      "canonical": ".pt",
+      "aliases": [],
+      "prior": 0.0001
+    },
+    {
+      "canonical": ".pub",
+      "aliases": [],
+      "prior": 0.0001
+    },
+    {
+      "canonical": ".pw",
+      "aliases": [],
+      "prior": 0.0001
+    },
+    {
+      "canonical": ".pwc",
+      "aliases": [],
+      "prior": 0.0001
+    },
+    {
+      "canonical": ".py",
+      "aliases": [],
+      "prior": 0.0001
+    },
+    {
+      "canonical": ".qa",
+      "aliases": [],
+      "prior": 0.0001
+    },
+    {
+      "canonical": ".qpon",
+      "aliases": [],
+      "prior": 0.0001
+    },
+    {
+      "canonical": ".quebec",
+      "aliases": [],
+      "prior": 0.0001
+    },
+    {
+      "canonical": ".quest",
+      "aliases": [],
+      "prior": 0.0001
+    },
+    {
+      "canonical": ".racing",
+      "aliases": [],
+      "prior": 0.0001
+    },
+    {
+      "canonical": ".radio",
+      "aliases": [],
+      "prior": 0.0001
+    },
+    {
+      "canonical": ".re",
+      "aliases": [],
+      "prior": 0.0001
+    },
+    {
+      "canonical": ".read",
+      "aliases": [],
+      "prior": 0.0001
+    },
+    {
+      "canonical": ".realestate",
+      "aliases": [],
+      "prior": 0.0001
+    },
+    {
+      "canonical": ".realtor",
+      "aliases": [],
+      "prior": 0.0001
+    },
+    {
+      "canonical": ".realty",
+      "aliases": [],
+      "prior": 0.0001
+    },
+    {
+      "canonical": ".recipes",
+      "aliases": [],
+      "prior": 0.0001
+    },
+    {
+      "canonical": ".red",
+      "aliases": [],
+      "prior": 0.0001
+    },
+    {
+      "canonical": ".redumbrella",
+      "aliases": [],
+      "prior": 0.0001
+    },
+    {
+      "canonical": ".rehab",
+      "aliases": [],
+      "prior": 0.0001
+    },
+    {
+      "canonical": ".reise",
+      "aliases": [],
+      "prior": 0.0001
+    },
+    {
+      "canonical": ".reisen",
+      "aliases": [],
+      "prior": 0.0001
+    },
+    {
+      "canonical": ".reit",
+      "aliases": [],
+      "prior": 0.0001
+    },
+    {
+      "canonical": ".reliance",
+      "aliases": [],
+      "prior": 0.0001
+    },
+    {
+      "canonical": ".ren",
+      "aliases": [],
+      "prior": 0.0001
+    },
+    {
+      "canonical": ".rent",
+      "aliases": [],
+      "prior": 0.0001
+    },
+    {
+      "canonical": ".rentals",
+      "aliases": [],
+      "prior": 0.0001
+    },
+    {
+      "canonical": ".repair",
+      "aliases": [],
+      "prior": 0.0001
+    },
+    {
+      "canonical": ".report",
+      "aliases": [],
+      "prior": 0.0001
+    },
+    {
+      "canonical": ".republican",
+      "aliases": [],
+      "prior": 0.0001
+    },
+    {
+      "canonical": ".rest",
+      "aliases": [],
+      "prior": 0.0001
+    },
+    {
+      "canonical": ".restaurant",
+      "aliases": [],
+      "prior": 0.0001
+    },
+    {
+      "canonical": ".review",
+      "aliases": [],
+      "prior": 0.0001
+    },
+    {
+      "canonical": ".reviews",
+      "aliases": [],
+      "prior": 0.0001
+    },
+    {
+      "canonical": ".rexroth",
+      "aliases": [],
+      "prior": 0.0001
+    },
+    {
+      "canonical": ".rich",
+      "aliases": [],
+      "prior": 0.0001
+    },
+    {
+      "canonical": ".richardli",
+      "aliases": [],
+      "prior": 0.0001
+    },
+    {
+      "canonical": ".ricoh",
+      "aliases": [],
+      "prior": 0.0001
+    },
+    {
+      "canonical": ".ril",
+      "aliases": [],
+      "prior": 0.0001
+    },
+    {
+      "canonical": ".rio",
+      "aliases": [],
+      "prior": 0.0001
+    },
+    {
+      "canonical": ".rip",
+      "aliases": [],
+      "prior": 0.0001
+    },
+    {
+      "canonical": ".ro",
+      "aliases": [],
+      "prior": 0.0001
+    },
+    {
+      "canonical": ".rocks",
+      "aliases": [],
+      "prior": 0.0001
+    },
+    {
+      "canonical": ".rodeo",
+      "aliases": [],
+      "prior": 0.0001
+    },
+    {
+      "canonical": ".rogers",
+      "aliases": [],
+      "prior": 0.0001
+    },
+    {
+      "canonical": ".room",
+      "aliases": [],
+      "prior": 0.0001
+    },
+    {
+      "canonical": ".rs",
+      "aliases": [],
+      "prior": 0.0001
+    },
+    {
+      "canonical": ".rsvp",
+      "aliases": [],
+      "prior": 0.0001
+    },
+    {
+      "canonical": ".ru",
+      "aliases": [
+        "dot ru"
+      ],
+      "prior": 0.007
+    },
+    {
+      "canonical": ".rugby",
+      "aliases": [],
+      "prior": 0.0001
+    },
+    {
+      "canonical": ".ruhr",
+      "aliases": [],
+      "prior": 0.0001
+    },
+    {
+      "canonical": ".run",
+      "aliases": [],
+      "prior": 0.0001
+    },
+    {
+      "canonical": ".rw",
+      "aliases": [],
+      "prior": 0.0001
+    },
+    {
+      "canonical": ".rwe",
+      "aliases": [],
+      "prior": 0.0001
+    },
+    {
+      "canonical": ".ryukyu",
+      "aliases": [],
+      "prior": 0.0001
+    },
+    {
+      "canonical": ".sa",
+      "aliases": [],
+      "prior": 0.0001
+    },
+    {
+      "canonical": ".saarland",
+      "aliases": [],
+      "prior": 0.0001
+    },
+    {
+      "canonical": ".safe",
+      "aliases": [],
+      "prior": 0.0001
+    },
+    {
+      "canonical": ".safety",
+      "aliases": [],
+      "prior": 0.0001
+    },
+    {
+      "canonical": ".sakura",
+      "aliases": [],
+      "prior": 0.0001
+    },
+    {
+      "canonical": ".sale",
+      "aliases": [],
+      "prior": 0.0001
+    },
+    {
+      "canonical": ".salon",
+      "aliases": [],
+      "prior": 0.0001
+    },
+    {
+      "canonical": ".samsclub",
+      "aliases": [],
+      "prior": 0.0001
+    },
+    {
+      "canonical": ".samsung",
+      "aliases": [],
+      "prior": 0.0001
+    },
+    {
+      "canonical": ".sandvik",
+      "aliases": [],
+      "prior": 0.0001
+    },
+    {
+      "canonical": ".sandvikcoromant",
+      "aliases": [],
+      "prior": 0.0001
+    },
+    {
+      "canonical": ".sanofi",
+      "aliases": [],
+      "prior": 0.0001
+    },
+    {
+      "canonical": ".sap",
+      "aliases": [],
+      "prior": 0.0001
+    },
+    {
+      "canonical": ".sarl",
+      "aliases": [],
+      "prior": 0.0001
+    },
+    {
+      "canonical": ".sas",
+      "aliases": [],
+      "prior": 0.0001
+    },
+    {
+      "canonical": ".save",
+      "aliases": [],
+      "prior": 0.0001
+    },
+    {
+      "canonical": ".saxo",
+      "aliases": [],
+      "prior": 0.0001
+    },
+    {
+      "canonical": ".sb",
+      "aliases": [],
+      "prior": 0.0001
+    },
+    {
+      "canonical": ".sbi",
+      "aliases": [],
+      "prior": 0.0001
+    },
+    {
+      "canonical": ".sbs",
+      "aliases": [],
+      "prior": 0.0001
+    },
+    {
+      "canonical": ".sc",
+      "aliases": [],
+      "prior": 0.0001
+    },
+    {
+      "canonical": ".scb",
+      "aliases": [],
+      "prior": 0.0001
+    },
+    {
+      "canonical": ".schaeffler",
+      "aliases": [],
+      "prior": 0.0001
+    },
+    {
+      "canonical": ".schmidt",
+      "aliases": [],
+      "prior": 0.0001
+    },
+    {
+      "canonical": ".scholarships",
+      "aliases": [],
+      "prior": 0.0001
+    },
+    {
+      "canonical": ".school",
+      "aliases": [],
+      "prior": 0.0001
+    },
+    {
+      "canonical": ".schule",
+      "aliases": [],
+      "prior": 0.0001
+    },
+    {
+      "canonical": ".schwarz",
+      "aliases": [],
+      "prior": 0.0001
+    },
+    {
+      "canonical": ".science",
+      "aliases": [],
+      "prior": 0.0001
+    },
+    {
+      "canonical": ".scot",
+      "aliases": [],
+      "prior": 0.0001
+    },
+    {
+      "canonical": ".sd",
+      "aliases": [],
+      "prior": 0.0001
+    },
+    {
+      "canonical": ".se",
+      "aliases": [
+        "dot se"
+      ],
+      "prior": 0.0026
+    },
+    {
+      "canonical": ".search",
+      "aliases": [],
+      "prior": 0.0001
+    },
+    {
+      "canonical": ".seat",
+      "aliases": [],
+      "prior": 0.0001
+    },
+    {
+      "canonical": ".secure",
+      "aliases": [],
+      "prior": 0.0001
+    },
+    {
+      "canonical": ".security",
+      "aliases": [],
+      "prior": 0.0001
+    },
+    {
+      "canonical": ".seek",
+      "aliases": [],
+      "prior": 0.0001
+    },
+    {
+      "canonical": ".select",
+      "aliases": [],
+      "prior": 0.0001
+    },
+    {
+      "canonical": ".sener",
+      "aliases": [],
+      "prior": 0.0001
+    },
+    {
+      "canonical": ".services",
+      "aliases": [],
+      "prior": 0.0001
+    },
+    {
+      "canonical": ".seven",
+      "aliases": [],
+      "prior": 0.0001
+    },
+    {
+      "canonical": ".sew",
+      "aliases": [],
+      "prior": 0.0001
+    },
+    {
+      "canonical": ".sex",
+      "aliases": [],
+      "prior": 0.0001
+    },
+    {
+      "canonical": ".sexy",
+      "aliases": [],
+      "prior": 0.0001
+    },
+    {
+      "canonical": ".sfr",
+      "aliases": [],
+      "prior": 0.0001
+    },
+    {
+      "canonical": ".sg",
+      "aliases": [
+        "com sg"
+      ],
+      "prior": 0.0001
+    },
+    {
+      "canonical": ".sh",
+      "aliases": [
+        "dot sh"
+      ],
+      "prior": 0.0018
+    },
+    {
+      "canonical": ".shangrila",
+      "aliases": [],
+      "prior": 0.0001
+    },
+    {
+      "canonical": ".sharp",
+      "aliases": [],
+      "prior": 0.0001
+    },
+    {
+      "canonical": ".shell",
+      "aliases": [],
+      "prior": 0.0001
+    },
+    {
+      "canonical": ".shia",
+      "aliases": [],
+      "prior": 0.0001
+    },
+    {
+      "canonical": ".shiksha",
+      "aliases": [],
+      "prior": 0.0001
+    },
+    {
+      "canonical": ".shoes",
+      "aliases": [],
+      "prior": 0.0001
+    },
+    {
+      "canonical": ".shop",
+      "aliases": [
+        "dot shop"
+      ],
+      "prior": 0.0018
+    },
+    {
+      "canonical": ".shopping",
+      "aliases": [],
+      "prior": 0.0001
+    },
+    {
+      "canonical": ".shouji",
+      "aliases": [],
+      "prior": 0.0001
+    },
+    {
+      "canonical": ".show",
+      "aliases": [],
+      "prior": 0.0001
+    },
+    {
+      "canonical": ".si",
+      "aliases": [],
+      "prior": 0.0001
+    },
+    {
+      "canonical": ".silk",
+      "aliases": [],
+      "prior": 0.0001
+    },
+    {
+      "canonical": ".sina",
+      "aliases": [],
+      "prior": 0.0001
+    },
+    {
+      "canonical": ".singles",
+      "aliases": [],
+      "prior": 0.0001
+    },
+    {
+      "canonical": ".site",
+      "aliases": [],
+      "prior": 0.0001
+    },
+    {
+      "canonical": ".sj",
+      "aliases": [],
+      "prior": 0.0001
+    },
+    {
+      "canonical": ".sk",
+      "aliases": [],
+      "prior": 0.0001
+    },
+    {
+      "canonical": ".ski",
+      "aliases": [],
+      "prior": 0.0001
+    },
+    {
+      "canonical": ".skin",
+      "aliases": [],
+      "prior": 0.0001
+    },
+    {
+      "canonical": ".sky",
+      "aliases": [],
+      "prior": 0.0001
+    },
+    {
+      "canonical": ".skype",
+      "aliases": [],
+      "prior": 0.0001
+    },
+    {
+      "canonical": ".sl",
+      "aliases": [],
+      "prior": 0.0001
+    },
+    {
+      "canonical": ".sling",
+      "aliases": [],
+      "prior": 0.0001
+    },
+    {
+      "canonical": ".sm",
+      "aliases": [],
+      "prior": 0.0001
+    },
+    {
+      "canonical": ".smart",
+      "aliases": [],
+      "prior": 0.0001
+    },
+    {
+      "canonical": ".smile",
+      "aliases": [],
+      "prior": 0.0001
+    },
+    {
+      "canonical": ".sn",
+      "aliases": [],
+      "prior": 0.0001
+    },
+    {
+      "canonical": ".sncf",
+      "aliases": [],
+      "prior": 0.0001
+    },
+    {
+      "canonical": ".so",
+      "aliases": [],
+      "prior": 0.0001
+    },
+    {
+      "canonical": ".soccer",
+      "aliases": [],
+      "prior": 0.0001
+    },
+    {
+      "canonical": ".social",
+      "aliases": [],
+      "prior": 0.0001
+    },
+    {
+      "canonical": ".softbank",
+      "aliases": [],
+      "prior": 0.0001
+    },
+    {
+      "canonical": ".software",
+      "aliases": [],
+      "prior": 0.0001
+    },
+    {
+      "canonical": ".sohu",
+      "aliases": [],
+      "prior": 0.0001
+    },
+    {
+      "canonical": ".solar",
+      "aliases": [],
+      "prior": 0.0001
+    },
+    {
+      "canonical": ".solutions",
+      "aliases": [],
+      "prior": 0.0001
+    },
+    {
+      "canonical": ".song",
+      "aliases": [],
+      "prior": 0.0001
+    },
+    {
+      "canonical": ".sony",
+      "aliases": [],
+      "prior": 0.0001
+    },
+    {
+      "canonical": ".soy",
+      "aliases": [],
+      "prior": 0.0001
+    },
+    {
+      "canonical": ".spa",
+      "aliases": [],
+      "prior": 0.0001
+    },
+    {
+      "canonical": ".space",
+      "aliases": [],
+      "prior": 0.0001
+    },
+    {
+      "canonical": ".sport",
+      "aliases": [],
+      "prior": 0.0001
+    },
+    {
+      "canonical": ".spot",
+      "aliases": [],
+      "prior": 0.0001
+    },
+    {
+      "canonical": ".sr",
+      "aliases": [],
+      "prior": 0.0001
+    },
+    {
+      "canonical": ".srl",
+      "aliases": [],
+      "prior": 0.0001
+    },
+    {
+      "canonical": ".ss",
+      "aliases": [],
+      "prior": 0.0001
+    },
+    {
+      "canonical": ".st",
+      "aliases": [],
+      "prior": 0.0001
+    },
+    {
+      "canonical": ".stada",
+      "aliases": [],
+      "prior": 0.0001
+    },
+    {
+      "canonical": ".staples",
+      "aliases": [],
+      "prior": 0.0001
+    },
+    {
+      "canonical": ".star",
+      "aliases": [],
+      "prior": 0.0001
+    },
+    {
+      "canonical": ".statebank",
+      "aliases": [],
+      "prior": 0.0001
+    },
+    {
+      "canonical": ".statefarm",
+      "aliases": [],
+      "prior": 0.0001
+    },
+    {
+      "canonical": ".stc",
+      "aliases": [],
+      "prior": 0.0001
+    },
+    {
+      "canonical": ".stcgroup",
+      "aliases": [],
+      "prior": 0.0001
+    },
+    {
+      "canonical": ".stockholm",
+      "aliases": [],
+      "prior": 0.0001
+    },
+    {
+      "canonical": ".storage",
+      "aliases": [],
+      "prior": 0.0001
+    },
+    {
+      "canonical": ".store",
+      "aliases": [
+        "dot store"
+      ],
+      "prior": 0.0018
+    },
+    {
+      "canonical": ".stream",
+      "aliases": [],
+      "prior": 0.0001
+    },
+    {
+      "canonical": ".studio",
+      "aliases": [],
+      "prior": 0.0001
+    },
+    {
+      "canonical": ".study",
+      "aliases": [],
+      "prior": 0.0001
+    },
+    {
+      "canonical": ".style",
+      "aliases": [],
+      "prior": 0.0001
+    },
+    {
+      "canonical": ".su",
+      "aliases": [],
+      "prior": 0.0001
+    },
+    {
+      "canonical": ".sucks",
+      "aliases": [],
+      "prior": 0.0001
+    },
+    {
+      "canonical": ".supplies",
+      "aliases": [],
+      "prior": 0.0001
+    },
+    {
+      "canonical": ".supply",
+      "aliases": [],
+      "prior": 0.0001
+    },
+    {
+      "canonical": ".support",
+      "aliases": [],
+      "prior": 0.0001
+    },
+    {
+      "canonical": ".surf",
+      "aliases": [],
+      "prior": 0.0001
+    },
+    {
+      "canonical": ".surgery",
+      "aliases": [],
+      "prior": 0.0001
+    },
+    {
+      "canonical": ".suzuki",
+      "aliases": [],
+      "prior": 0.0001
+    },
+    {
+      "canonical": ".sv",
+      "aliases": [],
+      "prior": 0.0001
+    },
+    {
+      "canonical": ".swatch",
+      "aliases": [],
+      "prior": 0.0001
+    },
+    {
+      "canonical": ".swiss",
+      "aliases": [],
+      "prior": 0.0001
+    },
+    {
+      "canonical": ".sx",
+      "aliases": [],
+      "prior": 0.0001
+    },
+    {
+      "canonical": ".sy",
+      "aliases": [],
+      "prior": 0.0001
+    },
+    {
+      "canonical": ".sydney",
+      "aliases": [],
+      "prior": 0.0001
+    },
+    {
+      "canonical": ".systems",
+      "aliases": [],
+      "prior": 0.0001
+    },
+    {
+      "canonical": ".sz",
+      "aliases": [],
+      "prior": 0.0001
+    },
+    {
+      "canonical": ".tab",
+      "aliases": [],
+      "prior": 0.0001
+    },
+    {
+      "canonical": ".taipei",
+      "aliases": [],
+      "prior": 0.0001
+    },
+    {
+      "canonical": ".talk",
+      "aliases": [],
+      "prior": 0.0001
+    },
+    {
+      "canonical": ".taobao",
+      "aliases": [],
+      "prior": 0.0001
+    },
+    {
+      "canonical": ".target",
+      "aliases": [],
+      "prior": 0.0001
+    },
+    {
+      "canonical": ".tatamotors",
+      "aliases": [],
+      "prior": 0.0001
+    },
+    {
+      "canonical": ".tatar",
+      "aliases": [],
+      "prior": 0.0001
+    },
+    {
+      "canonical": ".tattoo",
+      "aliases": [],
+      "prior": 0.0001
+    },
+    {
+      "canonical": ".tax",
+      "aliases": [],
+      "prior": 0.0001
+    },
+    {
+      "canonical": ".taxi",
+      "aliases": [],
+      "prior": 0.0001
+    },
+    {
+      "canonical": ".tc",
+      "aliases": [],
+      "prior": 0.0001
+    },
+    {
+      "canonical": ".tci",
+      "aliases": [],
+      "prior": 0.0001
+    },
+    {
+      "canonical": ".td",
+      "aliases": [],
+      "prior": 0.0001
+    },
+    {
+      "canonical": ".tdk",
+      "aliases": [],
+      "prior": 0.0001
+    },
+    {
+      "canonical": ".team",
+      "aliases": [],
+      "prior": 0.0001
+    },
+    {
+      "canonical": ".tech",
+      "aliases": [
+        "dot tech"
+      ],
+      "prior": 0.0026
+    },
+    {
+      "canonical": ".technology",
+      "aliases": [],
+      "prior": 0.0001
+    },
+    {
+      "canonical": ".tel",
+      "aliases": [],
+      "prior": 0.0001
+    },
+    {
+      "canonical": ".temasek",
+      "aliases": [],
+      "prior": 0.0001
+    },
+    {
+      "canonical": ".tennis",
+      "aliases": [],
+      "prior": 0.0001
+    },
+    {
+      "canonical": ".teva",
+      "aliases": [],
+      "prior": 0.0001
+    },
+    {
+      "canonical": ".tf",
+      "aliases": [],
+      "prior": 0.0001
+    },
+    {
+      "canonical": ".tg",
+      "aliases": [],
+      "prior": 0.0001
+    },
+    {
+      "canonical": ".th",
+      "aliases": [],
+      "prior": 0.0001
+    },
+    {
+      "canonical": ".thd",
+      "aliases": [],
+      "prior": 0.0001
+    },
+    {
+      "canonical": ".theater",
+      "aliases": [],
+      "prior": 0.0001
+    },
+    {
+      "canonical": ".theatre",
+      "aliases": [],
+      "prior": 0.0001
+    },
+    {
+      "canonical": ".tiaa",
+      "aliases": [],
+      "prior": 0.0001
+    },
+    {
+      "canonical": ".tickets",
+      "aliases": [],
+      "prior": 0.0001
+    },
+    {
+      "canonical": ".tienda",
+      "aliases": [],
+      "prior": 0.0001
+    },
+    {
+      "canonical": ".tips",
+      "aliases": [],
+      "prior": 0.0001
+    },
+    {
+      "canonical": ".tires",
+      "aliases": [],
+      "prior": 0.0001
+    },
+    {
+      "canonical": ".tirol",
+      "aliases": [],
+      "prior": 0.0001
+    },
+    {
+      "canonical": ".tj",
+      "aliases": [],
+      "prior": 0.0001
+    },
+    {
+      "canonical": ".tjmaxx",
+      "aliases": [],
+      "prior": 0.0001
+    },
+    {
+      "canonical": ".tjx",
+      "aliases": [],
+      "prior": 0.0001
+    },
+    {
+      "canonical": ".tk",
+      "aliases": [],
+      "prior": 0.0001
+    },
+    {
+      "canonical": ".tkmaxx",
+      "aliases": [],
+      "prior": 0.0001
+    },
+    {
+      "canonical": ".tl",
+      "aliases": [],
+      "prior": 0.0001
+    },
+    {
+      "canonical": ".tm",
+      "aliases": [],
+      "prior": 0.0001
+    },
+    {
+      "canonical": ".tmall",
+      "aliases": [],
+      "prior": 0.0001
+    },
+    {
+      "canonical": ".tn",
+      "aliases": [],
+      "prior": 0.0001
+    },
+    {
+      "canonical": ".to",
+      "aliases": [],
+      "prior": 0.0001
+    },
+    {
+      "canonical": ".today",
+      "aliases": [],
+      "prior": 0.0001
+    },
+    {
+      "canonical": ".tokyo",
+      "aliases": [],
+      "prior": 0.0001
+    },
+    {
+      "canonical": ".tools",
+      "aliases": [],
+      "prior": 0.0001
+    },
+    {
+      "canonical": ".top",
+      "aliases": [],
+      "prior": 0.0001
+    },
+    {
+      "canonical": ".toray",
+      "aliases": [],
+      "prior": 0.0001
+    },
+    {
+      "canonical": ".toshiba",
+      "aliases": [],
+      "prior": 0.0001
+    },
+    {
+      "canonical": ".total",
+      "aliases": [],
+      "prior": 0.0001
+    },
+    {
+      "canonical": ".tours",
+      "aliases": [],
+      "prior": 0.0001
+    },
+    {
+      "canonical": ".town",
+      "aliases": [],
+      "prior": 0.0001
+    },
+    {
+      "canonical": ".toyota",
+      "aliases": [],
+      "prior": 0.0001
+    },
+    {
+      "canonical": ".toys",
+      "aliases": [],
+      "prior": 0.0001
+    },
+    {
+      "canonical": ".tr",
+      "aliases": [
+        "com tr"
+      ],
+      "prior": 0.0001
+    },
+    {
+      "canonical": ".trade",
+      "aliases": [],
+      "prior": 0.0001
+    },
+    {
+      "canonical": ".trading",
+      "aliases": [],
+      "prior": 0.0001
+    },
+    {
+      "canonical": ".training",
+      "aliases": [],
+      "prior": 0.0001
+    },
+    {
+      "canonical": ".travel",
+      "aliases": [],
+      "prior": 0.0001
+    },
+    {
+      "canonical": ".travelers",
+      "aliases": [],
+      "prior": 0.0001
+    },
+    {
+      "canonical": ".travelersinsurance",
+      "aliases": [],
+      "prior": 0.0001
+    },
+    {
+      "canonical": ".trust",
+      "aliases": [],
+      "prior": 0.0001
+    },
+    {
+      "canonical": ".trv",
+      "aliases": [],
+      "prior": 0.0001
+    },
+    {
+      "canonical": ".tt",
+      "aliases": [],
+      "prior": 0.0001
+    },
+    {
+      "canonical": ".tube",
+      "aliases": [],
+      "prior": 0.0001
+    },
+    {
+      "canonical": ".tui",
+      "aliases": [],
+      "prior": 0.0001
+    },
+    {
+      "canonical": ".tunes",
+      "aliases": [],
+      "prior": 0.0001
+    },
+    {
+      "canonical": ".tushu",
+      "aliases": [],
+      "prior": 0.0001
+    },
+    {
+      "canonical": ".tv",
+      "aliases": [
+        "dot tv"
+      ],
+      "prior": 0.007
+    },
+    {
+      "canonical": ".tvs",
+      "aliases": [],
+      "prior": 0.0001
+    },
+    {
+      "canonical": ".tw",
+      "aliases": [],
+      "prior": 0.0001
+    },
+    {
+      "canonical": ".tz",
+      "aliases": [],
+      "prior": 0.0001
+    },
+    {
+      "canonical": ".ua",
+      "aliases": [],
+      "prior": 0.0001
+    },
+    {
+      "canonical": ".ubank",
+      "aliases": [],
+      "prior": 0.0001
+    },
+    {
+      "canonical": ".ubs",
+      "aliases": [],
+      "prior": 0.0001
+    },
+    {
+      "canonical": ".ug",
+      "aliases": [],
+      "prior": 0.0001
+    },
+    {
+      "canonical": ".uk",
+      "aliases": [
+        "co uk",
+        "org uk",
+        "ac uk",
+        "gov uk",
+        "dot uk"
+      ],
+      "prior": 0.0308
+    },
+    {
+      "canonical": ".unicom",
+      "aliases": [],
+      "prior": 0.0001
+    },
+    {
+      "canonical": ".university",
+      "aliases": [],
+      "prior": 0.0001
+    },
+    {
+      "canonical": ".uno",
+      "aliases": [],
+      "prior": 0.0001
+    },
+    {
+      "canonical": ".uol",
+      "aliases": [],
+      "prior": 0.0001
+    },
+    {
+      "canonical": ".ups",
+      "aliases": [],
+      "prior": 0.0001
+    },
+    {
+      "canonical": ".us",
+      "aliases": [
+        "dot us"
+      ],
+      "prior": 0.0106
+    },
+    {
+      "canonical": ".uy",
+      "aliases": [],
+      "prior": 0.0001
+    },
+    {
+      "canonical": ".uz",
+      "aliases": [],
+      "prior": 0.0001
+    },
+    {
+      "canonical": ".va",
+      "aliases": [],
+      "prior": 0.0001
+    },
+    {
+      "canonical": ".vacations",
+      "aliases": [],
+      "prior": 0.0001
+    },
+    {
+      "canonical": ".vana",
+      "aliases": [],
+      "prior": 0.0001
+    },
+    {
+      "canonical": ".vanguard",
+      "aliases": [],
+      "prior": 0.0001
+    },
+    {
+      "canonical": ".vc",
+      "aliases": [],
+      "prior": 0.0001
+    },
+    {
+      "canonical": ".ve",
+      "aliases": [],
+      "prior": 0.0001
+    },
+    {
+      "canonical": ".vegas",
+      "aliases": [],
+      "prior": 0.0001
+    },
+    {
+      "canonical": ".ventures",
+      "aliases": [],
+      "prior": 0.0001
+    },
+    {
+      "canonical": ".verisign",
+      "aliases": [],
+      "prior": 0.0001
+    },
+    {
+      "canonical": ".versicherung",
+      "aliases": [],
+      "prior": 0.0001
+    },
+    {
+      "canonical": ".vet",
+      "aliases": [],
+      "prior": 0.0001
+    },
+    {
+      "canonical": ".vg",
+      "aliases": [],
+      "prior": 0.0001
+    },
+    {
+      "canonical": ".vi",
+      "aliases": [],
+      "prior": 0.0001
+    },
+    {
+      "canonical": ".viajes",
+      "aliases": [],
+      "prior": 0.0001
+    },
+    {
+      "canonical": ".video",
+      "aliases": [],
+      "prior": 0.0001
+    },
+    {
+      "canonical": ".vig",
+      "aliases": [],
+      "prior": 0.0001
+    },
+    {
+      "canonical": ".viking",
+      "aliases": [],
+      "prior": 0.0001
+    },
+    {
+      "canonical": ".villas",
+      "aliases": [],
+      "prior": 0.0001
+    },
+    {
+      "canonical": ".vin",
+      "aliases": [],
+      "prior": 0.0001
+    },
+    {
+      "canonical": ".vip",
+      "aliases": [],
+      "prior": 0.0001
+    },
+    {
+      "canonical": ".virgin",
+      "aliases": [],
+      "prior": 0.0001
+    },
+    {
+      "canonical": ".visa",
+      "aliases": [],
+      "prior": 0.0001
+    },
+    {
+      "canonical": ".vision",
+      "aliases": [],
+      "prior": 0.0001
+    },
+    {
+      "canonical": ".viva",
+      "aliases": [],
+      "prior": 0.0001
+    },
+    {
+      "canonical": ".vivo",
+      "aliases": [],
+      "prior": 0.0001
+    },
+    {
+      "canonical": ".vlaanderen",
+      "aliases": [],
+      "prior": 0.0001
+    },
+    {
+      "canonical": ".vn",
+      "aliases": [],
+      "prior": 0.0001
+    },
+    {
+      "canonical": ".vodka",
+      "aliases": [],
+      "prior": 0.0001
+    },
+    {
+      "canonical": ".volvo",
+      "aliases": [],
+      "prior": 0.0001
+    },
+    {
+      "canonical": ".vote",
+      "aliases": [],
+      "prior": 0.0001
+    },
+    {
+      "canonical": ".voting",
+      "aliases": [],
+      "prior": 0.0001
+    },
+    {
+      "canonical": ".voto",
+      "aliases": [],
+      "prior": 0.0001
+    },
+    {
+      "canonical": ".voyage",
+      "aliases": [],
+      "prior": 0.0001
+    },
+    {
+      "canonical": ".vu",
+      "aliases": [],
+      "prior": 0.0001
+    },
+    {
+      "canonical": ".wales",
+      "aliases": [],
+      "prior": 0.0001
+    },
+    {
+      "canonical": ".walmart",
+      "aliases": [],
+      "prior": 0.0001
+    },
+    {
+      "canonical": ".walter",
+      "aliases": [],
+      "prior": 0.0001
+    },
+    {
+      "canonical": ".wang",
+      "aliases": [],
+      "prior": 0.0001
+    },
+    {
+      "canonical": ".wanggou",
+      "aliases": [],
+      "prior": 0.0001
+    },
+    {
+      "canonical": ".watch",
+      "aliases": [],
+      "prior": 0.0001
+    },
+    {
+      "canonical": ".watches",
+      "aliases": [],
+      "prior": 0.0001
+    },
+    {
+      "canonical": ".weather",
+      "aliases": [],
+      "prior": 0.0001
+    },
+    {
+      "canonical": ".weatherchannel",
+      "aliases": [],
+      "prior": 0.0001
+    },
+    {
+      "canonical": ".webcam",
+      "aliases": [],
+      "prior": 0.0001
+    },
+    {
+      "canonical": ".weber",
+      "aliases": [],
+      "prior": 0.0001
+    },
+    {
+      "canonical": ".website",
+      "aliases": [],
+      "prior": 0.0001
+    },
+    {
+      "canonical": ".wed",
+      "aliases": [],
+      "prior": 0.0001
+    },
+    {
+      "canonical": ".wedding",
+      "aliases": [],
+      "prior": 0.0001
+    },
+    {
+      "canonical": ".weibo",
+      "aliases": [],
+      "prior": 0.0001
+    },
+    {
+      "canonical": ".weir",
+      "aliases": [],
+      "prior": 0.0001
+    },
+    {
+      "canonical": ".wf",
+      "aliases": [],
+      "prior": 0.0001
+    },
+    {
+      "canonical": ".whoswho",
+      "aliases": [],
+      "prior": 0.0001
+    },
+    {
+      "canonical": ".wien",
+      "aliases": [],
+      "prior": 0.0001
+    },
+    {
+      "canonical": ".wiki",
+      "aliases": [],
+      "prior": 0.0001
+    },
+    {
+      "canonical": ".williamhill",
+      "aliases": [],
+      "prior": 0.0001
+    },
+    {
+      "canonical": ".win",
+      "aliases": [],
+      "prior": 0.0001
+    },
+    {
+      "canonical": ".windows",
+      "aliases": [],
+      "prior": 0.0001
+    },
+    {
+      "canonical": ".wine",
+      "aliases": [],
+      "prior": 0.0001
+    },
+    {
+      "canonical": ".winners",
+      "aliases": [],
+      "prior": 0.0001
+    },
+    {
+      "canonical": ".wme",
+      "aliases": [],
+      "prior": 0.0001
+    },
+    {
+      "canonical": ".wolterskluwer",
+      "aliases": [],
+      "prior": 0.0001
+    },
+    {
+      "canonical": ".woodside",
+      "aliases": [],
+      "prior": 0.0001
+    },
+    {
+      "canonical": ".work",
+      "aliases": [],
+      "prior": 0.0001
+    },
+    {
+      "canonical": ".works",
+      "aliases": [],
+      "prior": 0.0001
+    },
+    {
+      "canonical": ".world",
+      "aliases": [],
+      "prior": 0.0001
+    },
+    {
+      "canonical": ".wow",
+      "aliases": [],
+      "prior": 0.0001
+    },
+    {
+      "canonical": ".ws",
+      "aliases": [],
+      "prior": 0.0001
+    },
+    {
+      "canonical": ".wtc",
+      "aliases": [],
+      "prior": 0.0001
+    },
+    {
+      "canonical": ".wtf",
+      "aliases": [],
+      "prior": 0.0001
+    },
+    {
+      "canonical": ".xbox",
+      "aliases": [],
+      "prior": 0.0001
+    },
+    {
+      "canonical": ".xerox",
+      "aliases": [],
+      "prior": 0.0001
+    },
+    {
+      "canonical": ".xihuan",
+      "aliases": [],
+      "prior": 0.0001
+    },
+    {
+      "canonical": ".xin",
+      "aliases": [],
+      "prior": 0.0001
+    },
+    {
+      "canonical": ".xxx",
+      "aliases": [],
+      "prior": 0.0001
+    },
+    {
+      "canonical": ".xyz",
+      "aliases": [
+        "dot xyz"
+      ],
+      "prior": 0.0176
+    },
+    {
+      "canonical": ".yachts",
+      "aliases": [],
+      "prior": 0.0001
+    },
+    {
+      "canonical": ".yahoo",
+      "aliases": [],
+      "prior": 0.0001
+    },
+    {
+      "canonical": ".yamaxun",
+      "aliases": [],
+      "prior": 0.0001
+    },
+    {
+      "canonical": ".yandex",
+      "aliases": [],
+      "prior": 0.0001
+    },
+    {
+      "canonical": ".ye",
+      "aliases": [],
+      "prior": 0.0001
+    },
+    {
+      "canonical": ".yodobashi",
+      "aliases": [],
+      "prior": 0.0001
+    },
+    {
+      "canonical": ".yoga",
+      "aliases": [],
+      "prior": 0.0001
+    },
+    {
+      "canonical": ".yokohama",
+      "aliases": [],
+      "prior": 0.0001
+    },
+    {
+      "canonical": ".you",
+      "aliases": [],
+      "prior": 0.0001
+    },
+    {
+      "canonical": ".youtube",
+      "aliases": [],
+      "prior": 0.0001
+    },
+    {
+      "canonical": ".yt",
+      "aliases": [],
+      "prior": 0.0001
+    },
+    {
+      "canonical": ".yun",
+      "aliases": [],
+      "prior": 0.0001
+    },
+    {
+      "canonical": ".za",
+      "aliases": [
+        "co za"
+      ],
+      "prior": 0.0001
+    },
+    {
+      "canonical": ".zappos",
+      "aliases": [],
+      "prior": 0.0001
+    },
+    {
+      "canonical": ".zara",
+      "aliases": [],
+      "prior": 0.0001
+    },
+    {
+      "canonical": ".zero",
+      "aliases": [],
+      "prior": 0.0001
+    },
+    {
+      "canonical": ".zip",
+      "aliases": [
+        "dot zip"
+      ],
+      "prior": 0.0026
+    },
+    {
+      "canonical": ".zm",
+      "aliases": [],
+      "prior": 0.0001
+    },
+    {
+      "canonical": ".zone",
+      "aliases": [],
+      "prior": 0.0001
+    },
+    {
+      "canonical": ".zuerich",
+      "aliases": [],
+      "prior": 0.0001
+    },
+    {
+      "canonical": ".zw",
+      "aliases": [],
+      "prior": 0.0001
+    },
+    {
+      "canonical": ".yu",
+      "aliases": [],
+      "prior": 0.0001
+    },
+    {
+      "canonical": ".zr",
+      "aliases": [],
+      "prior": 0.0001
+    },
+    {
+      "canonical": ".an",
+      "aliases": [],
+      "prior": 0.0001
+    },
+    {
+      "canonical": ".tp",
+      "aliases": [],
+      "prior": 0.0001
+    },
+    {
+      "canonical": ".cs",
+      "aliases": [],
+      "prior": 0.0001
+    },
+    {
+      "canonical": ".dd",
+      "aliases": [],
+      "prior": 0.0001
+    },
+    {
+      "canonical": ".onion",
+      "aliases": [],
+      "prior": 0.0001
+    },
+    {
+      "canonical": ".local",
+      "aliases": [],
+      "prior": 0.0001
+    },
+    {
+      "canonical": ".localhost",
+      "aliases": [],
+      "prior": 0.0001
+    },
+    {
+      "canonical": ".test",
+      "aliases": [],
+      "prior": 0.0001
+    },
+    {
+      "canonical": ".example",
+      "aliases": [],
+      "prior": 0.0001
+    },
+    {
+      "canonical": ".invalid",
+      "aliases": [],
+      "prior": 0.0001
+    },
+    {
+      "canonical": ".internal",
+      "aliases": [],
+      "prior": 0.0001
+    }
+  ],
+  "pearl": ".su",
+  "sources": [
+    "IANA: Root Zone Database",
+    "RFC 6761: Special-Use Domain Names"
+  ],
+  "funFact": "The Soviet Union was given .su in September 1990 and dissolved about 15 months later."
+}

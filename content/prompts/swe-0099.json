@@ -1,705 +1,2664 @@
 {
   "id": "swe-0099",
-  "text": "Name a type of cyberattack or software vulnerability",
+  "text": "Name a famous hack or data breach",
   "category": "security",
   "difficulty": "medium",
-  "answerKind": "attack-type",
-  "validationRules": "A named class of attack or vulnerability (SQL injection, XSS, phishing, Rowhammer). Individual CVEs, malware families (WannaCry), tools and defenses (firewall, 2FA) do not count.",
+  "answerKind": "security-incident",
+  "validationRules": "A specific, publicly documented hack, data breach, malware outbreak or cyberattack, named by its victim, its operation name or its malware. Widely reported vulnerabilities with their own name (Heartbleed, Log4Shell) are also accepted. Attack techniques such as phishing or SQL injection do not count.",
   "forbidden": [
-    "attack",
     "hack",
-    "hacking",
-    "vulnerability",
-    "exploit",
-    "malware",
+    "breach",
+    "data breach",
+    "leak",
+    "hacker",
     "virus",
-    "bug"
+    "malware",
+    "ransomware",
+    "phishing",
+    "ddos",
+    "sql injection"
   ],
   "seedAnswers": [
     {
-      "canonical": "SQL injection",
+      "canonical": "Equifax",
       "aliases": [
-        "SQLi"
+        "equifax breach",
+        "equifax hack",
+        "equifax 2017"
       ],
-      "prior": 0.25
+      "prior": 0.1057
     },
     {
-      "canonical": "Cross-site scripting",
+      "canonical": "Yahoo",
       "aliases": [
-        "XSS",
-        "stored XSS",
-        "reflected XSS",
-        "DOM-based XSS"
+        "yahoo breach",
+        "yahoo hack"
       ],
-      "prior": 0.15
+      "prior": 0.0617
     },
     {
-      "canonical": "Distributed denial of service",
+      "canonical": "Sony Pictures",
       "aliases": [
-        "DDoS",
-        "DDoS attack"
+        "sony",
+        "sony hack",
+        "sony pictures hack",
+        "the interview hack",
+        "guardians of peace",
+        "sony breach"
       ],
-      "prior": 0.1
+      "prior": 0.0617
     },
     {
-      "canonical": "Phishing",
+      "canonical": "SolarWinds",
+      "aliases": [
+        "sunburst",
+        "solarwinds hack",
+        "solorigate",
+        "orion hack",
+        "solarwinds orion"
+      ],
+      "prior": 0.0529
+    },
+    {
+      "canonical": "WannaCry",
+      "aliases": [
+        "wannacry ransomware",
+        "nhs hack",
+        "nhs",
+        "wannacrypt",
+        "nhs ransomware"
+      ],
+      "prior": 0.0529
+    },
+    {
+      "canonical": "Stuxnet",
+      "aliases": [
+        "natanz",
+        "olympic games",
+        "operation olympic games"
+      ],
+      "prior": 0.0441
+    },
+    {
+      "canonical": "Target",
+      "aliases": [
+        "target breach",
+        "target hack",
+        "target 2013"
+      ],
+      "prior": 0.0396
+    },
+    {
+      "canonical": "Ashley Madison",
+      "aliases": [
+        "ashley madison hack",
+        "ashley madison breach",
+        "impact team",
+        "avid life media"
+      ],
+      "prior": 0.0352
+    },
+    {
+      "canonical": "LinkedIn",
+      "aliases": [
+        "linkedin breach",
+        "linkedin hack",
+        "linkedin 2012"
+      ],
+      "prior": 0.0264
+    },
+    {
+      "canonical": "Facebook-Cambridge Analytica",
+      "aliases": [
+        "cambridge analytica",
+        "facebook",
+        "facebook breach",
+        "facebook leak",
+        "facebook data breach",
+        "meta"
+      ],
+      "prior": 0.0264
+    },
+    {
+      "canonical": "NotPetya",
+      "aliases": [
+        "petya",
+        "maersk",
+        "maersk hack",
+        "merck",
+        "nyetya",
+        "expetr"
+      ],
+      "prior": 0.0264
+    },
+    {
+      "canonical": "Adobe",
+      "aliases": [
+        "adobe breach",
+        "adobe hack"
+      ],
+      "prior": 0.0132
+    },
+    {
+      "canonical": "Marriott",
+      "aliases": [
+        "marriott breach",
+        "starwood",
+        "marriott starwood",
+        "marriott hotels"
+      ],
+      "prior": 0.0176
+    },
+    {
+      "canonical": "Colonial Pipeline",
+      "aliases": [
+        "colonial pipeline hack",
+        "pipeline hack",
+        "darkside",
+        "colonial"
+      ],
+      "prior": 0.0264
+    },
+    {
+      "canonical": "LastPass",
+      "aliases": [
+        "lastpass breach"
+      ],
+      "prior": 0.0132
+    },
+    {
+      "canonical": "PlayStation Network",
+      "aliases": [
+        "psn",
+        "psn hack",
+        "playstation",
+        "sony psn",
+        "psn outage",
+        "playstation hack",
+        "2011 psn hack"
+      ],
+      "prior": 0.0176
+    },
+    {
+      "canonical": "Capital One",
+      "aliases": [
+        "capital one breach",
+        "paige thompson"
+      ],
+      "prior": 0.0106
+    },
+    {
+      "canonical": "Log4Shell",
+      "aliases": [
+        "log4j",
+        "log4j vulnerability",
+        "cve-2021-44228"
+      ],
+      "prior": 0.0106
+    },
+    {
+      "canonical": "Heartbleed",
+      "aliases": [
+        "openssl bug",
+        "cve-2014-0160"
+      ],
+      "prior": 0.0088
+    },
+    {
+      "canonical": "DNC email hack",
+      "aliases": [
+        "dnc",
+        "dnc hack",
+        "democratic national committee",
+        "podesta emails",
+        "hillary emails",
+        "clinton emails",
+        "hillary clinton emails",
+        "dnc leak",
+        "fancy bear",
+        "guccifer 2.0",
+        "john podesta",
+        "2016 election hack"
+      ],
+      "prior": 0.0088
+    },
+    {
+      "canonical": "MOVEit",
+      "aliases": [
+        "moveit transfer",
+        "moveit hack",
+        "clop",
+        "cl0p",
+        "progress software"
+      ],
+      "prior": 0.0062
+    },
+    {
+      "canonical": "Morris worm",
+      "aliases": [
+        "morris",
+        "robert morris worm",
+        "internet worm",
+        "robert tappan morris"
+      ],
+      "prior": 0.0106
+    },
+    {
+      "canonical": "Mt. Gox",
+      "aliases": [
+        "mount gox",
+        "mt gox hack"
+      ],
+      "prior": 0.0088
+    },
+    {
+      "canonical": "Office of Personnel Management",
+      "aliases": [
+        "opm",
+        "opm hack",
+        "opm breach",
+        "us office of personnel management"
+      ],
+      "prior": 0.0062
+    },
+    {
+      "canonical": "Panama Papers",
+      "aliases": [
+        "mossack fonseca"
+      ],
+      "prior": 0.0044
+    },
+    {
+      "canonical": "Celebgate",
+      "aliases": [
+        "the fappening",
+        "icloud",
+        "icloud hack",
+        "icloud leak",
+        "celebrity photo leak",
+        "apple icloud"
+      ],
+      "prior": 0.0062
+    },
+    {
+      "canonical": "Twitter 2020 bitcoin hack",
+      "aliases": [
+        "twitter",
+        "twitter hack",
+        "twitter bitcoin scam",
+        "twitter breach",
+        "twitter bitcoin hack"
+      ],
+      "prior": 0.0062
+    },
+    {
+      "canonical": "Snowden leaks",
+      "aliases": [
+        "edward snowden",
+        "snowden",
+        "nsa leak",
+        "nsa",
+        "prism",
+        "nsa leaks"
+      ],
+      "prior": 0.0062
+    },
+    {
+      "canonical": "Uber",
+      "aliases": [
+        "uber breach",
+        "uber hack"
+      ],
+      "prior": 0.0062
+    },
+    {
+      "canonical": "Okta",
+      "aliases": [
+        "okta breach",
+        "okta hack"
+      ],
+      "prior": 0.0035
+    },
+    {
+      "canonical": "Dropbox",
+      "aliases": [
+        "dropbox breach",
+        "dropbox hack"
+      ],
+      "prior": 0.0035
+    },
+    {
+      "canonical": "Bybit",
+      "aliases": [
+        "bybit hack",
+        "lazarus group",
+        "lazarus bybit"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Ronin Network",
+      "aliases": [
+        "ronin bridge",
+        "axie infinity",
+        "ronin",
+        "sky mavis"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "The DAO",
+      "aliases": [
+        "dao hack",
+        "ethereum dao hack"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Poly Network",
       "aliases": [],
-      "prior": 0.08
+      "prior": 0.0004
     },
     {
-      "canonical": "Cross-site request forgery",
+      "canonical": "Wormhole",
       "aliases": [
-        "CSRF",
-        "XSRF",
-        "sea surf"
+        "wormhole bridge"
       ],
-      "prior": 0.04
+      "prior": 0.0004
     },
     {
-      "canonical": "Man-in-the-middle",
+      "canonical": "Nomad Bridge",
       "aliases": [
-        "MITM",
-        "MitM attack",
-        "adversary-in-the-middle",
-        "AitM",
-        "on-path attack"
+        "nomad"
       ],
-      "prior": 0.04
+      "prior": 0.0004
     },
     {
-      "canonical": "Buffer overflow",
-      "aliases": [
-        "stack buffer overflow",
-        "stack smashing",
-        "buffer overrun"
-      ],
-      "prior": 0.04
-    },
-    {
-      "canonical": "Brute-force attack",
-      "aliases": [
-        "brute force"
-      ],
-      "prior": 0.02
-    },
-    {
-      "canonical": "Social engineering",
+      "canonical": "Coincheck",
       "aliases": [],
-      "prior": 0.015
+      "prior": 0.0004
     },
     {
-      "canonical": "Ransomware",
-      "aliases": [],
-      "prior": 0.015
-    },
-    {
-      "canonical": "Zero-day",
+      "canonical": "Bitfinex",
       "aliases": [
-        "0day",
-        "zero-day exploit"
+        "bitfinex hack",
+        "razzlekhan",
+        "heather morgan"
       ],
-      "prior": 0.01
+      "prior": 0.0004
     },
     {
-      "canonical": "Denial of service",
+      "canonical": "FTX",
       "aliases": [
-        "DoS",
-        "DoS attack"
+        "ftx hack"
       ],
-      "prior": 0.01
+      "prior": 0.0004
     },
     {
-      "canonical": "Server-side request forgery",
+      "canonical": "Parity wallet",
       "aliases": [
-        "SSRF"
+        "parity multisig",
+        "parity"
       ],
-      "prior": 0.008
+      "prior": 0.0004
     },
     {
-      "canonical": "Remote code execution",
+      "canonical": "Euler Finance",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "KuCoin",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "DMM Bitcoin",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "WazirX",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Coinbase",
       "aliases": [
-        "RCE"
+        "coinbase breach"
       ],
-      "prior": 0.006
+      "prior": 0.0004
     },
     {
-      "canonical": "Privilege escalation",
+      "canonical": "Binance",
       "aliases": [
-        "privesc"
+        "bnb bridge",
+        "bnb chain hack",
+        "binance bridge"
       ],
-      "prior": 0.005
+      "prior": 0.0004
     },
     {
-      "canonical": "Credential stuffing",
-      "aliases": [],
-      "prior": 0.005
-    },
-    {
-      "canonical": "Path traversal",
+      "canonical": "Harmony Horizon bridge",
       "aliases": [
-        "directory traversal",
-        "dot-dot-slash"
+        "harmony",
+        "horizon bridge",
+        "harmony bridge"
       ],
-      "prior": 0.005
+      "prior": 0.0004
     },
     {
-      "canonical": "Heap overflow",
+      "canonical": "Wintermute",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Beanstalk",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "QuadrigaCX",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "23andMe",
       "aliases": [
-        "heap buffer overflow"
+        "23andme breach"
       ],
-      "prior": 0.0009
+      "prior": 0.0004
     },
     {
-      "canonical": "Integer overflow",
+      "canonical": "Home Depot",
       "aliases": [],
-      "prior": 0.0009
+      "prior": 0.0004
     },
     {
-      "canonical": "Use-after-free",
+      "canonical": "TJX",
       "aliases": [
-        "UAF"
+        "tj maxx",
+        "tk maxx",
+        "tjx companies",
+        "albert gonzalez",
+        "marshalls"
       ],
-      "prior": 0.0009
+      "prior": 0.0004
     },
     {
-      "canonical": "Double free",
-      "aliases": [],
-      "prior": 0.0009
-    },
-    {
-      "canonical": "Format string attack",
+      "canonical": "Heartland Payment Systems",
       "aliases": [
-        "format string vulnerability"
+        "heartland"
       ],
-      "prior": 0.0009
+      "prior": 0.0004
     },
     {
-      "canonical": "Race condition",
+      "canonical": "JPMorgan Chase",
       "aliases": [
-        "TOCTOU",
-        "time-of-check to time-of-use"
+        "jp morgan",
+        "chase",
+        "chase bank"
       ],
-      "prior": 0.0009
+      "prior": 0.0004
     },
     {
-      "canonical": "Command injection",
+      "canonical": "Anthem",
       "aliases": [
-        "OS command injection",
-        "shell injection"
+        "anthem breach",
+        "anthem blue cross",
+        "anthem health"
       ],
-      "prior": 0.0009
+      "prior": 0.0004
     },
     {
-      "canonical": "Code injection",
-      "aliases": [],
-      "prior": 0.0009
-    },
-    {
-      "canonical": "LDAP injection",
-      "aliases": [],
-      "prior": 0.0009
-    },
-    {
-      "canonical": "XPath injection",
-      "aliases": [],
-      "prior": 0.0009
-    },
-    {
-      "canonical": "NoSQL injection",
-      "aliases": [],
-      "prior": 0.0009
-    },
-    {
-      "canonical": "XML external entity",
+      "canonical": "Premera Blue Cross",
       "aliases": [
-        "XXE"
+        "premera"
       ],
-      "prior": 0.0009
+      "prior": 0.0004
     },
     {
-      "canonical": "Billion laughs attack",
+      "canonical": "eBay",
       "aliases": [
-        "billion laughs",
-        "XML bomb"
+        "ebay hack"
       ],
-      "prior": 0.0009
+      "prior": 0.0004
     },
     {
-      "canonical": "Zip bomb",
+      "canonical": "MySpace",
       "aliases": [
-        "decompression bomb"
+        "myspace breach"
       ],
-      "prior": 0.0009
+      "prior": 0.0004
     },
     {
-      "canonical": "Local file inclusion",
+      "canonical": "Tumblr",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Adult FriendFinder",
       "aliases": [
-        "LFI"
+        "friendfinder networks",
+        "friend finder"
       ],
-      "prior": 0.0009
+      "prior": 0.0004
     },
     {
-      "canonical": "Remote file inclusion",
+      "canonical": "Canva",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Zynga",
       "aliases": [
-        "RFI"
+        "words with friends"
       ],
-      "prior": 0.0009
+      "prior": 0.0004
     },
     {
-      "canonical": "Insecure deserialization",
+      "canonical": "MyFitnessPal",
       "aliases": [
-        "deserialization attack"
+        "under armour"
       ],
-      "prior": 0.0009
+      "prior": 0.0004
     },
     {
-      "canonical": "Server-side template injection",
+      "canonical": "Dubsmash",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Quora",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Exactis",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Epsilon",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Experian",
       "aliases": [
-        "SSTI"
+        "court ventures"
       ],
-      "prior": 0.0009
+      "prior": 0.0004
     },
     {
-      "canonical": "Prototype pollution",
-      "aliases": [],
-      "prior": 0.0009
-    },
-    {
-      "canonical": "Clickjacking",
+      "canonical": "T-Mobile",
       "aliases": [
-        "UI redressing"
+        "t-mobile breach",
+        "t mobile hack"
       ],
-      "prior": 0.0009
+      "prior": 0.0004
     },
     {
-      "canonical": "Open redirect",
-      "aliases": [],
-      "prior": 0.0009
-    },
-    {
-      "canonical": "Session fixation",
-      "aliases": [],
-      "prior": 0.0009
-    },
-    {
-      "canonical": "Session hijacking",
+      "canonical": "AT&T",
       "aliases": [
-        "cookie hijacking",
-        "sidejacking"
+        "at and t",
+        "at&t breach"
       ],
-      "prior": 0.0009
+      "prior": 0.0004
     },
     {
-      "canonical": "Dictionary attack",
+      "canonical": "Verizon",
       "aliases": [],
-      "prior": 0.0009
+      "prior": 0.0004
     },
     {
-      "canonical": "Password spraying",
-      "aliases": [],
-      "prior": 0.0009
-    },
-    {
-      "canonical": "Rainbow table attack",
+      "canonical": "Snowflake",
       "aliases": [
-        "rainbow tables"
+        "snowflake breach",
+        "snowflake customers",
+        "scattered spider snowflake",
+        "unc5537"
       ],
-      "prior": 0.0009
+      "prior": 0.0004
     },
     {
-      "canonical": "Spear phishing",
-      "aliases": [],
-      "prior": 0.0009
-    },
-    {
-      "canonical": "Whaling",
-      "aliases": [],
-      "prior": 0.0009
-    },
-    {
-      "canonical": "Vishing",
+      "canonical": "Ticketmaster",
       "aliases": [
-        "voice phishing"
+        "live nation",
+        "ticketmaster breach"
       ],
-      "prior": 0.0009
+      "prior": 0.0004
     },
     {
-      "canonical": "Smishing",
+      "canonical": "Santander",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "National Public Data",
       "aliases": [
-        "SMS phishing"
+        "npd",
+        "jerico pictures",
+        "social security number leak"
       ],
-      "prior": 0.0009
+      "prior": 0.0004
     },
     {
-      "canonical": "Pretexting",
-      "aliases": [],
-      "prior": 0.0009
-    },
-    {
-      "canonical": "Baiting",
-      "aliases": [],
-      "prior": 0.0009
-    },
-    {
-      "canonical": "Tailgating",
+      "canonical": "Change Healthcare",
       "aliases": [
-        "piggybacking"
+        "unitedhealth",
+        "united healthcare",
+        "optum",
+        "unitedhealth group",
+        "alphv",
+        "blackcat"
       ],
-      "prior": 0.0009
+      "prior": 0.0004
     },
     {
-      "canonical": "Shoulder surfing",
-      "aliases": [],
-      "prior": 0.0009
-    },
-    {
-      "canonical": "Dumpster diving",
-      "aliases": [],
-      "prior": 0.0009
-    },
-    {
-      "canonical": "DNS spoofing",
+      "canonical": "MGM Resorts",
       "aliases": [
-        "DNS cache poisoning",
-        "DNS poisoning"
+        "mgm",
+        "mgm hack",
+        "mgm grand",
+        "mgm resorts hack",
+        "scattered spider"
       ],
-      "prior": 0.0009
+      "prior": 0.0004
     },
     {
-      "canonical": "ARP spoofing",
+      "canonical": "Caesars Entertainment",
       "aliases": [
-        "ARP poisoning",
-        "ARP cache poisoning"
+        "caesars",
+        "caesars palace"
       ],
-      "prior": 0.0009
+      "prior": 0.0004
     },
     {
-      "canonical": "IP spoofing",
-      "aliases": [],
-      "prior": 0.0009
-    },
-    {
-      "canonical": "Email spoofing",
-      "aliases": [],
-      "prior": 0.0009
-    },
-    {
-      "canonical": "SYN flood",
-      "aliases": [],
-      "prior": 0.0009
-    },
-    {
-      "canonical": "Ping of death",
-      "aliases": [],
-      "prior": 0.0009
-    },
-    {
-      "canonical": "Smurf attack",
-      "aliases": [],
-      "prior": 0.0009
-    },
-    {
-      "canonical": "Teardrop attack",
-      "aliases": [],
-      "prior": 0.0009
-    },
-    {
-      "canonical": "Slowloris",
-      "aliases": [],
-      "prior": 0.0009
-    },
-    {
-      "canonical": "ReDoS",
+      "canonical": "Marks & Spencer",
       "aliases": [
-        "regular expression denial of service"
+        "m&s",
+        "marks and spencer",
+        "m and s",
+        "dragonforce"
       ],
-      "prior": 0.0009
+      "prior": 0.0004
     },
     {
-      "canonical": "Amplification attack",
+      "canonical": "Co-op",
       "aliases": [
-        "DNS amplification",
-        "NTP amplification",
-        "reflection attack"
+        "co-operative group"
       ],
-      "prior": 0.0009
+      "prior": 0.0004
     },
     {
-      "canonical": "Replay attack",
-      "aliases": [],
-      "prior": 0.0009
+      "canonical": "Jaguar Land Rover",
+      "aliases": [
+        "jlr",
+        "jaguar",
+        "land rover"
+      ],
+      "prior": 0.0004
     },
     {
-      "canonical": "Downgrade attack",
+      "canonical": "Harrods",
       "aliases": [],
-      "prior": 0.0009
+      "prior": 0.0004
     },
     {
-      "canonical": "Side-channel attack",
-      "aliases": [],
-      "prior": 0.0009
+      "canonical": "British Airways",
+      "aliases": [
+        "ba",
+        "ba hack",
+        "magecart",
+        "ba breach"
+      ],
+      "prior": 0.0004
     },
     {
-      "canonical": "Timing attack",
+      "canonical": "EasyJet",
       "aliases": [],
-      "prior": 0.0009
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Cathay Pacific",
+      "aliases": [
+        "cathay"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Air India",
+      "aliases": [
+        "sita"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "TalkTalk",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Carphone Warehouse",
+      "aliases": [
+        "dixons carphone",
+        "currys"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "British Library",
+      "aliases": [
+        "rhysida"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "UK Electoral Commission",
+      "aliases": [
+        "electoral commission"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Capita",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Synnovis",
+      "aliases": [
+        "nhs blood test hack"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "KNP Logistics",
+      "aliases": [
+        "knights of old"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Transport for London",
+      "aliases": [
+        "tfl"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Optus",
+      "aliases": [
+        "optus breach"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Medibank",
+      "aliases": [
+        "medibank private"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Latitude Financial",
+      "aliases": [
+        "latitude"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Qantas",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Aadhaar",
+      "aliases": [
+        "uidai",
+        "aadhaar leak"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Shanghai police database",
+      "aliases": [
+        "shanghai police",
+        "shanghai national police"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Bangladesh Bank heist",
+      "aliases": [
+        "bangladesh bank",
+        "swift hack",
+        "swift",
+        "bangladesh bank robbery",
+        "lazarus heist"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Carbanak",
+      "aliases": [
+        "fin7",
+        "anunak"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Shamoon",
+      "aliases": [
+        "saudi aramco",
+        "aramco",
+        "disttrack"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Operation Aurora",
+      "aliases": [
+        "aurora",
+        "google aurora",
+        "google china hack",
+        "google"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Hafnium Exchange hack",
+      "aliases": [
+        "microsoft exchange",
+        "exchange server",
+        "hafnium",
+        "proxylogon",
+        "microsoft exchange hack",
+        "exchange hack",
+        "microsoft"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Microsoft Storm-0558",
+      "aliases": [
+        "storm-0558"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Midnight Blizzard Microsoft breach",
+      "aliases": [
+        "midnight blizzard",
+        "cozy bear",
+        "nobelium"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "SharePoint ToolShell",
+      "aliases": [
+        "toolshell",
+        "sharepoint",
+        "sharepoint hack"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Lapsus$",
+      "aliases": [
+        "lapsus group"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Nvidia",
+      "aliases": [
+        "nvidia hack",
+        "nvidia leak"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Samsung",
+      "aliases": [
+        "samsung hack"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Rockstar Games GTA 6 leak",
+      "aliases": [
+        "rockstar",
+        "rockstar games",
+        "gta 6",
+        "gta 6 leak",
+        "gta vi",
+        "gta leak",
+        "gta vi leak"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "CD Projekt Red",
+      "aliases": [
+        "cd projekt",
+        "cdpr",
+        "cyberpunk hack",
+        "witcher 3 source code"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Electronic Arts",
+      "aliases": [
+        "ea",
+        "ea hack"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Capcom",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Insomniac Games",
+      "aliases": [
+        "insomniac",
+        "wolverine leak"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Nintendo gigaleak",
+      "aliases": [
+        "gigaleak",
+        "nintendo",
+        "nintendo leak"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Game Freak Teraleak",
+      "aliases": [
+        "teraleak",
+        "game freak",
+        "pokemon leak",
+        "pokemon"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Valve Half-Life 2 leak",
+      "aliases": [
+        "half life 2",
+        "valve",
+        "half life 2 leak",
+        "half-life 2 source code",
+        "axel gembe"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Twitch",
+      "aliases": [
+        "twitch leak",
+        "twitch breach"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Roblox",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Steam",
+      "aliases": [
+        "steam hack",
+        "steam 2011"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Xbox Live and PSN Christmas attack",
+      "aliases": [
+        "lizard squad",
+        "xbox live",
+        "christmas ddos"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Discord",
+      "aliases": [
+        "discord breach",
+        "discord id leak",
+        "discord zendesk",
+        "5ca"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Reddit",
+      "aliases": [
+        "reddit breach",
+        "reddit hack"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "GitHub",
+      "aliases": [
+        "github ddos",
+        "github breach",
+        "great cannon"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Twilio",
+      "aliases": [
+        "0ktapus",
+        "twilio breach"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Cloudflare Cloudbleed",
+      "aliases": [
+        "cloudbleed",
+        "cloudflare"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "CircleCI",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Codecov",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Travis CI",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "XZ Utils backdoor",
+      "aliases": [
+        "xz",
+        "xz utils",
+        "xz backdoor",
+        "liblzma",
+        "jia tan",
+        "cve-2024-3094"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "event-stream",
+      "aliases": [
+        "event stream npm",
+        "copay"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Shai-Hulud",
+      "aliases": [
+        "shai hulud worm",
+        "npm worm",
+        "npm supply chain attack"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "npm chalk and debug compromise",
+      "aliases": [
+        "chalk",
+        "debug",
+        "chalk debug",
+        "chalk and debug",
+        "qix"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Nx s1ngularity attack",
+      "aliases": [
+        "s1ngularity",
+        "nx",
+        "singularity"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "tj-actions",
+      "aliases": [
+        "changed-files",
+        "tj-actions/changed-files"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Salesloft Drift",
+      "aliases": [
+        "salesloft",
+        "drift",
+        "salesforce",
+        "salesforce breach",
+        "shinyhunters"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "3CX",
+      "aliases": [
+        "three cx"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Kaseya",
+      "aliases": [
+        "kaseya vsa",
+        "revil",
+        "kaseya hack",
+        "sodinokibi"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Accellion",
+      "aliases": [
+        "accellion fta"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "GoAnywhere",
+      "aliases": [
+        "goanywhere mft",
+        "fortra"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "JBS",
+      "aliases": [
+        "jbs foods",
+        "jbs meat"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "CNA Financial",
+      "aliases": [
+        "cna"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Garmin",
+      "aliases": [
+        "wastedlocker",
+        "garmin hack"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Travelex",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Norsk Hydro",
+      "aliases": [
+        "lockergoga",
+        "hydro"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Atlanta ransomware attack",
+      "aliases": [
+        "city of atlanta",
+        "atlanta",
+        "samsam"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Baltimore ransomware attack",
+      "aliases": [
+        "baltimore",
+        "city of baltimore",
+        "robbinhood"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Costa Rica government",
+      "aliases": [
+        "costa rica",
+        "conti"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Irish HSE",
+      "aliases": [
+        "hse",
+        "ireland health service",
+        "health service executive",
+        "irish health service"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Vastaamo",
+      "aliases": [
+        "vastaamo hack",
+        "julius kivimaki"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "CDK Global",
+      "aliases": [
+        "cdk"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "PowerSchool",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Blackbaud",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Viasat",
+      "aliases": [
+        "ka-sat",
+        "acidrain",
+        "viasat hack"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Ukraine power grid",
+      "aliases": [
+        "ukraine grid",
+        "blackenergy",
+        "ukraine power grid hack",
+        "sandworm",
+        "ukraine blackout",
+        "ukrainian power grid"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Industroyer",
+      "aliases": [
+        "crashoverride"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Triton",
+      "aliases": [
+        "trisis",
+        "triton malware"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Oldsmar water plant",
+      "aliases": [
+        "oldsmar",
+        "florida water plant",
+        "oldsmar water"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Maroochy Shire",
+      "aliases": [
+        "maroochy",
+        "maroochydore",
+        "sewage hack"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "2007 Estonia cyberattacks",
+      "aliases": [
+        "estonia",
+        "estonia 2007",
+        "estonia ddos",
+        "bronze soldier"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Olympic Destroyer",
+      "aliases": [
+        "pyeongchang",
+        "winter olympics hack",
+        "olympics"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "CCleaner",
+      "aliases": [
+        "ccleaner hack"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "ShadowHammer",
+      "aliases": [
+        "asus",
+        "operation shadowhammer",
+        "asus live update"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Shadow Brokers",
+      "aliases": [
+        "equation group",
+        "nsa tools leak"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "EternalBlue",
+      "aliases": [
+        "ms17-010"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Vault 7",
+      "aliases": [
+        "cia leak",
+        "cia",
+        "joshua schulte",
+        "cia vault 7"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "WikiLeaks cables",
+      "aliases": [
+        "wikileaks",
+        "cablegate",
+        "chelsea manning",
+        "bradley manning",
+        "collateral murder",
+        "manning"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Hacking Team",
+      "aliases": [
+        "phineas fisher"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Gamma Group",
+      "aliases": [
+        "finfisher",
+        "finspy"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "HBGary",
+      "aliases": [
+        "hbgary federal",
+        "anonymous hbgary"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Stratfor",
+      "aliases": [
+        "jeremy hammond",
+        "stratfor hack"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "LulzSec",
+      "aliases": [
+        "lulz security",
+        "50 days of lulz",
+        "lulzsec sony"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Operation Payback",
+      "aliases": [
+        "anonymous",
+        "paypal ddos",
+        "op payback"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Project Chanology",
+      "aliases": [
+        "scientology",
+        "anonymous scientology"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Pegasus",
+      "aliases": [
+        "nso",
+        "pegasus project",
+        "nso group",
+        "pegasus spyware",
+        "whatsapp hack",
+        "whatsapp"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Jeff Bezos phone hack",
+      "aliases": [
+        "jeff bezos",
+        "bezos",
+        "bezos phone"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "News of the World phone hacking",
+      "aliases": [
+        "news of the world",
+        "phone hacking scandal",
+        "news international"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Crackas With Attitude",
+      "aliases": [
+        "cia director email hack",
+        "john brennan",
+        "john brennan email",
+        "cwa"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Sarah Palin email hack",
+      "aliases": [
+        "sarah palin",
+        "palin email"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Epik",
+      "aliases": [
+        "epik hack"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Parler",
+      "aliases": [
+        "parler leak"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Gab",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Clearview AI",
+      "aliases": [
+        "clearview"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Verkada",
+      "aliases": [
+        "verkada hack"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Ring",
+      "aliases": [
+        "ring camera hack",
+        "ring camera"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "SIM card hack at Gemalto",
+      "aliases": [
+        "gemalto"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Belgacom",
+      "aliases": [
+        "operation socialist",
+        "belgacom hack",
+        "regin"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "DigiNotar",
+      "aliases": [
+        "diginotar hack"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "RSA SecurID",
+      "aliases": [
+        "rsa",
+        "securid",
+        "rsa hack",
+        "rsa security"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Comodo",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Mirai",
+      "aliases": [
+        "mirai botnet",
+        "dyn",
+        "dyn attack",
+        "dyn ddos",
+        "dyn dns",
+        "krebs ddos"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Spamhaus",
+      "aliases": [
+        "spamhaus ddos"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "ILOVEYOU",
+      "aliases": [
+        "love bug",
+        "loveletter",
+        "i love you virus"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Melissa",
+      "aliases": [
+        "melissa virus"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Code Red",
+      "aliases": [
+        "code red worm"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Nimda",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "SQL Slammer",
+      "aliases": [
+        "slammer",
+        "sapphire worm"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Blaster",
+      "aliases": [
+        "msblast",
+        "lovesan",
+        "blaster worm"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Sasser",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Mydoom",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Conficker",
+      "aliases": [
+        "downadup",
+        "kido"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Zeus",
+      "aliases": [
+        "zbot",
+        "gameover zeus",
+        "zeus trojan"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "CryptoLocker",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Emotet",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Flame",
+      "aliases": [
+        "flamer",
+        "skywiper"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Duqu",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Creeper",
+      "aliases": [
+        "creeper virus"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "CIH",
+      "aliases": [
+        "chernobyl virus",
+        "chernobyl"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Bad Rabbit",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "LockBit",
+      "aliases": [
+        "royal mail",
+        "royal mail hack"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Titan Rain",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Moonlight Maze",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "GhostNet",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Night Dragon",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Solar Sunrise",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Buckshot Yankee",
+      "aliases": [
+        "agent.btz",
+        "operation buckshot yankee"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Salt Typhoon",
+      "aliases": [
+        "salt typhoon hack",
+        "us telecom hack"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Volt Typhoon",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "US Treasury",
+      "aliases": [
+        "beyondtrust",
+        "treasury",
+        "us treasury hack",
+        "silk typhoon"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Cuckoo's Egg",
+      "aliases": [
+        "markus hess",
+        "lawrence berkeley hack",
+        "cliff stoll",
+        "clifford stoll",
+        "hannover hacker"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "The 414s",
+      "aliases": [
+        "414 gang"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "WANK worm",
+      "aliases": [
+        "wank",
+        "worms against nuclear killers"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Citibank Levin hack",
+      "aliases": [
+        "vladimir levin",
+        "citibank",
+        "citigroup",
+        "citi"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Kevin Mitnick hacks",
+      "aliases": [
+        "kevin mitnick",
+        "mitnick",
+        "shimomura",
+        "dec hack",
+        "digital equipment corporation"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Gary McKinnon",
+      "aliases": [
+        "gary mckinnon hack",
+        "nasa",
+        "ufo hacker",
+        "pentagon",
+        "pentagon hack",
+        "nasa hack"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Jonathan James NASA hack",
+      "aliases": [
+        "jonathan james",
+        "c0mrade"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "MafiaBoy attacks",
+      "aliases": [
+        "mafiaboy"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Captain Crunch",
+      "aliases": [
+        "john draper",
+        "blue box",
+        "phone phreaking"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Max Headroom signal hijacking",
+      "aliases": [
+        "max headroom",
+        "max headroom incident",
+        "max headroom hack"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Captain Midnight HBO hack",
+      "aliases": [
+        "captain midnight",
+        "hbo captain midnight"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "HBO",
+      "aliases": [
+        "hbo hack",
+        "game of thrones leak",
+        "game of thrones hack"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Marconi wireless hack",
+      "aliases": [
+        "nevil maskelyne",
+        "maskelyne",
+        "marconi"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Jeep Cherokee hack",
+      "aliases": [
+        "jeep",
+        "jeep hack",
+        "charlie miller",
+        "chris valasek",
+        "chrysler",
+        "car hack"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "VTech",
+      "aliases": [
+        "vtech hack"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "CloudPets",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "RockYou",
+      "aliases": [
+        "rockyou.txt",
+        "rockyou2021"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Gawker",
+      "aliases": [
+        "gawker media"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Zappos",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "LivingSocial",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Evernote",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Kickstarter",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Patreon",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Slack",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Bitly",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Disqus",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Last.fm",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Imgur",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "500px",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "MyHeritage",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Ancestry",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Neopets",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Wattpad",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Gravatar",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Trello",
+      "aliases": [
+        "trello leak"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Chegg",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Duolingo",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Internet Archive",
+      "aliases": [
+        "wayback machine",
+        "archive.org"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Plex",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Tea app",
+      "aliases": [
+        "tea",
+        "tea dating app",
+        "tea app leak"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Mother of All Breaches",
+      "aliases": [
+        "moab",
+        "26 billion records"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Collection #1",
+      "aliases": [
+        "collection number 1"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "First American Financial",
+      "aliases": [
+        "first american"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Starbucks ransomware via Blue Yonder",
+      "aliases": [
+        "blue yonder"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Orbitz",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Wyze",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Mailchimp",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "GoDaddy",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Neiman Marcus",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Michaels",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Staples",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Wendy's",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Chipotle",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Arby's",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Hilton",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Hyatt",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Sabre",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Saks Fifth Avenue",
+      "aliases": [
+        "saks",
+        "lord & taylor",
+        "lord and taylor"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Ticketfly",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Panera Bread",
+      "aliases": [
+        "panera"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "DoorDash",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Deliveroo",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Instacart",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Robinhood",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Desjardins",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "LifeLabs",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Community Health Systems",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Quest Diagnostics",
+      "aliases": [
+        "amca",
+        "labcorp"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Excellus",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "SingHealth",
+      "aliases": [
+        "singapore health"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Advocate Aurora",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Kaiser Permanente",
+      "aliases": [
+        "kaiser"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Ascension",
+      "aliases": [
+        "ascension health"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Philippines Commission on Elections",
+      "aliases": [
+        "comelec",
+        "comeleak"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Turkish citizenship database",
+      "aliases": [
+        "turkey citizenship leak",
+        "mernis"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Bulgarian National Revenue Agency",
+      "aliases": [
+        "bulgaria",
+        "bulgarian revenue agency"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Ecuador Novaestrat leak",
+      "aliases": [
+        "novaestrat",
+        "ecuador"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Bundestag",
+      "aliases": [
+        "german parliament",
+        "bundestag hack"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Macron emails",
+      "aliases": [
+        "macron",
+        "macron leaks",
+        "emmanuel macron"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Deep Root Analytics",
+      "aliases": [
+        "deep root",
+        "voter database leak",
+        "us voter data"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "IRS",
+      "aliases": [
+        "internal revenue service",
+        "irs breach"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "US Postal Service",
+      "aliases": [
+        "usps"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "SEC EDGAR",
+      "aliases": [
+        "sec",
+        "edgar"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "FBI InfraGard",
+      "aliases": [
+        "infragard",
+        "fbi",
+        "fbi hack"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Department of Veterans Affairs",
+      "aliases": [
+        "veterans affairs",
+        "va",
+        "us department of veterans affairs"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "South Carolina Department of Revenue",
+      "aliases": [
+        "south carolina"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "US federal courts CM/ECF",
+      "aliases": [
+        "pacer"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Oracle Cloud",
+      "aliases": [
+        "oracle",
+        "oracle e-business suite",
+        "oracle ebs"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Cisco",
+      "aliases": [
+        "cisco hack"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Citrix",
+      "aliases": [
+        "citrix bleed",
+        "citrix netscaler"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Ivanti",
+      "aliases": [
+        "ivanti connect secure"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Fortinet",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Barracuda ESG",
+      "aliases": [
+        "barracuda"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Pulse Secure",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "SonicWall",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "F5",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Juniper backdoor",
+      "aliases": [
+        "juniper",
+        "juniper networks",
+        "netscreen"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "FireEye",
+      "aliases": [
+        "mandiant"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "OneLogin",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Norton LifeLock",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Avast",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "PyPI Ultralytics compromise",
+      "aliases": [
+        "ultralytics"
+      ],
+      "prior": 0.0004
     },
     {
       "canonical": "Spectre",
-      "aliases": [],
-      "prior": 0.0009
+      "aliases": [
+        "spectre and meltdown"
+      ],
+      "prior": 0.0004
     },
     {
       "canonical": "Meltdown",
       "aliases": [],
-      "prior": 0.0009
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Shellshock",
+      "aliases": [
+        "bashdoor",
+        "bash bug"
+      ],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "POODLE",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "KRACK",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "BlueKeep",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Zerologon",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "PrintNightmare",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Follina",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Dirty COW",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "Stagefright",
+      "aliases": [],
+      "prior": 0.0004
     },
     {
       "canonical": "Rowhammer",
       "aliases": [],
-      "prior": 0.0009
+      "prior": 0.0004
     },
     {
-      "canonical": "Cold boot attack",
-      "aliases": [],
-      "prior": 0.0009
-    },
-    {
-      "canonical": "Evil maid attack",
-      "aliases": [],
-      "prior": 0.0009
-    },
-    {
-      "canonical": "Supply chain attack",
-      "aliases": [],
-      "prior": 0.0009
-    },
-    {
-      "canonical": "Dependency confusion",
-      "aliases": [],
-      "prior": 0.0009
-    },
-    {
-      "canonical": "Typosquatting",
-      "aliases": [],
-      "prior": 0.0009
-    },
-    {
-      "canonical": "Watering hole attack",
-      "aliases": [],
-      "prior": 0.0009
-    },
-    {
-      "canonical": "Drive-by download",
-      "aliases": [],
-      "prior": 0.0009
-    },
-    {
-      "canonical": "Cryptojacking",
-      "aliases": [],
-      "prior": 0.0009
-    },
-    {
-      "canonical": "Keylogging",
+      "canonical": "Apache Struts",
       "aliases": [
-        "keystroke logging"
+        "struts",
+        "struts2"
       ],
-      "prior": 0.0009
+      "prior": 0.0004
     },
     {
-      "canonical": "Formjacking",
+      "canonical": "React2Shell",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "DeepSeek",
+      "aliases": [],
+      "prior": 0.0004
+    },
+    {
+      "canonical": "OpenAI",
       "aliases": [
-        "Magecart"
+        "openai mixpanel",
+        "mixpanel"
       ],
-      "prior": 0.0009
+      "prior": 0.0004
     },
     {
-      "canonical": "Host header injection",
+      "canonical": "Hugging Face",
       "aliases": [],
-      "prior": 0.0009
+      "prior": 0.0004
     },
     {
-      "canonical": "HTTP request smuggling",
+      "canonical": "Kido Schools",
       "aliases": [
-        "request smuggling"
+        "kido nurseries"
       ],
-      "prior": 0.0009
+      "prior": 0.0004
     },
     {
-      "canonical": "HTTP response splitting",
+      "canonical": "Asahi",
       "aliases": [
-        "CRLF injection"
+        "asahi group",
+        "asahi beer"
       ],
-      "prior": 0.0009
+      "prior": 0.0004
     },
     {
-      "canonical": "Web cache poisoning",
+      "canonical": "Collins Aerospace",
       "aliases": [
-        "cache poisoning"
+        "heathrow",
+        "muse",
+        "european airports hack"
       ],
-      "prior": 0.0009
+      "prior": 0.0004
     },
     {
-      "canonical": "Web cache deception",
-      "aliases": [],
-      "prior": 0.0009
-    },
-    {
-      "canonical": "Mass assignment",
-      "aliases": [],
-      "prior": 0.0009
-    },
-    {
-      "canonical": "Insecure direct object reference",
+      "canonical": "SK Telecom",
       "aliases": [
-        "IDOR"
+        "skt"
       ],
-      "prior": 0.0009
+      "prior": 0.0004
     },
     {
-      "canonical": "Broken access control",
+      "canonical": "Coupang",
       "aliases": [],
-      "prior": 0.0009
+      "prior": 0.0004
     },
     {
-      "canonical": "Log injection",
+      "canonical": "Pandora Papers",
       "aliases": [],
-      "prior": 0.0009
+      "prior": 0.0004
     },
     {
-      "canonical": "Reverse tabnabbing",
+      "canonical": "Paradise Papers",
       "aliases": [
-        "tabnabbing"
+        "appleby"
       ],
-      "prior": 0.0009
+      "prior": 0.0004
     },
     {
-      "canonical": "HTML injection",
-      "aliases": [],
-      "prior": 0.0009
-    },
-    {
-      "canonical": "CSS injection",
-      "aliases": [],
-      "prior": 0.0009
-    },
-    {
-      "canonical": "Email header injection",
-      "aliases": [],
-      "prior": 0.0009
-    },
-    {
-      "canonical": "SIM swapping",
+      "canonical": "Conti leaks",
       "aliases": [
-        "SIM swap"
+        "conti leak"
       ],
-      "prior": 0.0009
+      "prior": 0.0004
     },
     {
-      "canonical": "Juice jacking",
-      "aliases": [],
-      "prior": 0.0009
-    },
-    {
-      "canonical": "Evil twin attack",
+      "canonical": "Football Leaks",
       "aliases": [
-        "evil twin"
+        "rui pinto",
+        "doyen"
       ],
-      "prior": 0.0009
+      "prior": 0.0004
     },
     {
-      "canonical": "Bluesnarfing",
-      "aliases": [],
-      "prior": 0.0009
-    },
-    {
-      "canonical": "Bluejacking",
-      "aliases": [],
-      "prior": 0.0009
-    },
-    {
-      "canonical": "Birthday attack",
-      "aliases": [],
-      "prior": 0.0009
-    },
-    {
-      "canonical": "Padding oracle attack",
+      "canonical": "Climategate",
       "aliases": [
-        "padding oracle"
+        "climatic research unit",
+        "university of east anglia"
       ],
-      "prior": 0.0009
+      "prior": 0.0004
     },
     {
-      "canonical": "Length extension attack",
-      "aliases": [],
-      "prior": 0.0009
-    },
-    {
-      "canonical": "Pass-the-hash",
-      "aliases": [],
-      "prior": 0.0009
-    },
-    {
-      "canonical": "Pass-the-ticket",
-      "aliases": [],
-      "prior": 0.0009
-    },
-    {
-      "canonical": "Golden ticket attack",
+      "canonical": "Sands Casino",
       "aliases": [
-        "golden ticket"
+        "las vegas sands",
+        "sands"
       ],
-      "prior": 0.0009
+      "prior": 0.0004
     },
     {
-      "canonical": "Kerberoasting",
-      "aliases": [],
-      "prior": 0.0009
-    },
-    {
-      "canonical": "BGP hijacking",
-      "aliases": [],
-      "prior": 0.0009
-    },
-    {
-      "canonical": "Domain hijacking",
-      "aliases": [],
-      "prior": 0.0009
-    },
-    {
-      "canonical": "Subdomain takeover",
-      "aliases": [],
-      "prior": 0.0009
-    },
-    {
-      "canonical": "DNS rebinding",
-      "aliases": [],
-      "prior": 0.0009
-    },
-    {
-      "canonical": "MFA fatigue",
+      "canonical": "Casino fish tank hack",
       "aliases": [
-        "MFA bombing",
-        "push bombing"
+        "fish tank",
+        "fish tank thermometer",
+        "casino fish tank",
+        "aquarium hack"
       ],
-      "prior": 0.0009
-    },
-    {
-      "canonical": "Prompt injection",
-      "aliases": [],
-      "prior": 0.0009
-    },
-    {
-      "canonical": "Backdoor",
-      "aliases": [],
-      "prior": 0.0009
+      "prior": 0.0004
     }
   ],
-  "pearl": "Billion laughs attack",
+  "pearl": "Crackas With Attitude",
   "sources": [
-    "OWASP Top 10",
-    "MITRE CWE",
-    "Wikipedia: Computer security"
+    "Wikipedia: List of data breaches",
+    "Wikipedia: List of security hacking incidents",
+    "Have I Been Pwned"
   ],
-  "funFact": "The billion laughs attack expands under a kilobyte of nested XML entities into about 3 GB of text."
+  "funFact": "The Stuxnet worm targeted Siemens controllers running uranium centrifuges at Natanz in Iran."
 }

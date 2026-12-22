@@ -1,0 +1,1582 @@
+{
+  "id": "swe-0033",
+  "text": "Name a monospaced font",
+  "category": "design",
+  "difficulty": "easy",
+  "answerKind": "font",
+  "validationRules": "A typeface in which every character has the same width, including coding, terminal, typewriter and bitmap fonts. A family name counts if the family has a monospaced version. Purely proportional fonts (Arial, Times) do not count.",
+  "forbidden": [
+    "font",
+    "monospace",
+    "monospaced",
+    "mono",
+    "arial",
+    "helvetica",
+    "times new roman",
+    "comic sans"
+  ],
+  "seedAnswers": [
+    {
+      "canonical": "Courier New",
+      "aliases": [
+        "courier new font",
+        "Courier New nerd font"
+      ],
+      "prior": 0.1498
+    },
+    {
+      "canonical": "Courier",
+      "aliases": [
+        "courier font",
+        "courier 10 pitch",
+        "courier std",
+        "courier code",
+        "Courier nerd font"
+      ],
+      "prior": 0.1498
+    },
+    {
+      "canonical": "Consolas",
+      "aliases": [
+        "consolas font",
+        "consola",
+        "Consolas nerd font"
+      ],
+      "prior": 0.1321
+    },
+    {
+      "canonical": "JetBrains Mono",
+      "aliases": [
+        "jetbrains",
+        "jetbrains font",
+        "JetBrains Mono nerd font"
+      ],
+      "prior": 0.0881
+    },
+    {
+      "canonical": "Fira Code",
+      "aliases": [
+        "fira",
+        "Fira Code nerd font"
+      ],
+      "prior": 0.0705
+    },
+    {
+      "canonical": "Monaco",
+      "aliases": [
+        "Monaco nerd font"
+      ],
+      "prior": 0.044
+    },
+    {
+      "canonical": "Menlo",
+      "aliases": [
+        "Menlo nerd font"
+      ],
+      "prior": 0.0308
+    },
+    {
+      "canonical": "Roboto Mono",
+      "aliases": [
+        "roboto",
+        "Roboto Mono nerd font"
+      ],
+      "prior": 0.022
+    },
+    {
+      "canonical": "Source Code Pro",
+      "aliases": [
+        "source code",
+        "source code variable",
+        "adobe source code pro",
+        "Source Code Pro nerd font"
+      ],
+      "prior": 0.0264
+    },
+    {
+      "canonical": "Cascadia Code",
+      "aliases": [
+        "cascadia",
+        "cascadia mono",
+        "Cascadia Code nerd font"
+      ],
+      "prior": 0.0176
+    },
+    {
+      "canonical": "Comic Mono",
+      "aliases": [
+        "comic sans mono",
+        "Comic Mono nerd font"
+      ],
+      "prior": 0.0071
+    },
+    {
+      "canonical": "IBM Plex Mono",
+      "aliases": [
+        "plex mono",
+        "ibm plex",
+        "plex",
+        "ibm mono",
+        "IBM Plex Mono nerd font"
+      ],
+      "prior": 0.0088
+    },
+    {
+      "canonical": "Ubuntu Mono",
+      "aliases": [
+        "ubuntu",
+        "ubuntu sans mono",
+        "Ubuntu Mono nerd font"
+      ],
+      "prior": 0.0071
+    },
+    {
+      "canonical": "Inconsolata",
+      "aliases": [
+        "Inconsolata nerd font"
+      ],
+      "prior": 0.0071
+    },
+    {
+      "canonical": "SF Mono",
+      "aliases": [
+        "san francisco mono",
+        "sf",
+        "san francisco",
+        "apple sf mono",
+        "SF Mono nerd font"
+      ],
+      "prior": 0.0071
+    },
+    {
+      "canonical": "Hack",
+      "aliases": [
+        "hack font",
+        "Hack nerd font"
+      ],
+      "prior": 0.0071
+    },
+    {
+      "canonical": "Lucida Console",
+      "aliases": [
+        "lucida",
+        "Lucida Console nerd font"
+      ],
+      "prior": 0.0053
+    },
+    {
+      "canonical": "DejaVu Sans Mono",
+      "aliases": [
+        "dejavu",
+        "dejavu mono",
+        "dejavu sans",
+        "DejaVu Sans Mono nerd font"
+      ],
+      "prior": 0.0044
+    },
+    {
+      "canonical": "Space Mono",
+      "aliases": [
+        "Space Mono nerd font"
+      ],
+      "prior": 0.0035
+    },
+    {
+      "canonical": "Comic Shanns",
+      "aliases": [
+        "comic shanns mono",
+        "Comic Shanns nerd font"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Comic Code",
+      "aliases": [
+        "Comic Code nerd font"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Fira Mono",
+      "aliases": [
+        "Fira Mono nerd font"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Lucida Sans Typewriter",
+      "aliases": [
+        "lucida typewriter",
+        "Lucida Sans Typewriter nerd font"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Bitstream Vera Sans Mono",
+      "aliases": [
+        "vera sans mono",
+        "bitstream vera",
+        "vera mono",
+        "bitstream vera mono",
+        "Bitstream Vera Sans Mono nerd font"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Andale Mono",
+      "aliases": [
+        "andalé mono",
+        "andale",
+        "monotype com",
+        "Andale Mono nerd font"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Geist Mono",
+      "aliases": [
+        "geist",
+        "Geist Mono nerd font"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Droid Sans Mono",
+      "aliases": [
+        "droid mono",
+        "droid sans",
+        "Droid Sans Mono nerd font"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Noto Sans Mono",
+      "aliases": [
+        "noto mono",
+        "noto",
+        "Noto Sans Mono nerd font"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Liberation Mono",
+      "aliases": [
+        "liberation",
+        "Liberation Mono nerd font"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "FreeMono",
+      "aliases": [
+        "FreeMono nerd font"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Nimbus Mono",
+      "aliases": [
+        "nimbus mono l",
+        "nimbus mono ps",
+        "Nimbus Mono nerd font"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Computer Modern Typewriter",
+      "aliases": [
+        "computer modern teletype",
+        "cmtt",
+        "computer modern mono",
+        "computer modern",
+        "cmu typewriter text",
+        "Computer Modern Typewriter nerd font"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Latin Modern Mono",
+      "aliases": [
+        "Latin Modern Mono nerd font"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Iosevka",
+      "aliases": [
+        "iosevka term",
+        "Iosevka nerd font"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Sarasa Gothic",
+      "aliases": [
+        "sarasa mono",
+        "sarasa",
+        "sarasa term",
+        "Sarasa Gothic nerd font"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Victor Mono",
+      "aliases": [
+        "victor",
+        "Victor Mono nerd font"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Anonymous Pro",
+      "aliases": [
+        "anonymous",
+        "Anonymous Pro nerd font"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Input Mono",
+      "aliases": [
+        "input",
+        "input font",
+        "Input Mono nerd font"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Operator Mono",
+      "aliases": [
+        "operator",
+        "Operator Mono nerd font"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Dank Mono",
+      "aliases": [
+        "dank",
+        "Dank Mono nerd font"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "MonoLisa",
+      "aliases": [
+        "MonoLisa nerd font"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Berkeley Mono",
+      "aliases": [
+        "berkeley",
+        "Berkeley Mono nerd font"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "PragmataPro",
+      "aliases": [
+        "pragmata",
+        "PragmataPro nerd font"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Nerd Font",
+      "aliases": [
+        "nerd fonts",
+        "symbols nerd font mono",
+        "Nerd Font nerd font"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Monaspace",
+      "aliases": [
+        "monaspace neon",
+        "github monaspace",
+        "monaspace argon",
+        "monaspace krypton",
+        "monaspace radon",
+        "monaspace xenon",
+        "Monaspace nerd font"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Fantasque Sans Mono",
+      "aliases": [
+        "fantasque",
+        "fantasque sans",
+        "cosmic sans neue mono",
+        "Fantasque Sans Mono nerd font"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Recursive Mono",
+      "aliases": [
+        "recursive",
+        "recursive mono casual",
+        "rec mono",
+        "Recursive Mono nerd font"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Commit Mono",
+      "aliases": [
+        "Commit Mono nerd font"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Maple Mono",
+      "aliases": [
+        "maple",
+        "Maple Mono nerd font"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Intel One Mono",
+      "aliases": [
+        "intel one",
+        "intel mono",
+        "Intel One Mono nerd font"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Overpass Mono",
+      "aliases": [
+        "overpass",
+        "Overpass Mono nerd font"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Oxygen Mono",
+      "aliases": [
+        "oxygen",
+        "Oxygen Mono nerd font"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Azeret Mono",
+      "aliases": [
+        "azeret",
+        "Azeret Mono nerd font"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Martian Mono",
+      "aliases": [
+        "martian",
+        "Martian Mono nerd font"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Sometype Mono",
+      "aliases": [
+        "sometype",
+        "Sometype Mono nerd font"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Spline Sans Mono",
+      "aliases": [
+        "spline",
+        "Spline Sans Mono nerd font"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Share Tech Mono",
+      "aliases": [
+        "share tech",
+        "Share Tech Mono nerd font"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Major Mono Display",
+      "aliases": [
+        "major mono",
+        "Major Mono Display nerd font"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Xanh Mono",
+      "aliases": [
+        "xanh",
+        "Xanh Mono nerd font"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Cutive Mono",
+      "aliases": [
+        "cutive",
+        "Cutive Mono nerd font"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "B612 Mono",
+      "aliases": [
+        "b612",
+        "B612 Mono nerd font"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Chivo Mono",
+      "aliases": [
+        "chivo",
+        "Chivo Mono nerd font"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Nanum Gothic Coding",
+      "aliases": [
+        "nanum",
+        "nanum coding",
+        "Nanum Gothic Coding nerd font"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "D2Coding",
+      "aliases": [
+        "D2Coding nerd font"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Fragment Mono",
+      "aliases": [
+        "fragment",
+        "Fragment Mono nerd font"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "JuliaMono",
+      "aliases": [
+        "JuliaMono nerd font"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Sixtyfour",
+      "aliases": [
+        "Sixtyfour nerd font"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "M PLUS 1 Code",
+      "aliases": [
+        "m plus",
+        "m plus 1 mono",
+        "m plus mono",
+        "M PLUS 1 Code nerd font"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Atkinson Hyperlegible Mono",
+      "aliases": [
+        "atkinson",
+        "atkinson hyperlegible",
+        "atkinson mono",
+        "Atkinson Hyperlegible Mono nerd font"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Google Sans Code",
+      "aliases": [
+        "google sans mono",
+        "google sans",
+        "Google Sans Code nerd font"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Press Start 2P",
+      "aliases": [
+        "press start",
+        "Press Start 2P nerd font"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "OCR-A",
+      "aliases": [
+        "ocr a extended",
+        "ocr",
+        "ocr a std",
+        "OCR-A nerd font"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "OCR-B",
+      "aliases": [
+        "ocr b std",
+        "OCR-B nerd font"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Prestige Elite",
+      "aliases": [
+        "prestige",
+        "Prestige Elite nerd font"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Pica",
+      "aliases": [
+        "Pica nerd font"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Elite",
+      "aliases": [
+        "Elite nerd font"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Everson Mono",
+      "aliases": [
+        "everson",
+        "Everson Mono nerd font"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Terminus",
+      "aliases": [
+        "terminus font",
+        "Terminus nerd font"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Terminal",
+      "aliases": [
+        "terminal font",
+        "Terminal nerd font"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Fixedsys",
+      "aliases": [
+        "fixedsys excelsior",
+        "Fixedsys nerd font"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Proggy",
+      "aliases": [
+        "proggy clean",
+        "proggy fonts",
+        "proggy tiny",
+        "Proggy nerd font"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Gohufont",
+      "aliases": [
+        "gohu",
+        "Gohufont nerd font"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "GNU Unifont",
+      "aliases": [
+        "unifont",
+        "GNU Unifont nerd font"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Fixed",
+      "aliases": [
+        "misc fixed",
+        "x11 fixed",
+        "6x13",
+        "Fixed nerd font"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "IBM VGA",
+      "aliases": [
+        "perfect dos vga",
+        "perfect dos vga 437",
+        "dos font",
+        "vga font",
+        "px437 ibm vga",
+        "ibm vga 8x16",
+        "IBM VGA nerd font"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Topaz",
+      "aliases": [
+        "amiga topaz",
+        "Topaz nerd font"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Envy Code R",
+      "aliases": [
+        "envy code",
+        "envy",
+        "Envy Code R nerd font"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Helvetica Monospaced",
+      "aliases": [
+        "helvetica mono",
+        "helvetica monospace",
+        "Helvetica Monospaced nerd font"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Swiss 721 Mono",
+      "aliases": [
+        "monospace 821",
+        "swiss mono",
+        "Swiss 721 Mono nerd font"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "TheSansMono",
+      "aliases": [
+        "the sans mono",
+        "thesis mono",
+        "luc as mono",
+        "TheSansMono nerd font"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "TheMixMono",
+      "aliases": [
+        "the mix mono",
+        "TheMixMono nerd font"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "GT America Mono",
+      "aliases": [
+        "gt america",
+        "GT America Mono nerd font"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Akkurat Mono",
+      "aliases": [
+        "akkurat",
+        "Akkurat Mono nerd font"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Suisse Int'l Mono",
+      "aliases": [
+        "suisse mono",
+        "Suisse Int'l Mono nerd font"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Söhne Mono",
+      "aliases": [
+        "sohne mono",
+        "söhne",
+        "sohne",
+        "Söhne Mono nerd font"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "ABC Diatype Mono",
+      "aliases": [
+        "diatype mono",
+        "diatype",
+        "ABC Diatype Mono nerd font"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "GT Pressura Mono",
+      "aliases": [
+        "gt pressura",
+        "pressura mono",
+        "GT Pressura Mono nerd font"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Apercu Mono",
+      "aliases": [
+        "apercu",
+        "Apercu Mono nerd font"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "FF Meta Mono",
+      "aliases": [
+        "meta mono",
+        "FF Meta Mono nerd font"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Nitti",
+      "aliases": [
+        "nitti mono",
+        "Nitti nerd font"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "iA Writer Mono",
+      "aliases": [
+        "ia writer",
+        "iA Writer Mono nerd font"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Decima Mono",
+      "aliases": [
+        "decima",
+        "Decima Mono nerd font"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Cartograph",
+      "aliases": [
+        "cartograph mono",
+        "cartograph cf",
+        "cartograph mono cf",
+        "Cartograph nerd font"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Triplicate",
+      "aliases": [
+        "triplicate code",
+        "Triplicate nerd font"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Vulf Mono",
+      "aliases": [
+        "vulf",
+        "Vulf Mono nerd font"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Pitch",
+      "aliases": [
+        "Pitch nerd font"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Eurostile Monospaced",
+      "aliases": [
+        "eurostile mono",
+        "Eurostile Monospaced nerd font"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "SimSun",
+      "aliases": [
+        "nsimsun",
+        "new simsun",
+        "SimSun nerd font"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "MS Gothic",
+      "aliases": [
+        "MS Gothic nerd font"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "MS Mincho",
+      "aliases": [
+        "MS Mincho nerd font"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "MingLiU",
+      "aliases": [
+        "MingLiU nerd font"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Osaka Mono",
+      "aliases": [
+        "osaka",
+        "Osaka Mono nerd font"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Courier Prime",
+      "aliases": [
+        "courier prime code",
+        "Courier Prime nerd font"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Aptos Mono",
+      "aliases": [
+        "aptos",
+        "Aptos Mono nerd font"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Monocraft",
+      "aliases": [
+        "minecraft",
+        "minecraft font",
+        "Monocraft nerd font"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Departure Mono",
+      "aliases": [
+        "departure",
+        "Departure Mono nerd font"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "0xProto",
+      "aliases": [
+        "oxproto",
+        "0xProto nerd font"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "HackGen",
+      "aliases": [
+        "HackGen nerd font"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Ricty",
+      "aliases": [
+        "ricty diminished",
+        "Ricty nerd font"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Meslo",
+      "aliases": [
+        "meslo lg",
+        "Meslo nerd font"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "CamingoCode",
+      "aliases": [
+        "CamingoCode nerd font"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Go Mono",
+      "aliases": [
+        "go font",
+        "Go Mono nerd font"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "VT323",
+      "aliases": [
+        "VT323 nerd font"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Glass TTY VT220",
+      "aliases": [
+        "vt220",
+        "Glass TTY VT220 nerd font"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Caskaydia Cove",
+      "aliases": [
+        "caskaydia mono",
+        "Caskaydia Cove nerd font"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "BIZ UDGothic",
+      "aliases": [
+        "BIZ UDGothic nerd font"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Monofur",
+      "aliases": [
+        "Monofur nerd font"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Red Hat Mono",
+      "aliases": [
+        "Red Hat Mono nerd font"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "PT Mono",
+      "aliases": [
+        "PT Mono nerd font"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "DM Mono",
+      "aliases": [
+        "DM Mono nerd font"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Sono",
+      "aliases": [
+        "Sono nerd font"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Nova Mono",
+      "aliases": [
+        "Nova Mono nerd font"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Syne Mono",
+      "aliases": [
+        "Syne Mono nerd font"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Cousine",
+      "aliases": [
+        "Cousine nerd font"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Lekton",
+      "aliases": [
+        "Lekton nerd font"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Libertinus Mono",
+      "aliases": [
+        "Libertinus Mono nerd font"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Lilex",
+      "aliases": [
+        "Lilex nerd font"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Kode Mono",
+      "aliases": [
+        "Kode Mono nerd font"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Reddit Mono",
+      "aliases": [
+        "Reddit Mono nerd font"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "SUSE Mono",
+      "aliases": [
+        "SUSE Mono nerd font"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Letter Gothic",
+      "aliases": [
+        "Letter Gothic nerd font"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Orator",
+      "aliases": [
+        "Orator nerd font"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "ProFont",
+      "aliases": [
+        "ProFont nerd font"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Dina",
+      "aliases": [
+        "Dina nerd font"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Tamsyn",
+      "aliases": [
+        "Tamsyn nerd font"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Tamzen",
+      "aliases": [
+        "Tamzen nerd font"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Cozette",
+      "aliases": [
+        "Cozette nerd font"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Creep",
+      "aliases": [
+        "Creep nerd font"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Spleen",
+      "aliases": [
+        "Spleen nerd font"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Scientifica",
+      "aliases": [
+        "Scientifica nerd font"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Unscii",
+      "aliases": [
+        "Unscii nerd font"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Luxi Mono",
+      "aliases": [
+        "Luxi Mono nerd font"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "TeX Gyre Cursor",
+      "aliases": [
+        "TeX Gyre Cursor nerd font"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Mononoki",
+      "aliases": [
+        "Mononoki nerd font"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Monoid",
+      "aliases": [
+        "Monoid nerd font"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Hasklig",
+      "aliases": [
+        "Hasklig nerd font"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Agave",
+      "aliases": [
+        "Agave nerd font"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Borg Sans Mono",
+      "aliases": [
+        "Borg Sans Mono nerd font"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Bedstead",
+      "aliases": [
+        "Bedstead nerd font"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Hermit",
+      "aliases": [
+        "Hermit nerd font"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Monofonto",
+      "aliases": [
+        "Monofonto nerd font"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Aeonik Mono",
+      "aliases": [
+        "Aeonik Mono nerd font"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Maison Mono",
+      "aliases": [
+        "Maison Mono nerd font"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Gintronic",
+      "aliases": [
+        "Gintronic nerd font"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Ellograph",
+      "aliases": [
+        "Ellograph nerd font"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "League Mono",
+      "aliases": [
+        "League Mono nerd font"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Drafting Mono",
+      "aliases": [
+        "Drafting Mono nerd font"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "TT2020",
+      "aliases": [
+        "TT2020 nerd font"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Miriam Fixed",
+      "aliases": [
+        "Miriam Fixed nerd font"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Miracode",
+      "aliases": [
+        "Miracode nerd font"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Zed Mono",
+      "aliases": [
+        "Zed Mono nerd font"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Server Mono",
+      "aliases": [
+        "Server Mono nerd font"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Moralerspace",
+      "aliases": [
+        "Moralerspace nerd font"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "PlemolJP",
+      "aliases": [
+        "PlemolJP nerd font"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Cica",
+      "aliases": [
+        "Cica nerd font"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Myrica",
+      "aliases": [
+        "Myrica nerd font"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "UDEV Gothic",
+      "aliases": [
+        "UDEV Gothic nerd font"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Bizin Gothic",
+      "aliases": [
+        "Bizin Gothic nerd font"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Twilio Sans Mono",
+      "aliases": [
+        "Twilio Sans Mono nerd font"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Share Mono",
+      "aliases": [
+        "Share Mono nerd font"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Code New Roman",
+      "aliases": [
+        "Code New Roman nerd font"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Consola Mono",
+      "aliases": [
+        "Consola Mono nerd font"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "GulimChe",
+      "aliases": [
+        "GulimChe nerd font"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "BatangChe",
+      "aliases": [
+        "BatangChe nerd font"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "DotumChe",
+      "aliases": [
+        "DotumChe nerd font"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Bpmono",
+      "aliases": [
+        "Bpmono nerd font"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Liga Comic Mono",
+      "aliases": [
+        "Liga Comic Mono nerd font"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Liga SFMono",
+      "aliases": [
+        "Liga SFMono nerd font"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Ligconsolata",
+      "aliases": [
+        "Ligconsolata nerd font"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Doto",
+      "aliases": [
+        "Doto nerd font"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Workbench",
+      "aliases": [
+        "Workbench nerd font"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Cascadia Next",
+      "aliases": [
+        "Cascadia Next nerd font"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Ioskeley Mono",
+      "aliases": [
+        "Ioskeley Mono nerd font"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Sudo",
+      "aliases": [
+        "Sudo nerd font"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Triskweline",
+      "aliases": [
+        "Triskweline nerd font"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Simplified Arabic Fixed",
+      "aliases": [
+        "Simplified Arabic Fixed nerd font"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Rod",
+      "aliases": [
+        "Rod nerd font"
+      ],
+      "prior": 0.0005
+    }
+  ],
+  "pearl": "Comic Mono",
+  "sources": [
+    "Wikipedia: List of monospaced typefaces",
+    "programmingfonts.org",
+    "Google Fonts: Monospace"
+  ],
+  "funFact": "Courier was drawn for IBM typewriters in the 1950s by Howard Kettler."
+}

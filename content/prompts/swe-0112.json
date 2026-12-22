@@ -1,0 +1,1315 @@
+{
+  "id": "swe-0112",
+  "text": "Name a message queue or event streaming system",
+  "category": "cloud-devops",
+  "difficulty": "medium",
+  "answerKind": "message-broker",
+  "validationRules": "A named message broker, queue service, event streaming platform, job queue or messaging library used to pass messages between processes, including cloud services and event buses. Stream processors commonly run on them (Flink, Kafka Streams) are accepted. Protocols with several implementations, such as AMQP and MQTT, are accepted too. Generic terms (queue, pub/sub, broker) do not count.",
+  "forbidden": [
+    "queue",
+    "message queue",
+    "stream",
+    "streaming",
+    "broker",
+    "message broker",
+    "event bus",
+    "messaging",
+    "fifo"
+  ],
+  "seedAnswers": [
+    {
+      "canonical": "Apache Kafka",
+      "aliases": [
+        "kafka"
+      ],
+      "prior": 0.2781
+    },
+    {
+      "canonical": "RabbitMQ",
+      "aliases": [
+        "rabbit",
+        "rmq"
+      ],
+      "prior": 0.2039
+    },
+    {
+      "canonical": "Amazon SQS",
+      "aliases": [
+        "sqs",
+        "aws sqs",
+        "simple queue service",
+        "amazon simple queue service",
+        "aws simple queue service",
+        "sqs fifo"
+      ],
+      "prior": 0.0834
+    },
+    {
+      "canonical": "Redis",
+      "aliases": [
+        "redis streams",
+        "redis pub/sub",
+        "redis stream",
+        "redis queue"
+      ],
+      "prior": 0.0371
+    },
+    {
+      "canonical": "Apache Pulsar",
+      "aliases": [
+        "pulsar"
+      ],
+      "prior": 0.0278
+    },
+    {
+      "canonical": "Google Cloud Pub/Sub",
+      "aliases": [
+        "google pubsub",
+        "gcp pubsub",
+        "pub/sub",
+        "cloud pubsub",
+        "pub sub lite"
+      ],
+      "prior": 0.0278
+    },
+    {
+      "canonical": "Amazon Kinesis",
+      "aliases": [
+        "kinesis",
+        "aws kinesis",
+        "kinesis data streams",
+        "kinesis streams",
+        "kinesis firehose",
+        "firehose",
+        "data firehose"
+      ],
+      "prior": 0.0278
+    },
+    {
+      "canonical": "NATS",
+      "aliases": [
+        "nats.io",
+        "nats jetstream",
+        "jetstream",
+        "nats streaming"
+      ],
+      "prior": 0.0232
+    },
+    {
+      "canonical": "Apache ActiveMQ",
+      "aliases": [
+        "activemq",
+        "activemq classic"
+      ],
+      "prior": 0.0185
+    },
+    {
+      "canonical": "ZeroMQ",
+      "aliases": [
+        "0mq",
+        "zmq",
+        "ømq"
+      ],
+      "prior": 0.0139
+    },
+    {
+      "canonical": "Azure Service Bus",
+      "aliases": [
+        "service bus",
+        "microsoft azure service bus"
+      ],
+      "prior": 0.0139
+    },
+    {
+      "canonical": "Azure Event Hubs",
+      "aliases": [
+        "event hubs",
+        "event hub",
+        "azure event hub"
+      ],
+      "prior": 0.0093
+    },
+    {
+      "canonical": "Amazon SNS",
+      "aliases": [
+        "sns",
+        "aws sns",
+        "simple notification service"
+      ],
+      "prior": 0.0093
+    },
+    {
+      "canonical": "Amazon EventBridge",
+      "aliases": [
+        "eventbridge",
+        "aws eventbridge",
+        "cloudwatch events"
+      ],
+      "prior": 0.0065
+    },
+    {
+      "canonical": "Celery",
+      "aliases": [
+        "celery python"
+      ],
+      "prior": 0.0065
+    },
+    {
+      "canonical": "IBM MQ",
+      "aliases": [
+        "websphere mq",
+        "mqseries",
+        "ibm websphere mq"
+      ],
+      "prior": 0.0056
+    },
+    {
+      "canonical": "Amazon MQ",
+      "aliases": [
+        "aws mq"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Amazon MSK",
+      "aliases": [
+        "msk",
+        "aws msk",
+        "managed streaming for kafka",
+        "managed streaming for apache kafka"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Azure Event Grid",
+      "aliases": [
+        "event grid"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Azure Queue Storage",
+      "aliases": [
+        "azure storage queue",
+        "azure queue",
+        "queue storage",
+        "azure storage queues",
+        "azure queues"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Google Cloud Tasks",
+      "aliases": [
+        "cloud tasks",
+        "gcp cloud tasks"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Google Eventarc",
+      "aliases": [
+        "eventarc"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Google Cloud Managed Service for Apache Kafka",
+      "aliases": [
+        "managed kafka"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Apache ActiveMQ Artemis",
+      "aliases": [
+        "artemis",
+        "activemq artemis",
+        "hornetq"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Apache RocketMQ",
+      "aliases": [
+        "rocketmq"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Apache Qpid",
+      "aliases": [
+        "qpid"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Apache Samza",
+      "aliases": [
+        "samza"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Apache Storm",
+      "aliases": [
+        "storm"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Apache Flink",
+      "aliases": [
+        "flink",
+        "pyflink",
+        "amazon managed service for apache flink"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Apache Spark Streaming",
+      "aliases": [
+        "spark streaming",
+        "structured streaming",
+        "spark structured streaming",
+        "spark"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Kafka Streams",
+      "aliases": [
+        "kstreams",
+        "kafka stream"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "ksqlDB",
+      "aliases": [
+        "ksql"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Apache Beam",
+      "aliases": [
+        "beam",
+        "google dataflow",
+        "cloud dataflow"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Apache Camel",
+      "aliases": [
+        "camel"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Apache NiFi",
+      "aliases": [
+        "nifi"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Apache Flume",
+      "aliases": [
+        "flume"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Kestrel",
+      "aliases": [
+        "twitter kestrel"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Apache DistributedLog",
+      "aliases": [
+        "distributedlog"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Apache BookKeeper",
+      "aliases": [
+        "bookkeeper"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Redpanda",
+      "aliases": [
+        "vectorized redpanda",
+        "redpanda data"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Confluent",
+      "aliases": [
+        "confluent cloud",
+        "confluent platform",
+        "confluent kafka"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "WarpStream",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "AutoMQ",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Bufstream",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Pravega",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Tansu",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Apache Iggy",
+      "aliases": [
+        "iggy",
+        "iggy.rs"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Fluvio",
+      "aliases": [
+        "infinyon"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Northguard",
+      "aliases": [
+        "linkedin northguard"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Scribe",
+      "aliases": [
+        "facebook scribe",
+        "logdevice"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "NSQ",
+      "aliases": [
+        "nsqd",
+        "bitly nsq"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Beanstalkd",
+      "aliases": [
+        "beanstalk"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Gearman",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "BullMQ",
+      "aliases": [
+        "bull",
+        "bull queue"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Sidekiq",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Resque",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Delayed Job",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Solid Queue",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Good Job",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Que",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Faktory",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Oban",
+      "aliases": [
+        "elixir oban",
+        "oban pro"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Broadway",
+      "aliases": [
+        "elixir broadway"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "RQ",
+      "aliases": [
+        "python rq"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Dramatiq",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Huey",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "ARQ",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "TaskIQ",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Kombu",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Faust",
+      "aliases": [
+        "faust streaming"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Hangfire",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Quartz",
+      "aliases": [
+        "quartz.net"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Asynq",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Machinery",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "River",
+      "aliases": [
+        "river queue"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Bee-Queue",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Agenda",
+      "aliases": [
+        "agenda.js"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Kue",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Graphile Worker",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "pg-boss",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "PGMQ",
+      "aliases": [
+        "postgres message queue",
+        "supabase queues"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "PgQ",
+      "aliases": [
+        "skytools"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "PostgreSQL LISTEN/NOTIFY",
+      "aliases": [
+        "postgres",
+        "postgresql",
+        "listen notify",
+        "pg notify",
+        "postgres listen notify",
+        "skip locked"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "SQL Server Service Broker",
+      "aliases": [
+        "sql service broker",
+        "mssql service broker"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "MSMQ",
+      "aliases": [
+        "microsoft message queuing",
+        "microsoft message queue"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Oracle Advanced Queuing",
+      "aliases": [
+        "oracle aq",
+        "advanced queuing",
+        "oracle advanced queueing",
+        "aq",
+        "transactional event queues",
+        "txeventq"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Oracle Tuxedo",
+      "aliases": [
+        "tuxedo"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Oracle Cloud Infrastructure Streaming",
+      "aliases": [
+        "oci streaming",
+        "oracle streaming"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "WebLogic JMS",
+      "aliases": [
+        "weblogic",
+        "oracle weblogic"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "JMS",
+      "aliases": [
+        "java message service",
+        "java messaging service",
+        "jakarta messaging"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "JBoss Messaging",
+      "aliases": [
+        "jboss mq"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Open Message Queue",
+      "aliases": [
+        "openmq",
+        "glassfish mq",
+        "glassfish message queue",
+        "sun java system message queue"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "TIBCO EMS",
+      "aliases": [
+        "tibco",
+        "tibco rendezvous",
+        "enterprise message service",
+        "tibco enterprise message service",
+        "rendezvous"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Solace PubSub+",
+      "aliases": [
+        "solace"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "SAP Event Mesh",
+      "aliases": [
+        "event mesh"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "IBM Event Streams",
+      "aliases": [
+        "event streams",
+        "ibm event streams for kafka"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Alibaba Cloud Message Queue",
+      "aliases": [
+        "alibaba mq",
+        "ons",
+        "alibaba message service"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Tencent TubeMQ",
+      "aliases": [
+        "tubemq",
+        "apache inlong",
+        "inlong"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Tencent CMQ",
+      "aliases": [
+        "cmq"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "NServiceBus",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "MassTransit",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Rebus",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Wolverine",
+      "aliases": [
+        "wolverinefx"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Brighter",
+      "aliases": [
+        "paramore brighter"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "EasyNetQ",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "MediatR",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Spring Cloud Stream",
+      "aliases": [
+        "spring integration",
+        "spring kafka"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Watermill",
+      "aliases": [
+        "watermill golang"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Benthos",
+      "aliases": [
+        "redpanda connect"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Debezium",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Kafka Connect",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Strimzi",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Dapr",
+      "aliases": [
+        "dapr pub/sub"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Knative Eventing",
+      "aliases": [
+        "knative"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Temporal",
+      "aliases": [
+        "temporal.io"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Cadence",
+      "aliases": [
+        "uber cadence"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "AWS Step Functions",
+      "aliases": [
+        "step functions"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Inngest",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Trigger.dev",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Hatchet",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "QStash",
+      "aliases": [
+        "upstash",
+        "upstash qstash",
+        "upstash kafka"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Cloudflare Queues",
+      "aliases": [
+        "cloudflare queue"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Vercel Queues",
+      "aliases": [
+        "vercel queue"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "CloudAMQP",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "IronMQ",
+      "aliases": [
+        "iron.io"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Heroku Kafka",
+      "aliases": [
+        "apache kafka on heroku"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Aiven",
+      "aliases": [
+        "aiven for apache kafka",
+        "aiven kafka"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Pusher",
+      "aliases": [
+        "pusher channels"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Ably",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "PubNub",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Firebase Cloud Messaging",
+      "aliases": [
+        "fcm",
+        "google cloud messaging",
+        "gcm",
+        "firebase"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Mosquitto",
+      "aliases": [
+        "eclipse mosquitto",
+        "mosquito"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "EMQX",
+      "aliases": [
+        "emq",
+        "emqx broker"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "HiveMQ",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "VerneMQ",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "NanoMQ",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "RabbitMQ Streams",
+      "aliases": [
+        "rabbit streams"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "LavinMQ",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Zaqar",
+      "aliases": [
+        "openstack zaqar",
+        "openstack marconi"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "nanomsg",
+      "aliases": [
+        "nng",
+        "nanomsg next generation"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Aeron",
+      "aliases": [
+        "aeron cluster"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Chronicle Queue",
+      "aliases": [
+        "chronicle"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "LMAX Disruptor",
+      "aliases": [
+        "disruptor",
+        "lmax"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Hazelcast",
+      "aliases": [
+        "hazelcast jet",
+        "hazelcast queue"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Apache Ignite",
+      "aliases": [
+        "ignite"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Memphis",
+      "aliases": [
+        "memphis.dev",
+        "superstream"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "KubeMQ",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Liftbridge",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Darner",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Disque",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "RSMQ",
+      "aliases": [
+        "redis simple message queue"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Kestra",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "MQTT",
+      "aliases": [
+        "message queuing telemetry transport"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "AMQP",
+      "aliases": [
+        "advanced message queuing protocol"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "STOMP",
+      "aliases": [
+        "simple text oriented messaging protocol"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "XMPP",
+      "aliases": [
+        "jabber"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "DDS",
+      "aliases": [
+        "data distribution service",
+        "rti connext",
+        "fast dds",
+        "opendds",
+        "cyclone dds"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Zenoh",
+      "aliases": [
+        "eclipse zenoh"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "ROS",
+      "aliases": [
+        "robot operating system",
+        "ros topics"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "D-Bus",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "POSIX message queues",
+      "aliases": [
+        "posix mq",
+        "mq_open",
+        "posix message queue"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "System V message queues",
+      "aliases": [
+        "sysv message queue",
+        "msgget",
+        "system v ipc",
+        "sysv mq"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "EventStoreDB",
+      "aliases": [
+        "event store",
+        "kurrentdb",
+        "kurrent"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Axon Server",
+      "aliases": [
+        "axon",
+        "axon framework"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Akka Streams",
+      "aliases": [
+        "akka",
+        "pekko",
+        "apache pekko"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Materialize",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "RisingWave",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Quix",
+      "aliases": [
+        "quix streams"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Bytewax",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Estuary Flow",
+      "aliases": [
+        "estuary",
+        "gazette"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Decodable",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "StreamNative",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Azure Stream Analytics",
+      "aliases": [
+        "stream analytics"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Hermes",
+      "aliases": [
+        "allegro hermes"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Twitter Heron",
+      "aliases": [
+        "heron",
+        "apache heron"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "S4",
+      "aliases": [
+        "apache s4",
+        "yahoo s4"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Mercure",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Centrifugo",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Socket.IO",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "SignalR",
+      "aliases": [
+        "azure signalr"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "Kinesis Video Streams",
+      "aliases": [],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "DynamoDB Streams",
+      "aliases": [
+        "dynamodb stream"
+      ],
+      "prior": 0.0005
+    },
+    {
+      "canonical": "MongoDB change streams",
+      "aliases": [
+        "mongodb",
+        "change streams"
+      ],
+      "prior": 0.0005
+    }
+  ],
+  "pearl": "Gearman",
+  "sources": [
+    "Wikipedia: Message broker",
+    "Wikipedia: Message-oriented middleware",
+    "Vendor documentation"
+  ],
+  "funFact": "Apache Kafka was built at LinkedIn and named after the author Franz Kafka."
+}
