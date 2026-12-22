@@ -5,9 +5,10 @@ import { z } from "zod";
 import { AdminQueueResponseSchema, type AdminQueueResponse } from "@/src/contracts/api";
 import { apiFetch, postJson } from "./lib/api";
 import { readStorage, writeStorage } from "./lib/hooks";
+import { Panel } from "./Panel";
 import { Scene } from "./Scene";
 
-const TOKEN_KEY = "baremetal.admin.token";
+const TOKEN_KEY = "coredump.admin.token";
 const OkSchema = z.object({ ok: z.boolean() });
 
 type Item = AdminQueueResponse["items"][number];
@@ -58,9 +59,10 @@ export function AdminReview() {
   };
 
   return (
-    <Scene depth={8000} hideBug>
-      <main className="plate mx-auto my-6 w-full max-w-[1100px] p-6">
-        <h1 className="font-display text-3xl font-bold text-ink">Review queue</h1>
+    <Scene depth={700} hideBug>
+      <main className="mx-auto my-6 w-full max-w-[1100px] px-3">
+        <Panel title="review">
+        <h1 className="t2">Review queue</h1>
         <form
           className="mt-6 flex flex-wrap items-center gap-3"
           onSubmit={(e) => {
@@ -71,7 +73,7 @@ export function AdminReview() {
             void load(t);
           }}
         >
-          <label htmlFor="admin-token" className="text-sm text-ink-2">
+          <label htmlFor="admin-token" className="text-dim">
             Admin token
           </label>
           <input
@@ -101,28 +103,28 @@ export function AdminReview() {
           ) : null}
         </form>
         {err ? (
-          <p role="alert" className="mt-4 text-red">
+          <p role="alert" className="mt-4 text-bad">
             {err}
           </p>
         ) : null}
-        {loading ? <p className="mt-4 text-ink-2">Loading…</p> : null}
+        {loading ? <p className="mt-4 text-dim">Loading…</p> : null}
 
         {data ? (
           <>
-            <h2 className="mt-10 font-display text-xl text-ink">Pending ({data.items.length})</h2>
-            {data.items.length === 0 ? <p className="mt-3 text-ink-2">Nothing to review.</p> : null}
+            <h2 className="mt-10">Pending ({data.items.length})</h2>
+            {data.items.length === 0 ? <p className="mt-3 text-dim">Nothing to review.</p> : null}
             <ul className="mt-4 grid gap-4">
               {data.items.map((it) => (
                 <QueueItem key={it.verdictId} item={it} onAct={act} />
               ))}
             </ul>
 
-            <h2 className="mt-12 font-display text-xl text-ink">Frequent invalid answers</h2>
+            <h2 className="mt-12">Frequent invalid answers</h2>
             {data.frequentInvalid.length === 0 ? (
-              <p className="mt-3 text-ink-2">Nothing repeated.</p>
+              <p className="mt-3 text-dim">Nothing repeated.</p>
             ) : (
-              <table className="mt-4 w-full text-left text-sm">
-                <thead className="text-ink-2">
+              <table className="mt-4 w-full text-left">
+                <thead className="text-dim">
                   <tr>
                     <th className="py-2 pr-4 font-normal">Prompt</th>
                     <th className="py-2 pr-4 font-normal">Typed</th>
@@ -131,10 +133,10 @@ export function AdminReview() {
                 </thead>
                 <tbody>
                   {data.frequentInvalid.map((f, i) => (
-                    <tr key={`${f.promptId}-${f.raw}-${i}`} className="border-t border-plate-lo">
-                      <td className="py-2 pr-4 text-ink-2">{f.promptText}</td>
-                      <td className="py-2 pr-4 text-ink">{f.raw}</td>
-                      <td className="py-2 text-right text-ink">{f.count}</td>
+                    <tr key={`${f.promptId}-${f.raw}-${i}`} className="border-t border-line">
+                      <td className="py-2 pr-4 text-dim">{f.promptText}</td>
+                      <td className="py-2 pr-4">{f.raw}</td>
+                      <td className="py-2 text-right">{f.count}</td>
                     </tr>
                   ))}
                 </tbody>
@@ -142,6 +144,7 @@ export function AdminReview() {
             )}
           </>
         ) : null}
+        </Panel>
       </main>
     </Scene>
   );
@@ -156,13 +159,13 @@ function QueueItem({ item, onAct }: { item: Item; onAct: (i: Item, a: "approve" 
     setBusy(false);
   };
   return (
-    <li className="border-t-[3px] border-plate-lo py-5">
-      <p className="text-sm text-ink-2">
-        {item.promptText} <span className="text-xs">({item.promptId})</span>
+    <li className="border-t-2 border-line py-5">
+      <p className="text-dim">
+        {item.promptText} <span>({item.promptId})</span>
       </p>
-      <p className="mt-1 text-xl text-ink">{item.raw}</p>
-      <p className="mt-1 text-sm text-ink-2">
-        LLM: <span className="text-ink">{item.verdict}</span> · confidence {item.confidence.toFixed(2)} · {item.reason}
+      <p className="mt-1">{item.raw}</p>
+      <p className="mt-1 text-dim">
+        LLM: <span className="">{item.verdict}</span> · confidence {item.confidence.toFixed(2)} · {item.reason}
       </p>
       <div className="mt-4 flex flex-wrap items-center gap-3">
         <button disabled={busy} type="button" onClick={() => void run("approve")} className="btn btn-sm">

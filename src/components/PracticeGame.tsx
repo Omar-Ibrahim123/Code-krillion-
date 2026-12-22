@@ -8,6 +8,7 @@ import { PlainRow } from "./AnswerList";
 import { Header } from "./Header";
 import { apiFetch } from "./lib/api";
 import { fmtDate, fmtNum, zoneInfo } from "./lib/format";
+import { Panel } from "./Panel";
 import { PlayStage } from "./PlayStage";
 import { Scene } from "./Scene";
 import { useDiveGame, type PracticeEntry } from "./useDiveGame";
@@ -32,16 +33,18 @@ export function PracticeGame({ date }: { date: string }) {
 
   if (data) return <PracticeInner data={data} />;
   return (
-    <Scene depth={0} perched>
+    <Scene depth={0} hideBug>
       <Header tag="Practice" />
       <main className="flex flex-1 items-center justify-center p-6">
         {err ? (
-          <p role="alert" className="plate p-6">
-            {err}{" "}
-            <Link href="/archive" className="txt">
-              Back to the archive
-            </Link>
-          </p>
+          <Panel title="Error">
+            <p role="alert">
+              {err}{" "}
+              <Link href="/archive" className="txt">
+                Back to the archive
+              </Link>
+            </p>
+          </Panel>
         ) : null}
       </main>
     </Scene>
@@ -53,8 +56,8 @@ function PracticeInner({ data }: { data: PracticeResponse }) {
   const { stage, depthM, practiceLog } = useDiveGame(mode);
   const finished = stage.phase === "done";
   return (
-    <Scene depth={depthM} perched={stage.phase === "begin"} bugAt={finished ? 0.16 : undefined}>
-      <Header tag="Practice" bare={stage.phase === "begin"} playing={stage.phase !== "begin" && !finished} />
+    <Scene depth={depthM} hideBug={stage.phase === "begin"} bugAt={finished ? 0.1 : undefined}>
+      <Header tag="Practice" playing={stage.phase !== "begin" && !finished} slot={stage.slot} depth={stage.phase === "begin" ? undefined : depthM} />
       {finished ? (
         <Summary data={data} depth={depthM} log={practiceLog} />
       ) : (
@@ -65,20 +68,25 @@ function PracticeInner({ data }: { data: PracticeResponse }) {
 }
 
 function Summary({ data, depth, log }: { data: PracticeResponse; depth: number; log: PracticeEntry[] }) {
+  const zone = zoneInfo(zoneForDepth(depth));
   return (
-    <main className="mx-auto w-full max-w-[720px] px-3 pb-12">
-      <div className="mt-[9vh] mb-6 text-center">
-        <h1 data-testid="practice-depth" className="sky text-[clamp(4.5rem,13vw,9rem)] leading-[0.85] [--o:5px]">
+    <main className="mx-auto w-full max-w-[820px] px-3 pb-10">
+      <div className="mt-[calc(17*var(--vh))] mb-8 text-center">
+        <h1 data-testid="practice-depth" className="sky big">
           {fmtNum(depth)}
         </h1>
-        <p className="sky mt-3 text-[clamp(1.5rem,3vw,2.25rem)]">layers down, in {zoneInfo(zoneForDepth(depth)).name}</p>
+        <p className="mt-5">
+          <span className="strip inline-block">bytes deep, {zone.where}</span>
+        </p>
       </div>
-      <ol className="plate list-none p-1">
-        {data.prompts.map((p) => (
+      <Panel skin={zone.zone} title="backtrace" right="latest first" body="">
+        <ol className="m-0 list-none p-1 pt-2">
+        {[...data.prompts].reverse().map((p) => (
           <PlainRow key={p.slot} slot={p.slot} prompt={p.text} a={log.find((x) => x.slot === p.slot)?.answer ?? null} />
         ))}
       </ol>
-      <div className="mt-4 flex flex-wrap gap-2">
+      </Panel>
+      <div data-skin="desktop" className="mt-6 flex flex-wrap gap-4">
         <Link href={`/results/${data.date}`} className="btn btn-go">
           What others said
         </Link>

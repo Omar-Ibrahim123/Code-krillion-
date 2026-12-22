@@ -12,6 +12,7 @@ import { DepthCurve } from "./DepthCurve";
 import { Header } from "./Header";
 import { apiFetch } from "./lib/api";
 import { fmtDate, fmtNum, zoneInfo } from "./lib/format";
+import { Panel } from "./Panel";
 import { Scene } from "./Scene";
 import { ShareButton } from "./ShareButton";
 
@@ -41,19 +42,21 @@ export function ResultsView({ date }: { date: string }) {
         <Header />
         <main className="flex flex-1 items-center justify-center p-6">
           {err ? (
-            <p role="alert" className="plate p-6">
-              {err}{" "}
-              <Link href="/" className="txt">
-                Go to today
-              </Link>
-            </p>
+            <Panel title="Error">
+              <p role="alert">
+                {err}{" "}
+                <Link href="/" className="txt">
+                  Go to today
+                </Link>
+              </p>
+            </Panel>
           ) : null}
         </main>
       </Scene>
     );
   }
 
-  const zone = zoneInfo(d.zone);
+  const zone = zoneInfo(d.played ? d.zone : "desktop");
   const slots: ShareSlot[] = d.rows.map((r) =>
     r.yourAnswer ? { status: r.yourAnswer.status, tier: r.yourAnswer.tier, isPearl: r.yourAnswer.isPearl } : { status: "missing" },
   );
@@ -61,65 +64,72 @@ export function ResultsView({ date }: { date: string }) {
   const pct = d.percentile === null ? null : Math.min(99, Math.round(d.percentile));
   const headline = !d.played ? "How far people got" : d.estimated ? `Probably deeper than ${pct}% of people` : `Deeper than ${pct}% of people`;
   return (
-    <Scene depth={d.played ? d.depthM : 0} bugAt={0.16}>
-      <Header tag={d.played ? undefined : `Run #${d.number}`} />
-      <main className="mx-auto w-full max-w-[1240px] px-3 pb-12 sm:px-6">
-        <div className="mt-[9vh] mb-6 text-center">
+    <Scene depth={d.played ? d.depthM : 0} bugAt={0.1} hideBug={!d.played}>
+      <Header depth={d.played ? d.depthM : undefined} tag={d.played ? undefined : `Run #${d.number}`} />
+      <main className="mx-auto w-full max-w-[1400px] px-3 pb-10 sm:px-6">
+        <div className="mt-[calc(17*var(--vh))] mb-8 text-center">
           {d.played ? (
             <>
-              <h1 data-testid="results-depth" className="sky text-[clamp(4.5rem,13vw,10rem)] leading-[0.85] [--o:4px] sm:[--o:6px]">
+              <h1 data-testid="results-depth" className="sky big">
                 {fmtNum(d.depthM)}
               </h1>
-              <p className="sky mt-3 text-[clamp(1.5rem,3vw,2.25rem)] leading-tight">layers down, in {zone.name}</p>
-              <p className="mt-4 inline-block bg-ink px-4 py-2 text-cream">{zone.verdict}</p>
+              <p className="mt-5">
+                <span className="strip inline-block">bytes deep, {zone.where}</span>
+              </p>
+              <p className="mt-2 inline-block bg-ink px-4 py-2 text-cream">{zone.verdict}</p>
             </>
           ) : (
-            <h1 className="sky text-[clamp(2.4rem,6vw,4.5rem)]">{fmtDate(d.date)}</h1>
+            <h1 className="sky mid">{fmtDate(d.date)}</h1>
           )}
         </div>
 
-        <div className="grid items-start gap-4 lg:grid-cols-2">
-          <section className="plate p-5 sm:p-7" aria-labelledby="curve-h">
-            <h2 id="curve-h" data-testid="percentile-label" className="mb-4 text-[30px]">
-              {headline}
-            </h2>
-            <DepthCurve
-              counts={d.distribution.counts}
-              binSizeM={d.distribution.binSizeM}
-              depthM={d.played ? d.depthM : null}
-              medianM={d.medianM}
-              label={`Curve of how deep people got. ${headline}.`}
-            />
-            <p className="mt-4 text-ink-2" data-testid="curve-note">
-              {d.estimated
-                ? `This curve is our estimate, from how well known each answer is. The real one takes over once ${RESULTS_MIN_PLAYERS_FOR_CURVE} people finish (${d.players} so far).`
-                : `${fmtNum(d.players)} people finished${d.final ? "." : " so far. Scores settle at midnight UTC."}`}
-            </p>
-            <div className="mt-5 flex flex-wrap items-center justify-between gap-4">
-              {d.played ? (
-                <ShareButton number={d.number} depthM={d.depthM} slots={slots} />
-              ) : (
-                <Link href={`/archive/${d.date}`} className="btn btn-go">
-                  Practise it
-                </Link>
-              )}
-              <div className="text-right">
-                {d.currentStreak > 0 ? (
-                  <p>
-                    {d.currentStreak} {d.currentStreak === 1 ? "day" : "days"} in a row
-                  </p>
-                ) : null}
-                <Countdown target={d.nextRolloverAt} />
+        <div className="grid items-start gap-6 lg:grid-cols-2">
+          <section aria-labelledby="curve-h">
+            <Panel skin={zone.zone} title="everyone" right={`run #${d.number}`}>
+              <h2 id="curve-h" data-testid="percentile-label" className="mb-4 text-[1.5em] leading-tight text-balance">
+                {headline}
+              </h2>
+              <DepthCurve
+                counts={d.distribution.counts}
+                binSizeM={d.distribution.binSizeM}
+                depthM={d.played ? d.depthM : null}
+                medianM={d.medianM}
+                label={`Curve of how deep people got. ${headline}.`}
+              />
+              <p className="mt-4 text-dim" data-testid="curve-note">
+                {d.estimated
+                  ? `An estimate, from how well known each answer is. The real curve takes over at ${RESULTS_MIN_PLAYERS_FOR_CURVE} finishers (${d.players} so far).`
+                  : `${fmtNum(d.players)} people finished${d.final ? "." : " so far. Scores settle at midnight UTC."}`}
+              </p>
+              <div className="mt-6 flex flex-wrap items-center justify-between gap-4">
+                {d.played ? (
+                  <ShareButton number={d.number} depthM={d.depthM} slots={slots} />
+                ) : (
+                  <Link href={`/archive/${d.date}`} className="btn btn-go">
+                    Practise it
+                  </Link>
+                )}
+                <div className="text-right">
+                  {d.currentStreak > 0 ? (
+                    <p>
+                      {d.currentStreak} {d.currentStreak === 1 ? "day" : "days"} in a row
+                    </p>
+                  ) : null}
+                  <Countdown target={d.nextRolloverAt} />
+                </div>
               </div>
-            </div>
+            </Panel>
           </section>
 
-          <section className="plate" aria-label="Your answers">
-            <ol className="m-0 list-none p-1">
-              {d.rows.map((r) => (
-                <AnswerRow key={r.slot} row={r} />
-              ))}
-            </ol>
+          <section aria-label="Your answers">
+            {/* a backtrace reads from the bottom of the fall up */}
+            <Panel skin={zone.zone} title="backtrace" right="latest first" body="">
+              <ol className="m-0 list-none p-1 pt-2">
+                {[...d.rows].reverse().map((r) => (
+                  <AnswerRow key={r.slot} row={r} />
+                ))}
+              </ol>
+            </Panel>
           </section>
         </div>
       </main>

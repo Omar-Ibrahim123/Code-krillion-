@@ -9,6 +9,7 @@ import { Header } from "./Header";
 import { apiFetch } from "./lib/api";
 import { fmtDate, fmtNum, ZONE_COLOR } from "./lib/format";
 import type { TierName } from "./PlayStage";
+import { Panel } from "./Panel";
 import { Scene } from "./Scene";
 
 const TIERS: TierName[] = ["common", "uncommon", "rare", "deep", "unique", "pearl", "surfaced"];
@@ -16,7 +17,7 @@ const TIERS: TierName[] = ["common", "uncommon", "rare", "deep", "unique", "pear
 function Fact({ value, label, testId }: { value: string; label: string; testId?: string }) {
   return (
     <div>
-      <dd data-testid={testId} className="m-0 font-display text-[40px] leading-none">
+      <dd data-testid={testId} className="m-0 t2">
         {value}
       </dd>
       <dt className="mt-1">{label}</dt>
@@ -39,13 +40,13 @@ export function StatsView() {
 
   const maxTier = Math.max(1, ...TIERS.map((t) => s?.tierCounts[t] ?? 0));
   return (
-    <Scene depth={s ? Math.max(2600, s.bestDepthM) : 2600} hideBug>
+    <Scene depth={1150} hideBug>
       <Header />
-      <main className="mx-auto w-full max-w-[980px] px-3 pb-12">
-        <div className="plate p-5 sm:p-8">
-          <h1 className="text-[42px]">Your stats</h1>
+      <main className="mx-auto w-full max-w-[1080px] px-3 pt-8 pb-10 sm:pt-14">
+        <Panel title="stats">
+          <h1 className="t2">Your stats</h1>
           {err ? (
-            <p role="alert" className="mt-6 text-red">
+            <p role="alert" className="mt-6 text-bad">
               {err}
             </p>
           ) : !s ? null : (
@@ -59,16 +60,16 @@ export function StatsView() {
                 <Fact value={fmtNum(s.bestDepthM)} label="deepest" />
               </dl>
 
-              <h2 className="mt-10 mb-3 text-[26px]">Last 14 days</h2>
+              <h2 className="mt-10 mb-3">Last 14 days</h2>
               {/* bars hang down from the top: deeper is lower */}
               <ol className="inset grid h-52 list-none grid-cols-14 gap-1 p-3 sm:gap-2" data-testid="last14">
                 {s.last14.map((d) => (
                   <li key={d.date} className="flex flex-col" title={`${fmtDate(d.date)}: ${d.depthM === null ? "no run" : fmtNum(d.depthM)}`}>
-                    <span className="text-center text-[13px] text-ink-2">{Number(d.date.slice(8))}</span>
-                    <span className="relative mt-1 block flex-1 border-t-[3px] border-ink">
+                    <span className="text-center text-[11px] text-dim">{Number(d.date.slice(8))}</span>
+                    <span className="relative mt-1 block flex-1 border-t-2 border-ink">
                       {d.depthM === null ? null : (
                         <span
-                          className="block border-x-[3px] border-b-[3px] border-ink"
+                          className="block border-x-2 border-b-2 border-ink"
                           style={{ height: `${Math.max(5, (d.depthM / MAX_DEPTH_M) * 100)}%`, background: ZONE_COLOR[zoneForDepth(d.depthM)] }}
                         />
                       )}
@@ -79,24 +80,24 @@ export function StatsView() {
 
               <div className="mt-10 grid gap-10 sm:grid-cols-2">
                 <section>
-                  <h2 className="mb-3 text-[26px]">Your answers</h2>
+                  <h2 className="mb-3">Your answers</h2>
                   <ul className="grid list-none gap-2 p-0">
                     {TIERS.map((t) => (
-                      <li key={t} className="grid grid-cols-[36px_9rem_1fr_2rem] items-center gap-2">
+                      <li key={t} className="grid grid-cols-[36px_13ch_1fr_3ch] items-center gap-2">
                         <Sprite name={t} scale={2} />
                         <span>{TIER_LABEL[t]}</span>
-                        <span className="h-3 bg-blue" style={{ width: `${((s.tierCounts[t] ?? 0) / maxTier) * 100}%` }} />
+                        <span className="h-3 bg-acc" style={{ width: `${((s.tierCounts[t] ?? 0) / maxTier) * 100}%` }} />
                         <span className="text-right">{s.tierCounts[t] ?? 0}</span>
                       </li>
                     ))}
                   </ul>
                 </section>
                 <section>
-                  <h2 className="mb-3 text-[26px]">Where you landed</h2>
+                  <h2 className="mb-3">Where you landed</h2>
                   <ul className="grid list-none gap-2 p-0">
                     {ZONES.map((z) => (
                       <li key={z.zone} className="flex items-center gap-3">
-                        <span className="h-6 w-6 border-[3px] border-ink" style={{ background: ZONE_COLOR[z.zone] }} />
+                        <span className="h-6 w-6 border-2 border-ink" style={{ background: ZONE_COLOR[z.zone] }} />
                         <span className="flex-1">{z.name}</span>
                         <span>{s.zoneCounts[z.zone] ?? 0}</span>
                       </li>
@@ -106,7 +107,7 @@ export function StatsView() {
               </div>
             </>
           )}
-        </div>
+        </Panel>
       </main>
     </Scene>
   );

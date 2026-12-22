@@ -17,7 +17,7 @@ export function shareText(number: number, depthM: number, slots: ShareSlot[], si
       return TIER_EMOJI[(s.tier as Tier) ?? "common"];
     })
     .join(" ");
-  const lines = [`Bare Metal #${number} · ${depthM.toLocaleString("en-US")} layers down · ${zone.name}`, emojis];
+  const lines = [`Core Dump #${number} · ${depthM.toLocaleString("en-US")} bytes deep, ${zone.where}`, emojis];
   if (siteUrl) lines.push(siteUrl);
   return lines.join("\n");
 }

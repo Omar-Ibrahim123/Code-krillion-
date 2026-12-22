@@ -163,6 +163,7 @@ export function useDiveGame(mode: DiveMode) {
   const begin = useCallback(() => {
     sfx.unlock();
     if (phaseRef.current !== "begin" && phaseRef.current !== "continue") return;
+    sfx.play("boot", { depthM: depthRef.current });
     void startSlot(slotRef.current);
   }, [startSlot]);
 

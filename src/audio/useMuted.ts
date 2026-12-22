@@ -5,7 +5,7 @@ import { sfx } from "./sfx";
 
 const getServerSnapshot = () => false;
 
-/** [muted, setMuted], synced with sfx and persisted in localStorage ("baremetal:muted"). */
+/** [muted, setMuted], synced with sfx and persisted in localStorage ("coredump:muted"). */
 export function useMuted(): [boolean, (m: boolean) => void] {
   const muted = useSyncExternalStore(sfx.subscribe, sfx.isMuted, getServerSnapshot);
   const setMuted = useCallback((m: boolean) => sfx.setMuted(m), []);

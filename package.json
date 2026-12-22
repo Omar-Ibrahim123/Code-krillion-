@@ -1,5 +1,5 @@
 {
-  "name": "bare-metal",
+  "name": "core-dump",
   "version": "0.1.0",
   "private": true,
   "scripts": {
@@ -20,9 +20,6 @@
   "dependencies": {
     "@anthropic-ai/sdk": "1.16.0",
     "@fontsource/departure-mono": "^5.2.2",
-    "@fontsource/jersey-10": "^5.3.1",
-    "@fontsource/jersey-15": "^5.3.1",
-    "@fontsource/jersey-20": "^5.3.1",
     "@upstash/ratelimit": "2.2.4",
     "@upstash/redis": "1.41.1",
     "double-metaphone": "2.0.1",

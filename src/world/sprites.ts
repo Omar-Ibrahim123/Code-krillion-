@@ -85,7 +85,7 @@ export const SPRITES = {
   },
   unique: {
     rows: ["............", "..KKKKKKKK..", ".KWSSWSSTSK.", "KWSSWSSTSSTK", "KKKKKKKKKKKK", "KSWSSSSSTTDK", ".KSWSSSTTDK.", "..KSWSSTDK..", "...KSWTDK...", "....KSDK....", ".....KK.....", "............"],
-    pal: { K: C.ink, W: C.white, S: C.sky, T: "#4aa3c8", D: "#2b6f9a" },
+    pal: { K: C.ink, W: C.white, S: "#8fd6e8", T: "#4aa3c8", D: "#2b6f9a" },
   },
   pearl: {
     rows: [".....KK.....", "....KWWK....", "...KWWWWK...", "..KWWWWWWK..", "..KRRWWRRK..", ".KWWRRRRWWK.", ".KYYWWWWYYK.", ".KYYYYYYYYK.", ".KGYYYYYYGK.", "..KGGYYGGK..", "...KGGGGK...", "....KKKK...."],
@@ -101,48 +101,21 @@ export const SPRITES = {
     rows: ["K.......", "KK......", "KWK.....", "KWWK....", "KWWWK...", "KWWWWK..", "KWWWWWK.", "KWWWKKKK", "KWKWK...", "KK.KWK..", "...KWK..", "....K..."],
     pal: { K: C.ink, W: C.white },
   },
-  mail: {
-    rows: ["KKKKKKKKKKK", "KDWWWWWWWDK", "KWDWWWWWDWK", "KWWDWWWDWWK", "KWWWDRDWWWK", "KWWWWWWWWWK", "KKKKKKKKKKK"],
-    pal: { K: C.ink, W: C.cream, D: C.plateLo, R: C.red },
-  },
-  cookie: {
-    rows: ["..KKKK...", ".KBBBBK..", "KBDBBBKK.", "KBBBBDBBK", "KBBDBBBBK", "KBBBBBDBK", ".KBDBBBK.", "..KKKKK.."],
-    pal: { K: C.ink, B: "#d69a55", D: "#6b3524" },
-  },
-  daemon0: {
-    rows: ["K.......K...", "KRK...KRK...", "KRRKKKRRK..K", ".KRRRRRK.K.K", ".KWKRWKRKKKK", ".KWKRWKRK.K.", ".KRRRRRRK.K.", "..KRKKRK..K.", ".KRRRRRRKKR.", "KRKRRRRKRKK.", ".K.KRRRK..K.", "...KRKRK..K.", "...KK.KK..K."],
-    pal: { K: C.ink, R: "#e2574a", W: C.white },
-  },
-  daemon1: {
-    rows: ["K.......K...", "KRK...KRK...", "KRRKKKRRK..K", ".KRRRRRK.K.K", ".KRRRRRRKKKK", ".KKKRKKRK.K.", ".KRRRRRRK.K.", "..KRKKRK..K.", ".KRRRRRRKKR.", "KRKRRRRKRKK.", ".K.KRRRK..K.", "...KRKRK..K.", "...KK.KK..K."],
-    pal: { K: C.ink, R: "#e2574a", W: C.white },
-  },
-  gc: {
-    rows: ["......KK........", "......KYK.......", "..KKKKKKKKKK....", ".KGGGGGGGGGGK...", ".KGKKKKKKHHGK...", ".KGKSSKSKHHGK...", ".KGKSSKSKHHGKKK.", ".KGKKKKKKHHGKOOK", ".KGGGGGGGGGGKOOK", ".KLLLLLLLLLLKOOK", "KKKKKKKKKKKKKKKK", "KDKDDKDDKDDKDKK.", ".KKKKKKKKKKKKK.."],
-    pal: { K: C.ink, G: C.green, H: "#8ee07f", L: "#3a8a4a", S: C.sky, Y: C.yellow, O: C.orange, D: C.greyLo },
-  },
-  bit0: { rows: [".OOO.", "O...O", "O...O", "O...O", "O...O", ".OOO."], pal: { O: C.orange } },
-  bit1: { rows: ["..O..", ".OO..", "..O..", "..O..", "..O..", ".OOO."], pal: { O: C.yellow } },
-  electron: { rows: ["..S..", ".SWS.", "SWWWS", ".SWS.", "..S.."], pal: { S: "#4aa3c8", W: C.white } },
   bin: {
     rows: ["....KKKKKK....", "..KKHHHHHHKK..", ".KHHHHHHHHHHK.", ".KKKKKKKKKKKK.", ".KWGWGGWGGWGK.", ".KWGWGGWGGWGK.", "..KGWGGWGWGK..", "..KGWGGWGWGK..", "..KGWGGWGWGK..", "..KGWGGWGWGK..", "...KWGGWGGK...", "...KWGGWGGK...", "...KKKKKKKK..."],
     pal: { K: C.ink, H: C.greyHi, W: C.greyHi, G: C.grey },
   },
-  grave: {
-    rows: ["...KKKKKK...", "..KHGGGGGK..", ".KHGGGGGGGK.", ".KGGKKKGGLK.", ".KGGGKGGGLK.", ".KGGGKGGGLK.", ".KGGGGGGGLK.", ".KGKKKKKGLK.", ".KGGGGGGGLK.", ".KGGGGGGGLK.", "KNNKNNNKNNNK", "NNNNNNNNNNNN"],
-    pal: { K: C.ink, H: C.greyHi, G: C.grey, L: C.greyLo, N: "#4e7a3a" },
+  folder: {
+    rows: ["..KKKKKK..........", ".KYYYYYYK.........", ".KYYYYYYYKKKKKKK..", ".KHHHHHHHHHHHHHHK.", ".KHYYYYYYYYYYYYYK.", ".KHYYYYYYYYYYYYYK.", ".KHYYYYYYYYYYYYYK.", ".KHYYYYYYYYYYYYYK.", ".KHYYYYYYYYYYYYYK.", ".KHYYYYYYYYYYYYOK.", ".KOOOOOOOOOOOOOOK.", "..KKKKKKKKKKKKKK.."],
+    pal: { K: C.ink, Y: C.yellow, H: "#fff0a8", O: "#d99a2b" },
   },
-  bottle: {
-    rows: ["...KKKK...", "...KBBK...", "...KKKK...", "...KSSK...", "..KSWSSK..", ".KSWSGSSK.", "KSWSGGSGSK", "KSWGGSGGSK", "KSSGSGGSSK", "KSSSGGSSTK", ".KSSSSSTK.", "..KKKKKK.."],
-    pal: { K: C.ink, B: "#a86a3a", S: C.sky, W: C.white, G: C.greyHi, T: "#4aa3c8" },
+  chip: {
+    rows: ["..K..K..K..K..", ".KKKKKKKKKKKK.", "KKGGGGGGGGGGKK", ".KGKKKKKKKKGK.", ".KGKYYKKYYKGK.", "KKGKYYKKYYKGKK", ".KGKKKKKKKKGK.", ".KGKYKKKKYKGK.", "KKGKKYYYYKKGKK", ".KGKKKKKKKKGK.", ".KGGGGGGGGGGK.", "KKKKKKKKKKKKKK", "..K..K..K..K.."],
+    pal: { K: C.ink, G: C.green, Y: C.yellow },
   },
-  mug: {
-    rows: [".KKKKKKKK....", "KWWWWWWWWK...", "KKBBBBBBKKKK.", "KRKKKKKKRKRRK", "KRRRRRRRRK.RK", "KRWRRWWRRK.RK", "KRRWRRRRRKRRK", "KRWRRRRRRKKK.", "KRRRRRRRDK...", "KRRRRRRDDK...", ".KKKKKKKK...."],
-    pal: { K: C.ink, W: C.greyHi, B: "#4a2620", R: C.red, D: C.redDk },
-  },
-  plant: {
-    rows: ["......KK......", ".....KGGK.....", ".KK..KGHK.....", "KGGK.KGHK.KK..", "KGHK.KGHKKGGK.", "KGHKKKGHKKGHK.", ".KGGGGGHK.KGHK", "..KKKKGHKKGGK.", ".....KGHGGKK..", ".....KGHKK....", "..KKKKKKKKK...", "..KOOOOOOOK...", "...KOOOODK....", "...KOOOODK....", "....KKKKK....."],
-    pal: { K: C.ink, G: "#3f8f4a", H: "#7ccf6a", O: C.orange, D: "#a8552a" },
+  mine: {
+    rows: ["......K......", "..K..KKK..K..", "...KKKKKKK...", "..KKWWKKKKK..", "..KWWKKKKKK..", ".KKWKKKKKKKK.", "KKKKKKKKKKKKK", ".KKKKKKKKKKK.", "..KKKKKKKKK..", "..KKKKKKKKK..", "...KKKKKKK...", "..K..KKK..K..", "......K......"],
+    pal: { K: C.ink, W: C.white },
   },
   duck: {
     rows: ["...KKKK....", "..KYYYYK...", "..KYKYYYK..", "OOKYYYYYK..", ".OKYYYYK..K", "..KYYYYKKYK", ".KYYYYYYYYK", "KYYYLLYYYYK", "KYYYYLLYYK.", ".KYYYYYYK..", "..KKKKKK..."],

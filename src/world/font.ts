@@ -1,27 +1,40 @@
-/** 3×5 capitals for signs inside the canvas. Rows top to bottom, 3 bits each (the last digit is unused). */
-const G: Record<string, string> = {
-  A: "257550", B: "656560", C: "744470", D: "655560", E: "746470", F: "746440", G: "745570", H: "557550", I: "722270", J: "111570",
-  K: "556550", L: "444470", M: "577550", N: "655550", O: "755570", P: "757440", Q: "755710", R: "756550", S: "747170", T: "722220",
-  U: "555570", V: "555520", W: "557750", X: "552550", Y: "557220", Z: "712470",
-  "0": "755570", "1": "262270", "2": "717470", "3": "717170", "4": "557110", "5": "747170", "6": "747570", "7": "711220", "8": "757570", "9": "757170",
-  ".": "000020", ",": "000024", ":": "020200", "-": "007000", "'": "220000", "!": "222020", "?": "712020", "/": "112440", "+": "027200",
-  "(": "244420", ")": "211120", "=": "070700", "_": "000070", "#": "575750", "%": "512450", "*": "525000", ">": "421240", "<": "124210",
-};
-export function textWidth(s: string): number {
-  return Math.max(0, s.length * 4 - 1);
+import { GLYPHS } from "./glyphs";
+
+/** The one font of the game, at its native size: every character is 7 wide on a 14 tall line. */
+export const CH = 7;
+export const LINE = 14;
+const N = 94;
+
+const sheets = new Map<string, HTMLCanvasElement>();
+
+/** All glyphs side by side in one colour. */
+function sheet(color: string): HTMLCanvasElement {
+  const hit = sheets.get(color);
+  if (hit) return hit;
+  const cv = document.createElement("canvas");
+  cv.width = N * 8;
+  cv.height = LINE;
+  const g = cv.getContext("2d")!;
+  g.fillStyle = color;
+  for (let n = 0; n < N; n++)
+    for (let y = 0; y < LINE; y++) {
+      const bits = parseInt(GLYPHS.substr((n * LINE + y) * 2, 2), 16);
+      for (let x = 0; x < 8; x++) if (bits & (128 >> x)) g.fillRect(n * 8 + x, y, 1, 1);
+    }
+  sheets.set(color, cv);
+  return cv;
 }
 
+export const textWidth = (s: string) => s.length * CH;
+
+/** ASCII only. y is the top of the line. */
 export function drawText(g: CanvasRenderingContext2D, s: string, x: number, y: number, color: string): void {
-  g.fillStyle = color;
+  const src = sheet(color);
   let cx = Math.round(x);
   const cy = Math.round(y);
-  for (const ch of s.toUpperCase()) {
-    const rows = G[ch];
-    if (rows)
-      for (let r = 0; r < 5; r++) {
-        const bits = Number(rows[r]);
-        for (let b = 0; b < 3; b++) if (bits & (4 >> b)) g.fillRect(cx + b, cy + r, 1, 1);
-      }
-    cx += 4;
+  for (let i = 0; i < s.length; i++, cx += CH) {
+    const n = s.charCodeAt(i) - 33;
+    if (n >= 0 && n < N) g.drawImage(src, n * 8, 0, 8, LINE, cx, cy, 8, LINE);
   }
 }
+export const drawCentered = (g: CanvasRenderingContext2D, s: string, cx: number, y: number, color: string) => drawText(g, s, cx - textWidth(s) / 2, y, color);

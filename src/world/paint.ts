@@ -1,668 +1,471 @@
 import { seededRandom } from "@/src/game/prng";
-import { drawText, textWidth } from "./font";
-import { DEPTH_PX, FLOOR, PX_PER_LAYER, SKY, WORLD_H, zoneTop } from "./layout";
+import { drawCentered, drawText, LINE, textWidth } from "./font";
+import { BOTTOM_Y, WORLD_H, zoneTop } from "./layout";
 import { C } from "./palette";
-import { drawSprite, spriteSize, type SpriteName } from "./sprites";
+import { spriteCanvas, type SpriteName } from "./sprites";
+import { CODE, FILES, PROCESSES, TERMINAL, WHISPERS } from "./text";
 
 type G = CanvasRenderingContext2D;
 type Rand = () => number;
 
-const BAYER = [0, 8, 2, 10, 12, 4, 14, 6, 3, 11, 1, 9, 15, 7, 13, 5];
+/** A small part of the world that keeps moving. Drawn on top of the painting in world coordinates. */
+export type Live = { y0: number; y1: number; draw: (g: G, t: number) => void };
+export type Painted = { canvas: HTMLCanvasElement; live: Live[] };
 
-const R = (g: G, x: number, y: number, w: number, h: number, c: string) => {
+export const R = (g: G, x: number, y: number, w: number, h: number, c: string) => {
   g.fillStyle = c;
   g.fillRect(Math.round(x), Math.round(y), Math.round(w), Math.round(h));
 };
-/** Filled box with a 1px outline and a lit top-left edge. */
-const box = (g: G, x: number, y: number, w: number, h: number, fill: string, hi?: string, lo?: string, line: string = C.ink) => {
-  R(g, x, y, w, h, line);
-  R(g, x + 1, y + 1, w - 2, h - 2, fill);
-  if (hi) {
-    R(g, x + 1, y + 1, w - 2, 1, hi);
-    R(g, x + 1, y + 1, 1, h - 2, hi);
-  }
-  if (lo) {
-    R(g, x + 1, y + h - 2, w - 2, 1, lo);
-    R(g, x + w - 2, y + 1, 1, h - 2, lo);
-  }
+const int = (r: Rand, lo: number, hi: number) => lo + Math.floor(r() * (hi - lo + 1));
+const pick = <T,>(r: Rand, a: readonly T[]): T => a[Math.floor(r() * a.length)];
+const art = (g: G, name: SpriteName, x: number, y: number, k = 2) => {
+  const s = spriteCanvas(name);
+  g.drawImage(s, Math.round(x), Math.round(y), s.width * k, s.height * k);
+};
+/** Cheap repeatable noise for things that flicker. */
+const hash = (a: number, b: number) => {
+  let h = Math.imul(a ^ 0x9e3779b9, 0x85ebca6b) ^ Math.imul(b + 0x7f4a7c15, 0xc2b2ae35);
+  h ^= h >>> 15;
+  h = Math.imul(h, 0x2c1b3c6d);
+  return ((h ^ (h >>> 13)) >>> 0) / 4294967296;
 };
 
-/** Ordered-dither blend from colour a (top) to b (bottom), in chunky 1px Bayer steps. */
-function dither(g: G, w: number, y0: number, y1: number, a: string, b: string) {
-  R(g, 0, y0, w, y1 - y0, a);
-  g.fillStyle = b;
-  for (let y = y0; y < y1; y++) {
-    const t = (y - y0) / (y1 - y0);
-    for (let i = 0; i < 4; i++) {
-      if (BAYER[(y & 3) * 4 + i] / 16 >= t) continue;
-      for (let x = i; x < w; x += 4) g.fillRect(x, y, 1, 1);
+// ---------------------------------------------------------------- the desktop
+
+const bevel = (g: G, x: number, y: number, w: number, h: number, fill: string = C.win) => {
+  R(g, x, y, w, h, C.ink);
+  R(g, x, y, w - 1, h - 1, C.winHi);
+  R(g, x + 1, y + 1, w - 2, h - 2, C.winLo);
+  R(g, x + 1, y + 1, w - 3, h - 3, fill);
+};
+
+type Box = { x: number; y: number; w: number; h: number };
+
+function win(g: G, x: number, y: number, w: number, h: number, title: string, color: string): Box {
+  x = Math.round(x);
+  y = Math.round(y);
+  bevel(g, x, y, w, h);
+  R(g, x + 3, y + 3, w - 7, 15, color);
+  drawText(g, title, x + 7, y + 3, C.white);
+  for (let i = 0; i < 3; i++) {
+    const bx = x + w - 18 - i * 14;
+    bevel(g, bx, y + 5, 12, 11);
+    if (i === 0)
+      for (let k = 0; k < 5; k++) {
+        R(g, bx + 3 + k, y + 7 + k, 1, 1, C.ink);
+        R(g, bx + 7 - k, y + 7 + k, 1, 1, C.ink);
+      }
+    if (i === 1) {
+      R(g, bx + 3, y + 7, 6, 5, C.ink);
+      R(g, bx + 4, y + 9, 4, 2, C.win);
     }
+    if (i === 2) R(g, bx + 3, y + 12, 5, 1, C.ink);
+  }
+  return { x: x + 4, y: y + 20, w: w - 9, h: h - 25 };
+}
+
+function button(g: G, label: string, x: number, y: number, w: number, h = 18) {
+  bevel(g, x, y, w, h);
+  drawCentered(g, label, x + w / 2, y + (h - LINE) / 2, C.ink);
+}
+
+function icon(g: G, name: SpriteName, label: string, x: number, y: number) {
+  const s = spriteCanvas(name);
+  art(g, name, x + 32 - s.width, y + 26 - s.height * 2);
+  const tw = textWidth(label) + 4;
+  R(g, x + 32 - tw / 2, y + 30, tw, LINE, C.deskTag);
+  drawCentered(g, label, x + 32, y + 30, C.white);
+}
+
+function alertBox(g: G, x: number, y: number, copies: number, lines: string[], ok: string) {
+  const w = Math.max(...lines.map(textWidth)) + 66;
+  for (let i = 0; i <= copies; i++) {
+    const b = win(g, x + i * 9, y + i * 8, w, 84, "Error", C.red);
+    if (i < copies) continue;
+    art(g, "mine", b.x + 8, b.y + 8);
+    lines.forEach((l, k) => drawText(g, l, b.x + 44, b.y + 6 + k * 13, C.ink));
+    button(g, ok, b.x + b.w / 2 - 30, b.y + 38, 60);
   }
 }
-/** Several stops, holding each colour flat for most of its band. */
-function bands(g: G, w: number, y0: number, y1: number, cols: string[]) {
-  const step = (y1 - y0) / cols.length;
-  cols.forEach((c, i) => {
-    const a = Math.round(y0 + i * step);
-    const b = Math.round(y0 + (i + 1) * step);
-    R(g, 0, a, w, b - a, c);
-    if (cols[i + 1]) dither(g, w, b - Math.min(40, Math.round(step * 0.5)), b, c, cols[i + 1]);
+
+function chat(g: G, x: number, y: number, live: Live[], lines: [me: boolean, text: string][]) {
+  const b = win(g, x, y, 226, 38 + lines.length * 24, "Chat", C.purple);
+  R(g, b.x, b.y, b.w, b.h, C.white);
+  lines.forEach(([me, text], i) => {
+    const w = textWidth(text) + 10;
+    const bx = me ? b.x + b.w - w - 6 : b.x + 24;
+    const by = b.y + 6 + i * 24;
+    R(g, bx, by, w, 18, C.ink);
+    R(g, bx + 1, by + 1, w - 2, 16, me ? "#cfe0ff" : "#eae6f0");
+    drawText(g, text, bx + 5, by + 2, C.ink);
+    if (!me) art(g, "chip", b.x + 5, by + 2, 1);
+  });
+  const dy = b.y + b.h - 7;
+  live.push({
+    y0: dy,
+    y1: dy + 4,
+    draw: (l, t) => {
+      for (let i = 0; i < 3; i++) R(l, b.x + 26 + i * 6, dy, 3, 3, Math.floor(t * 3) % 3 === i ? C.ink : C.greyHi);
+    },
   });
 }
 
-const pick = <T,>(r: Rand, a: readonly T[]): T => a[Math.floor(r() * a.length)];
-const int = (r: Rand, lo: number, hi: number) => lo + Math.floor(r() * (hi - lo + 1));
-
-export type Ctx = { g: G; w: number; cx: number; /** width of each side's scenery */ side: number; r: Rand };
-
-export function sign(g: G, text: string, x: number, y: number, w: number) {
-  const tw = textWidth(text) + 6;
-  const sx = Math.max(1, Math.min(w - tw - 1, Math.round(x)));
-  box(g, sx, y, tw, 9, C.cream, C.white, C.plate);
-  drawText(g, text, sx + 3, y + 2, C.ink);
+/** Bars that never quite finish sorting themselves. */
+function sorter(g: G, x: number, y: number, live: Live[]) {
+  const b = win(g, x, y, 210, 118, "sorting...", C.greenDk);
+  const N = 24;
+  // bubble sort, remembered step by step
+  const r = seededRandom("bars");
+  const a = Array.from({ length: N }, (_, i) => 5 + i * 3).sort(() => r() - 0.5);
+  const steps: { a: number[]; at: number; done: number }[] = [];
+  for (let i = 0; i < N; i++)
+    for (let j = 0; j < N - i - 1; j++) {
+      if (a[j] > a[j + 1]) [a[j], a[j + 1]] = [a[j + 1], a[j]];
+      steps.push({ a: a.slice(), at: j, done: N - i });
+    }
+  live.push({
+    y0: b.y,
+    y1: b.y + b.h,
+    draw: (l, t) => {
+      const n = Math.floor(t * 14) % (steps.length + 40);
+      const s = steps[Math.min(n, steps.length - 1)];
+      R(l, b.x, b.y, b.w, b.h, C.ink);
+      s.a.forEach((v, i) => R(l, b.x + 6 + i * 8, b.y + b.h - 5 - v, 6, v, n >= steps.length || i >= s.done ? C.green : i === s.at ? C.red : i === s.at + 1 ? C.yellow : C.cyan));
+      drawText(l, `steps: ${n}`, b.x + 6, b.y + 3, C.white);
+    },
+  });
 }
 
-// ---------------------------------------------------------------- the room
-
-function paintRoom({ g, w, cx }: Ctx) {
-  bands(g, w, -SKY, -8, ["#c97a5a", C.wall, C.wallHi]);
-  // wallpaper: small plus marks
-  for (let y = -SKY + 6; y < -20; y += 16)
-    for (let x = ((y / 16) & 1) * 8; x < w; x += 16) {
-      R(g, x, y + 1, 3, 1, "#e6a878");
-      R(g, x + 1, y, 1, 3, "#e6a878");
+function mines(g: G, x: number, y: number, r: Rand) {
+  const b = win(g, x, y, 153, 146, "mines", C.greyLo);
+  for (let j = 0; j < 8; j++)
+    for (let i = 0; i < 9; i++) {
+      const cx = b.x + i * 16;
+      const cy = b.y + 1 + j * 15;
+      const k = r();
+      if (k < 0.45) bevel(g, cx, cy, 15, 14);
+      else {
+        R(g, cx, cy, 15, 14, C.winHi);
+        if (k > 0.94) {
+          R(g, cx, cy, 15, 14, C.red);
+          art(g, "mine", cx + 1, cy + 1, 1);
+        } else if (k > 0.6) drawText(g, k > 0.85 ? "3" : k > 0.74 ? "2" : "1", cx + 4, cy, k > 0.85 ? C.red : k > 0.74 ? C.greenDk : C.blue);
+      }
     }
-  // window with an evening skyline
-  const wx = Math.round(cx - 150);
-  if (wx > -40) {
-    box(g, wx - 4, -166, 74, 92, C.cream, C.white, C.plateLo);
-    R(g, wx, -162, 66, 84, C.ink);
-    const sky = ["#3d4f9a", "#6a5fae", "#c46f93", "#f0a06a"];
-    sky.forEach((c, i) => R(g, wx + 1, -161 + i * 20, 64, 21, c));
-    for (let i = 0; i < 3; i++) for (let x = 0; x < 64; x += 2) R(g, wx + 1 + x, -161 + (i + 1) * 20 - 1 - (x % 4 ? 0 : 2), 1, 1, sky[i + 1]);
-    [[2, 26, 12], [13, 38, 10], [22, 18, 14], [35, 30, 9], [43, 44, 11], [53, 24, 12]].forEach(([x, h, ww], i) => {
-      R(g, wx + x, -79 - h, ww, h, i % 2 ? "#2a2350" : "#352b60");
-      for (let yy = 3; yy < h - 2; yy += 5) for (let xx = 2; xx < ww - 2; xx += 4) if ((xx * yy + i) % 3) R(g, wx + x + xx, -79 - h + yy, 2, 2, C.yellow);
+}
+
+function paintbox(g: G, x: number, y: number) {
+  const b = win(g, x, y, 214, 150, "untitled.bmp", C.blue);
+  [C.ink, C.red, C.orange, C.yellow, C.green, C.cyan, C.blue, C.purple, C.pink, C.white].forEach((c, i) => {
+    R(g, b.x + (i % 2) * 13, b.y + Math.floor(i / 2) * 13, 12, 12, C.ink);
+    R(g, b.x + 1 + (i % 2) * 13, b.y + 1 + Math.floor(i / 2) * 13, 10, 10, c);
+  });
+  R(g, b.x + 30, b.y, b.w - 30, b.h, C.white);
+  art(g, "moth1", b.x + 66, b.y + 18, 4);
+  drawText(g, "me", b.x + 104, b.y + 90, C.red);
+  R(g, b.x + 100, b.y + 104, 26, 2, C.red);
+}
+
+function files(g: G, x: number, y: number) {
+  const b = win(g, x, y, 236, 118, "homework", C.greyLo);
+  R(g, b.x, b.y, b.w, b.h, C.white);
+  ["essay", "essay_2", "essay_FIN"].forEach((n, i) => {
+    art(g, "folder", b.x + 20 + i * 74, b.y + 12);
+    drawCentered(g, n, b.x + 38 + i * 74, b.y + 38, C.ink);
+  });
+  drawText(g, "3 objects, 0 finished", b.x + 6, b.y + b.h - 18, C.greyLo);
+}
+
+function copying(g: G, x: number, y: number, live: Live[]) {
+  const b = win(g, x, y, 250, 82, "Copying", C.blue);
+  drawText(g, "cat_pictures.zip", b.x + 8, b.y + 4, C.ink);
+  R(g, b.x + 8, b.y + 20, b.w - 16, 14, C.ink);
+  R(g, b.x + 9, b.y + 21, b.w - 18, 12, C.white);
+  live.push({
+    y0: b.y + 20,
+    y1: b.y + 54,
+    draw: (l, t) => {
+      const n = Math.floor(t * 1.5) % 24;
+      for (let i = 0; i < n; i++) R(l, b.x + 11 + i * 9, b.y + 23, 7, 8, C.blue);
+      R(l, b.x + 8, b.y + 38, b.w - 16, 14, C.win);
+      drawText(l, n > 20 ? "99 years remaining" : `${24 - n} seconds remaining`, b.x + 8, b.y + 38, C.ink);
+    },
+  });
+}
+
+function sticky(g: G, x: number, y: number, title: string, lines: string[]) {
+  const b = win(g, x, y, Math.max(...lines.map(textWidth)) + 28, 34 + lines.length * LINE, title, C.winDk);
+  R(g, b.x, b.y, b.w, b.h, C.white);
+  lines.forEach((l, i) => drawText(g, l, b.x + 6, b.y + 4 + i * LINE, C.ink));
+}
+
+function paintDesktop(g: G, w: number, y0: number, y1: number, live: Live[]) {
+  R(g, 0, y0, w, y1 - y0, C.desk);
+  for (let y = y0, k = 0; y < y1; y += 4, k++) for (let x = (k & 1) * 4; x < w; x += 8) R(g, x, y, 2, 2, C.deskDot);
+  const r = seededRandom("desk");
+  const right = (width: number, gap: number) => w - width - gap;
+  const icons: [SpriteName, string][] = [["bin", "Trash"], ["folder", "homework"], ["duck", "duck.exe"], ["mine", "mines"], ["folder", "FINAL_v7"], ["folder", "memes"], ["chip", "ai.exe"], ["folder", "FINAL_v8"], ["duck", "duck(1)"], ["folder", "old"], ["folder", "older"], ["bin", "Trash 2"], ["mine", "do not"], ["folder", "FINAL_v9"], ["chip", "ai2.exe"], ["duck", "quack"]];
+  if (w >= 360) icons.forEach(([s, n], i) => icon(g, s, n, 14, y0 + 14 + i * 74));
+  chat(g, right(226, 18), y0 + 18, live, [[true, "is my code good?"], [false, "It compiles!"], [true, "is it GOOD"], [false, "It compiles."]]);
+  sorter(g, right(210, 14), y0 + 200, live);
+  alertBox(g, 96, y0 + 260, 6, ["Task failed", "successfully."], "OK");
+  paintbox(g, right(214, 40), y0 + 400);
+  copying(g, 104, y0 + 470, live);
+  mines(g, 130, y0 + 610, r);
+  files(g, right(236, 16), y0 + 590);
+  alertBox(g, right(260, 60), y0 + 690, 7, ["Are you sure you", "want to be sure?"], "Yes?");
+  chat(g, 96, y0 + 800, live, [[true, "fix my bug"], [false, "Done! Now 2 bugs."], [true, "fix both"], [false, "Done! Now 5."]]);
+  sticky(g, right(200, 30), y0 + 880, "todo.txt", ["1. start homework", "2. see 1"]);
+  alertBox(g, 200, y0 + 980, 9, ["Too many errors", "to show errors."], "OK");
+  sticky(g, right(230, 24), y0 + 1000, "readme.txt", ["if you can read this", "you are falling too", "slowly"]);
+  mines(g, right(153, 70), y0 + 1110, r);
+}
+
+// ---------------------------------------------------------------- the editor
+
+const KEYWORD = /^(import|def|for|in|if|return|class|while|is|not|else)$/;
+
+function codeColor(tok: string, prev: string): string {
+  if (tok[0] === "#") return C.comment;
+  if (tok[0] === '"') return C.string;
+  if (/^\d/.test(tok) || /^(self|None|True|False)$/.test(tok)) return C.orange;
+  if (/^(len|range|print)$/.test(tok)) return C.cyan;
+  if (KEYWORD.test(tok)) return C.pink;
+  if (prev === "def" || prev === "class") return C.yellow;
+  return /\w/.test(tok) ? C.code : C.editSoft;
+}
+
+function paintEditor(g: G, w: number, y0: number, y1: number, live: Live[]) {
+  const tree = w >= 520 ? 120 : 0;
+  const map = w >= 600 ? 58 : 0;
+  R(g, 0, y0, w, y1 - y0, C.edit);
+  const x0 = tree + 42;
+  for (let i = 0, y = y0 + 4; y < y1; i++, y += LINE) {
+    const s = CODE[i % CODE.length];
+    const n = String(i + 1);
+    drawText(g, n, tree + 32 - textWidth(n), y, C.editDim);
+    let x = x0;
+    let prev = "";
+    for (const tok of s.match(/#.*|"[^"]*"|[A-Za-z_]\w*|\d+|\s+|[^\w\s]/g) ?? []) {
+      if (tok.trim()) {
+        drawText(g, tok, x, y, codeColor(tok, prev));
+        prev = tok;
+      }
+      x += textWidth(tok);
+    }
+    if (/bug is here|ask why|hope it's/.test(s)) {
+      const a = x0 + textWidth(s.slice(0, s.length - s.trimStart().length));
+      const b = x0 + textWidth(s.split("#")[0].trimEnd());
+      for (let k = a; k < b; k++) R(g, k, y + 13 + ((k >> 1) & 1), 1, 1, C.red);
+    }
+    if (i % 23 === 7) {
+      const cx = x + 2;
+      live.push({ y0: y, y1: y + 13, draw: (l, t) => t % 1.1 < 0.6 && R(l, cx, y, 6, 13, C.white) });
+    }
+  }
+  if (tree) {
+    R(g, 0, y0, tree, y1 - y0, C.editDk);
+    R(g, tree, y0, 1, y1 - y0, C.ink);
+    for (let i = 0, y = y0 + 66; y < y1 - 8; i++, y += 15) {
+      const [d, name] = FILES[i % FILES.length];
+      if (i === 3) R(g, 0, y - 1, tree, 15, C.editLine);
+      drawText(g, name, 8 + d * 14, y, i === 3 ? C.yellow : d ? C.editSoft : C.white);
+    }
+  }
+  if (map) {
+    R(g, w - map, y0, map, y1 - y0, "#191732");
+    for (let i = 0, y = y0 + 4; y < y1 - 2; i++, y += 3) {
+      const s = CODE[i % CODE.length];
+      const ind = s.length - s.trimStart().length;
+      if (s.trim()) R(g, w - map + 4 + ind, y, Math.min(50 - ind, s.trim().length), 1, [C.editSoft, C.pink, C.comment, C.yellow][i % 4]);
+    }
+  }
+}
+
+// ---------------------------------------------------------------- the terminal
+
+function paintTerminal(g: G, w: number, y0: number, y1: number, live: Live[]) {
+  R(g, 0, y0, w, y1 - y0, C.term);
+  for (let y = y0; y < y1; y += 2) R(g, 0, y, w, 1, C.termLine);
+  const side = w >= 600 ? 234 : 0;
+  for (let i = 0, y = y0 + 6; y < y1; i++, y += LINE) {
+    const s = TERMINAL[i % TERMINAL.length];
+    if (s[0] === "$") {
+      drawText(g, "bug@core", 12, y, C.cyan);
+      drawText(g, "~", 72, y, C.pink);
+      drawText(g, s, 86, y, C.termText);
+      if (i % 5 === 0) {
+        const cx = 88 + textWidth(s);
+        live.push({ y0: y, y1: y + 13, draw: (l, t) => t % 1 < 0.5 && R(l, cx, y, 7, 13, C.green) });
+      }
+    } else drawText(g, s, 12, y, /nan|9999|reject|undo|FAIL|not found/.test(s) ? C.red : /loss|\[|\\|\/|ok|_|\|/.test(s) ? C.green : C.termDim);
+  }
+  if (!side) return;
+  const x = w - side;
+  R(g, x, y0, side, y1 - y0, C.term);
+  for (let y = y0; y < y1; y += 2) R(g, x, y, side, 1, C.termLine);
+  R(g, x, y0, 1, y1 - y0, C.termDim);
+  // a task monitor, over and over, because nobody closed the last one
+  for (let top = y0 + 64, k = 0; top < y1; top += 262, k++) {
+    drawText(g, "CPU", x + 14, top, C.yellow);
+    for (let i = 0; i < 4; i++) drawText(g, String(i), x + 14, top + 16 + i * LINE, C.cyan);
+    live.push({
+      y0: top + 16,
+      y1: top + 72,
+      draw: (l, t) => {
+        const step = Math.floor(t * 4);
+        for (let i = 0; i < 4; i++) {
+          const v = 4 + Math.floor(12 * hash(i + k * 7, step >> 2) + 8 * hash(i + k * 7 + 50, step));
+          for (let n = 0; n < 24; n++) R(l, x + 28 + n * 7, top + 19 + i * LINE, 5, 8, n >= v ? C.termOff : n > 18 ? C.red : n > 12 ? C.yellow : C.green);
+        }
+      },
     });
-    R(g, wx + 32, -162, 2, 84, C.cream);
-    R(g, wx, -122, 66, 2, C.cream);
-    R(g, wx - 8, -75, 82, 5, C.ink);
-    R(g, wx - 7, -74, 80, 3, C.white);
-    drawSprite(g, "plant", wx + 6, -90);
-  }
-  // shelf with manuals
-  const sx = Math.round(cx + 82);
-  if (sx < w) {
-    R(g, sx - 6, -104, 100, 5, C.ink);
-    R(g, sx - 5, -103, 98, 3, C.woodHi);
-    let x = sx;
-    const books: [number, number, string][] = [[7, 30, C.red], [6, 26, C.blueHi], [9, 32, C.cream], [5, 24, C.green], [8, 30, C.orange], [6, 28, "#6a3f9a"], [10, 25, C.teal], [6, 31, C.red]];
-    for (const [bw, bh, c] of books) {
-      box(g, x, -104 - bh, bw, bh + 1, c);
-      R(g, x + 2, -104 - bh + 4, bw - 4, 2, C.white);
-      R(g, x + 2, -104 - bh + bh - 6, bw - 4, 1, C.ink);
-      x += bw - 1;
-    }
-    drawSprite(g, "duck", x + 6, -115);
-  }
-  // the case lid sits at y = 0; the desk runs behind it
-  R(g, 0, -10, w, 10, C.ink);
-  R(g, 0, -9, w, 9, C.wood);
-  R(g, 0, -9, w, 2, C.woodHi);
-  for (let x = 5; x < w; x += 23) R(g, x, -5, 11, 1, C.woodDk);
-
-  // the monitor, standing on the case
-  const mx = cx - 46;
-  R(g, cx - 18, -14, 36, 14, C.ink);
-  R(g, cx - 17, -13, 34, 13, C.plateLo);
-  R(g, cx - 26, -5, 52, 5, C.ink);
-  R(g, cx - 25, -4, 50, 4, C.plate);
-  box(g, mx, -84, 92, 72, C.plate, C.cream, C.plateLo);
-  R(g, mx + 7, -77, 78, 54, C.plateDk);
-  R(g, mx + 8, -76, 76, 52, C.ink);
-  R(g, mx + 10, -74, 72, 48, "#16324a");
-  // a program on the screen
-  const code: [number, number, string][][] = [
-    [[0, 9, C.pink], [11, 14, C.sky], [27, 5, C.cream]],
-    [[4, 7, C.yellow], [13, 20, C.cream]],
-    [[4, 12, C.sky], [18, 4, C.orange], [24, 12, C.green]],
-    [[8, 9, C.pink], [19, 16, C.cream]],
-    [[8, 22, C.green]],
-    [[4, 6, C.pink]],
-    [[4, 15, C.sky], [21, 10, C.cream]],
-    [[0, 3, C.cream]],
-  ];
-  code.forEach((l, i) => l.forEach(([x, ww, c]) => R(g, mx + 14 + x, -70 + i * 5, ww, 2, c)));
-  R(g, mx + 14 + 5, -70 + 35, 3, 4, C.white);
-  R(g, mx + 10, -74, 72, 1, "#2c5a78");
-  R(g, mx + 76, -18, 5, 2, C.green);
-  R(g, mx + 9, -18, 14, 2, C.plateLo);
-  drawSprite(g, "mug", cx + 62, -11);
-}
-
-/** A slab across the whole width with a ragged hole in the middle for the bug. */
-function slab(c: Ctx, y: number, h: number, hole: number, fill: (x: number, yy: number, ww: number, hh: number) => void) {
-  const { cx, w, r } = c;
-  for (let yy = 0; yy < h; yy += 4) {
-    const jag = int(r, 0, 5);
-    const jag2 = int(r, 0, 5);
-    fill(0, y + yy, cx - hole - jag, 4);
-    fill(cx + hole + jag2, y + yy, w - (cx + hole + jag2), 4);
+    R(g, x + 10, top + 82, side - 20, LINE, C.green);
+    drawText(g, "PID  COMMAND     CPU", x + 14, top + 82, C.term);
+    PROCESSES.forEach((p, i) => drawText(g, p, x + 14, top + 98 + i * LINE, /moth/.test(p) ? C.yellow : /97/.test(p) ? C.red : C.green));
   }
 }
 
-// ---------------------------------------------------------------- zone 0: applications
+// ---------------------------------------------------------------- memory
 
-const WIN_KINDS = ["error", "doc", "chart", "term", "mines", "photo", "sheet", "cards"] as const;
+const hex = (v: number) => v.toString(16).toUpperCase().padStart(2, "0");
+const byteColor = (v: number) => (v === 0 ? C.memLine : v > 200 ? C.cyan : C.memText);
 
-function win(g: G, r: Rand, x: number, y: number, w: number, h: number, kind: (typeof WIN_KINDS)[number]) {
-  const title = pick(r, [C.blueLo, C.blueLo, C.redDk, "#6a3f9a", C.greyLo]);
-  R(g, x + 2, y + 2, w, h, "rgba(27,20,38,.45)");
-  box(g, x, y, w, h, C.plate, C.white, C.plateDk);
-  R(g, x + 2, y + 2, w - 4, 6, title);
-  R(g, x + 4, y + 4, Math.min(16, w - 18), 2, C.cream);
-  box(g, x + w - 9, y + 2, 7, 6, C.plate);
-  R(g, x + w - 7, y + 4, 3, 2, C.ink);
-  const bx = x + 3;
-  const by = y + 10;
-  const bw = w - 6;
-  const bh = h - 13;
-  if (kind === "error") {
-    R(g, bx + 2, by + 3, 9, 9, C.red);
-    for (let i = 0; i < 5; i++) {
-      R(g, bx + 4 + i, by + 5 + i, 1, 1, C.white);
-      R(g, bx + 8 - i, by + 5 + i, 1, 1, C.white);
+function paintMemory(g: G, w: number, y0: number, y1: number, live: Live[]) {
+  R(g, 0, y0, w, y1 - y0, C.mem);
+  const r = seededRandom("memory");
+  const cols = Math.max(2, Math.min(40, Math.floor((w - 122) / 29)));
+  const ax = 92 + cols * 22 + 22;
+  const bx = (k: number) => 92 + k * 22 + (k >= cols >> 1 ? 8 : 0);
+  const plain: number[] = [];
+  let whisper = 0;
+  for (let i = 0, y = y0 + 6; y < y1; i++, y += LINE) {
+    drawText(g, "0x" + (0x7ffc00 + i * 16).toString(16).toUpperCase(), 12, y, C.addr);
+    const talks = i % 7 === 3;
+    const dead = !talks && i % 9 === 5;
+    const msg = WHISPERS[whisper % WHISPERS.length].padEnd(cols);
+    if (talks) whisper++;
+    else if (!dead) plain.push(y);
+    let ascii = "";
+    for (let k = 0; k < cols; k++) {
+      let v = r() < 0.28 ? 0 : int(r, 1, 255);
+      const isDead = dead && k > 3 && k < 12;
+      if (talks) v = msg.charCodeAt(k);
+      if (isDead) v = [0xde, 0xad, 0xbe, 0xef][k % 4];
+      drawText(g, hex(v), bx(k), y, isDead ? C.red : talks ? C.yellow : byteColor(v));
+      ascii += talks || (v > 32 && v < 127) ? String.fromCharCode(v) : ".";
     }
-    R(g, bx + 15, by + 2, bw - 20, 1, C.ink);
-    R(g, bx + 15, by + 5, bw - 25, 1, C.ink);
-    box(g, x + (w >> 1) - 9, y + h - 11, 18, 9, C.plate, C.white, C.plateLo);
-    drawText(g, "OK", x + (w >> 1) - 3, y + h - 9, C.ink);
-    return;
+    drawText(g, ascii, ax, y, talks ? C.yellow : C.memDim);
   }
-  R(g, bx, by, bw, bh, kind === "term" ? C.ink : C.white);
-  if (kind === "doc") for (let i = 2; i < bh - 2; i += 3) R(g, bx + 2, by + i, (i / 3) % 4 === 3 ? bw * 0.4 : bw - 5 - int(r, 0, 6), 1, C.greyLo);
-  if (kind === "term")
-    for (let i = 2; i < bh - 3; i += 4) {
-      R(g, bx + 2, by + i, 3, 2, C.green);
-      R(g, bx + 7, by + i, int(r, 5, bw - 12), 2, i % 8 === 2 ? C.greyHi : C.green);
-    }
-  if (kind === "chart")
-    for (let i = 3; i < bw - 5; i += 6) {
-      const hh = int(r, 4, bh - 4);
-      R(g, bx + i, by + bh - hh, 4, hh, pick(r, [C.red, C.blueHi, C.yellow, C.green]));
-    }
-  if (kind === "mines")
-    for (let i = 0; i < bw - 4; i += 5)
-      for (let j = 0; j < bh - 4; j += 5) {
-        const open = r() < 0.4;
-        R(g, bx + i, by + j, 5, 5, C.plateLo);
-        R(g, bx + i, by + j, 4, 4, open ? C.greyHi : C.plate);
-        if (open && r() < 0.6) R(g, bx + i + 1, by + j + 1, 2, 2, pick(r, [C.blueHi, C.green, C.red]));
-      }
-  if (kind === "photo") {
-    R(g, bx, by, bw, bh, C.sky);
-    R(g, bx + bw - 10, by + 3, 6, 6, C.yellow);
-    for (let i = 0; i < bw; i++) R(g, bx + i, by + bh - Math.round(6 + 5 * Math.abs(Math.sin(i / 7))), 1, 12 > bh ? bh : Math.round(6 + 5 * Math.abs(Math.sin(i / 7))), C.green);
-  }
-  if (kind === "sheet") {
-    R(g, bx, by, bw, 3, C.green);
-    for (let i = 0; i < bw; i += 8) R(g, bx + i, by, 1, bh, C.greyHi);
-    for (let j = 3; j < bh; j += 4) {
-      R(g, bx, by + j, bw, 1, C.greyHi);
-      if (r() < 0.8) R(g, bx + 2 + 8 * int(r, 0, 2), by + j + 2, 4, 1, C.greyLo);
-    }
-  }
-  if (kind === "cards") {
-    R(g, bx, by, bw, bh, "#2f7d46");
-    for (let i = 0; i < 9 && i * 4 + 10 < bw; i++) {
-      const yy = by + Math.min(bh - 11, Math.abs(((i * 5) % 16) - 8));
-      box(g, bx + i * 4, yy, 8, 11, C.white);
-      R(g, bx + i * 4 + 2, yy + 3, 2, 3, i % 2 ? C.red : C.ink);
-    }
-  }
-}
-
-function paintApps(c: Ctx) {
-  const { g, w, cx, side, r } = c;
-  const y0 = zoneTop(0);
-  const y1 = zoneTop(1);
-  bands(g, w, y0, y1, ["#5fc0ae", C.tealHi, "#2f9f9a", C.teal, C.tealLo, C.tealDk]);
-  // evening light falling through the vent
-  for (let i = 0; i < 5; i++) {
-    const sx = cx - 46 + i * 20;
-    for (let y = 14; y < 200; y++) {
-      if (r() < y / 220) continue;
-      const x = Math.round(sx + (y - 14) * 0.35);
-      for (let k = 0; k < 9; k++) if (BAYER[(y & 3) * 4 + ((x + k) & 3)] / 16 > y / 200) R(g, x + k, y, 1, 1, "#9fe0c4");
-    }
-  }
-  // wallpaper clouds
-  for (let y = 60; y < y1 - 80; y += 62) {
-    const x = int(r, side * 0.6, w - side * 0.6 - 30);
-    const col = y < 260 ? "#8ad6c4" : y < 420 ? "#3fa7a3" : "#1f7886";
-    R(g, x + 6, y, 14, 3, col);
-    R(g, x + 2, y + 3, 26, 4, col);
-    R(g, x, y + 6, 34, 4, col);
-  }
-  for (const left of [true, false]) {
-    let y = left ? 26 : 34;
-    let n = left ? 0 : 3;
-    while (y < y1 - 56) {
-      const ww = int(r, 40, Math.max(46, Math.min(72, side - 4)));
-      const hh = int(r, 32, 46);
-      const x = left ? int(r, -8, Math.max(-6, side - ww - 2)) : w - ww - int(r, -8, Math.max(-6, side - ww - 2));
-      const kind = WIN_KINDS[n++ % WIN_KINDS.length];
-      if (kind === "error") {
-        // the classic: one error dragged across a hung desktop
-        for (let i = 0; i < 9; i++) win(g, r, x + (left ? i * 3 - 10 : 10 - i * 3), y + i * 4, 48, 30, "error");
-        y += 74;
-      } else {
-        win(g, r, x, y, ww, hh, kind);
-        y += hh + int(r, 5, 16);
-      }
-    }
-  }
-}
-
-// ---------------------------------------------------------------- zone 1: kernel
-
-type Pipe = { x: number; y: number };
-function pipe(g: G, pts: Pipe[], t: number, col: [string, string, string]) {
-  const seg = (a: Pipe, b: Pipe, grow: number, c: string, off: number, th: number) => {
-    if (a.x === b.x) R(g, a.x - grow + off, Math.min(a.y, b.y) - grow, th, Math.abs(a.y - b.y) + grow * 2, c);
-    else R(g, Math.min(a.x, b.x) - grow, a.y - grow + off, Math.abs(a.x - b.x) + grow * 2, th, c);
-  };
-  const h = t >> 1;
-  for (let i = 1; i < pts.length; i++) seg(pts[i - 1], pts[i], h + 1, C.ink, 0, t + 2);
-  for (let i = 1; i < pts.length; i++) seg(pts[i - 1], pts[i], h, col[1], 0, t);
-  for (let i = 1; i < pts.length; i++) seg(pts[i - 1], pts[i], h, col[0], 1, 2);
-  for (let i = 1; i < pts.length; i++) seg(pts[i - 1], pts[i], h, col[2], t - 2, 2);
-  pts.forEach((p, i) => {
-    if (i && i < pts.length - 1) box(g, p.x - h - 2, p.y - h - 2, t + 4, t + 4, col[1], col[0], col[2]);
+  R(g, 84, y0, 1, y1 - y0, C.memLine);
+  R(g, ax - 11, y0, 1, y1 - y0, C.memLine);
+  // bytes being rewritten under your feet
+  plain.forEach((y, i) => {
+    if (i % 2) return;
+    live.push({
+      y0: y,
+      y1: y + LINE,
+      draw: (l, t) => {
+        const step = Math.floor(t * 2 + i * 0.37);
+        const k = Math.floor(hash(i, step) * cols);
+        const v = Math.floor(hash(i + 999, step) * 256);
+        R(l, bx(k), y, 14, 13, C.white);
+        drawText(l, hex(v), bx(k), y, C.mem);
+      },
+    });
   });
 }
 
-function paintKernel(c: Ctx) {
-  const { g, w, cx, side, r } = c;
-  const y0 = zoneTop(1);
-  const y1 = zoneTop(2);
-  bands(g, w, y0, y1, [C.blue, "#2138a4", C.blueLo, "#17257a", C.blueDk]);
-  // the faint hex of a very old crash screen
-  for (let y = y0 + 40; y < y1 - 20; y += 13) {
-    let x = cx - 88 + int(r, 0, 10);
-    while (x < cx + 80) {
-      const s = r() < 0.12 ? pick(r, ["PANIC", "FORK", "EXEC", "IRQ 7", "EPERM"]) : Math.floor(r() * 65536).toString(16).padStart(4, "0");
-      if (r() < 0.72) drawText(g, s, x, y, y < y0 + 230 ? "#3450c4" : "#22348e");
-      x += s.length * 4 + 6;
+// ---------------------------------------------------------------- raw bits: memory looked at as if it were pixels
+
+const RAW = [C.ink, C.ink, C.red, C.blue, C.green, C.yellow, C.pink, C.cyan, C.white];
+
+function rawRow(g: G, r: Rand, w: number, y: number, h: number, thin: number) {
+  const kind = r();
+  if (kind < 0.55) {
+    const pat = Array.from({ length: int(r, 2, 9) * 2 }, () => pick(r, RAW));
+    const shift = int(r, 0, 4);
+    for (let k = 0; k < h; k += 4) for (let x = 0; x < w; x += 4) if (r() > thin) R(g, x, y + k, 4, 4, pat[(x / 4 + (k / 4) * shift) % pat.length]);
+  } else if (kind < 0.82) {
+    for (let k = 0; k < h; k += 4) for (let x = 0; x < w; x += 4) if (r() < 0.5 - thin * 0.45) R(g, x, y + k, 4, 4, C.white);
+  } else
+    for (let x = 0; x < w; ) {
+      const n = int(r, 2, 30) * 4;
+      if (r() > thin) R(g, x, y, n, h, pick(r, RAW));
+      x += n;
     }
-  }
-  const cols: [string, string, string][] = [
-    [C.white, C.greyHi, C.greyLo],
-    ["#ffd08a", C.orange, "#9a4f22"],
-    ["#9ff0ea", "#3fb3ba", "#1d6a78"],
-    ["#ff9a86", C.red, C.redDk],
-  ];
-  for (const left of [true, false]) {
-    const X = (d: number) => Math.round(left ? d : w - d);
-    for (let k = 0; k < 4; k++) {
-      const t = [11, 7, 9, 7][k];
-      let d = side * [0.1, 0.36, 0.6, 0.85][k];
-      let y = y0 + 20;
-      const pts: Pipe[] = [{ x: X(d), y: y0 + 8 }];
-      while (y < y1 + 10) {
-        y += int(r, 34, 86);
-        pts.push({ x: X(d), y });
-        d = Math.max(4, Math.min(side - 4, side * r()));
-        pts.push({ x: X(d), y });
-      }
-      pts.push({ x: X(d), y: y + 40 });
-      pipe(g, pts, t, cols[(k + (left ? 0 : 2)) % 4]);
-    }
-    // gauges
-    for (let i = 0; i < 4; i++) {
-      const gx = X(side * (0.3 + 0.5 * r()));
-      const gy = y0 + 90 + i * 130 + int(r, 0, 40);
-      box(g, gx - 8, gy - 8, 16, 16, C.cream, C.white, C.plateLo);
-      R(g, gx - 5, gy - 1, 1, 3, C.ink);
-      R(g, gx + 4, gy - 1, 1, 3, C.ink);
-      R(g, gx - 1, gy - 5, 2, 2, C.ink);
-      for (let q = 0; q < 5; q++) R(g, gx + q - 1, gy + 1 - q, 1, 1, C.red);
-      R(g, gx - 1, gy + 1, 2, 2, C.ink);
-    }
-  }
 }
 
-function firewall(c: Ctx, y: number) {
-  const { g, w } = c;
-  slab(c, y, 32, 30, (x, yy, ww) => {
-    const row = Math.floor((yy - y) / 8);
-    R(g, x, yy, ww, 4, C.redDk);
-    for (let bx = (row % 2 ? -8 : 0); bx < w; bx += 16) {
-      const a = Math.max(x, bx);
-      const b = Math.min(x + ww, bx + 15);
-      if (b <= a) continue;
-      const top = (yy - y) % 8 === 0;
-      R(g, a, yy, b - a, top ? 4 : 3, bx % 48 === 0 ? "#b8483a" : C.red);
-      if (top) R(g, a, yy, b - a, 1, "#ee7a5a");
-    }
+function paintRaw(g: G, w: number, y0: number, y1: number, live: Live[]) {
+  R(g, 0, y0, w, WORLD_H - y0, C.ink);
+  const r = seededRandom("raw");
+  const rows: { y: number; h: number; thin: number }[] = [];
+  for (let y = y0; y < y1; ) {
+    const h = int(r, 1, 5) * 4;
+    const thin = 0.25 + ((y - y0) / (y1 - y0)) * 0.7;
+    rawRow(g, r, w, y, h, thin);
+    rows.push({ y, h, thin });
+    y += h;
+  }
+  rows.forEach((row, i) => {
+    if (i % 9 !== 4) return;
+    live.push({
+      y0: row.y,
+      y1: row.y + row.h,
+      draw: (l, t) => {
+        R(l, 0, row.y, w, row.h, C.ink);
+        rawRow(l, seededRandom(`raw${i}-${Math.floor(t * 1.5 + i * 0.21)}`), w, row.y, row.h, row.thin);
+      },
+    });
   });
+  // and then there's nothing left to run
+  const y = BOTTOM_Y + 36;
+  ["Segmentation fault (core dumped)", "", "That was the last byte."].forEach((s, i) => drawText(g, s, 12, y + i * LINE, C.white));
+  drawText(g, "$", 12, y + 4 * LINE, C.white);
+  live.push({ y0: y + 56, y1: y + 70, draw: (l, t) => t % 1 < 0.5 && R(l, 26, y + 4 * LINE, 7, 13, C.white) });
 }
 
-// ---------------------------------------------------------------- zone 2: memory
+// ---------------------------------------------------------------- between two layers
 
-function paintMemory(c: Ctx) {
-  const { g, w, cx, side, r } = c;
-  const y0 = zoneTop(2);
-  const y1 = zoneTop(3);
-  bands(g, w, y0, y1, ["#5c2a52", C.plum, "#3f1c40", C.plumLo, C.plumDk]);
-  // columns of bits far behind
-  for (let x = cx - 86; x < cx + 86; x += 9)
-    for (let y = y0 + 40; y < y1 - 14; y += 8) if (r() < 0.3) drawText(g, r() < 0.5 ? "0" : "1", x, y, y < y0 + 300 ? "#6b3460" : "#482148");
-  const cw = 12;
-  const ch = 11;
-  for (const left of [true, false]) {
-    const n = Math.max(2, Math.floor((side - 4) / cw));
-    const rackW = n * cw + 1;
-    const x0 = left ? side - rackW - 3 : w - side + 3;
-    let row = 0;
-    let addr = 0x1a00 + (left ? 0 : 0x80);
-    let blockCol: string = C.orange;
-    let run = 0;
-    for (let y = y0 + 44; y < y1 - 22; y += ch, row++) {
-      if (row % 9 === 8) {
-        // a shelf label every eight rows
-        R(g, left ? 0 : x0 - 2, y, left ? side : w, ch - 2, C.ink);
-        R(g, left ? 0 : x0 - 1, y + 1, left ? side - 1 : w, ch - 4, "#a85a4a");
-        drawText(g, "0X" + addr.toString(16), left ? Math.max(2, x0 + 4) : x0 + 4, y + 2, C.cream);
-        addr += 0x40;
-        continue;
-      }
-      for (let i = -3; i < n + 3; i++) {
-        const x = x0 + i * cw;
-        if ((left ? i >= n : i < 0)) continue;
-        if (x > w || x < -cw) continue;
-        R(g, x, y, cw + 1, ch + 1, C.ink);
-        R(g, x + 1, y + 1, cw - 1, ch - 1, "#27122b");
-        if (run-- <= 0) {
-          run = int(r, 1, 7);
-          blockCol = r() < 0.34 ? "" : pick(r, [C.orange, C.yellow, C.cream, C.pink, "#c25a52", "#8f5aa8"]);
-        }
-        if (blockCol) {
-          R(g, x + 2, y + 3, cw - 3, ch - 3, blockCol);
-          R(g, x + 2, y + 3, cw - 3, 1, C.white);
-          R(g, x + 2, y + ch - 2, cw - 3, 1, "rgba(27,20,38,.35)");
-        }
-      }
+/** The layer above breaks into blocks where the next one shows through. */
+function seam(g: G, w: number, y: number, seed: string) {
+  const r = seededRandom(seed);
+  const above = document.createElement("canvas");
+  above.width = w;
+  above.height = 64;
+  above.getContext("2d")!.drawImage(g.canvas, 0, y - 64, w, 64, 0, 0, w, 64);
+  let d = 24;
+  for (let x = 0; x < w; x += 16) {
+    d = Math.max(0, Math.min(56, d + int(r, -3, 3) * 8));
+    if (d) g.drawImage(above, x, 64 - d, 16, d, x, y, 16, d);
+    R(g, x, y + d, 16, 2, C.ink);
+    if (r() < 0.5) {
+      const k = int(r, 1, 2) * 8;
+      const by = y + d + int(r, 1, 6) * 8;
+      g.drawImage(above, Math.min(w - k, int(r, 0, w >> 4) * 16), 20, k, k, x, by, k, k);
+      R(g, x, by + k, k, 1, C.ink);
     }
   }
 }
 
-// ---------------------------------------------------------------- zone 3: logic
-
-function chip(g: G, x: number, y: number, w: number, h: number, label: string) {
-  for (let i = 3; i < h - 3; i += 5) {
-    R(g, x - 3, y + i, w + 6, 3, C.ink);
-    R(g, x - 3, y + i, w + 6, 2, C.greyHi);
-  }
-  box(g, x, y, w, h, "#2a2533", "#4a4458", "#1f1a28");
-  R(g, x + (w >> 1) - 2, y + 1, 4, 2, C.ink);
-  const tw = textWidth(label);
-  if (tw < w - 4) drawText(g, label, x + ((w - tw) >> 1), y + (h >> 1) - 2, C.grey);
-}
-
-export type Trace = { x: number; y0: number; y1: number };
-
-function gate(g: G, x: number, y: number, k: number, col: string) {
-  // 0 AND, 1 OR, 2 NOT, as white board markings
-  g.fillStyle = col;
-  const art = [
-    ["#######...", "#......##.", "#........#", "#........#", "#........#", "#......##.", "#######..."],
-    ["#####.....", ".#...###..", "..#.....#.", "..#......#", "..#.....#.", ".#...###..", "#####....."],
-    ["##........", "#.##......", "#...##.##.", "#.....#..#", "#...##.##.", "#.##......", "##........"],
-  ][k];
-  art.forEach((row, j) => [...row].forEach((ch, i) => ch === "#" && g.fillRect(x + i, y + j, 1, 1)));
-  if (k === 2) R(g, x - 4, y + 3, 4, 1, col);
-  else {
-    R(g, x - 4, y + 1, 5, 1, col);
-    R(g, x - 4, y + 5, 5, 1, col);
-  }
-  R(g, x + 10, y + 3, 5, 1, col);
-}
-
-function paintLogic(c: Ctx): Trace[] {
-  const { g, w, cx, side, r } = c;
-  const y0 = zoneTop(3);
-  const y1 = zoneTop(4);
-  const traces: Trace[] = [];
-  bands(g, w, y0, y1, ["#1d7552", C.pcb, "#13533f", C.pcbLo, C.pcbDk]);
-  // copper, running down with 45° jogs
-  for (let k = 0; k < Math.floor(w / 9); k++) {
-    let x = 4 + k * 9;
-    let y = y0 + 20;
-    const mid = Math.abs(x - cx) < 60;
-    while (y < y1) {
-      const len = int(r, 30, 130);
-      const e = Math.min(y1, y + len);
-      if (!(mid && r() < 0.45)) {
-        const col = y < y0 + 330 ? (mid ? "#23845a" : C.gold) : mid ? "#155a44" : C.goldDk;
-        R(g, x, y, 2, e - y, col);
-        if (!mid) R(g, x, y, 1, e - y, y < y0 + 330 ? C.yellow : C.gold);
-        if (r() < 0.3) {
-          box(g, x - 2, e - 5, 6, 6, col);
-          R(g, x, e - 3, 2, 2, C.ink);
-        }
-        traces.push({ x, y0: y, y1: e });
-        const d = pick(r, [-9, 9]);
-        for (let i = 0; i < 9 && e + i < y1; i++) R(g, x + (Math.sign(d) * i), e + i, 2, 2, col);
-        x += d;
-      }
-      y = e + 9;
-    }
-  }
-  const names = ["74LS00", "NE555", "6502", "74138", "Z80", "8086", "NAND", "2114", "74181"];
-  for (const left of [true, false]) {
-    let y = y0 + 48;
-    let i = left ? 0 : 4;
-    while (y < y1 - 60) {
-      const cwid = Math.min(side - 10, int(r, 32, 46));
-      const chh = int(r, 34, 58);
-      const x = left ? int(r, 2, Math.max(3, side - cwid - 6)) : w - cwid - int(r, 2, Math.max(3, side - cwid - 6));
-      chip(g, x, y, cwid, chh, names[i++ % names.length]);
-      y += chh + 8;
-      const ex = left ? int(r, 4, side - 20) : w - int(r, 18, side - 4);
-      if (i % 3 === 0) {
-        // capacitors
-        for (let q = 0; q < 3; q++) {
-          const xx = ex + (left ? q : -q) * 11;
-          box(g, xx, y, 9, 15, C.blueHi, "#8aa6f4", C.blueLo);
-          R(g, xx + 1, y + 1, 7, 3, C.greyHi);
-          R(g, xx + 6, y + 5, 2, 8, C.greyHi);
-        }
-        y += 24;
-      } else if (i % 3 === 1) {
-        // resistors
-        for (let q = 0; q < 2; q++) {
-          R(g, ex - 6, y + 3 + q * 9, 32, 1, C.greyHi);
-          box(g, ex, y + q * 9, 20, 7, "#d9b27a", C.cream, "#a87d48");
-          [C.red, C.orange, C.yellow, C.gold].forEach((cc, b) => R(g, ex + 3 + b * 4, y + 1 + q * 9, 2, 5, r() < 0.5 ? cc : C.blueHi));
-        }
-        y += 26;
-      } else {
-        gate(g, ex, y + 2, int(r, 0, 2), C.white);
-        y += 20;
-      }
-    }
-  }
-  for (let y = y0 + 60; y < y1 - 30; y += 74) gate(g, int(r, cx - 70, cx + 50), y, int(r, 0, 2), y < y0 + 330 ? "#5fc79a" : "#2f8064");
-  return traces;
-}
-
-// ---------------------------------------------------------------- zone 4: silicon
-
-function paintSilicon(c: Ctx) {
-  const { g, w, cx, side, r } = c;
-  const y0 = zoneTop(4);
-  bands(g, w, y0, DEPTH_PX, ["#2b1c3e", "#20152f", C.die, "#120c1c", C.dieDk]);
-  const hues = [
-    ["#b0476a", "#7a2f58"],
-    ["#c98a3a", "#8a5428"],
-    ["#3a8a92", "#235a6a"],
-    ["#6a55b0", "#443678"],
-    ["#4f9a5a", "#2f6a48"],
-  ];
-  // floorplan blocks: smaller and smaller as you go down
-  for (const left of [true, false]) {
-    let y = y0 + 40;
-    while (y < DEPTH_PX - 10) {
-      const t = (y - y0) / (DEPTH_PX - y0);
-      const bh = int(r, 12, Math.round(52 - 30 * t));
-      let d = -int(r, 0, 10);
-      while (d < side - 4) {
-        const bw = Math.min(side - d, int(r, 10, Math.round(44 - 22 * t)));
-        const [a, b] = pick(r, hues);
-        const x = left ? d : w - d - bw;
-        R(g, x, y, bw - 2, bh - 2, b);
-        const mode = int(r, 0, 2);
-        if (mode === 0) for (let i = 1; i < bw - 3; i += 2) R(g, x + i, y + 1, 1, bh - 4, a);
-        if (mode === 1) for (let i = 1; i < bh - 3; i += 2) R(g, x + 1, y + i, bw - 4, 1, a);
-        if (mode === 2) for (let i = 1; i < bw - 3; i += 3) for (let j = 1; j < bh - 3; j += 3) R(g, x + i, y + j, 2, 2, a);
-        R(g, x, y, bw - 2, 1, a);
-        d += bw;
-      }
-      y += bh;
-    }
-  }
-  // the crystal, seen in the open middle
-  for (let y = y0 + 60, k = 0; y < DEPTH_PX - 6; y += 14, k++)
-    for (let x = cx - 84 + (k % 2) * 8; x < cx + 84; x += 16) {
-      if (Math.abs(x - cx) > w / 2 - side + 2) continue;
-      const col = "#4a3866";
-      for (let i = 2; i < 7; i++) {
-        R(g, x + i, y + i * 1.7, 1, 1, "#33264a");
-        R(g, x - i + 1, y + i * 1.7, 1, 1, "#33264a");
-      }
-      R(g, x - 1, y - 1, 3, 3, col);
-      R(g, x - 1, y - 1, 1, 1, "#8a76b0");
-    }
-}
-
-function paintMetal({ g, w, cx }: Ctx) {
-  const y = DEPTH_PX;
-  bands(g, w, y, y + FLOOR, [C.greyHi, C.grey, "#8b8897", C.greyLo, "#555166", C.greyDk]);
-  R(g, 0, y - 1, w, 1, C.ink);
-  R(g, 0, y, w, 2, C.white);
-  for (let i = 0; i < 60; i++) R(g, (i * 53) % w, y + 6 + ((i * 29) % 90), 8 + (i % 5) * 5, 1, i % 2 ? C.white : C.grey);
-  for (let x = cx % 40; x < w; x += 40) {
-    R(g, x, y + 6, 4, 4, C.greyDk);
-    R(g, x, y + 6, 3, 3, C.white);
-  }
-  const s = "HELLO, WORLD";
-  const tx = cx - (textWidth(s) >> 1);
-  drawText(g, s, tx + 1, y + 21, C.white);
-  drawText(g, s, tx, y + 20, C.greyDk);
-}
-
-// ---------------------------------------------------------------- landmarks
-
-type Landmark = { at: number; left: boolean; art: SpriteName; sign: string };
-export const LANDMARKS: Landmark[] = [
-  { at: 760, left: true, art: "bin", sign: "RECYCLE BIN" },
-  { at: 1560, left: false, art: "cookie", sign: "ACCEPT ALL?" },
-  { at: 2700, left: true, art: "daemon0", sign: "BEWARE OF DAEMON" },
-  { at: 3480, left: false, art: "grave", sign: "ZOMBIE PROCESS" },
-  { at: 4900, left: true, art: "gc", sign: "GARBAGE DAY" },
-  { at: 5900, left: false, art: "duck", sign: "ASK THE DUCK" },
-  { at: 7200, left: true, art: "moth1", sign: "GRANDMA, 1947" },
-  { at: 8300, left: false, art: "bottle", sign: "MAGIC SMOKE" },
-  { at: 9700, left: true, art: "bit1", sign: "LOST: 1 BIT" },
-];
-export const PX_OF = (depth: number) => depth * PX_PER_LAYER;
-
-function paintLandmarks({ g, w, side }: Ctx) {
-  for (const m of LANDMARKS) {
-    const { w: sw, h: sh } = spriteSize(m.art);
-    const bw = Math.max(sw + 14, 40);
-    const bh = sh + 12;
-    const y = Math.round(PX_OF(m.at));
-    const x = m.left ? Math.max(2, side - bw - 4) : Math.min(w - bw - 2, w - side + 4);
-    // a niche cut into the scenery, so each one reads at a glance
-    box(g, x - 2, y - 2, bw + 4, bh + 4, C.plateDk, C.plate, C.plateDk);
-    R(g, x, y, bw, bh, C.ink);
-    R(g, x + 1, y + 1, bw - 2, bh - 2, m.art === "moth1" ? C.cream : "#33405e");
-    if (m.art === "moth1") {
-      for (let i = 4; i < bh - 2; i += 4) R(g, x + 1, y + i, bw - 2, 1, "#c9d3d0");
-      drawSprite(g, m.art, x + ((bw - sw) >> 1), y + 6);
-      R(g, x + (bw >> 1) - 14, y + 11, 28, 4, "rgba(255,235,170,.8)");
-    } else {
-      R(g, x + 1, y + bh - 5, bw - 2, 4, C.plateDk);
-      drawSprite(g, m.art, x + ((bw - sw) >> 1), y + bh - 4 - sh);
-    }
-    sign(g, m.sign, x + (bw >> 1) - ((textWidth(m.sign) + 6) >> 1), y + bh + 1, w);
-  }
-}
-
-// ---------------------------------------------------------------- everything
-
-export type World = { canvas: HTMLCanvasElement; traces: Trace[]; side: number };
-
-/** Paint the whole column once. The camera then just slides over it. */
-export function paintWorld(w: number): World {
+/** Paints the whole fall, top to bottom, once. */
+export function paintWorld(w: number): Painted {
   const canvas = document.createElement("canvas");
   canvas.width = w;
-  canvas.height = WORLD_H;
+  canvas.height = Math.ceil(WORLD_H);
   const g = canvas.getContext("2d")!;
-  g.translate(0, SKY);
-  const cx = Math.round(w / 2);
-  const side = Math.max(22, Math.min(150, Math.round((w - 196) / 2)));
-  const c: Ctx = { g, w, cx, side, r: seededRandom("bare-metal") };
-
-  paintApps(c);
-  paintRoom(c);
-  // the lid: beige plastic, with a vent over the middle
-  slab(c, 0, 16, 34, (x, yy, ww) => {
-    R(g, x, yy, ww, 4, yy < 4 ? C.cream : yy < 12 ? C.plate : C.plateLo);
+  g.imageSmoothingEnabled = false;
+  const live: Live[] = [];
+  const y = [0, 1, 2, 3, 4, 5].map((i) => Math.round(zoneTop(i)));
+  [paintDesktop, paintEditor, paintTerminal, paintMemory, paintRaw].forEach((paint, i) => {
+    g.save();
+    g.beginPath();
+    g.rect(0, y[i], w, WORLD_H - y[i]);
+    g.clip();
+    paint(g, w, y[i], y[i + 1], live);
+    g.restore();
+    if (i) seam(g, w, y[i], `seam${i}`);
   });
-  R(g, 0, 0, w, 1, C.ink);
-  R(g, 0, 16, cx - 40, 1, C.ink);
-  R(g, cx + 40, 16, w, 1, C.ink);
-  for (let i = -2; i <= 2; i++) R(g, cx + i * 14 - 2, 0, 5, 14, C.plate);
-  for (const dir of [-1, 1]) for (let i = 0; i < 5; i++) R(g, cx + dir * (52 + i * 7) - 1, 4, 3, 8, C.plateDk);
-
-  paintKernel(c);
-  // the taskbar is the floor of the desktop
-  const tb = zoneTop(1) - 8;
-  slab(c, tb, 24, 28, (x, yy, ww) => R(g, x, yy, ww, 4, yy === tb ? C.white : yy >= tb + 20 ? C.plateDk : C.plate));
-  box(g, 4, tb + 5, 32, 13, C.plate, C.white, C.plateDk);
-  R(g, 7, tb + 8, 3, 3, C.red);
-  R(g, 11, tb + 8, 3, 3, C.green);
-  R(g, 7, tb + 12, 3, 3, C.blueHi);
-  R(g, 11, tb + 12, 3, 3, C.yellow);
-  drawText(g, "HALT", 17, tb + 9, C.ink);
-  box(g, w - 34, tb + 5, 30, 13, C.plate, C.plateDk, C.white);
-  drawText(g, "03:14", w - 29, tb + 9, C.ink);
-
-  paintMemory(c);
-  firewall(c, zoneTop(2) - 8);
-
-  const traces = paintLogic(c);
-  // gold edge connector: the memory stick plugs into the board
-  const ec = zoneTop(3) - 8;
-  slab(c, ec, 28, 28, (x, yy, ww) => {
-    R(g, x, yy, ww, 4, yy < ec + 12 ? C.pcbHi : C.ink);
-    if (yy >= ec + 12) for (let q = 2; q < w; q += 7) if (q >= x && q + 4 <= x + ww) R(g, q, yy, 4, 4, yy === ec + 12 ? C.white : C.yellow);
-  });
-
-  paintSilicon(c);
-  // chip package lid
-  const pk = zoneTop(4) - 8;
-  slab(c, pk, 28, 26, (x, yy, ww) => {
-    R(g, x, yy, ww, 4, yy === pk ? "#5a5468" : "#2a2533");
-    if (yy >= pk + 20) R(g, x, yy, ww, 4, C.gold);
-  });
-  drawText(g, "NO USER SERVICEABLE PARTS", Math.max(3, cx - 34 - textWidth("NO USER SERVICEABLE PARTS")), pk + 9, C.greyLo);
-  drawText(g, "INSIDE", cx + 38, pk + 9, C.greyLo);
-
-  paintMetal(c);
-  paintLandmarks(c);
-  return { canvas, traces, side };
+  // nothing moves right under a seam, or it would draw over the falling blocks
+  return { canvas, live: live.filter((l) => !y.slice(1, 5).some((s) => l.y0 < s + 112 && l.y1 > s - 2)) };
 }

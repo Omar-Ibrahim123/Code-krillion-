@@ -54,7 +54,7 @@ export function scoreAnswer(i: ScoreInput): Score {
 }
 
 export function zoneForDepth(depthM: number): Zone {
-  let z: Zone = "apps";
+  let z: Zone = "desktop";
   for (const zz of ZONES) if (depthM >= zz.minM) z = zz.zone;
   return z;
 }
